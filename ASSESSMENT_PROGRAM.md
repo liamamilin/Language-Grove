@@ -2,7 +2,7 @@
 
 > Status: machine-readable assessment blueprint with deterministic question-pool readiness checks; full quiz/test sessions and required question-bank sizes are not yet implemented. The 37-week sequence below is a proposed teaching and assessment arrangement for Language Grove. It is **not** claimed to reproduce Abeka's unpublished week-by-week pacing.
 
-The canonical machine-readable week and test definitions live in `assessment-program.js`. The dashboard reads these definitions and shows how many distinct linked questions are available for each assessment. A form is not marked ready until its pool reaches the target size.
+The canonical machine-readable week and test definitions live in `assessment-program.js`. The dashboard reads these definitions and shows how many distinct linked questions are available for each assessment. A form is not marked ready until its pool reaches the target size. It also checks the required response formats. The current 47-question checkpoint bank is multiple-choice only; therefore, despite a few weeks having enough raw items, none of the 37 weekly quizzes or 14 tests is yet formally ready.
 
 ## Design rules
 
