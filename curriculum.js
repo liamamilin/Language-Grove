@@ -525,8 +525,8 @@ window.LG_COURSE = {
           explanation: "Pronoun（代词）可以代替名词，或指向语境中已经出现的人和事物。被代词指向的名词叫 Antecedent（先行词）。例如 She 指向 Maya，it 指向 notebook。代词能减少重复，但必须让读者清楚知道它指向谁或什么。后续课程还会学习代词的主格、宾格和所有格。",
           examples: [
             { label: "重复表达", text: "Maya found Maya's notebook.", note: "同一个名字重复出现，表达显得笨重。" },
-            { label: "使用代词", text: "Maya found her notebook.", note: "her 是代词形式，指向 Maya。" },
-            { label: "先行词关系", text: "Maya found her notebook. She put it in her bag.", note: "She → Maya；it → notebook；her → Maya。" }
+            { label: "使用代词", text: "Maya found the notebook.", note: "the notebook 是被指代的对象，后文可以用 it 指回它。" },
+            { label: "先行词关系", text: "Maya found the notebook. She put it in the bag.", note: "She → Maya；it → the notebook。" }
           ],
           misconception: "代词不是随便替换一个名词就结束了。读者必须能判断它指向哪个先行词；指代不清会产生歧义。",
           practice: {
@@ -545,7 +545,7 @@ window.LG_COURSE = {
           examples: [
             { label: "Action Verb", text: "The horse runs.", note: "runs 表示动作。" },
             { label: "State-of-being / Linking Verb", text: "The horse is calm.", note: "is 连接主语与描述状态的形容词。" },
-            { label: "Helping + Main Verb", text: "The horse has finished.", note: "has 帮助主要动词 finished 构成动词短语。" }
+            { label: "Helping + Main Verb", text: "The horse has finished its meal.", note: "has 帮助主要动词 finished 构成动词短语。" }
           ],
           misconception: "动词不只表示可见动作。is、are、was 等也可以承担谓语核心；has、will、can 等还可能作为助动词。",
           practice: {
@@ -568,10 +568,10 @@ window.LG_COURSE = {
           ],
           misconception: "不要只凭词语位置判断形容词。通常它出现在名词前，但也可能通过 Linking Verb 出现在主语之后。",
           practice: {
-            prompt: "在 The careful driver stopped. 中，哪个词是 Adjective？",
+            prompt: "在 The careful driver stopped. 中，哪个词说明 driver 是怎样的？",
             options: ["The", "careful", "stopped"],
             answer: 1,
-            feedback: ["The 是冠词/限定词，在这套分类中不是描述性质的核心形容词。", "正确。careful 描述名词 driver。", "stopped 是动词。"],
+            feedback: ["The 是冠词，用来限定名词；题目问的是说明 driver 性质的描述性形容词。", "正确。careful 描述名词 driver，说明司机做事谨慎。", "stopped 是动词。"],
             transfer: "在 We saw several birds. 中，哪个词表示数量并修饰 birds？",
             transferAnswer: "several。它限定 birds 的数量，承担形容词性修饰功能。"
           }
