@@ -55,6 +55,8 @@ check(assessmentProgram.biweeklyTests.length === 14, "Assessment program must de
 const programIds = new Set();
 for (const item of [...assessmentProgram.weeklyQuizzes, ...assessmentProgram.biweeklyTests]) {
   check(Boolean(item.id && item.title && item.scopeIds.length && Number.isInteger(item.questionTarget)), "Assessment plan item is missing required metadata: " + (item.id || "(unknown)"));
+  check(Array.isArray(item.requiredFormats) && item.requiredFormats.includes("multiple_choice") && item.requiredFormats.length >= 2, item.id + " must require multiple response formats including multiple choice");
+  for (const format of item.requiredFormats || []) check(["multiple_choice","short_answer","editing","diagramming","writing"].includes(format), item.id + " uses unsupported response format " + format);
   check(!programIds.has(item.id), "Duplicate assessment plan ID: " + item.id);
   programIds.add(item.id);
   for (const scopeId of item.scopeIds) check(scopeCoverage.items.some(scope => scope.id === scopeId), item.id + " references unknown scope item " + scopeId);
