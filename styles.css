@@ -209,3 +209,31 @@
 .phrase-modifiers span{font-size:10px;padding:4px 7px;background:#e9edda;border-radius:6px;color:#53694d}
 .phrase-attachment>p{font-size:11px;line-height:1.7;color:#58675a;margin:12px 0 0}
 @media(max-width:600px){.phrase-diagram-tree{grid-template-columns:1fr 1fr}.phrase-attachment{grid-column:1/-1}.phrase-branch-nodes{grid-template-columns:1fr 1.4fr}}
+
+
+/* Skill-level learning diagnostics */
+.skill-report{margin:38px 0 46px;padding:25px;background:#f7f6ef;border:1px solid var(--line);border-radius:16px}
+.skill-report>.section-heading{margin-bottom:18px}
+.skill-report>.section-heading h2{font-size:22px;margin:8px 0}
+.skill-report>.section-heading p{font-size:12px;line-height:1.8;color:var(--muted);max-width:720px;margin:0}
+.skill-summary{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:20px 0}
+.skill-summary>div{padding:14px;background:#fff;border:1px solid var(--line);border-radius:11px;display:grid;gap:4px}
+.skill-summary strong{font-size:23px;color:var(--green-dark)}
+.skill-summary span{font-size:10px;color:var(--muted)}
+.skill-list{display:grid;gap:0}
+.skill-row{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:13px 3px;border-top:1px solid var(--line)}
+.skill-row>div{min-width:0;display:grid;gap:4px}
+.skill-row strong{font-size:12px;line-height:1.6;font-weight:600}
+.skill-row small{font-size:10px;color:var(--muted);line-height:1.5}
+.skill-status{flex:none;font-size:10px;padding:5px 9px;border-radius:20px;background:#ecece6;color:#5e655b}
+.skill-status.needs_review{background:#f7e7df;color:#96533c}
+.skill-status.developing{background:#f4efdc;color:#816d32}
+.skill-status.observed{background:#e8eee5;color:#536d4d}
+.skill-status.secure{background:#dfeadd;color:#355c3b}
+.skill-empty{padding:18px;background:#fff;border:1px dashed var(--line);border-radius:10px;color:var(--muted);font-size:12px;line-height:1.8}
+.skill-all{margin-top:16px;border-top:1px solid var(--line);padding-top:14px}
+.skill-all summary{cursor:pointer;font-size:11px;font-weight:600;color:var(--green-dark)}
+.skill-all .skill-list{margin-top:10px}
+.skill-footnote{font-size:10px;line-height:1.8;color:var(--muted);margin:15px 0 0}
+@media(max-width:760px){.skill-summary{grid-template-columns:repeat(2,minmax(0,1fr))}.skill-report{padding:19px}}
+@media(max-width:480px){.skill-row{align-items:flex-start;flex-direction:column;gap:7px}}
