@@ -27,6 +27,8 @@ Each question has:
 
 The learner submits a whole path checkpoint. Correct answers and explanations are revealed after submission. Incorrect answers are added to the review queue.
 
+The **assessment-engine.js** module maps checkpoint question IDs to the exact scope items listed in **scope-coverage.js**. Every checkpoint answer and every spaced-review answer updates the linked skill evidence. The assessment center displays observed, developing, needs-review, secure, and not-yet-assessed states. A skill is marked secure only after at least three attempts, at least 80% accuracy, and two consecutive correct answers. One correct answer is treated as an initial observation, not mastery. Scope items without linked questions remain explicitly unassessed.
+
 The course currently has 85 authored lessons and 37 interactive mini-labs. These are lesson-level learning materials, not a substitute for formal assessment forms.
 
 ## 3. Spaced-review schedule
@@ -85,7 +87,7 @@ The automated validator checks:
 
 Not yet implemented:
 
-- The full bank of 37 weekly quizzes and 14 biweekly tests.
+- The full bank of 37 weekly quizzes and 14 biweekly tests, with sufficient tagged items for every scheduled assessment.
 - Larger question pools and calibrated equivalent forms.
 - Randomized but reproducible assessment forms.
 - Comprehensive cross-path tests and explicit coverage weighting.
@@ -104,6 +106,8 @@ Not yet implemented:
 5. Add written-response tasks, sentence diagramming, and analytic rubrics.
 6. Build the five-report portfolio and the research essay workflow.
 7. Add learner-facing history, progress trends, and export / backup.
+
+The current skill diagnostic only covers scope items that already have linked checkpoint questions. It does not claim that all official scope requirements have been assessed. The weekly and biweekly blueprint remains a plan until its tagged item pools and sessions are implemented.
 
 The progression is:
 
