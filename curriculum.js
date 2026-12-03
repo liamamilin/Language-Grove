@@ -1625,6 +1625,15 @@ window.LG_COURSE = {
         },
         {
           title: "原因与结果：先后发生不一定代表因果",
+          toy: {
+            title: "因果追踪器",
+            instruction: "找出句子中引出结果的连接词。",
+            sentence: "The sidewalk was wet, so the children walked slowly.",
+            options: ["because", "so", "although"],
+            answer: 1,
+            success: "追踪正确。so 引出结果；前面的路面湿滑是原因。",
+            failure: "检查句子是在解释原因、引出结果，还是表达让步。这里需要引出结果。"
+          },
           question: "The sidewalk was wet, so the children walked slowly. 哪个是原因，哪个是结果？",
           explanation: "Cause and Effect（因果关系）说明一件事为什么发生，以及它带来了什么结果。because、so、therefore、as a result 等词可能提示因果关系。要注意：两件事先后发生，不自动说明前一件导致后一件。必须检查文本是否给出了合理的因果联系，而不是仅仅看到时间顺序。",
           examples: [
