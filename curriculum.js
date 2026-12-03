@@ -307,10 +307,159 @@ window.LG_COURSE = {
       number: "03",
       title: "动词后面的信息，承担什么工作？",
       question: "动词之后出现的人、物、身份、性质和位置，彼此有什么区别？",
-      reason: "主谓结构能告诉我们句子骨架，但还不能解释动词如何连接对象、身份、性质和介词短语。",
-      status: "planned",
+      reason: "主谓结构能告诉我们句子骨架，但还不能解释动词如何连接对象、身份、性质和介词短语。要进一步理解一句话，就要判断每个成分与动词、主语之间是什么关系。",
+      status: "active",
       lessonCount: 6,
-      topics: ["Direct Object", "Indirect Object", "Predicate Nominative", "Predicate Adjective", "Object of Preposition", "Prepositional Phrases", "Sentence Diagramming"]
+      topics: ["Direct Object", "Indirect Object", "Predicate Nominative", "Predicate Adjective", "Object of Preposition", "Prepositional Phrases", "Sentence Diagramming"],
+      lessons: [
+        {
+          title: "动作指向谁或什么？",
+          question: "The girl opened the window. 为什么 the window 不是主语，也不是动词？",
+          explanation: "有些动作动词后面会带出动作所涉及的人或物。Direct Object（直接宾语）是接受动作或补足及物动词意思的名词、代词。常用的初步检查方法是：在动词后问 what? 或 whom? 但要先确认这个动词在当前句子里确实带有宾语；并不是每个动词后面都必须有 Direct Object。",
+          examples: [
+            { label: "动作与直接宾语", text: "The girl opened the window.", note: "opened 是动作动词；打开了什么？the window 是 Direct Object。" },
+            { label: "代词也可以作直接宾语", text: "The coach praised them.", note: "praised whom? them。them 是 Objective Case Pronoun，作 Direct Object。" },
+            { label: "不带直接宾语的动词", text: "The baby slept.", note: "slept 后面没有 Direct Object；句子仍然完整。" }
+          ],
+          misconception: "不要把动词后面的第一个名词一律判成 Direct Object。先判断它是不是介词的宾语，或是不是在说明主语的身份、性质。",
+          toy: {
+            title: "宾语捕捉器",
+            instruction: "找出动作直接指向的对象。不要抓主语，也不要抓介词短语里的名词。",
+            sentence: "The artist painted a portrait for the school.",
+            options: ["The artist", "a portrait", "the school"],
+            answer: 1,
+            success: "捕捉正确。painted what? a portrait 是 Direct Object；the school 是 for 后面的 Object of Preposition。",
+            failure: "再问 painted what? 主语是做动作的人；介词后面的名词属于介词短语。"
+          },
+          misconception: "不要把动词后面的所有名词一律判成 Direct Object。先判断它是不是介词的宾语，或是不是在说明主语的身份、性质。",
+          practice: {
+            prompt: "在 The farmer repaired the fence before sunset. 中，Direct Object 是什么？",
+            options: ["The farmer", "the fence", "sunset"],
+            answer: 1,
+            feedback: ["这是 Subject，说明谁做动作。", "正确。repaired what? the fence。", "sunset 是 before 后面的 Object of Preposition。"],
+            transfer: "在 The children watched the parade. 中，找出 Direct Object。",
+            transferAnswer: "the parade。watched what? the parade。"
+          }
+        },
+        {
+          title: "动作是为谁做的？",
+          question: "Mia gave her brother a note. 为什么 her brother 和 a note 都在动词后面，却不是同一种成分？",
+          explanation: "Indirect Object（间接宾语）通常表示动作的接收者，或动作是为谁做的。常见结构是 Subject + Verb + Indirect Object + Direct Object。例句里，给了什么？a note 是 Direct Object；给谁？her brother 是 Indirect Object。可以改写成 gave a note to her brother；在这种改写里，her brother 位于介词 to 后面，变成 Object of Preposition，而不是 Indirect Object。",
+          examples: [
+            { label: "Indirect Object + Direct Object", text: "Mia gave her brother a note.", note: "her brother = Indirect Object；a note = Direct Object。" },
+            { label: "改写为介词结构", text: "Mia gave a note to her brother.", note: "her brother 现在是 to 的 Object of Preposition。" },
+            { label: "另一个例子", text: "Dad bought us tickets.", note: "us 是接收者（Indirect Object）；tickets 是买了什么（Direct Object）。" }
+          ],
+          misconception: "Indirect Object 不是“间接受到动作的任何词”。它表示接收者或受益者；在典型双宾语结构中，它位于 Direct Object 前面且不由 to / for 引导。",
+          practice: {
+            prompt: "The teacher read the class a story. 哪个词组是 Indirect Object？",
+            options: ["The teacher", "the class", "a story"],
+            answer: 1,
+            feedback: ["这是 Subject。", "正确。故事是读给谁听的？the class 是 Indirect Object。", "这是 Direct Object，回答 read what?"],
+            transfer: "比较 I sent my cousin a postcard. 和 I sent a postcard to my cousin. 两句中的 my cousin 分别是什么？",
+            transferAnswer: "第一句 my cousin 是 Indirect Object；第二句 my cousin 是 to 的 Object of Preposition。"
+          }
+        },
+        {
+          title: "动词把主语和另一个名字连接起来",
+          question: "My aunt is a pilot. 为什么 a pilot 不是 aunt 做的动作对象？",
+          explanation: "Linking Verb（连系动词）不表示主语对某个对象做动作，而是把主语与一个说明主语身份或状态的成分连接起来。Predicate Nominative（表语名词）是跟在 Linking Verb 后、重新命名或识别主语的名词或代词。My aunt 和 a pilot 指向同一个人：a pilot 不是被 aunt “is” 的对象，而是说明 aunt 是谁。",
+          examples: [
+            { label: "Predicate Nominative", text: "My aunt is a pilot.", note: "is 连接主语 My aunt 与身份 a pilot；a pilot 是 Predicate Nominative。" },
+            { label: "另一个身份说明", text: "The winner became our captain.", note: "our captain 重新说明 The winner 的身份。" },
+            { label: "对比 Direct Object", text: "The pilot flew the plane.", note: "flew 是动作动词；the plane 是动作涉及的对象。" }
+          ],
+          misconception: "不要把 Linking Verb 后面的名词误判成 Direct Object。判断关键是：后面的名词是在重新命名主语，还是接受动作。",
+          practice: {
+            prompt: "在 Her brother is a dentist. 中，Predicate Nominative 是什么？",
+            options: ["Her brother", "is", "a dentist"],
+            answer: 2,
+            feedback: ["这是 Subject。", "is 是 Linking Verb。", "正确。a dentist 说明 Her brother 的身份，是 Predicate Nominative。"],
+            transfer: "判断 The soup became dinner. 中的 dinner 是什么成分。",
+            transferAnswer: "dinner 是 Predicate Nominative：它把 soup 重新说明为 dinner。"
+          }
+        },
+        {
+          title: "动词连接的是身份，还是性质？",
+          question: "The soup smells delicious. 为什么 delicious 不是 Direct Object？",
+          explanation: "Linking Verb 后面除了名词，也可以接形容词来描述主语。Predicate Adjective（表语形容词）是跟在 Linking Verb 后、说明主语性质或状态的形容词。比较两句：The soup smells delicious. 里的 smells 是 Linking Verb，delicious 描述 soup；The child smelled the soup. 里的 smelled 是 Action Verb，the soup 是 Direct Object。相同或相近的动词形式，必须结合句子里的关系判断。",
+          examples: [
+            { label: "Predicate Adjective", text: "The soup smells delicious.", note: "delicious 描述主语 soup，是 Predicate Adjective。" },
+            { label: "Action Verb + Direct Object", text: "The child smelled the soup.", note: "smelled 表示孩子闻这个动作；the soup 是 Direct Object。" },
+            { label: "另一个表语形容词", text: "The sky became dark.", note: "dark 描述主语 the sky，是 Predicate Adjective。" }
+          ],
+          misconception: "不要把所有位于动词后面的形容词都叫 Predicate Adjective。它必须通过 Linking Verb 与主语相连，并描述主语。",
+          practice: {
+            prompt: "在 The flowers look beautiful. 中，Predicate Adjective 是什么？",
+            options: ["The flowers", "look", "beautiful"],
+            answer: 2,
+            feedback: ["这是 Subject。", "look 在这里是 Linking Verb。", "正确。beautiful 描述 flowers，是 Predicate Adjective。"],
+            transfer: "比较 The soup tasted salty. 与 The cook tasted the soup. 两句中的 tasted 分别是什么类型的动词？",
+            transferAnswer: "第一句 tasted 是 Linking Verb，salty 是 Predicate Adjective；第二句 tasted 是 Action Verb，the soup 是 Direct Object。"
+          }
+        },
+        {
+          title: "介词短语里的名词，不是动词的直接宾语",
+          question: "The cat slept under the table. 为什么 table 不是 slept 的 Direct Object？",
+          explanation: "Preposition（介词）用来表达地点、时间、方向等关系。介词后面的名词或代词叫 Object of Preposition（介词宾语），它与介词一起组成 Prepositional Phrase（介词短语）。在 under the table 中，under 表示位置关系，table 是 under 的对象。它不是 slept 的 Direct Object。识别时先圈出介词，再找它后面的宾语。",
+          examples: [
+            { label: "介词短语", text: "under the table", note: "under = Preposition；the table = Object of Preposition。" },
+            { label: "介词短语说明地点", text: "The cat slept under the table.", note: "under the table 说明 slept 发生的位置；table 不是 slept 的 Direct Object。" },
+            { label: "同一句里两种成分", text: "Mia placed the book on the desk.", note: "the book = Direct Object；the desk = on 的 Object of Preposition。" }
+          ],
+          misconception: "不要只看名词离动词有多近。若名词由介词引出，它首先是介词宾语，而不是动词的 Direct Object。",
+          toy: {
+            title: "介词短语行李检查",
+            instruction: "检查这句话里的介词短语，找出介词后面真正的宾语。",
+            sentence: "The hikers rested beneath the tall trees.",
+            options: ["The hikers", "rested", "the tall trees"],
+            answer: 2,
+            success: "检查通过。beneath 是 Preposition；the tall trees 是 Object of Preposition。",
+            failure: "先找表达位置关系的介词 beneath，再看它后面由哪些词组成宾语。"
+          },
+          practice: {
+            prompt: "在 The keys are inside the drawer. 中，Object of Preposition 是什么？",
+            options: ["The keys", "inside", "the drawer"],
+            answer: 2,
+            feedback: ["这是 Subject。", "inside 是 Preposition。", "正确。the drawer 是介词 inside 的宾语。"],
+            transfer: "在 The rabbit jumped over the log. 中，Object of Preposition 是什么？",
+            transferAnswer: "the log。over 是 Preposition，the log 是它的 Object。"
+          }
+        },
+        {
+          title: "把句子里的角色放回同一张结构图",
+          question: "Maya sent her cousin a postcard from camp. 怎样同时区分主语、动词、两个宾语和介词宾语？",
+          explanation: "现在可以把不同成分放在一起分析。先找句子主干：谁做了什么？再看动作涉及的直接对象、接收者，以及介词短语补充的关系信息。一个名词的身份取决于它在当前结构中承担的工作，不取决于它本身是不是“人”或“物”。",
+          diagram: {
+            left: { label: "Sentence Subject", subject: "Maya", predicate: "sent" },
+            connector: "sent →",
+            right: { label: "Complements & Phrase", subject: "her cousin (Indirect Object)", predicate: "a postcard (Direct Object) · from camp (Prepositional Phrase)" }
+          },
+          examples: [
+            { label: "Subject + Verb", text: "Maya sent", note: "Maya 是 Subject；sent 是 Verb。" },
+            { label: "Indirect + Direct Object", text: "her cousin a postcard", note: "her cousin 是接收者；a postcard 是发送的东西。" },
+            { label: "Prepositional Phrase", text: "from camp", note: "from 是介词；camp 是 Object of Preposition。" }
+          ],
+          misconception: "同一个名词不能只凭词义决定语法身份。cousin 在第一种结构里是 Indirect Object；如果改成 sent a postcard to her cousin，cousin 就是 Object of Preposition。",
+          toy: {
+            title: "句子角色分拣台",
+            instruction: "把 her cousin 放进正确的语法抽屉。注意它是动作接收者，不是被发送的东西。",
+            sentence: "Maya sent her cousin a postcard.",
+            options: ["Subject", "Indirect Object", "Direct Object", "Object of Preposition"],
+            answer: 1,
+            success: "分拣正确。her cousin 是接收者，因此是 Indirect Object。",
+            failure: "问自己：Maya 发送了什么？发送给谁？两个答案分别对应 Direct Object 和 Indirect Object。"
+          },
+          practice: {
+            prompt: "在 Maya sent her cousin a postcard from camp. 中，from camp 的功能是什么？",
+            options: ["Direct Object", "Indirect Object", "Prepositional Phrase"],
+            answer: 2,
+            feedback: ["a postcard 才是 Direct Object。", "her cousin 才是 Indirect Object。", "正确。from camp 是介词短语，说明来源。"],
+            transfer: "改写为 Maya sent a postcard to her cousin. 后，her cousin 的语法身份发生了什么变化？",
+            transferAnswer: "它从 Indirect Object 变成了 Object of Preposition，因为现在由介词 to 引出。"
+          }
+        }
+      ]
     },
     {
       id: "parts-of-speech",
