@@ -47,7 +47,7 @@ Learning paths grow from this question. The curriculum map is the coverage audit
 **Path 04 — Eight Parts of Speech (9 lessons)**
 1. Parts of Speech as contextual word functions
 2. Nouns
-3. Pronouns and antecedents
+3. Pronouns
 4. Verbs
 5. Adjectives
 6. Adverbs
@@ -64,9 +64,19 @@ Learning paths grow from this question. The curriculum map is the coverage audit
 6. Irregular Verb Forms
 7. Subject-Verb Agreement
 
-Paths 02–05 each include three interactive mini-labs. Path 02 includes a compound-sentence structure map; Path 03 includes a sentence-role map.
+**Path 06 — Nouns, Pronouns, and Modifiers (8 lessons)**
+1. Singular and Plural Nouns
+2. Common, Proper, Compound, and Abstract Nouns; Appositives
+3. Pronoun Cases
+4. Antecedents and Pronoun Types
+5. Articles, Possessive and Proper Adjectives
+6. Degrees of Adjective Comparison
+7. Adjective vs. Adverb; Good / Well
+8. Adverb Comparison and Negatives
 
-The current implementation contains 33 authored lessons and 12 interactive mini-labs across 5 learning paths. These are authored drafts, not yet marked as fully complete. Other paths are mapped but remain planned. The eight-parts-of-speech path is an introductory map; noun forms, pronoun cases, verb forms, comparison, prepositional phrase functions, and conjunction subtypes are developed further in later paths.
+Paths 02–06 each include three interactive mini-labs. Path 02 includes a compound-sentence structure map; Path 03 includes a sentence-role map.
+
+The current implementation contains 41 authored lessons and 15 interactive mini-labs across 6 learning paths. These are authored drafts, not yet marked as fully complete. Other paths are mapped but remain planned. The eight-parts-of-speech path is an introductory map; detailed noun forms, pronoun cases, verb forms, comparison, prepositional phrase functions, and conjunction subtypes are developed further in later paths.
 
 The next-lesson action requires the learner to answer the lesson check correctly and complete any associated mini-lab.
 
