@@ -70,7 +70,7 @@ The blueprint defines:
 
 The deterministic scope-based assembly function and readiness dashboard are implemented. Each weekly quiz reads only its own item bank; cumulative tests read their separate test bank. Readiness requires both the target number of distinct questions and every required response format.
 
-Current status: **6 of 37 weekly quizzes and 2 of 14 cumulative tests are ready and available as learner sessions.** The first three weekly banks contain 25 questions total and use multiple choice, short answer, and constrained editing. The remaining 31 weekly banks and 12 cumulative test banks still need authored items. Do not present the blueprint or readiness dashboard as a completed assessment program.
+Current status: **6 of 37 weekly quizzes and 2 of 14 cumulative tests are ready and available as learner sessions.** The six weekly banks contain 49 questions total; the first two cumulative test banks contain 30 additional independent questions. Both assessment types use multiple choice, short answer, and constrained editing. The remaining 31 weekly banks and 12 cumulative test banks still need authored items. Do not present the blueprint or readiness dashboard as a completed assessment program.
 
 ## 6. Data integrity rules
 
@@ -92,7 +92,7 @@ The automated validator checks:
 
 Not yet implemented:
 
-- The remaining 34 weekly quiz banks and all 14 biweekly test banks, with sufficient tagged items for every scheduled assessment.
+- The remaining 31 weekly quiz banks and 12 biweekly test banks, with sufficient tagged items for every scheduled assessment.
 - Larger question pools and calibrated equivalent forms.
 - Randomized but reproducible assessment forms.
 - Comprehensive cross-path tests and explicit coverage weighting.
