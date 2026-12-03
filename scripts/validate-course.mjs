@@ -1,0 +1,65 @@
+import fs from "node:fs";
+import vm from "node:vm";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
+const read = (name) => fs.readFileSync(path.join(root, name), "utf8");
+const context = { window: {} };
+vm.runInNewContext(read("curriculum.js"), context, { filename: "curriculum.js" });
+const course = context.window.LG_COURSE;
+const errors = [];
+const check = (condition, message) => { if (!condition) errors.push(message); };
+
+check(course && Array.isArray(course.units), "LG_COURSE.units must be an array");
+check(Array.isArray(course.scope) && course.scope.length > 0, "Course scope audit must not be empty");
+
+const ids = course.units.map((unit) => unit.id);
+check(new Set(ids).size === ids.length, "Unit IDs must be unique");
+check(course.units.length >= 12, "Expected the complete course path map (at least 12 paths)");
+
+for (const unit of course.units) {
+  check(Boolean(unit.id && unit.number && unit.title && unit.question && unit.reason), "Unit " + (unit.id || "(unknown)") + " is missing required metadata");
+  if (unit.status === "active") {
+    check(Array.isArray(unit.lessons) && unit.lessons.length > 0, "Active unit " + unit.id + " has no authored lessons");
+    check(unit.lessonCount === unit.lessons.length, "Active unit " + unit.id + " lessonCount does not match lessons.length");
+  }
+  for (const [index, lesson] of (unit.lessons || []).entries()) {
+    const prefix = unit.id + " lesson " + (index + 1);
+    check(Boolean(lesson.title && lesson.question && lesson.explanation && lesson.misconception), prefix + " is missing core teaching content");
+    check(Array.isArray(lesson.examples) && lesson.examples.length >= 2, prefix + " needs at least two examples");
+    check(Boolean(lesson.practice && lesson.practice.prompt), prefix + " is missing a practice prompt");
+    if (lesson.practice) {
+      const p = lesson.practice;
+      check(Array.isArray(p.options) && p.options.length >= 2, prefix + " needs at least two answer options");
+      check(Number.isInteger(p.answer) && p.answer >= 0 && p.answer < (p.options || []).length, prefix + " has an invalid correct-answer index");
+      check(Array.isArray(p.feedback) && p.feedback.length === (p.options || []).length, prefix + " feedback count must match option count");
+      check(Boolean(p.transfer && p.transferAnswer), prefix + " needs a transfer task and answer rationale");
+    }
+    if (lesson.toy) {
+      check(Array.isArray(lesson.toy.options) && lesson.toy.options.length >= 2, prefix + " toy needs at least two options");
+      check(Number.isInteger(lesson.toy.answer) && lesson.toy.answer >= 0 && lesson.toy.answer < (lesson.toy.options || []).length, prefix + " toy has an invalid answer index");
+      check(Boolean(lesson.toy.success && lesson.toy.failure), prefix + " toy needs success and failure feedback");
+    }
+    if (lesson.diagram) {
+      check(Boolean(lesson.diagram.left?.subject && lesson.diagram.left?.predicate && lesson.diagram.connector && lesson.diagram.right?.subject && lesson.diagram.right?.predicate), prefix + " diagram is incomplete");
+    }
+  }
+}
+
+const html = read("index.html");
+for (const asset of ["curriculum.js", "app.js", "styles.css"]) {
+  check(html.includes("./" + asset), "index.html does not load " + asset);
+  check(fs.existsSync(path.join(root, asset)), "Missing referenced asset " + asset);
+}
+
+if (errors.length) {
+  console.error("Course validation failed:");
+  for (const error of errors) console.error("- " + error);
+  process.exit(1);
+}
+
+const authored = course.units.filter((unit) => Array.isArray(unit.lessons));
+const lessons = authored.reduce((sum, unit) => sum + unit.lessons.length, 0);
+const toys = authored.reduce((sum, unit) => sum + unit.lessons.filter((lesson) => lesson.toy).length, 0);
+console.log("Course validation passed: " + course.units.length + " paths, " + authored.length + " authored paths, " + lessons + " lessons, " + toys + " interactive mini-labs.");
