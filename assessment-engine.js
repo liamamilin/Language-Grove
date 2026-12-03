@@ -13,8 +13,8 @@
     if (!stat || !stat.attempts) return "not_assessed";
     const accuracy = stat.correct / stat.attempts;
     if (stat.lastResult === "wrong") return "needs_review";
-    if (stat.attempts >= 3 && stat.consecutiveCorrect >= 2 && accuracy >= 0.8) return "secure";
-    if (stat.attempts >= 2 && accuracy >= 0.65) return "developing";
+    if (stat.distinctQuestionCount >= 3 && stat.consecutiveUniqueCorrect >= 2 && stat.evidenceAccuracy >= 0.8) return "secure";
+    if (stat.distinctQuestionCount >= 2 && stat.evidenceAccuracy >= 0.65) return "developing";
     return "observed";
   }
 
@@ -23,8 +23,12 @@
     for (const scopeId of ids) {
       const previous = stats[scopeId] || {
         attempts: 0, correct: 0, incorrect: 0, consecutiveCorrect: 0,
+        questionEvidence: {}, distinctQuestionCount: 0, evidenceCorrectCount: 0,
+        evidenceAccuracy: 0, consecutiveUniqueCorrect: 0, lastEvidenceQuestionId: null,
         lastResult: null, lastAt: null, lastSource: null
       };
+      previous.questionEvidence = previous.questionEvidence || {};
+      const isNewQuestion = !Object.prototype.hasOwnProperty.call(previous.questionEvidence, questionId);
       previous.attempts += 1;
       if (correct) {
         previous.correct += 1;
@@ -34,6 +38,16 @@
         previous.incorrect += 1;
         previous.consecutiveCorrect = 0;
         previous.lastResult = "wrong";
+      }
+      if (isNewQuestion) previous.distinctQuestionCount += 1;
+      previous.questionEvidence[questionId] = {correct: Boolean(correct), lastAt: timestamp};
+      previous.evidenceCorrectCount = Object.values(previous.questionEvidence).filter(item => item.correct).length;
+      previous.evidenceAccuracy = previous.distinctQuestionCount ? previous.evidenceCorrectCount / previous.distinctQuestionCount : 0;
+      if (previous.lastEvidenceQuestionId !== questionId) {
+        previous.consecutiveUniqueCorrect = correct ? previous.consecutiveUniqueCorrect + 1 : 0;
+        previous.lastEvidenceQuestionId = questionId;
+      } else if (!correct) {
+        previous.consecutiveUniqueCorrect = 0;
       }
       previous.lastAt = timestamp;
       previous.lastSource = source;
@@ -55,6 +69,8 @@
         correct: stat?.correct || 0,
         incorrect: stat?.incorrect || 0,
         accuracy: stat?.attempts ? stat.correct / stat.attempts : null,
+        distinctQuestionCount: stat?.distinctQuestionCount || 0,
+        evidenceAccuracy: stat?.distinctQuestionCount ? stat.evidenceAccuracy : null,
         lastAt: stat?.lastAt || null,
         status
       };
