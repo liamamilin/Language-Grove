@@ -379,7 +379,8 @@ app.addEventListener("click",e=>{
  const a=b.dataset.action;
  if(a==="assessment-center"){view.page="assessment-center";render();window.scrollTo({top:0,behavior:"smooth"});return;}
  if(a?.startsWith("path-quiz:")){view.page="quiz";view.quizUnitId=a.slice(10);view.quizAnswers={};view.quizSubmitted=false;render();window.scrollTo({top:0,behavior:"smooth"});return;}
- if(a?.startsWith("formal-quiz:")){view.page="formal-quiz";view.formalQuizId=a.slice(12);view.formalQuizAnswers={};view.formalQuizSubmitted=false;view.formalQuizQuestions=[];render();window.scrollTo({top:0,behavior:"smooth"});return;}
+ if(a?.startsWith("formal-quiz:")){view.page="formal-quiz";view.formalQuizType="weekly";view.formalQuizId=a.slice(12);view.formalQuizAnswers={};view.formalQuizSubmitted=false;view.formalQuizQuestions=[];render();window.scrollTo({top:0,behavior:"smooth"});return;}
+ if(a?.startsWith("formal-test:")){view.page="formal-quiz";view.formalQuizType="biweekly";view.formalQuizId=a.slice(12);view.formalQuizAnswers={};view.formalQuizSubmitted=false;view.formalQuizQuestions=[];render();window.scrollTo({top:0,behavior:"smooth"});return;}
  if(a==="submit-formal-quiz"){submitFormalQuiz();return;}
  if(a==="submit-quiz"){submitQuiz();return;}
  if(a==="start-review"){const due=dueReviewItems();const queue=due.length?due:allReviewItems();if(!queue.length)return;view.page="review-session";view.reviewQueue=queue.map(item=>item.id);view.reviewIndex=0;view.reviewSelected=null;view.reviewAnswer="";view.reviewSubmitted=false;render();return;}
