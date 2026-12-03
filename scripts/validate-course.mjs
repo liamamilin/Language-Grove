@@ -66,12 +66,14 @@ try {
   const click = (dataset) => appNode.clickHandler({ target: { closest() { return { dataset }; } } });
   click({ action: "path-quiz:sentence-foundation" });
   check(appNode.innerHTML.includes("CHECKPOINT"), "Path checkpoint did not render");
-  click({ quizQuestion: "0", quizOption: "1" });
-  click({ quizQuestion: "1", quizOption: "2" });
-  click({ quizQuestion: "2", quizOption: "0" });
+  const checkpointQuestions = context.window.LG_ASSESSMENTS.checkpoints["sentence-foundation"];
+  checkpointQuestions.forEach((question, index) => {
+    const selected = index === 0 || index === 2 ? (question.answer + 1) % question.options.length : question.answer;
+    click({ quizQuestion: String(index), quizOption: String(selected) });
+  });
   click({ action: "submit-quiz" });
   const afterQuiz = JSON.parse(memory["language-grove-learning-v2"]);
-  check(afterQuiz.quizResults.length === 1 && afterQuiz.quizResults[0].score === 1, "Checkpoint score was not persisted correctly");
+  check(afterQuiz.quizResults.length === 1 && afterQuiz.quizResults[0].score === checkpointQuestions.length - 2, "Checkpoint score was not persisted correctly");
   check(Object.keys(afterQuiz.reviewItems).length === 2, "Incorrect answers were not added to the review queue");
   check(afterQuiz.completedUnits["sentence-foundation"] === true, "Legacy path progress was not migrated");
   const firstWrong = afterQuiz.quizResults[0].answers.find((answer) => !answer.correct);
