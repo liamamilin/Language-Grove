@@ -273,11 +273,11 @@ function submitFormalQuiz() {
   const questions=view.formalQuizQuestions||[];
   if(!plan||!questions.length||!questions.every(question=>formalAnswerComplete(question,view.formalQuizAnswers[question.id])))return;
   const now=Date.now();
-  const unit=course.units.find(item=>item.id==="sentence-foundation");
   let score=0;
   const answers=questions.map(question=>{
     const response=view.formalQuizAnswers[question.id];
     const correct=formalAnswerCorrect(question,response);
+    const unit=course.units.find(item=>item.id===question.unitId);
     if(correct)score++;
     else if(unit)recordWrongAnswer({...question,lastSelected:response},unit);
     assessmentEngine.recordAnswer(learning.skillStats,question.id,correct,isTest?"biweekly_test":"weekly_quiz",now);
