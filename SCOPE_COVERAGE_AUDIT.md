@@ -19,7 +19,7 @@ Source: https://static.abeka.com/ABeka/InteractivePDF/ScopeSequence/HomeschoolSS
 
 These counts describe authored software and content. They do not mean that every official scope item has passed final subject-matter review.
 
-The machine-readable mapping is stored in **scope-coverage.js**. It currently contains 50 grouped scope entries, with lesson and checkpoint references where available. All 47 checkpoint questions, 121 formal weekly questions, and 75 cumulative test questions now map to at least one scope item. Of the 50 entries, 42 have linked questions and 8 do not; the 8 include 5 instructional scope gaps and 3 formal-assessment / portfolio requirements. The validator checks that every reference resolves to an existing lesson or question. Entries remain pending review until item-level content and assessment acceptance is complete.
+The machine-readable mapping is stored in **scope-coverage.js**. It currently contains 50 grouped scope entries, with lesson and assessment-question references where available. All 47 checkpoint questions, 121 formal weekly questions, and 75 cumulative test questions now map to at least one scope item. Of the 50 entries, 42 have linked questions and 8 do not; the 8 include 5 instructional scope gaps and 3 formal-assessment / portfolio requirements. The validator checks that every reference resolves to an existing lesson or question. Entries remain pending review until item-level content and assessment acceptance is complete.
 
 ## 2. Where the first teaching pass lives
 
@@ -109,7 +109,7 @@ Not yet implemented:
 1. Review technical accuracy and answer keys for the first fifteen formal weekly quizzes and five cumulative tests.
 2. Complete Weeks 16–18 with independent multi-format item banks and learner sessions.
 3. Build the sixth separate cumulative test bank after Week 18 with new items and transfer tasks.
-4. Close the 5 instructional scope entries that still have no linked checkpoint questions.
+4. Close the 5 instructional scope entries that still have no linked assessment questions.
 5. Continue through the remaining weekly quizzes and cumulative tests in scope-based blocks.
 6. Implement five Book Report portfolio slots and the research essay workspace.
 7. Only then begin marking individual scope requirements complete.
