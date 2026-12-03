@@ -323,21 +323,12 @@ try {
   for (const question of fourthTest.questions) {
     if (question.format === "multiple_choice") click({ formalQuestion: question.id, formalOption: String(question.answer) });
     else if (question.format === "diagramming") {
-      for (const [part, value] of Object.entries(question.diagramAnswer)) {
-        input({ formalAnswer: question.id, formalPart: part }, question.id === firstGenericDiagram.id && part === firstGenericDiagram.diagram.slots[0].key ? "incorrect role" : value);
-      }
+      for (const [part, value] of Object.entries(question.diagramAnswer)) input({ formalAnswer: question.id, formalPart: part }, value);
     } else input({ formalAnswer: question.id }, question.acceptedAnswers[0]);
   }
   click({ action: "submit-formal-quiz" });
   const fourthTestState = JSON.parse(memory["language-grove-learning-v2"]);
-  check(fourthTestState.formalQuizResults[0].assessmentType === "biweekly" && fourthTestState.formalQuizResults[0].quizId === "test-04" && fourthTestState.formalQuizResults[0].score === 14 && fourthTestState.formalQuizResults[0].total === 15, "Fourth cumulative test did not score flexible diagrams and written responses");
-  check(Boolean(fourthTestState.reviewItems[firstGenericDiagram.id]?.diagramAnswer), "Incorrect flexible diagram was not saved for review");
-  click({ action: "start-review" });
-  check(appNode.innerHTML.includes('data-review-part="' + firstGenericDiagram.diagram.slots[0].key + '"'), "Flexible diagram review fields did not render");
-  for (const [part, value] of Object.entries(firstGenericDiagram.diagramAnswer)) input({ reviewAnswer: "", reviewPart: part }, value);
-  click({ action: "submit-review" });
-  const genericDiagramReview = JSON.parse(memory["language-grove-learning-v2"]).reviewItems[firstGenericDiagram.id];
-  check(genericDiagramReview.intervalDays === 3 && genericDiagramReview.correctCount === 1, "Correct flexible diagram review did not advance the interval");
+  check(fourthTestState.formalQuizResults[0].assessmentType === "biweekly" && fourthTestState.formalQuizResults[0].quizId === "test-04" && fourthTestState.formalQuizResults[0].score === 15 && fourthTestState.formalQuizResults[0].total === 15, "Fourth cumulative test did not score flexible diagrams and written responses");
   const writtenMemory = { "language-grove-progress-v1": "{}" };
   const writtenAppNode = {
     innerHTML: "",
@@ -409,6 +400,47 @@ try {
   clickDiagram({ action: "submit-review" });
   const diagramReviewState = JSON.parse(diagramMemory["language-grove-learning-v2"]).reviewItems["w08-q06"];
   check(diagramReviewState.intervalDays === 3 && diagramReviewState.correctCount === 1, "Correct sentence-diagram review did not advance the interval");
+  const flexibleDiagramMemory = { "language-grove-progress-v1": "{}" };
+  const flexibleDiagramNode = {
+    innerHTML: "",
+    handlers: {},
+    submitButton: {disabled:true},
+    addEventListener(type, handler) { this.handlers[type] = handler; },
+    querySelector() { return this.submitButton; }
+  };
+  const flexibleDiagramRuntime = {
+    window: { ...context.window, scrollTo() {} },
+    document: { querySelector() { return flexibleDiagramNode; } },
+    localStorage: {
+      getItem(key) { return flexibleDiagramMemory[key] ?? null; },
+      setItem(key, value) { flexibleDiagramMemory[key] = value; }
+    }
+  };
+  vm.runInNewContext(read("app.js"), flexibleDiagramRuntime, { filename: "app.js flexible-diagram-review-test" });
+  const clickFlexible = (dataset) => flexibleDiagramNode.handlers.click({ target: { closest() { return { dataset }; } } });
+  const inputFlexible = (dataset, value) => flexibleDiagramNode.handlers.input({ target: { dataset, value } });
+  clickFlexible({ action: "assessment-center" });
+  clickFlexible({ action: "formal-test:test-04" });
+  const flexibleTestPlan = assessmentProgram.biweeklyTests[3];
+  const flexibleTest = assessmentEngine.assembleAssessment(flexibleTestPlan.scopeIds, {}, flexibleTestPlan.questionTarget, "test-04", flexibleTestPlan.requiredFormats, formalAssessments, ["test-04"]);
+  const flexibleQuestion = flexibleTest.questions.find(question => question.format === "diagramming");
+  check(Boolean(flexibleQuestion && flexibleQuestion.diagram.slots.length !== 5), "Test 4 did not select a non-five-field diagram");
+  for (const question of flexibleTest.questions) {
+    if (question.format === "multiple_choice") clickFlexible({ formalQuestion: question.id, formalOption: String(question.answer) });
+    else if (question.format === "diagramming") {
+      for (const [part, value] of Object.entries(question.diagramAnswer)) inputFlexible({ formalAnswer: question.id, formalPart: part }, question.id === flexibleQuestion.id && part === flexibleQuestion.diagram.slots[0].key ? "incorrect role" : value);
+    } else inputFlexible({ formalAnswer: question.id }, question.acceptedAnswers[0]);
+  }
+  clickFlexible({ action: "submit-formal-quiz" });
+  const flexibleTestState = JSON.parse(flexibleDiagramMemory["language-grove-learning-v2"]);
+  check(flexibleTestState.formalQuizResults[0].score === 14 && flexibleTestState.formalQuizResults[0].total === 15, "Flexible diagram fields were not scored independently");
+  check(Boolean(flexibleTestState.reviewItems[flexibleQuestion.id]?.diagramAnswer), "Incorrect flexible diagram was not saved for review");
+  clickFlexible({ action: "start-review" });
+  check(flexibleDiagramNode.innerHTML.includes('data-review-part="' + flexibleQuestion.diagram.slots[0].key + '"'), "Flexible diagram review fields did not render");
+  for (const [part, value] of Object.entries(flexibleQuestion.diagramAnswer)) inputFlexible({ reviewAnswer: "", reviewPart: part }, value);
+  clickFlexible({ action: "submit-review" });
+  const flexibleReviewState = JSON.parse(flexibleDiagramMemory["language-grove-learning-v2"]).reviewItems[flexibleQuestion.id];
+  check(flexibleReviewState.intervalDays === 3 && flexibleReviewState.correctCount === 1, "Correct flexible diagram review did not advance the interval");
 } catch (error) {
   errors.push("Assessment runtime smoke test failed: " + error.message);
 }
