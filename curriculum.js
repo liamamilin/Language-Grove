@@ -128,6 +128,159 @@ window.LG_COURSE = {
       topics: ["Independent / Dependent Clauses", "Simple / Compound / Complex Sentences", "Sentence Fragments", "Run-on Sentences", "Run-together Sentences", "Compound Sentence Diagramming", "Avoid Wordiness"]
     },
     {
+      id: "clauses-sentences",
+      number: "02",
+      title: "多个意思怎样组合成句子？",
+      question: "当一句话包含几个判断时，怎样知道它们能否独立存在、又该怎样连接？",
+      reason: "认识了一个完整句子的主谓结构后，我们会发现：一段表达里可能出现两组甚至更多主谓关系。但每一组都不一定能独立成句。接下来要弄清楚它们之间的依赖关系。",
+      status: "active",
+      lessonCount: 6,
+      topics: ["Clause", "Independent / Dependent Clauses", "Simple / Compound / Complex Sentences", "Sentence Fragments", "Run-on / Run-together Sentences", "Compound Sentence Structure Diagramming"],
+      lessons: [
+        {
+          title: "一句话里，可能藏着几组主谓关系",
+          question: "The dog barked when the door opened. 这句话里，为什么能找到两组“谁 + 做什么”？",
+          explanation: "我们已经知道，一个句子可以先找 Subject 和 Predicate。但更长的句子可能包含不止一组主谓关系。包含主语和谓语的一组词叫 Clause（分句）。注意：Clause 只是结构单位，不代表它一定能独立成为完整句子。先把句子拆成几组主谓关系，再判断每一组与其他部分的关系。",
+          examples: [
+            { label: "第一组主谓关系", text: "The dog barked", note: "Subject = The dog；Predicate = barked。它能独立表达一个完整意思。" },
+            { label: "第二组主谓关系", text: "when the door opened", note: "Subject = the door；Predicate = opened。但 when 让这部分依附于主句，单独出现时读者还在等待。" },
+            { label: "合在一起", text: "The dog barked when the door opened.", note: "整句包含两组主谓关系，但两组的独立程度不同。" }
+          ],
+          misconception: "不要把 Clause 和 Sentence 当成同一个概念。一个句子可以包含一个或多个 Clause；Clause 是否能独立使用，还要继续判断。",
+          practice: {
+            prompt: "下面哪一组词包含自己的 Subject 和 Predicate，因此是一个 Clause？",
+            options: ["after the concert", "the audience cheered", "very loudly"],
+            answer: 1,
+            feedback: [
+              "after the concert 是介词短语，没有自己的主语和谓语。",
+              "正确。the audience 是 Subject，cheered 是 Predicate。",
+              "very loudly 是副词短语，没有自己的主语和谓语。"
+            ],
+            transfer: "在 We stayed inside because the wind was strong. 中，找出两组主谓关系。",
+            transferAnswer: "We stayed inside；the wind was strong。第二组前面有 because，表示原因，并依附于主句。"
+          }
+        },
+        {
+          title: "有主谓结构，不代表可以独立成句",
+          question: "Because the lights went out. 为什么仍然让人觉得话没说完？",
+          explanation: "Clause 有两种关键情况。Independent Clause（独立分句）能够独立表达完整意思；Dependent Clause（从属分句）虽然有自己的主语和谓语，却因为开头的从属关系词等结构而依赖其他内容。because、when、although、if、while 等词常引出从属分句。它们不是装饰词，而是在告诉读者：这部分与另一件事存在原因、时间、让步或条件关系。",
+          examples: [
+            { label: "Independent Clause", text: "The lights went out.", note: "可以独立表达一个完整判断。" },
+            { label: "Dependent Clause", text: "Because the lights went out", note: "有 Subject 和 Predicate，但 because 让它成为原因部分，读者会等待结果。" },
+            { label: "两者组成完整句子", text: "Because the lights went out, we used a flashlight.", note: "从属分句说明原因，主句给出完整结果。" }
+          ],
+          misconception: "不能只靠有没有主语和动词来判断能否独立成句。还要看这组词是否被从属词标记为另一部分的原因、时间、条件或让步。",
+          practice: {
+            prompt: "哪一项是 Dependent Clause？",
+            options: ["The children laughed.", "Although the test was difficult", "My sister baked cookies."],
+            answer: 1,
+            feedback: [
+              "这是可以独立表达的主谓结构。",
+              "正确。Although 表示让步，后面这组词需要依附主句。",
+              "这是可以独立表达的主谓结构。"
+            ],
+            transfer: "判断 When the movie ended, everyone stood up. 中哪一部分不能独立成句。",
+            transferAnswer: "When the movie ended 是 Dependent Clause；everyone stood up 是 Independent Clause。"
+          }
+        },
+        {
+          title: "简单句、并列句、复合句，差别在哪里？",
+          question: "句子长短能决定它属于哪一种结构吗？",
+          explanation: "分类时不要数单词，而要数 Clause 的种类和组合方式。Simple Sentence 只有一个 Independent Clause；Compound Sentence 至少包含两个 Independent Clauses；Complex Sentence 包含一个 Independent Clause 和至少一个 Dependent Clause。一个简单句即使有并列主语或并列谓语，也仍然可能只有一个 Independent Clause。",
+          examples: [
+            { label: "Simple Sentence", text: "Mia and Leo packed lunch.", note: "两个并列主语，但只有一个主谓核心结构和一个独立分句。" },
+            { label: "Compound Sentence", text: "Mia packed lunch, and Leo filled the bottles.", note: "两组可以独立成句的判断，由 and 连接。" },
+            { label: "Complex Sentence", text: "Mia packed lunch because the trip was long.", note: "一个独立分句 + 一个说明原因的从属分句。" }
+          ],
+          misconception: "Simple 不等于短，Compound 不等于有 and，Complex 也不等于句子很长。要看分句的数量和独立/从属关系。",
+          practice: {
+            prompt: "The puppy slept while the children played. 属于哪一种句子？",
+            options: ["Simple", "Compound", "Complex"],
+            answer: 2,
+            feedback: [
+              "不止一个 Clause。",
+              "while the children played 是从属分句，不是第二个独立分句。",
+              "正确。The puppy slept 是 Independent Clause；while the children played 是 Dependent Clause。"
+            ],
+            transfer: "The puppy slept and dreamed. 为什么它仍然是 Simple Sentence？",
+            transferAnswer: "它只有一个主语 the puppy 和一个并列谓语 slept and dreamed，没有第二个 Clause。"
+          }
+        },
+        {
+          title: "句子残片：为什么有些句子看起来像句子，却不能独立使用？",
+          question: "After the game. 为什么不是一个完整句子？",
+          explanation: "Sentence Fragment（句子残片）是被当作完整句子使用、实际上却缺少必要结构或完整意思的语言片段。常见原因有：缺少 Subject、缺少 Predicate，或只留下一个 Dependent Clause。修复时不要盲目加长句子，而要补上缺失的主谓关系，或把它接到能独立成句的主句上。",
+          examples: [
+            { label: "缺少主语", text: "Ran across the field.", note: "谁跑过球场？需要明确 Subject，除非它处于可省略主语的祈使句语境。" },
+            { label: "缺少谓语", text: "The girl in the blue jacket.", note: "只指出一个人，没有说关于她发生了什么。" },
+            { label: "从属分句单独出现", text: "After the game ended.", note: "After 引出时间关系，读者还在等待之后发生了什么。" },
+            { label: "修复后", text: "After the game ended, the players shook hands.", note: "从属分句与独立分句组合，表达完整意思。" }
+          ],
+          misconception: "不是所有短句都是残句。Stop! 是完整的祈使句，隐含主语 you。判断时要看表达功能和必要结构，而不是只看长度。",
+          practice: {
+            prompt: "哪一个在普通叙述中是 Sentence Fragment？",
+            options: ["Please sit down.", "The tall building near the river.", "Birds flew south."],
+            answer: 1,
+            feedback: [
+              "这是祈使句，隐含主语 you，表达完整指令。",
+              "正确。它只有一个名词短语，没有谓语。",
+              "这是完整句子，Birds 是 Subject，flew south 是 Predicate。"
+            ],
+            transfer: "把 Although the road was wet. 修复成完整句子。",
+            transferAnswer: "例如：Although the road was wet, the driver slowed down. 保留从属分句，并补上独立分句。"
+          }
+        },
+        {
+          title: "Run-on：两个完整句子不能随便挤在一起",
+          question: "The rain stopped, we went outside. 为什么这句话仍然有问题？",
+          explanation: "Run-on Sentence 是两个或多个 Independent Clauses 没有用正确方式连接。常见两种：Fused Sentence（两个独立分句直接挨在一起，中间没有合适标点或连接词）；Comma Splice（只用逗号连接两个独立分句）。修复方法包括：拆成两个句子；用分号连接；或在逗号后加合适的并列连词。若使用 however、therefore 等连接副词，通常用分号结束前一分句，并在连接副词后加逗号。",
+          examples: [
+            { label: "Fused Sentence", text: "The rain stopped we went outside.", note: "两个独立分句之间没有连接标记。" },
+            { label: "Comma Splice", text: "The rain stopped, we went outside.", note: "逗号不能单独承担连接两个独立分句的任务。" },
+            { label: "并列连词修复", text: "The rain stopped, so we went outside.", note: "逗号 + so，把两个独立分句建立因果关系。" },
+            { label: "分号修复", text: "The rain stopped; we went outside.", note: "分号连接关系紧密的两个独立分句。" },
+            { label: "连接副词修复", text: "The rain stopped; therefore, we went outside.", note: "分号结束第一个独立分句；therefore 后用逗号。" }
+          ],
+          misconception: "不要认为在两个句子之间加一个逗号就能解决所有连接问题。也不要把 however、therefore 当成 and、but 这样的并列连词。",
+          practice: {
+            prompt: "哪一个正确修复了 The bell rang, the students left.？",
+            options: ["The bell rang, the students left.", "The bell rang, and the students left.", "The bell rang the students left."],
+            answer: 1,
+            feedback: [
+              "这仍然是 Comma Splice：只有逗号连接两个独立分句。",
+              "正确。逗号加并列连词 and，建立了正确连接。",
+              "这变成 Fused Sentence，两个独立分句直接挤在一起。"
+            ],
+            transfer: "用 however 改写：The road was icy. We drove slowly.",
+            transferAnswer: "The road was icy; however, we drove slowly. however 是连接副词，不是并列连词。"
+          }
+        },
+        {
+          title: "把并列句画出来：两套完整结构如何连接？",
+          question: "Maya packed her lunch, and Leo filled the bottles. 为什么 and 连接的是两个完整判断，而不只是两个动词？",
+          explanation: "Compound Sentence 包含两个或多个 Independent Clauses。分析时先分别找出每个分句的 Subject 和 Predicate，再标出连接它们的 Coordinating Conjunction（并列连词）。and、but、or、nor、for、yet 都可能连接并列单位；当它们连接两个独立分句时，通常在连词前使用逗号。图示的目的不是把句子画得漂亮，而是让读者看清连接词两侧各自有完整的主谓结构。",
+          examples: [
+            { label: "第一个独立分句", text: "Maya packed her lunch", note: "Subject = Maya；Predicate = packed her lunch。" },
+            { label: "连接词", text: "and", note: "把两个同等地位的独立分句连接起来。" },
+            { label: "第二个独立分句", text: "Leo filled the bottles", note: "Subject = Leo；Predicate = filled the bottles。" }
+          ],
+          misconception: "看到 and 不代表句子一定是 Compound Sentence。Maya packed lunch and filled the bottles. 只有一个主语，and 连接两个谓语，仍是 Simple Sentence。",
+          practice: {
+            prompt: "Which sentence is compound?",
+            options: ["Maya packed lunch and filled the bottles.", "Maya packed lunch, and Leo filled the bottles.", "Maya packed lunch before the bus arrived."],
+            answer: 1,
+            feedback: [
+              "一个 Subject Maya 配两个并列谓语，只有一个 Independent Clause。",
+              "正确。and 两侧分别有完整的 Subject + Predicate。",
+              "before the bus arrived 是 Dependent Clause，因此这是 Complex Sentence。"
+            ],
+            transfer: "在 The wind blew, but the flag stayed still. 中，找出两个独立分句和连接词。",
+            transferAnswer: "The wind blew；the flag stayed still；but 是连接两个独立分句的并列连词。"
+          }
+        }
+      ]
+    },
+    {
       id: "complements-diagramming",
       number: "03",
       title: "动词后面的信息，承担什么工作？",
