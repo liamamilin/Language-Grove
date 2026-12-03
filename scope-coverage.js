@@ -468,7 +468,16 @@ window.LG_SCOPE_COVERAGE = {
       "questions": [
         "u04-q01",
         "u04-q02",
-        "u04-q03"
+        "u04-q03",
+        "w13-q01",
+        "w13-q02",
+        "w13-q03",
+        "w13-q04",
+        "w13-q05",
+        "w13-q06",
+        "w13-q07",
+        "w13-q08",
+        "t05-q02"
       ],
       "status": "mapped_pending_review"
     },
@@ -482,7 +491,11 @@ window.LG_SCOPE_COVERAGE = {
           0
         ]
       ],
-      "questions": [],
+      "questions": [
+        "w14-q01",
+        "w14-q02",
+        "t05-q11"
+      ],
       "status": "mapped_pending_review"
     },
     {
@@ -495,7 +508,15 @@ window.LG_SCOPE_COVERAGE = {
           1
         ]
       ],
-      "questions": [],
+      "questions": [
+        "w14-q03",
+        "w14-q04",
+        "w14-q05",
+        "w14-q06",
+        "t05-q01",
+        "t05-q06",
+        "t05-q07"
+      ],
       "status": "mapped_pending_review"
     },
     {
@@ -542,7 +563,12 @@ window.LG_SCOPE_COVERAGE = {
       ],
       "questions": [
         "u06-q01",
-        "u06-q05"
+        "u06-q05",
+        "w14-q07",
+        "w14-q08",
+        "t05-q03",
+        "t05-q08",
+        "t05-q12"
       ],
       "status": "mapped_pending_review"
     },
@@ -591,7 +617,13 @@ window.LG_SCOPE_COVERAGE = {
         ]
       ],
       "questions": [
-        "u05-q01"
+        "u05-q01",
+        "w15-q01",
+        "w15-q02",
+        "w15-q05",
+        "t05-q04",
+        "t05-q09",
+        "t05-q14"
       ],
       "status": "mapped_pending_review"
     },
@@ -674,7 +706,11 @@ window.LG_SCOPE_COVERAGE = {
           3
         ]
       ],
-      "questions": [],
+      "questions": [
+        "w15-q03",
+        "w15-q06",
+        "t05-q15"
+      ],
       "status": "mapped_pending_review"
     },
     {
@@ -692,7 +728,13 @@ window.LG_SCOPE_COVERAGE = {
         ]
       ],
       "questions": [
-        "u06-q03"
+        "u06-q03",
+        "w15-q04",
+        "w15-q07",
+        "w15-q08",
+        "t05-q05",
+        "t05-q10",
+        "t05-q13"
       ],
       "status": "mapped_pending_review"
     },
