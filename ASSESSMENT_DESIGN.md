@@ -14,7 +14,7 @@ A checkpoint is a diagnostic, not a grade and not proof of full mastery.
 
 ## 2. Current implementation
 
-The file **assessments.js** contains 44 independently authored checkpoint questions: three to five for each of the twelve active learning paths.
+The file **assessments.js** contains 47 independently authored checkpoint questions: three to five for each of the twelve active learning paths.
 
 Each question has:
 
