@@ -677,10 +677,176 @@ window.LG_COURSE = {
       number: "05",
       title: "动词怎样表达时间、动作和关系？",
       question: "为什么 go、went、has gone、is going 都与同一个动作有关，却不能随意互换？",
-      reason: "识别 Verb 只是开始；要准确表达，还必须选择合适的时态、动词形式，并让动词与主语保持一致。",
-      status: "planned",
+      reason: "认识了动词在句子里的工作后，还需要判断它表达动作还是状态、是否需要助动词、形式如何变化，以及它怎样与主语保持一致。",
+      status: "active",
       lessonCount: 7,
-      topics: ["Past / Present / Future", "Action / State-of-being / Helping / Linking Verbs", "Verb Phrase", "Principal Parts", "Verb-ending Spelling Rules", "Irregular Forms", "Subject-Verb Agreement", "Troublesome Verbs"]
+      topics: ["Action / Linking / Helping Verbs", "Helping Verb Groups", "Verb Phrase", "Four Principal Parts", "Past / Present / Future Tense", "Verb-ending Spelling Rules", "Irregular Forms", "Subject-Verb Agreement", "Troublesome Verbs"],
+      lessons: [
+        {
+          title: "动词表达动作、连接状态，还是帮助另一个动词？",
+          question: "is 在 The child is tired. 和 The child is running. 中，为什么承担不同工作？",
+          explanation: "Verb 不只是一种“动作词”。Action Verb 表示动作；Linking Verb 把主语与身份、性质或状态连接起来；Helping Verb 则与主要动词一起构成 Verb Phrase。判断时要看动词在当前句子里的关系，而不是死记某个词永远属于哪一类。be 动词尤其典型：后面接形容词时可能是 Linking Verb，接 -ing 主要动词时可能是 Helping Verb。",
+          examples: [
+            { label: "Action Verb", text: "The child runs.", note: "runs 表示孩子做出的动作。" },
+            { label: "Linking Verb", text: "The child is tired.", note: "is 把主语 The child 与状态 tired 连接起来。" },
+            { label: "Helping Verb + Main Verb", text: "The child is running.", note: "is 帮助主要动词 running 构成 Verb Phrase。" }
+          ],
+          misconception: "不能把 is 一律判成 Linking Verb，也不能把它一律判成 Helping Verb。要看它后面连接的是主语补足信息，还是另一个主要动词。",
+          practice: {
+            prompt: "在 The leaves became yellow. 中，became 是哪一种动词？",
+            options: ["Action Verb", "Linking Verb", "Helping Verb"],
+            answer: 1,
+            feedback: ["became 不是树叶执行的动作。", "正确。became 把主语 The leaves 与状态 yellow 连接起来。", "后面没有另一个主要动词需要 became 来帮助。"],
+            transfer: "判断 The dog was barking. 中的 was 是 Linking Verb 还是 Helping Verb。",
+            transferAnswer: "was 是 Helping Verb，与 barking 一起构成 Verb Phrase。"
+          }
+        },
+        {
+          title: "助动词怎样和主要动词组队？",
+          question: "has finished、will go、is reading 为什么都不只由一个动词构成？",
+          explanation: "Helping Verb（助动词）与 Main Verb（主要动词）一起构成 Verb Phrase。常见助动词可以按组记忆：be 组 am/is/are/was/were/be/being/been；have 组 have/has/had；do 组 do/does/did；情态助动词 shall/will/should/would/may/might/must/can/could。助动词会帮助表达时态、进行状态、完成关系、可能性、能力或必要性。不同助动词后面的动词形式也有约束：can 后接动词原形；have/has/had 常与过去分词搭配；be 可与 -ing 形式构成进行结构。",
+          examples: [
+            { label: "be + -ing", text: "She is reading.", note: "is 是 Helping Verb；reading 是 Main Verb。" },
+            { label: "have + past participle", text: "They have finished.", note: "have 是 Helping Verb；finished 是 Past Participle。" },
+            { label: "modal + base verb", text: "He can swim.", note: "can 是情态助动词；swim 使用动词原形。" },
+            { label: "常见助动词组", text: "be · have · do · shall / will / should / would / may / might / must / can / could", note: "这些形式需要熟悉；具体句子中再判断它们是助动词还是其他用法。" }
+          ],
+          misconception: "助动词不是句子的全部谓语。has finished 中，has 帮助 finished；两者共同构成 Verb Phrase。",
+          toy: {
+            title: "助动词拼装台",
+            instruction: "给 She ___ reading. 装上能和 reading 正确搭配的助动词。",
+            sentence: "She ___ reading a book.",
+            options: ["are", "is", "have"],
+            answer: 1,
+            success: "拼装成功。She is reading：is 与 reading 组成进行时 Verb Phrase。",
+            failure: "检查主语 She 的搭配，并确认后面是 -ing 形式 reading。"
+          },
+          practice: {
+            prompt: "选择正确的助动词：The students ___ finished their work.",
+            options: ["has", "have", "does"],
+            answer: 1,
+            feedback: ["has 通常与第三人称单数主语搭配。", "正确。students 是复数主语，使用 have。", "does 不能与 finished 这样构成这里需要的完成结构。"],
+            transfer: "在 The train will arrive soon. 中，Helping Verb 和 Main Verb 分别是什么？",
+            transferAnswer: "will 是 Helping Verb；arrive 是 Main Verb；will arrive 是 Verb Phrase。"
+          }
+        },
+        {
+          title: "一个动词的四个主要形式",
+          question: "为什么 write、writing、wrote、written 都属于同一个动词，却不能随意放进同一个位置？",
+          explanation: "英语动词通常需要掌握四个 Principal Parts（主要形式）：Present（现在式/原形）、Present Participle（现在分词，常以 -ing 结尾）、Past（过去式）、Past Participle（过去分词）。规则动词的过去式和过去分词通常相同，例如 walk / walking / walked / walked；不规则动词则可能变化不同，例如 write / writing / wrote / written。助动词会决定后面需要哪一种形式。",
+          examples: [
+            { label: "Regular Verb", text: "walk · walking · walked · walked", note: "过去式和过去分词形式相同。" },
+            { label: "Irregular Verb", text: "write · writing · wrote · written", note: "wrote 是 Past；written 是 Past Participle。" },
+            { label: "形式与结构搭配", text: "She wrote a letter. / She has written a letter.", note: "第一句用 Past；第二句 has 后面用 Past Participle。" }
+          ],
+          misconception: "Past 和 Past Participle 不是同一个概念。规则动词可能拼写相同，但不规则动词经常不同：go / went / gone。",
+          practice: {
+            prompt: "选择 write 的 Past Participle。",
+            options: ["writing", "wrote", "written"],
+            answer: 2,
+            feedback: ["writing 是 Present Participle。", "wrote 是 Past。", "正确。written 是 Past Participle。"],
+            transfer: "完成句子：They have ___ home. (go)",
+            transferAnswer: "gone。have 后面使用 Past Participle；go / went / gone。"
+          }
+        },
+        {
+          title: "现在、过去和将来：动词怎样定位时间？",
+          question: "同一件事发生在不同时间，动词形式怎样帮助读者理解？",
+          explanation: "Tense（时态）帮助表达动作或状态相对于说话时间的位置。Grade 5 的基础框架先区分 Present、Past、Future。Present 常描述现在的事实、习惯或一般情况；Past 表示已经发生的事情；Future 表示将来会发生的事情，常用 will + 动词原形表达。时间副词可以提供线索，但判断时仍要看动词结构。",
+          examples: [
+            { label: "Present", text: "I walk to school.", note: "现在或习惯性事实。" },
+            { label: "Past", text: "I walked to school yesterday.", note: "动作发生在过去；walked 是 Past。" },
+            { label: "Future", text: "I will walk to school tomorrow.", note: "will + walk 表达将来。" }
+          ],
+          misconception: "不要只看 yesterday、tomorrow 等时间词就判断时态。动词形式和助动词结构才是主要语法线索。",
+          toy: {
+            title: "动词时间机",
+            instruction: "把句子调到过去时间。选择正确的动词形式。",
+            sentence: "Yesterday, we ___ to the museum. (walk)",
+            options: ["walk", "walked", "will walk"],
+            answer: 1,
+            success: "时间设定正确。Yesterday 指向过去，规则动词 walk 变为 walked。",
+            failure: "Yesterday 是过去时间线索；检查 walk 的 Past 形式。"
+          },
+          practice: {
+            prompt: "选择表达将来的句子。",
+            options: ["The team practices today.", "The team practiced yesterday.", "The team will practice tomorrow."],
+            answer: 2,
+            feedback: ["practices 是 Present。", "practiced 是 Past。", "正确。will practice 表达 Future。"],
+            transfer: "把 She visits her grandmother. 改成表达上周发生的事情。",
+            transferAnswer: "She visited her grandmother last week. 规则动词 visit 加 -ed 形成过去式 visited。"
+          }
+        },
+        {
+          title: "动词加词尾时，拼写为什么会变化？",
+          question: "为什么 try 变成 tries，hope 变成 hoping，而 stop 变成 stopped？",
+          explanation: "动词变化不只是把词尾机械地加上去。常见拼写规则包括：一般情况下加 -s 或 -ed；以 s、sh、ch、x、z 等结尾时，第三人称单数常加 -es；辅音字母 + y 结尾，变 y 为 i 再加 -es 或 -ed；元音字母 + y 通常保留 y；不发音的词尾 e 遇到 -ing 时通常去掉 e；短元音后单辅音结尾的重读音节，常需要双写末尾辅音再加 -ed 或 -ing。具体单词仍要留意例外。",
+          examples: [
+            { label: "辅音 + y", text: "try → tries / tried / trying", note: "加 -es 或 -ed 时 y 变 i；加 -ing 时保留 y。" },
+            { label: "词尾不发音 e", text: "hope → hopes / hoped / hoping", note: "加 -ing 时去掉 e；加 -s 或 -d 时保留 e。" },
+            { label: "短元音 + 单辅音", text: "stop → stops / stopped / stopping", note: "过去式和 -ing 形式中双写 p。" },
+            { label: "特殊结尾", text: "watch → watches", note: "ch 结尾通常加 -es。" }
+          ],
+          misconception: "不要把某一条拼写规则套到所有动词。先检查词尾字母、前面的元音和重读情况，再选择规则。",
+          practice: {
+            prompt: "选择 study 的正确 Past 形式。",
+            options: ["studyed", "studied", "studieded"],
+            answer: 1,
+            feedback: ["辅音字母 + y 结尾，过去式通常变 y 为 i 再加 -ed。", "正确。study → studied。", "重复添加了词尾。"],
+            transfer: "写出 plan 的 -ing 形式，并说明为什么需要这样拼写。",
+            transferAnswer: "planning。短元音 a 后面是单辅音 n，重读闭音节结尾，双写 n 再加 -ing。"
+          }
+        },
+        {
+          title: "不规则动词：为什么不能只靠词尾规则？",
+          question: "为什么 go 的过去式是 went，而不是 goed？",
+          explanation: "Irregular Verbs（不规则动词）不会完全按照常见 -ed 规则形成 Past 或 Past Participle。它们的主要形式需要通过例句、对比和重复练习掌握。还要区分正式标准形式与非标准口语形式：例如 bring 的标准过去式是 brought，不是 brung；grow 的标准过去式是 grew，不是 growed。某些动词在现代英语中存在地区或语体差异，遇到这类词应单独说明，不要简单一概而论。",
+          examples: [
+            { label: "go", text: "go · went · gone", note: "went 是 Past；gone 是 Past Participle。" },
+            { label: "bring", text: "bring · brought · brought", note: "标准形式使用 brought，不用 brung。" },
+            { label: "eat", text: "eat · ate · eaten", note: "ate 是 Past；eaten 是 Past Participle。" },
+            { label: "grow", text: "grow · grew · grown", note: "标准形式不是 growed。" }
+          ],
+          misconception: "不要把 Past 和 Past Participle 混在一起，也不要因为某个形式听起来熟悉，就默认它适合正式书面英语。",
+          practice: {
+            prompt: "完成句子：Yesterday, he ___ a letter. (write)",
+            options: ["write", "wrote", "written"],
+            answer: 1,
+            feedback: ["这是动词原形。", "正确。Yesterday 表示过去，write 的 Past 是 wrote。", "written 是 Past Participle，通常需要 have/has/had 等结构。"],
+            transfer: "完成句子：She has ___ the book. (read)",
+            transferAnswer: "read。read 的 Past Participle 拼写与原形相同，但发音不同；has 后使用 Past Participle。"
+          }
+        },
+        {
+          title: "主语和动词怎样保持一致？",
+          question: "为什么 The box of pencils is on the desk. 用 is，而不是 are？",
+          explanation: "Subject-Verb Agreement（主谓一致）要求动词形式与句子的真正主语在人称和数上保持一致。不要被主语后面的介词短语干扰：The box of pencils 的中心词是单数 box，所以用 is；pencils 虽然离动词更近，却不是主语中心词。现在时中，第三人称单数通常使用动词 -s 形式；I、you 和复数主语通常使用原形。be、have、do 等动词还有各自的变化形式。",
+          examples: [
+            { label: "单数主语", text: "The bird sings.", note: "bird 是第三人称单数；现在时动词加 -s。" },
+            { label: "复数主语", text: "The birds sing.", note: "birds 是复数；动词使用原形 sing。" },
+            { label: "介词短语不改变主语", text: "The box of pencils is heavy.", note: "主语中心词是 box；of pencils 是介词短语，不会让主语变成复数。" },
+            { label: "不规则 be 形式", text: "I am ready. / She is ready. / They are ready.", note: "be 动词需要根据主语选择 am、is 或 are。" }
+          ],
+          misconception: "不要让动词跟着离它最近的名词走。先找到真正的 Subject，再判断它是单数还是复数。",
+          toy: {
+            title: "主谓一致调度台",
+            instruction: "忽略介词短语里的干扰项，给真正的主语安排正确的动词。",
+            sentence: "The box of pencils ___ on the desk.",
+            options: ["is", "are"],
+            answer: 0,
+            success: "调度正确。主语中心词是 box，单数，所以使用 is。",
+            failure: "pencils 在 of 短语里，不是主语中心词。真正的主语是单数 box。"
+          },
+          practice: {
+            prompt: "选择正确的动词：My friends ___ soccer after school.",
+            options: ["plays", "play", "playing"],
+            answer: 1,
+            feedback: ["plays 用于第三人称单数主语。", "正确。friends 是复数主语，使用 play。", "playing 不能单独在这里充当完整谓语。"],
+            transfer: "改正错误：She don't like cold weather.",
+            transferAnswer: "She doesn't like cold weather. 第三人称单数主语 She 使用 does not / doesn't，主要动词恢复原形 like。"
+          }
+        }
+      ]
     },
     {
       id: "nouns-pronouns-modifiers",
