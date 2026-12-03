@@ -1,0 +1,977 @@
+window.LG_SCOPE_COVERAGE = {
+  "version": 1,
+  "source": "Abeka 2026–2027 Grade 5 Homeschool Scope & Sequence, printed pages 97–98",
+  "items": [
+    {
+      "id": "sentences.core",
+      "area": "Grammar / Sentences",
+      "scope": "Sentence, Subject, Predicate; simple and complete subject; simple verb and complete predicate",
+      "lessons": [
+        [
+          "sentence-foundation",
+          0
+        ],
+        [
+          "sentence-foundation",
+          1
+        ],
+        [
+          "sentence-foundation",
+          2
+        ]
+      ],
+      "questions": [
+        "u01-q01",
+        "u01-q02"
+      ],
+      "status": "mapped_pending_review"
+    },
+    {
+      "id": "sentences.compound",
+      "area": "Grammar / Sentences",
+      "scope": "Compound Subject, Compound Verb, Compound Predicate",
+      "lessons": [
+        [
+          "sentence-foundation",
+          5
+        ]
+      ],
+      "questions": [
+        "u01-q04"
+      ],
+      "status": "mapped_pending_review"
+    },
+    {
+      "id": "sentences.purpose",
+      "area": "Grammar / Sentences",
+      "scope": "Declarative, Interrogative, Exclamatory, Imperative sentences",
+      "lessons": [
+        [
+          "sentence-foundation",
+          3
+        ]
+      ],
+      "questions": [],
+      "status": "mapped_pending_review"
+    },
+    {
+      "id": "clauses.independent-dependent",
+      "area": "Grammar / Sentences",
+      "scope": "Independent and Dependent Clauses",
+      "lessons": [
+        [
+          "clauses-sentences",
+          0
+        ],
+        [
+          "clauses-sentences",
+          1
+        ]
+      ],
+      "questions": [
+        "u02-q02"
+      ],
+      "status": "mapped_pending_review"
+    },
+    {
+      "id": "sentences.simple-compound-complex",
+      "area": "Grammar / Sentences",
+      "scope": "Simple, Compound, and Complex Sentences",
+      "lessons": [
+        [
+          "clauses-sentences",
+          2
+        ],
+        [
+          "clauses-sentences",
+          5
+        ]
+      ],
+      "questions": [
+        "u02-q01"
+      ],
+      "status": "mapped_pending_review"
+    },
+    {
+      "id": "sentences.fragments-runons",
+      "area": "Grammar / Sentences",
+      "scope": "Sentence Fragments, Run-on Sentences, Fused Sentences, Comma Splices",
+      "lessons": [
+        [
+          "clauses-sentences",
+          3
+        ],
+        [
+          "clauses-sentences",
+          4
+        ]
+      ],
+      "questions": [
+        "u02-q03"
+      ],
+      "status": "mapped_pending_review"
+    },
+    {
+      "id": "sentences.introductory-repair",
+      "area": "Grammar / Sentences",
+      "scope": "Run-together sentence repair using introductory words and commas",
+      "lessons": [
+        [
+          "clauses-sentences",
+          4
+        ]
+      ],
+      "questions": [
+        "u02-q04",
+        "u02-q05"
+      ],
+      "status": "mapped_pending_review"
+    },
+    {
+      "id": "sentences.diagramming",
+      "area": "Grammar / Sentences",
+      "scope": "Compound sentence diagramming",
+      "lessons": [
+        [
+          "clauses-sentences",
+          5
+        ]
+      ],
+      "questions": [
+        "u02-q01"
+      ],
+      "status": "mapped_pending_review"
+    },
+    {
+      "id": "sentences.inverted-there",
+      "area": "Grammar / Sentences",
+      "scope": "Identify Subject and Verb in inverted questions and sentences beginning with There",
+      "lessons": [
+        [
+          "sentence-foundation",
+          4
+        ]
+      ],
+      "questions": [],
+      "status": "mapped_pending_review"
+    },
+    {
+      "id": "sentences.wordiness",
+      "area": "Grammar / Sentences",
+      "scope": "Avoid Wordiness",
+      "lessons": [
+        [
+          "diction",
+          0
+        ]
+      ],
+      "questions": [],
+      "status": "mapped_pending_review"
+    },
+    {
+      "id": "complements.objects",
+      "area": "Grammar / Complements",
+      "scope": "Direct Objects and Indirect Objects",
+      "lessons": [
+        [
+          "complements-diagramming",
+          0
+        ],
+        [
+          "complements-diagramming",
+          1
+        ]
+      ],
+      "questions": [
+        "u03-q01"
+      ],
+      "status": "mapped_pending_review"
+    },
+    {
+      "id": "complements.predicate",
+      "area": "Grammar / Complements",
+      "scope": "Predicate Nominatives and Predicate Adjectives",
+      "lessons": [
+        [
+          "complements-diagramming",
+          2
+        ],
+        [
+          "complements-diagramming",
+          3
+        ]
+      ],
+      "questions": [
+        "u03-q02"
+      ],
+      "status": "mapped_pending_review"
+    },
+    {
+      "id": "complements.prepositional-object",
+      "area": "Grammar / Complements",
+      "scope": "Objects of Prepositions and distinction from verb complements",
+      "lessons": [
+        [
+          "complements-diagramming",
+          4
+        ],
+        [
+          "prepositions-conjunctions",
+          0
+        ],
+        [
+          "prepositions-conjunctions",
+          6
+        ]
+      ],
+      "questions": [
+        "u07-q01",
+        "u07-q04"
+      ],
+      "status": "mapped_pending_review"
+    },
+    {
+      "id": "complements.diagramming",
+      "area": "Grammar / Complements",
+      "scope": "Diagram prepositional phrases and explain sentence roles",
+      "lessons": [
+        [
+          "complements-diagramming",
+          5
+        ],
+        [
+          "prepositions-conjunctions",
+          6
+        ]
+      ],
+      "questions": [
+        "u07-q04"
+      ],
+      "status": "mapped_pending_review"
+    },
+    {
+      "id": "parts-of-speech.all-eight",
+      "area": "Grammar / Parts of Speech",
+      "scope": "Recognize all eight parts of speech in context",
+      "lessons": [
+        [
+          "parts-of-speech",
+          0
+        ],
+        [
+          "parts-of-speech",
+          1
+        ],
+        [
+          "parts-of-speech",
+          2
+        ],
+        [
+          "parts-of-speech",
+          3
+        ],
+        [
+          "parts-of-speech",
+          4
+        ],
+        [
+          "parts-of-speech",
+          5
+        ],
+        [
+          "parts-of-speech",
+          6
+        ],
+        [
+          "parts-of-speech",
+          7
+        ],
+        [
+          "parts-of-speech",
+          8
+        ]
+      ],
+      "questions": [
+        "u04-q01",
+        "u04-q02",
+        "u04-q03"
+      ],
+      "status": "mapped_pending_review"
+    },
+    {
+      "id": "nouns.number",
+      "area": "Grammar / Nouns",
+      "scope": "Singular, Plural, plural spelling rules, irregular plural nouns",
+      "lessons": [
+        [
+          "nouns-pronouns-modifiers",
+          0
+        ]
+      ],
+      "questions": [],
+      "status": "mapped_pending_review"
+    },
+    {
+      "id": "nouns.types",
+      "area": "Grammar / Nouns",
+      "scope": "Common, Proper, Compound, Abstract Nouns; Appositives",
+      "lessons": [
+        [
+          "nouns-pronouns-modifiers",
+          1
+        ]
+      ],
+      "questions": [],
+      "status": "mapped_pending_review"
+    },
+    {
+      "id": "nouns.functions",
+      "area": "Grammar / Nouns",
+      "scope": "Nouns as antecedents, subjects, direct/indirect objects, predicate nominatives, appositives, and objects of prepositions",
+      "lessons": [
+        [
+          "nouns-pronouns-modifiers",
+          1
+        ],
+        [
+          "complements-diagramming",
+          0
+        ],
+        [
+          "complements-diagramming",
+          1
+        ],
+        [
+          "complements-diagramming",
+          2
+        ],
+        [
+          "complements-diagramming",
+          4
+        ]
+      ],
+      "questions": [
+        "u03-q01",
+        "u03-q02"
+      ],
+      "status": "mapped_pending_review"
+    },
+    {
+      "id": "pronouns.case-compound",
+      "area": "Grammar / Pronouns",
+      "scope": "Personal pronouns; subjective, objective, possessive cases; pronouns in compound subjects and objects",
+      "lessons": [
+        [
+          "nouns-pronouns-modifiers",
+          2
+        ]
+      ],
+      "questions": [
+        "u06-q01",
+        "u06-q05"
+      ],
+      "status": "mapped_pending_review"
+    },
+    {
+      "id": "pronouns.antecedents-types",
+      "area": "Grammar / Pronouns",
+      "scope": "Antecedents; compound, interrogative, and demonstrative pronouns",
+      "lessons": [
+        [
+          "nouns-pronouns-modifiers",
+          3
+        ]
+      ],
+      "questions": [
+        "u06-q02"
+      ],
+      "status": "mapped_pending_review"
+    },
+    {
+      "id": "pronouns.agreement",
+      "area": "Grammar / Pronouns",
+      "scope": "Subject-verb agreement with pronouns",
+      "lessons": [
+        [
+          "nouns-pronouns-modifiers",
+          8
+        ]
+      ],
+      "questions": [
+        "u06-q04"
+      ],
+      "status": "mapped_pending_review"
+    },
+    {
+      "id": "verbs.types-phrases",
+      "area": "Grammar / Verbs",
+      "scope": "Action, state-of-being, helping, and linking verbs; verb phrases",
+      "lessons": [
+        [
+          "verbs-agreement",
+          0
+        ],
+        [
+          "verbs-agreement",
+          1
+        ]
+      ],
+      "questions": [
+        "u05-q01"
+      ],
+      "status": "mapped_pending_review"
+    },
+    {
+      "id": "verbs.tense-principal-parts",
+      "area": "Grammar / Verbs",
+      "scope": "Past, present, future; principal parts of verbs",
+      "lessons": [
+        [
+          "verbs-agreement",
+          2
+        ],
+        [
+          "verbs-agreement",
+          3
+        ]
+      ],
+      "questions": [
+        "u05-q02"
+      ],
+      "status": "mapped_pending_review"
+    },
+    {
+      "id": "verbs.spelling-irregular",
+      "area": "Grammar / Verbs",
+      "scope": "Verb-ending spelling rules; irregular principal parts; troublesome verb forms",
+      "lessons": [
+        [
+          "verbs-agreement",
+          4
+        ],
+        [
+          "verbs-agreement",
+          5
+        ],
+        [
+          "verbs-agreement",
+          7
+        ]
+      ],
+      "questions": [
+        "u05-q04"
+      ],
+      "status": "mapped_pending_review"
+    },
+    {
+      "id": "verbs.effective",
+      "area": "Grammar / Verbs",
+      "scope": "Correct and effective verbs",
+      "lessons": [
+        [
+          "verbs-agreement",
+          8
+        ]
+      ],
+      "questions": [
+        "u05-q05"
+      ],
+      "status": "mapped_pending_review"
+    },
+    {
+      "id": "adjectives",
+      "area": "Grammar / Adjectives",
+      "scope": "Proper adjectives; verb-like adjectives; possessive nouns/pronouns; articles; predicate adjectives; adjective vs compound noun; comparison and irregular comparison",
+      "lessons": [
+        [
+          "nouns-pronouns-modifiers",
+          1
+        ],
+        [
+          "nouns-pronouns-modifiers",
+          4
+        ],
+        [
+          "nouns-pronouns-modifiers",
+          5
+        ],
+        [
+          "complements-diagramming",
+          3
+        ]
+      ],
+      "questions": [
+        "u06-q04"
+      ],
+      "status": "mapped_pending_review"
+    },
+    {
+      "id": "adverbs",
+      "area": "Grammar / Adverbs",
+      "scope": "Adverbs modify verbs, adjectives, and other adverbs; adjective/adverb distinction; good/well; negatives; adverb comparison",
+      "lessons": [
+        [
+          "nouns-pronouns-modifiers",
+          6
+        ],
+        [
+          "nouns-pronouns-modifiers",
+          7
+        ]
+      ],
+      "questions": [
+        "u06-q03"
+      ],
+      "status": "mapped_pending_review"
+    },
+    {
+      "id": "prepositions",
+      "area": "Grammar / Prepositions",
+      "scope": "Prepositions, prepositional phrases, objects, adjective/adverb phrases, preposition vs adverb, diagramming",
+      "lessons": [
+        [
+          "prepositions-conjunctions",
+          0
+        ],
+        [
+          "prepositions-conjunctions",
+          1
+        ],
+        [
+          "prepositions-conjunctions",
+          2
+        ],
+        [
+          "prepositions-conjunctions",
+          6
+        ]
+      ],
+      "questions": [
+        "u07-q01",
+        "u07-q02",
+        "u07-q04"
+      ],
+      "status": "mapped_pending_review"
+    },
+    {
+      "id": "conjunctions",
+      "area": "Grammar / Conjunctions",
+      "scope": "Coordinating, subordinating, and correlative conjunctions; what units they connect",
+      "lessons": [
+        [
+          "prepositions-conjunctions",
+          3
+        ],
+        [
+          "prepositions-conjunctions",
+          4
+        ]
+      ],
+      "questions": [
+        "u04-q02",
+        "u07-q03"
+      ],
+      "status": "mapped_pending_review"
+    },
+    {
+      "id": "interjections",
+      "area": "Grammar / Interjections",
+      "scope": "Interjection function, punctuation, and diagramming",
+      "lessons": [
+        [
+          "parts-of-speech",
+          8
+        ],
+        [
+          "prepositions-conjunctions",
+          5
+        ]
+      ],
+      "questions": [
+        "u04-q03"
+      ],
+      "status": "mapped_pending_review"
+    },
+    {
+      "id": "mechanics.capitalization",
+      "area": "Mechanics / Capitalization",
+      "scope": "Sentence beginnings, direct quotations, I, proper nouns, titles, family titles, days/months/holidays, God/Bible, geography, proper adjectives, title capitalization",
+      "lessons": [
+        [
+          "mechanics",
+          0
+        ],
+        [
+          "mechanics",
+          1
+        ],
+        [
+          "mechanics",
+          2
+        ]
+      ],
+      "questions": [
+        "u08-q01",
+        "u08-q04"
+      ],
+      "status": "mapped_pending_review"
+    },
+    {
+      "id": "mechanics.end-punctuation",
+      "area": "Mechanics / Punctuation",
+      "scope": "Periods, abbreviations, question marks, exclamation points",
+      "lessons": [
+        [
+          "mechanics",
+          3
+        ]
+      ],
+      "questions": [],
+      "status": "mapped_pending_review"
+    },
+    {
+      "id": "mechanics.quotation",
+      "area": "Mechanics / Punctuation",
+      "scope": "Quotation marks for direct quotations and short-work titles",
+      "lessons": [
+        [
+          "mechanics",
+          4
+        ]
+      ],
+      "questions": [
+        "u08-q02"
+      ],
+      "status": "mapped_pending_review"
+    },
+    {
+      "id": "mechanics.commas",
+      "area": "Mechanics / Punctuation",
+      "scope": "Commas after introductory words/clauses; adjectives; compound sentences; direct address; quotations; locations; series; dates/addresses; letters",
+      "lessons": [
+        [
+          "mechanics",
+          5
+        ],
+        [
+          "clauses-sentences",
+          4
+        ],
+        [
+          "writing-projects",
+          1
+        ],
+        [
+          "writing-projects",
+          2
+        ]
+      ],
+      "questions": [
+        "u02-q04",
+        "u02-q05"
+      ],
+      "status": "mapped_pending_review"
+    },
+    {
+      "id": "mechanics.apostrophe-colon-semicolon",
+      "area": "Mechanics / Punctuation",
+      "scope": "Contractions and possessives; colons; semicolons and transitional words",
+      "lessons": [
+        [
+          "mechanics",
+          6
+        ]
+      ],
+      "questions": [],
+      "status": "mapped_pending_review"
+    },
+    {
+      "id": "mechanics.underlining-proofreading",
+      "area": "Mechanics / Punctuation",
+      "scope": "Underlining long-work titles and proofreader's marks",
+      "lessons": [
+        [
+          "mechanics",
+          6
+        ],
+        [
+          "mechanics",
+          7
+        ]
+      ],
+      "questions": [],
+      "status": "mapped_pending_review"
+    },
+    {
+      "id": "diction.word-choice",
+      "area": "Word Study / Diction",
+      "scope": "Choose specific words; avoid wordiness; correct and effective word choice",
+      "lessons": [
+        [
+          "diction",
+          0
+        ],
+        [
+          "verbs-agreement",
+          8
+        ]
+      ],
+      "questions": [
+        "u05-q05"
+      ],
+      "status": "mapped_pending_review"
+    },
+    {
+      "id": "diction.lexical-relations",
+      "area": "Word Study / Diction",
+      "scope": "Synonyms, homonyms, antonyms; dictionary and thesaurus",
+      "lessons": [
+        [
+          "diction",
+          1
+        ],
+        [
+          "diction",
+          2
+        ]
+      ],
+      "questions": [
+        "u09-q03"
+      ],
+      "status": "mapped_pending_review"
+    },
+    {
+      "id": "diction.usage",
+      "area": "Word Study / Diction",
+      "scope": "Between/among; can/may; less/fewer; amount/number",
+      "lessons": [
+        [
+          "diction",
+          3
+        ],
+        [
+          "diction",
+          4
+        ]
+      ],
+      "questions": [
+        "u09-q01",
+        "u09-q02"
+      ],
+      "status": "mapped_pending_review"
+    },
+    {
+      "id": "inference.evidence-summary",
+      "area": "Word Study / Inference",
+      "scope": "Inference from clues; evidence vs guess; cause/effect; summary",
+      "lessons": [
+        [
+          "inference",
+          0
+        ],
+        [
+          "inference",
+          1
+        ],
+        [
+          "inference",
+          2
+        ],
+        [
+          "inference",
+          3
+        ]
+      ],
+      "questions": [
+        "u10-q01",
+        "u10-q02",
+        "u10-q03"
+      ],
+      "status": "mapped_pending_review"
+    },
+    {
+      "id": "composition.paragraphs",
+      "area": "Composition / Paragraphs",
+      "scope": "Topic and concluding sentences; unity; supporting details; transitions",
+      "lessons": [
+        [
+          "paragraphs",
+          0
+        ],
+        [
+          "paragraphs",
+          1
+        ],
+        [
+          "paragraphs",
+          2
+        ]
+      ],
+      "questions": [
+        "u11-q01",
+        "u11-q02",
+        "u11-q03"
+      ],
+      "status": "mapped_pending_review"
+    },
+    {
+      "id": "composition.outlines-alliteration",
+      "area": "Composition / Paragraphs",
+      "scope": "Topic outlines, sentence outlines, and alliteration",
+      "lessons": [
+        [
+          "paragraphs",
+          3
+        ],
+        [
+          "paragraphs",
+          4
+        ]
+      ],
+      "questions": [],
+      "status": "mapped_pending_review"
+    },
+    {
+      "id": "composition.persuasion",
+      "area": "Composition / Persuasive Writing",
+      "scope": "Fact vs opinion; persuasive paragraph; support claims with reasons and evidence",
+      "lessons": [
+        [
+          "paragraphs",
+          5
+        ]
+      ],
+      "questions": [],
+      "status": "mapped_pending_review"
+    },
+    {
+      "id": "composition.correspondence",
+      "area": "Composition / Correspondence",
+      "scope": "Writing process; friendly letters, postcards, thank-you notes, business letters, email",
+      "lessons": [
+        [
+          "writing-projects",
+          0
+        ],
+        [
+          "writing-projects",
+          1
+        ],
+        [
+          "writing-projects",
+          2
+        ]
+      ],
+      "questions": [
+        "u12-q01"
+      ],
+      "status": "mapped_pending_review"
+    },
+    {
+      "id": "composition.book-reports",
+      "area": "Composition / Book Reports",
+      "scope": "Book reports with character sketches and a checklist",
+      "lessons": [
+        [
+          "writing-projects",
+          3
+        ],
+        [
+          "writing-projects",
+          9
+        ]
+      ],
+      "questions": [
+        "u12-q03",
+        "u12-q05"
+      ],
+      "status": "portfolio_pending"
+    },
+    {
+      "id": "composition.research-essay",
+      "area": "Composition / Research Essay",
+      "scope": "Research question; preliminary/final outlines; notes; bibliography cards; rough, second rough, and final drafts; five-paragraph essay structure",
+      "lessons": [
+        [
+          "writing-projects",
+          4
+        ],
+        [
+          "writing-projects",
+          5
+        ],
+        [
+          "writing-projects",
+          6
+        ],
+        [
+          "writing-projects",
+          7
+        ],
+        [
+          "writing-projects",
+          8
+        ]
+      ],
+      "questions": [
+        "u12-q02",
+        "u12-q04"
+      ],
+      "status": "portfolio_pending"
+    },
+    {
+      "id": "assessment.weekly-biweekly",
+      "area": "Evaluation",
+      "scope": "37 weekly quizzes and 14 biweekly tests",
+      "lessons": [],
+      "questions": [],
+      "status": "formal_assessment_pending"
+    },
+    {
+      "id": "portfolio.book-reports",
+      "area": "Evaluation / Portfolio",
+      "scope": "Five actual book-report workspaces with saved drafts and rubrics",
+      "lessons": [
+        [
+          "writing-projects",
+          3
+        ],
+        [
+          "writing-projects",
+          9
+        ]
+      ],
+      "questions": [],
+      "status": "portfolio_pending"
+    },
+    {
+      "id": "portfolio.research-essay",
+      "area": "Evaluation / Portfolio",
+      "scope": "A complete research essay workspace with source records, drafts, and rubric",
+      "lessons": [
+        [
+          "writing-projects",
+          4
+        ],
+        [
+          "writing-projects",
+          5
+        ],
+        [
+          "writing-projects",
+          6
+        ],
+        [
+          "writing-projects",
+          7
+        ],
+        [
+          "writing-projects",
+          8
+        ]
+      ],
+      "questions": [],
+      "status": "portfolio_pending"
+    }
+  ]
+};
