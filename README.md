@@ -12,28 +12,43 @@ Learning paths grow from this question. The curriculum map is the coverage audit
 
 ## Current implementation
 
-- CURRICULUM_MAP.md: scope coverage blueprint and acceptance criteria.
-- curriculum.js: structured curriculum data, learning-path dependencies, official scope dimensions, and the first five fully written lessons.
-- app.js: course portal, path navigation, lesson renderer, answer feedback, transfer prompts, and local progress.
-- styles.css: responsive course and lesson interface.
-- index.html: site shell and script loading.
+- CURRICULUM_MAP.md: full scope coverage blueprint and acceptance criteria.
+- curriculum.js: 12 learning paths, official scope audit dimensions, and authored lesson content.
+- app.js: course portal, path navigation, lesson renderer, answer feedback, transfer prompts, mini-labs, and local progress.
+- styles.css: responsive course, lesson, mini-lab, and diagram interface.
+- scripts/validate-course.mjs: validates curriculum structure and lesson data before deployment.
+- .github/workflows/pages.yml: runs the content validator before publishing to GitHub Pages.
 
-The first learning path, Sentence Foundations, currently has five authored lessons:
+### Authored lessons
+
+**Path 01 — Sentence Foundations (5 lessons)**
 1. Complete thought and sentence boundaries
 2. Subject and Predicate
 3. Simple vs. Complete Subject / Verb / Predicate
 4. Four sentence purposes
 5. Inverted questions and sentences beginning with There
 
-Other paths are represented in the scope map and clearly marked as planned. They are not presented as completed lessons.
+**Path 02 — Clauses and Sentence Structures (6 lessons)**
+1. Clause: finding multiple subject–predicate structures
+2. Independent vs. Dependent Clauses
+3. Simple, Compound, and Complex Sentences
+4. Sentence Fragments
+5. Run-on Sentences, Fused Sentences, and Comma Splices
+6. Compound sentence structure diagramming
+
+Path 02 includes three interactive mini-labs: Clause Scanner, Sentence Sorting Station, and Sentence Emergency Room. The next-lesson action requires the learner to complete the lesson check and any associated mini-lab.
+
+Other paths are mapped but remain planned. Authored lessons are not marked complete until they pass content and learning-quality review.
 
 ## Run locally
 
-Open index.html in a browser. No build step is required.
+Open index.html in a browser. No build step is required. To validate the curriculum data with Node.js 22 or later, run:
+
+`node scripts/validate-course.mjs`
 
 ## Deploy
 
-GitHub Actions publishes the repository root to GitHub Pages on each push to main. In repository settings, set Pages → Build and deployment → Source → GitHub Actions.
+GitHub Actions publishes the repository root to GitHub Pages on each push to main. The workflow runs the curriculum validator before uploading the site. In repository settings, set Pages → Build and deployment → Source → GitHub Actions.
 
 ## Content and source boundary
 
