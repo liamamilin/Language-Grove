@@ -219,7 +219,7 @@ window.LG_COURSE = {
           question: "After the game. 为什么不是一个完整句子？",
           explanation: "Sentence Fragment（句子残片）是被当作完整句子使用、实际上却缺少必要结构或完整意思的语言片段。常见原因有：缺少 Subject、缺少 Predicate，或只留下一个 Dependent Clause。修复时不要盲目加长句子，而要补上缺失的主谓关系，或把它接到能独立成句的主句上。",
           examples: [
-            { label: "缺少主语", text: "Ran across the field.", note: "谁跑过球场？需要明确 Subject，除非它处于可省略主语的祈使句语境。" },
+            { label: "缺少主语", text: "Ran across the field.", note: "谁跑过球场？需要明确 Subject；祈使句可以省略 you，但通常使用动词原形 Run，而不是过去式 Ran。" },
             { label: "缺少谓语", text: "The girl in the blue jacket.", note: "只指出一个人，没有说关于她发生了什么。" },
             { label: "从属分句单独出现", text: "After the game ended.", note: "After 引出时间关系，读者还在等待之后发生了什么。" },
             { label: "修复后", text: "After the game ended, the players shook hands.", note: "从属分句与独立分句组合，表达完整意思。" }
@@ -274,6 +274,11 @@ window.LG_COURSE = {
         },
         {
           title: "把并列句画出来：两套完整结构如何连接？",
+          diagram: {
+            left: { label: "Independent Clause 1", subject: "Maya", predicate: "packed her lunch" },
+            connector: "and",
+            right: { label: "Independent Clause 2", subject: "Leo", predicate: "filled the bottles" }
+          },
           question: "Maya packed her lunch, and Leo filled the bottles. 为什么 and 连接的是两个完整判断，而不只是两个动词？",
           explanation: "Compound Sentence 包含两个或多个 Independent Clauses。分析时先分别找出每个分句的 Subject 和 Predicate，再标出连接它们的 Coordinating Conjunction（并列连词）。and、but、or、nor、for、yet 都可能连接并列单位；当它们连接两个独立分句时，通常在连词前使用逗号。图示的目的不是把句子画得漂亮，而是让读者看清连接词两侧各自有完整的主谓结构。",
           examples: [
