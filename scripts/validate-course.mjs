@@ -9,11 +9,13 @@ const context = { window: {} };
 vm.runInNewContext(read("curriculum.js"), context, { filename: "curriculum.js" });
 vm.runInNewContext(read("assessments.js"), context, { filename: "assessments.js" });
 vm.runInNewContext(read("scope-coverage.js"), context, { filename: "scope-coverage.js" });
+vm.runInNewContext(read("assessment-program.js"), context, { filename: "assessment-program.js" });
 vm.runInNewContext(read("assessment-engine.js"), context, { filename: "assessment-engine.js" });
 const course = context.window.LG_COURSE;
 const assessments = context.window.LG_ASSESSMENTS;
 const scopeCoverage = context.window.LG_SCOPE_COVERAGE;
 const assessmentEngine = context.window.LG_ASSESSMENT_ENGINE;
+const assessmentProgram = context.window.LG_ASSESSMENT_PROGRAM;
 const errors = [];
 const check = (condition, message) => { if (!condition) errors.push(message); };
 
@@ -47,6 +49,25 @@ for (const unitId of Object.keys(assessments?.checkpoints || {})) {
 
 check(scopeCoverage && scopeCoverage.version === 1 && Array.isArray(scopeCoverage.items), "Scope coverage matrix must expose version 1 items");
 check(assessmentEngine && assessmentEngine.version === 1, "Assessment engine must expose version 1");
+check(assessmentProgram && assessmentProgram.version === 1, "Assessment program must expose version 1");
+check(assessmentProgram.weeklyQuizzes.length === 37, "Assessment program must define exactly 37 weekly quizzes");
+check(assessmentProgram.biweeklyTests.length === 14, "Assessment program must define exactly 14 biweekly tests");
+const programIds = new Set();
+for (const item of [...assessmentProgram.weeklyQuizzes, ...assessmentProgram.biweeklyTests]) {
+  check(Boolean(item.id && item.title && item.scopeIds.length && Number.isInteger(item.questionTarget)), "Assessment plan item is missing required metadata: " + (item.id || "(unknown)"));
+  check(!programIds.has(item.id), "Duplicate assessment plan ID: " + item.id);
+  programIds.add(item.id);
+  for (const scopeId of item.scopeIds) check(scopeCoverage.items.some(scope => scope.id === scopeId), item.id + " references unknown scope item " + scopeId);
+}
+const programReadiness = assessmentEngine.getProgramReadiness(assessmentProgram, assessments.checkpoints);
+check(programReadiness.weekly.length === 37 && programReadiness.tests.length === 14, "Assessment readiness must cover all planned assessments");
+const sampleWeek = assessmentProgram.weeklyQuizzes[0];
+const sampleAssemblyA = assessmentEngine.assembleAssessment(sampleWeek.scopeIds, assessments.checkpoints, sampleWeek.questionTarget, sampleWeek.id);
+const sampleAssemblyB = assessmentEngine.assembleAssessment(sampleWeek.scopeIds, assessments.checkpoints, sampleWeek.questionTarget, sampleWeek.id);
+check(sampleAssemblyA.poolSize > 0, "First weekly plan should resolve to mapped checkpoint questions");
+check(sampleAssemblyA.questions.map(q => q.id).join(",") === sampleAssemblyB.questions.map(q => q.id).join(","), "Assessment assembly must be deterministic for a fixed seed");
+check(!sampleAssemblyA.ready && sampleAssemblyA.missingCount > 0, "A weekly assessment with an undersized pool must not be marked ready");
+
 const engineProbe = {};
 assessmentEngine.recordAnswer(engineProbe, "u01-q01", true, "validator_probe", 1000);
 const engineProbeReport = assessmentEngine.buildReport(engineProbe);
@@ -110,6 +131,9 @@ try {
   };
   vm.runInNewContext(read("app.js"), runtimeContext, { filename: "app.js" });
   check(appNode.innerHTML.includes("测验与复习"), "Assessment center entry point did not render");
+  click({ action: "assessment-center" });
+  check(appNode.innerHTML.includes("37 周测验与 14 次阶段测试"), "Assessment program readiness dashboard did not render");
+  check(appNode.innerHTML.includes("知识点掌握情况"), "Skill-level diagnostic panel did not render");
   const click = (dataset) => appNode.clickHandler({ target: { closest() { return { dataset }; } } });
   click({ action: "path-quiz:sentence-foundation" });
   check(appNode.innerHTML.includes("CHECKPOINT"), "Path checkpoint did not render");
@@ -183,8 +207,8 @@ for (const unit of course.units) {
 }
 
 const html = read("index.html");
-check(html.indexOf("./scope-coverage.js") < html.indexOf("./assessment-engine.js") && html.indexOf("./assessment-engine.js") < html.indexOf("./app.js"), "index.html must load scope coverage and assessment engine before app.js");
-for (const asset of ["curriculum.js", "assessments.js", "scope-coverage.js", "assessment-engine.js", "app.js", "styles.css"]) {
+check(html.indexOf("./scope-coverage.js") < html.indexOf("./assessment-program.js") && html.indexOf("./assessment-program.js") < html.indexOf("./assessment-engine.js") && html.indexOf("./assessment-engine.js") < html.indexOf("./app.js"), "index.html must load scope coverage, assessment plan, and engine before app.js");
+for (const asset of ["curriculum.js", "assessments.js", "scope-coverage.js", "assessment-program.js", "assessment-engine.js", "app.js", "styles.css"]) {
   check(html.includes("./" + asset), "index.html does not load " + asset);
   check(fs.existsSync(path.join(root, asset)), "Missing referenced asset " + asset);
 }
