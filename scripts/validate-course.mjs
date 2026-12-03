@@ -101,7 +101,7 @@ for (const [testId, questions] of Object.entries(formalAssessments.biweeklyTests
     check(!assessmentIds.has(question.id), "Duplicate question ID across checkpoint, weekly, and cumulative banks: " + question.id);
     assessmentIds.add(question.id);
     formalQuestionIds.add(question.id);
-    check(["multiple_choice","short_answer","editing"].includes(question.format), question.id + " uses an unsupported cumulative response format");
+    check(["multiple_choice","short_answer","editing","diagramming"].includes(question.format), question.id + " uses an unsupported cumulative response format");
     const unit = course.units.find(item => item.id === question.unitId && item.status === "active");
     check(Boolean(unit), question.id + " references an unknown or inactive learning path");
     if (unit) check(Number.isInteger(question.lessonIndex) && question.lessonIndex >= 0 && question.lessonIndex < unit.lessons.length, question.id + " points to an invalid lesson index");
