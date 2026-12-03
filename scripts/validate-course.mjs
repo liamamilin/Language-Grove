@@ -60,6 +60,12 @@ for (const item of [...assessmentProgram.weeklyQuizzes, ...assessmentProgram.biw
   for (const scopeId of item.scopeIds) check(scopeCoverage.items.some(scope => scope.id === scopeId), item.id + " references unknown scope item " + scopeId);
 }
 const programReadiness = assessmentEngine.getProgramReadiness(assessmentProgram, assessments.checkpoints);
+for (const planItem of [...assessmentProgram.weeklyQuizzes, ...assessmentProgram.biweeklyTests]) {
+  const assembled = assessmentEngine.assembleAssessment(planItem.scopeIds, assessments.checkpoints, planItem.questionTarget, planItem.id);
+  check(new Set(assembled.questions.map(question => question.id)).size === assembled.questions.length, planItem.id + " assembly must not repeat question IDs");
+  check(assembled.ready === (assembled.questions.length >= planItem.questionTarget), planItem.id + " readiness must reflect the number of questions actually assembled");
+  for (const question of assembled.questions) check(question.matchedScopeIds.some(scopeId => planItem.scopeIds.includes(scopeId)), planItem.id + " contains a question outside its scope blueprint");
+}
 check(programReadiness.weekly.length === 37 && programReadiness.tests.length === 14, "Assessment readiness must cover all planned assessments");
 const sampleWeek = assessmentProgram.weeklyQuizzes[0];
 const sampleAssemblyA = assessmentEngine.assembleAssessment(sampleWeek.scopeIds, assessments.checkpoints, sampleWeek.questionTarget, sampleWeek.id);
