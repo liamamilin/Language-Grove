@@ -15,7 +15,7 @@ Learning paths grow from this question. The curriculum map is the coverage audit
 - CURRICULUM_MAP.md: full scope coverage blueprint and acceptance criteria.
 - curriculum.js: 12 learning paths, official scope audit dimensions, and authored lesson content.
 - app.js: course portal, path navigation, lesson renderer, answer feedback, transfer prompts, mini-labs, and local progress.
-- styles.css: responsive course, lesson, mini-lab, and diagram interface.
+- styles.css: responsive course, lesson, mini-lab, and structural diagram interface.
 - scripts/validate-course.mjs: validates curriculum structure and lesson data before deployment.
 - .github/workflows/pages.yml: runs the content validator before publishing to GitHub Pages.
 
@@ -36,9 +36,21 @@ Learning paths grow from this question. The curriculum map is the coverage audit
 5. Run-on Sentences, Fused Sentences, and Comma Splices
 6. Compound sentence structure diagramming
 
-Path 02 includes three interactive mini-labs: Clause Scanner, Sentence Sorting Station, and Sentence Emergency Room. The next-lesson action requires the learner to complete the lesson check and any associated mini-lab.
+Includes three mini-labs: Clause Scanner, Sentence Sorting Station, and Sentence Emergency Room.
 
-Other paths are mapped but remain planned. Authored lessons are not marked complete until they pass content and learning-quality review.
+**Path 03 — Complements and Prepositional Objects (6 lessons)**
+1. Direct Objects
+2. Indirect Objects
+3. Predicate Nominatives
+4. Predicate Adjectives
+5. Objects of Prepositions
+6. Identifying sentence roles together
+
+Includes three mini-labs: Object Catcher, Prepositional Phrase Baggage Check, and Sentence Role Sorting Station, plus a sentence-role map.
+
+The current implementation contains 17 authored lessons and 6 mini-labs across 3 learning paths. These are authored drafts, not yet marked as fully complete. Other paths are mapped but remain planned.
+
+The next-lesson action requires the learner to answer the lesson check correctly and complete any associated mini-lab.
 
 ## Run locally
 
