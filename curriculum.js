@@ -1052,10 +1052,156 @@ window.LG_COURSE = {
       number: "07",
       title: "怎样表达位置、关系和连接？",
       question: "一个词是在说明位置、修饰动作，还是把两个语言单位连接起来？",
-      reason: "当句子出现更多信息时，需要识别介词短语、介词宾语，以及连词实际连接的单位。",
-      status: "planned",
-      lessonCount: 5,
-      topics: ["Prepositions", "Prepositional Phrases", "Object of Preposition", "Adjective / Adverb Phrases", "Preposition vs. Adverb", "Coordinating / Subordinating / Correlative Conjunctions", "Interjections"]
+      reason: "已经认识介词和连词的基本工作后，还需要判断介词短语在修饰谁、介词与副词怎样区分，以及不同连词如何表达并列、选择、原因和条件关系。",
+      status: "active",
+      lessonCount: 6,
+      topics: ["Prepositions", "Prepositional Phrases", "Object of Preposition", "Adjective / Adverb Phrases", "Preposition vs. Adverb", "Coordinating Conjunctions", "Subordinating Conjunctions", "Correlative Conjunctions", "Interjection Punctuation and Diagramming"],
+      lessons: [
+        {
+          title: "介词短语：一个词怎样把两个事物联系起来？",
+          question: "The keys are under the cushion. under 和 cushion 分别承担什么工作？",
+          explanation: "Preposition 表达名词或代词与其他内容之间的关系。介词与它的 Object of Preposition 一起组成 Prepositional Phrase。under the cushion 中，under 表示位置关系；the cushion 是介词宾语。整个短语告诉读者 keys 在哪里。介词短语通常以介词开头，以介词宾语结束，宾语前可以有冠词或形容词。",
+          examples: [
+            { label: "地点", text: "under the cushion", note: "under 是 Preposition；the cushion 是 Object of Preposition。" },
+            { label: "时间", text: "before sunrise", note: "before 表示时间关系；sunrise 是介词宾语。" },
+            { label: "方向", text: "toward the station", note: "toward 表示方向；the station 是介词宾语。" }
+          ],
+          misconception: "介词短语不是一个单独的介词。under 是介词；under the cushion 才是完整的介词短语。",
+          toy: {
+            title: "关系路线图",
+            instruction: "找出表达地点关系的介词短语。",
+            sentence: "The kitten hid behind the sofa.",
+            options: ["The kitten", "hid", "behind the sofa"],
+            answer: 2,
+            success: "路线识别成功。behind the sofa 是介词短语，说明小猫躲在哪里。",
+            failure: "先找表示位置关系的 behind，再把它和介词宾语 the sofa 一起圈出。"
+          },
+          practice: {
+            prompt: "在 The hikers walked through the forest. 中，Object of Preposition 是什么？",
+            options: ["hikers", "through", "the forest"],
+            answer: 2,
+            feedback: ["hikers 是 Subject 的中心词。", "through 是 Preposition。", "正确。the forest 是介词 through 的宾语。"],
+            transfer: "在 The note was inside the envelope. 中，写出完整的 Prepositional Phrase。",
+            transferAnswer: "inside the envelope。inside 是介词，the envelope 是它的宾语。"
+          }
+        },
+        {
+          title: "介词和副词：同一个词为什么会换工作？",
+          question: "inside the house 和 went inside 中的 inside，为什么不一定是同一种词类？",
+          explanation: "有些词既可以作 Preposition，也可以作 Adverb。一个实用判断方法是：如果这个词后面带有 Object of Preposition，通常构成介词短语；如果它没有介词宾语，而是直接补充动作发生的位置或方向，它可能是副词。比较 She went inside the house. 与 She went inside.：前者 inside 后面有 the house；后者 inside 没有宾语。",
+          examples: [
+            { label: "Preposition", text: "She went inside the house.", note: "inside + the house；the house 是 Object of Preposition。" },
+            { label: "Adverb", text: "She went inside.", note: "inside 后没有介词宾语，说明 went 的方向。" },
+            { label: "Preposition", text: "The bird flew over the roof.", note: "over + the roof；the roof 是介词宾语。" },
+            { label: "Adverb", text: "The bird flew over.", note: "over 没有带出介词宾语，说明飞行方向。" }
+          ],
+          misconception: "不要只凭 inside、over 等词的拼写判断词类。检查它后面是否有介词宾语，再看它在句子里的功能。",
+          practice: {
+            prompt: "在 The children ran outside. 中，outside 更适合判断为哪一种词类？",
+            options: ["Preposition", "Adverb", "Conjunction"],
+            answer: 1,
+            feedback: ["outside 后面没有介词宾语。", "正确。outside 直接补充 ran 的方向或地点，是 Adverb。", "它没有连接两个语言单位。"],
+            transfer: "判断 The children ran outside the house. 中的 outside。",
+            transferAnswer: "outside 是 Preposition，因为它带有 Object of Preposition the house。"
+          }
+        },
+        {
+          title: "介词短语修饰名词，还是修饰动作？",
+          question: "The book on the desk is mine. 和 The dog slept under the desk. 中，介词短语分别补充什么信息？",
+          explanation: "Prepositional Phrase 可以在句子里承担不同的修饰工作。Adjective Phrase（形容词短语）修饰名词或代词，帮助回答“哪一个”；Adverb Phrase（副词短语）修饰动词或其他修饰语，帮助回答“在哪里、何时、怎样”等。判断时不要只看短语长什么样，要找它实际修饰的对象。",
+          examples: [
+            { label: "Adjective Phrase", text: "The book on the desk is mine.", note: "on the desk 修饰 book，回答“哪一本书？”" },
+            { label: "Adverb Phrase", text: "The dog slept under the desk.", note: "under the desk 修饰 slept，回答“在哪里睡？”" },
+            { label: "Adjective Phrase", text: "The girl with curly hair smiled.", note: "with curly hair 修饰 girl，指出是哪一个女孩。" }
+          ],
+          misconception: "介词短语不天然就是形容词短语或副词短语。它在当前句子里修饰谁，决定它的功能。",
+          toy: {
+            title: "短语修饰显微镜",
+            instruction: "观察介词短语 with curly hair 修饰哪个词。",
+            sentence: "The girl with curly hair smiled.",
+            options: ["girl", "smiled", "The"],
+            answer: 0,
+            success: "观察正确。with curly hair 告诉我们是哪一个 girl，是 Adjective Phrase。",
+            failure: "问“哪一个女孩？”短语给名词 girl 增加识别信息。"
+          },
+          practice: {
+            prompt: "在 The children played in the garden. 中，in the garden 修饰什么？",
+            options: ["children", "played", "The"],
+            answer: 1,
+            feedback: ["它不是用来区分哪一群 children 的。", "正确。in the garden 说明 played 在哪里发生，是 Adverb Phrase。", "The 是限定词，不是短语修饰的对象。"],
+            transfer: "在 The house near the river is old. 中，near the river 修饰什么？",
+            transferAnswer: "house。它回答“哪一栋房子？”，因此是 Adjective Phrase。"
+          }
+        },
+        {
+          title: "并列连词：连接同等地位的语言单位",
+          question: "and、but、or 为什么能连接词，也能连接完整句子？",
+          explanation: "Coordinating Conjunction（并列连词）连接语法地位相同的单位：词与词、短语与短语，或 Independent Clause 与 Independent Clause。常见并列连词包括 and、but、or、nor、for、yet。连接两个独立分句时，通常在连词前使用逗号；连接两个词或短语时，一般不因为连词本身就加逗号。连词表达并列、转折、选择、原因或让步等关系。",
+          examples: [
+            { label: "连接名词", text: "Mia and Leo", note: "and 连接两个同等地位的名词。" },
+            { label: "连接形容词", text: "small but sturdy", note: "but 连接两个形容词，表达转折。" },
+            { label: "连接独立分句", text: "Mia waited, but Leo left.", note: "but 连接两个 Independent Clauses，前面使用逗号。" },
+            { label: "表示选择", text: "Would you like tea or water?", note: "or 连接两个可选项。" }
+          ],
+          misconception: "不是每个 and 或 but 都会制造 Compound Sentence。先检查连词两侧是不是各有完整的 Subject + Predicate。",
+          practice: {
+            prompt: "在 The sky darkened, yet the hikers continued. 中，yet 连接什么？",
+            options: ["两个名词", "两个独立分句", "一个介词短语和一个名词"],
+            answer: 1,
+            feedback: ["两侧都不是单独的名词。", "正确。The sky darkened 和 the hikers continued 都能独立成句。", "句子中没有这样的连接结构。"],
+            transfer: "用 but 连接：The room was small. It was comfortable.",
+            transferAnswer: "The room was small, but it was comfortable. 两个独立分句由 but 连接，but 前加逗号。"
+          }
+        },
+        {
+          title: "从属连词与关联连词：怎样表达依赖和成对关系？",
+          question: "Because it rained, we stayed inside. 为什么 because 和 and 不能互换？",
+          explanation: "Subordinating Conjunction（从属连词）引出 Dependent Clause，建立原因、时间、条件、让步等关系，例如 because、when、if、although、before、after、while。若从属分句放在句首，通常在它后面加逗号；放在主句后面时，通常不需要逗号。Correlative Conjunctions（关联连词）成对使用，例如 either...or、neither...nor、both...and、not only...but also。成对结构要注意连接的单位保持平行。",
+          examples: [
+            { label: "原因", text: "Because it rained, we stayed inside.", note: "Because 引出原因从句；从属分句在句首，后面用逗号。" },
+            { label: "时间", text: "We left after the movie ended.", note: "after 引出时间从句；放在主句后面时通常不加逗号。" },
+            { label: "条件", text: "If you hurry, you can catch the bus.", note: "If 引出条件从句。" },
+            { label: "关联连词", text: "Both Mia and Leo joined the team.", note: "both...and 成对连接两个并列名词。" }
+          ],
+          misconception: "从属连词会让一个 Clause 依附于另一个 Clause；并列连词连接同等地位的单位。不要只根据它们都能“连接内容”就混为一谈。",
+          toy: {
+            title: "连接关系搭桥器",
+            instruction: "选择能引出原因从句的词。",
+            sentence: "___ the roads were icy, school opened late.",
+            options: ["Because", "And", "Either"],
+            answer: 0,
+            success: "关系正确。Because 引出原因从句，说明学校为什么晚开门。",
+            failure: "句子需要表达原因关系；选择能引出 Dependent Clause 的从属连词。"
+          },
+          practice: {
+            prompt: "Which pair is a correlative conjunction?",
+            options: ["because / when", "either / or", "and / but"],
+            answer: 1,
+            feedback: ["because 和 when 是从属连词。", "正确。either...or 是成对使用的关联连词。", "and 和 but 是并列连词，不是成对关联连词。"],
+            transfer: "改正平行结构：She likes both swimming and to ride a bike.",
+            transferAnswer: "She likes both swimming and riding a bike. both...and 两侧保持相同的 -ing 形式。"
+          }
+        },
+        {
+          title: "感叹词与标点：把情绪放在句子结构之外",
+          question: "Wow! The show was wonderful. 为什么 Wow 不属于主语或谓语？",
+          explanation: "Interjection（感叹词）表达说话者突然的情绪或反应，通常不参与句子的主谓骨架。强烈反应可以单独成句并使用感叹号；语气较轻时，可以在感叹词后使用逗号。分析句子时先找 Subject 和 Predicate，再把 Interjection 作为附加的语气成分识别出来。它不应被误画进主谓结构里。",
+          examples: [
+            { label: "强烈情绪", text: "Wow! The show was wonderful.", note: "Wow 单独表达惊讶；后面另有完整句子。" },
+            { label: "较轻停顿", text: "Well, we should begin.", note: "Well 后用逗号，后面是完整句子。" },
+            { label: "直接反应", text: "Oh no! I forgot my keys.", note: "Oh no 表达担忧，不是句子的 Subject 或 Predicate。" }
+          ],
+          misconception: "感叹词可以出现在句子前面，但位置靠前不代表它就是主语。先识别它是否参与句子的主谓关系。",
+          practice: {
+            prompt: "在 Hooray! Our team won the game. 中，哪个部分是 Interjection？",
+            options: ["Hooray", "Our team", "won the game"],
+            answer: 0,
+            feedback: ["正确。Hooray 表达庆祝情绪，是 Interjection。", "这是 Subject。", "这是 Predicate。"],
+            transfer: "把 Oh no 放进一个句子，表达发现自己忘带钥匙的反应。",
+            transferAnswer: "Oh no! I forgot my keys. Oh no 是 Interjection；I forgot my keys 是完整句子。"
+          }
+        }
+      ]
     },
     {
       id: "mechanics",
