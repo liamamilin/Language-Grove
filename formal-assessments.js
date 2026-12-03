@@ -355,6 +355,16 @@ window.LG_FORMAL_ASSESSMENTS = {
         placeholder: "Write one Complex Sentence",
         explanation: "The team stayed indoors is the Independent Clause. Because the rain was heavy is the Dependent Clause."
       }
+    ],
+    "weekly-07": [
+      {id:"w07-q01",unitId:"clauses-sentences",lessonIndex:3,format:"multiple_choice",prompt:"What is missing from “The tall building near the river.” when it is used as a complete sentence?",options:["A Subject","A Predicate","A coordinating conjunction"],answer:1,explanation:"The phrase names a building but does not say what it does or what is true about it. It is missing a Predicate."},
+      {id:"w07-q02",unitId:"clauses-sentences",lessonIndex:4,format:"multiple_choice",prompt:"What kind of sentence error appears in “The rain stopped we went outside.”?",options:["Fused Sentence","Comma Splice","Sentence Fragment"],answer:0,explanation:"Two Independent Clauses are placed together without punctuation or a connecting word. That is a Fused Sentence."},
+      {id:"w07-q03",unitId:"clauses-sentences",lessonIndex:4,format:"multiple_choice",prompt:"What kind of sentence error appears in “The rain stopped, we went outside.”?",options:["Fused Sentence","Comma Splice","Sentence Fragment"],answer:1,explanation:"A comma alone cannot join two Independent Clauses. This error is a Comma Splice."},
+      {id:"w07-q04",unitId:"clauses-sentences",lessonIndex:3,format:"short_answer",prompt:"In “After the game ended, the players shook hands.”, write the Dependent Clause.",acceptedAnswers:["after the game ended"],placeholder:"Write the Dependent Clause",explanation:"After the game ended contains a Subject and Predicate, but after makes it dependent."},
+      {id:"w07-q05",unitId:"clauses-sentences",lessonIndex:4,format:"short_answer",prompt:"In “The rain stopped, so we went outside.”, which coordinating conjunction connects the two Independent Clauses?",acceptedAnswers:["so"],placeholder:"Write the conjunction",explanation:"So joins the two Independent Clauses and shows the result relationship."},
+      {id:"w07-q06",unitId:"clauses-sentences",lessonIndex:3,format:"editing",prompt:"Complete the fragment using exactly the words “waited by the gate”: “The girl in the blue jacket ...”",acceptedAnswers:["The girl in the blue jacket waited by the gate."],placeholder:"Write the complete sentence",explanation:"The original group only names a person. Adding waited by the gate supplies the Predicate."},
+      {id:"w07-q07",unitId:"clauses-sentences",lessonIndex:4,format:"editing",prompt:"Repair the run-on by making two sentences. Begin the second sentence with Then and use the comma: “The rain stopped we went outside.”",acceptedAnswers:["The rain stopped. Then, we went outside."],placeholder:"Write the corrected two sentences",explanation:"The period ends the first Independent Clause. Then introduces the next sentence and is followed by a comma."},
+      {id:"w07-q08",unitId:"clauses-sentences",lessonIndex:4,format:"editing",prompt:"Repair this Comma Splice using comma + and: “The bell rang, the students lined up.”",acceptedAnswers:["The bell rang, and the students lined up."],placeholder:"Write the corrected sentence",explanation:"And is a coordinating conjunction. The comma before it correctly joins the two Independent Clauses."}
     ]
   },
   biweeklyTests: {
