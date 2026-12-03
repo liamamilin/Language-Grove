@@ -117,7 +117,7 @@ for (const [testId, questions] of Object.entries(formalAssessments.biweeklyTests
   }
 }
 check(Object.keys(formalAssessments.weeklyQuizzes).length === 9, "The first three build blocks must contain exactly nine authored weekly quiz banks");
-check(Object.keys(formalAssessments.biweeklyTests).length === 2, "The first two cumulative test banks must be independently authored");
+check(Object.keys(formalAssessments.biweeklyTests).length === 3, "The first three cumulative test banks must be independently authored");
 const weeklyQuestionIds = new Set(Object.values(formalAssessments.weeklyQuizzes).flat().map(question => question.id));
 for (const question of Object.values(formalAssessments.biweeklyTests).flat()) check(!weeklyQuestionIds.has(question.id), question.id + " must not reuse a weekly quiz item");
 const programReadiness = assessmentEngine.getProgramReadiness(assessmentProgram, {}, formalAssessments);
@@ -129,7 +129,7 @@ for (const planItem of [...assessmentProgram.weeklyQuizzes, ...assessmentProgram
 }
 check(programReadiness.weekly.length === 37 && programReadiness.tests.length === 14, "Assessment readiness must cover all planned assessments");
 check(programReadiness.weeklyReadyCount === 9, "Exactly the first nine weekly quizzes should be ready after this build");
-check(programReadiness.testReadyCount === 2, "Exactly the first two cumulative tests should be ready after this build");
+check(programReadiness.testReadyCount === 3, "Exactly the first three cumulative tests should be ready after this build");
 const sampleWeek = assessmentProgram.weeklyQuizzes[0];
 const sampleAssemblyA = assessmentEngine.assembleAssessment(sampleWeek.scopeIds, {}, sampleWeek.questionTarget, sampleWeek.id, sampleWeek.requiredFormats, formalAssessments, [sampleWeek.id]);
 const sampleAssemblyB = assessmentEngine.assembleAssessment(sampleWeek.scopeIds, {}, sampleWeek.questionTarget, sampleWeek.id, sampleWeek.requiredFormats, formalAssessments, [sampleWeek.id]);
@@ -293,6 +293,20 @@ try {
   const secondTestResult = secondTestState.formalQuizResults[0];
   check(secondTestResult.assessmentType === "biweekly" && secondTestResult.quizId === "test-02" && secondTestResult.score === 14 && secondTestResult.total === 15, "Second cumulative test did not score all response formats");
   check(secondTestState.reviewItems["t02-q07"]?.unitId === "clauses-sentences", "A cumulative test error was not attached to its actual learning path");
+  click({ action: "assessment-center" });
+  click({ action: "formal-test:test-03" });
+  const thirdTestPlan = assessmentProgram.biweeklyTests[2];
+  const thirdTest = assessmentEngine.assembleAssessment(thirdTestPlan.scopeIds, {}, thirdTestPlan.questionTarget, "test-03", thirdTestPlan.requiredFormats, formalAssessments, ["test-03"]);
+  check(thirdTest.questions.length === 15 && thirdTest.ready, "Third cumulative test did not assemble 15 independent items");
+  for (const question of thirdTest.questions) {
+    if (question.format === "multiple_choice") click({ formalQuestion: question.id, formalOption: String(question.answer) });
+    else if (question.format === "diagramming") {
+      for (const [part, value] of Object.entries(question.diagramAnswer)) input({ formalAnswer: question.id, formalPart: part }, value);
+    } else input({ formalAnswer: question.id }, question.acceptedAnswers[0]);
+  }
+  click({ action: "submit-formal-quiz" });
+  const thirdTestResult = JSON.parse(memory["language-grove-learning-v2"]).formalQuizResults[0];
+  check(thirdTestResult.assessmentType === "biweekly" && thirdTestResult.quizId === "test-03" && thirdTestResult.score === 15 && thirdTestResult.total === 15, "Third cumulative test did not score diagramming and written responses");
   const writtenMemory = { "language-grove-progress-v1": "{}" };
   const writtenAppNode = {
     innerHTML: "",
