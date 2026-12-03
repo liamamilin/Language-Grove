@@ -246,7 +246,7 @@ try {
   const afterReviewState = JSON.parse(memory["language-grove-learning-v2"]);
   check(afterReviewState.skillStats[reviewedScopeId].attempts >= 2, "Spaced review did not add new skill-level evidence");
   click({ action: "assessment-center" });
-  check(appNode.innerHTML.includes("已开放正式周测 · Week 1–9") && appNode.innerHTML.includes("8 / 8 道题已备妥") && appNode.innerHTML.includes('data-action="formal-quiz:weekly-09"') && appNode.innerHTML.includes('data-action="formal-quiz:weekly-12"'), "Formal weekly quiz launch cards did not render all nine weeks");
+  check(appNode.innerHTML.includes("已开放正式周测 · Week 1–9") && appNode.innerHTML.includes("8 / 8 道题已备妥") && appNode.innerHTML.includes('data-action="formal-quiz:weekly-09"') && appNode.innerHTML.includes('data-action="formal-quiz:weekly-12"'), "Formal weekly quiz launch cards did not render all twelve weeks");
   click({ action: "formal-quiz:weekly-01" });
   check(appNode.innerHTML.includes("WEEKLY QUIZ") && appNode.innerHTML.includes("提交正式周测"), "Formal weekly quiz session did not render");
   const firstWeek = assessmentEngine.assembleAssessment(assessmentProgram.weeklyQuizzes[0].scopeIds, {}, assessmentProgram.weeklyQuizzes[0].questionTarget, "weekly-01", assessmentProgram.weeklyQuizzes[0].requiredFormats, formalAssessments, ["weekly-01"]);
@@ -273,7 +273,7 @@ try {
     check(latest.quizId === planItem.id && latest.score === latest.total, planItem.id + " did not complete and score all response formats");
   }
   click({ action: "assessment-center" });
-  check(appNode.innerHTML.includes("CUMULATIVE TESTS") && appNode.innerHTML.includes('data-action="formal-test:test-01"') && appNode.innerHTML.includes('data-action="formal-test:test-03"') && appNode.innerHTML.includes('data-action="formal-test:test-04"'), "Ready cumulative test launch cards did not render all three tests");
+  check(appNode.innerHTML.includes("CUMULATIVE TESTS") && appNode.innerHTML.includes('data-action="formal-test:test-01"') && appNode.innerHTML.includes('data-action="formal-test:test-03"') && appNode.innerHTML.includes('data-action="formal-test:test-04"'), "Ready cumulative test launch cards did not render all four tests");
   click({ action: "formal-test:test-01" });
   check(appNode.innerHTML.includes("BIWEEKLY TEST") && appNode.innerHTML.includes("提交阶段测试"), "Cumulative test session did not render");
   const firstTest = assessmentEngine.assembleAssessment(assessmentProgram.biweeklyTests[0].scopeIds, {}, assessmentProgram.biweeklyTests[0].questionTarget, "test-01", assessmentProgram.biweeklyTests[0].requiredFormats, formalAssessments, ["test-01"]);
@@ -313,6 +313,31 @@ try {
   click({ action: "submit-formal-quiz" });
   const thirdTestResult = JSON.parse(memory["language-grove-learning-v2"]).formalQuizResults[0];
   check(thirdTestResult.assessmentType === "biweekly" && thirdTestResult.quizId === "test-03" && thirdTestResult.score === 15 && thirdTestResult.total === 15, "Third cumulative test did not score diagramming and written responses");
+  click({ action: "assessment-center" });
+  click({ action: "formal-test:test-04" });
+  const fourthTestPlan = assessmentProgram.biweeklyTests[3];
+  const fourthTest = assessmentEngine.assembleAssessment(fourthTestPlan.scopeIds, {}, fourthTestPlan.questionTarget, "test-04", fourthTestPlan.requiredFormats, formalAssessments, ["test-04"]);
+  check(fourthTest.questions.length === 15 && fourthTest.ready, "Fourth cumulative test did not assemble 15 independent items");
+  const firstGenericDiagram = fourthTest.questions.find(question => question.format === "diagramming");
+  check(Boolean(firstGenericDiagram && firstGenericDiagram.diagram.slots.length !== 5), "Fourth cumulative test must exercise flexible diagram sizes");
+  for (const question of fourthTest.questions) {
+    if (question.format === "multiple_choice") click({ formalQuestion: question.id, formalOption: String(question.answer) });
+    else if (question.format === "diagramming") {
+      for (const [part, value] of Object.entries(question.diagramAnswer)) {
+        input({ formalAnswer: question.id, formalPart: part }, question.id === firstGenericDiagram.id && part === firstGenericDiagram.diagram.slots[0].key ? "incorrect role" : value);
+      }
+    } else input({ formalAnswer: question.id }, question.acceptedAnswers[0]);
+  }
+  click({ action: "submit-formal-quiz" });
+  const fourthTestState = JSON.parse(memory["language-grove-learning-v2"]);
+  check(fourthTestState.formalQuizResults[0].assessmentType === "biweekly" && fourthTestState.formalQuizResults[0].quizId === "test-04" && fourthTestState.formalQuizResults[0].score === 14 && fourthTestState.formalQuizResults[0].total === 15, "Fourth cumulative test did not score flexible diagrams and written responses");
+  check(Boolean(fourthTestState.reviewItems[firstGenericDiagram.id]?.diagramAnswer), "Incorrect flexible diagram was not saved for review");
+  click({ action: "start-review" });
+  check(appNode.innerHTML.includes('data-review-part="' + firstGenericDiagram.diagram.slots[0].key + '"'), "Flexible diagram review fields did not render");
+  for (const [part, value] of Object.entries(firstGenericDiagram.diagramAnswer)) input({ reviewAnswer: "", reviewPart: part }, value);
+  click({ action: "submit-review" });
+  const genericDiagramReview = JSON.parse(memory["language-grove-learning-v2"]).reviewItems[firstGenericDiagram.id];
+  check(genericDiagramReview.intervalDays === 3 && genericDiagramReview.correctCount === 1, "Correct flexible diagram review did not advance the interval");
   const writtenMemory = { "language-grove-progress-v1": "{}" };
   const writtenAppNode = {
     innerHTML: "",
