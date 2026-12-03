@@ -1789,6 +1789,333 @@ window.LG_FORMAL_ASSESSMENTS = {
         "placeholder": "Write the word",
         "explanation": "Very is an Adverb modifying the Adverb quickly. It tells the degree of speed."
       }
+    ],
+    "weekly-16": [
+      {
+        "id": "w16-q01",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 3,
+        "format": "multiple_choice",
+        "prompt": "In “When Lena spoke to Maya, she laughed.”, why is “she” unclear?",
+        "options": [
+          "The sentence has no verb.",
+          "It could refer to either Lena or Maya.",
+          "It is a possessive pronoun."
+        ],
+        "answer": 1,
+        "explanation": "Both Lena and Maya are possible antecedents for she. The sentence does not tell the reader which person laughed."
+      },
+      {
+        "id": "w16-q02",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 3,
+        "format": "multiple_choice",
+        "prompt": "Which revision makes it clear that Maya laughed?",
+        "options": [
+          "When Lena spoke to Maya, Maya laughed.",
+          "When Lena spoke to Maya, she laughed.",
+          "When Lena spoke to Maya, they laughed."
+        ],
+        "answer": 0,
+        "explanation": "Repeating Maya's name makes the intended antecedent explicit and removes the ambiguity."
+      },
+      {
+        "id": "w16-q03",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 3,
+        "format": "multiple_choice",
+        "prompt": "In “Those are mine.”, what kind of pronoun is “Those”?",
+        "options": [
+          "Demonstrative Pronoun",
+          "Interrogative Pronoun",
+          "Personal Pronoun"
+        ],
+        "answer": 0,
+        "explanation": "Those points to particular things. It is a Demonstrative Pronoun."
+      },
+      {
+        "id": "w16-q04",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 8,
+        "format": "multiple_choice",
+        "prompt": "Choose the correct verb: “Everyone on the two teams ___ ready.”",
+        "options": [
+          "are",
+          "is",
+          "were"
+        ],
+        "answer": 1,
+        "explanation": "Everyone is an indefinite pronoun that is usually treated as singular in standard school English, so it takes is."
+      },
+      {
+        "id": "w16-q05",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 1,
+        "format": "short_answer",
+        "prompt": "In “Mr. Lee, our science teacher, opened the lab.”, write the Appositive.",
+        "acceptedAnswers": [
+          "our science teacher"
+        ],
+        "placeholder": "Write the Appositive",
+        "explanation": "Our science teacher renames or further identifies Mr. Lee. It is an Appositive."
+      },
+      {
+        "id": "w16-q06",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 2,
+        "format": "short_answer",
+        "prompt": "In “Mia and I prepared the display.”, write the pronoun in the Subjective Case.",
+        "acceptedAnswers": [
+          "I"
+        ],
+        "placeholder": "Write the pronoun",
+        "explanation": "I is part of the Compound Subject Mia and I. Remove Mia and check: I prepared the display."
+      },
+      {
+        "id": "w16-q07",
+        "unitId": "complements-diagramming",
+        "lessonIndex": 1,
+        "format": "short_answer",
+        "prompt": "In “The librarian gave the children a book.”, write the Indirect Object.",
+        "acceptedAnswers": [
+          "the children",
+          "children"
+        ],
+        "placeholder": "Write the Indirect Object",
+        "explanation": "The children tells who received the book. It is the Indirect Object; a book is the Direct Object."
+      },
+      {
+        "id": "w16-q08",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 3,
+        "format": "editing",
+        "prompt": "Rewrite the sentence so it clearly says that Maria smiled: “When Anna spoke to Maria, she smiled.”",
+        "acceptedAnswers": [
+          "When Anna spoke to Maria, Maria smiled.",
+          "When Anna spoke to Maria, Maria smiled"
+        ],
+        "placeholder": "Rewrite the complete sentence",
+        "explanation": "Replacing the unclear pronoun she with Maria tells the reader exactly who smiled."
+      }
+    ],
+    "weekly-17": [
+      {
+        "id": "w17-q01",
+        "unitId": "verbs-agreement",
+        "lessonIndex": 2,
+        "format": "multiple_choice",
+        "prompt": "In “They have written three letters.”, which two words form the complete Verb Phrase?",
+        "options": [
+          "have written",
+          "written three",
+          "have three"
+        ],
+        "answer": 0,
+        "explanation": "Have is the Helping Verb and written is the Main Verb. Together they form the Verb Phrase have written."
+      },
+      {
+        "id": "w17-q02",
+        "unitId": "verbs-agreement",
+        "lessonIndex": 3,
+        "format": "multiple_choice",
+        "prompt": "Choose the correct future form: “The class ___ visit the museum tomorrow.”",
+        "options": [
+          "will",
+          "will visits",
+          "visited"
+        ],
+        "answer": 0,
+        "explanation": "The Future is commonly formed with will + the base form of the Main Verb: will visit."
+      },
+      {
+        "id": "w17-q03",
+        "unitId": "verbs-agreement",
+        "lessonIndex": 6,
+        "format": "multiple_choice",
+        "prompt": "Choose the correct verb: “The basket of apples ___ on the counter.”",
+        "options": [
+          "are",
+          "is",
+          "were"
+        ],
+        "answer": 1,
+        "explanation": "The subject's head noun is basket, which is singular. The prepositional phrase of apples does not change the subject."
+      },
+      {
+        "id": "w17-q04",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 8,
+        "format": "multiple_choice",
+        "prompt": "Choose the correct verb: “Each of the runners ___ a water bottle.”",
+        "options": [
+          "have",
+          "has",
+          "are"
+        ],
+        "answer": 1,
+        "explanation": "Each is a singular indefinite pronoun in this sentence, so it takes has."
+      },
+      {
+        "id": "w17-q05",
+        "unitId": "verbs-agreement",
+        "lessonIndex": 2,
+        "format": "short_answer",
+        "prompt": "Write the four Principal Parts of “write” in order.",
+        "acceptedAnswers": [
+          "write, writing, wrote, written",
+          "write / writing / wrote / written",
+          "write writing wrote written"
+        ],
+        "placeholder": "Write all four forms in order",
+        "explanation": "The four Principal Parts are write, writing, wrote, and written. Wrote is the Past form; written is the Past Participle."
+      },
+      {
+        "id": "w17-q06",
+        "unitId": "verbs-agreement",
+        "lessonIndex": 3,
+        "format": "short_answer",
+        "prompt": "In “Maya finished her homework yesterday.”, write the tense of “finished”.",
+        "acceptedAnswers": [
+          "past",
+          "past tense",
+          "simple past"
+        ],
+        "placeholder": "Write the tense",
+        "explanation": "Finished places the action in the past. It is in the Past Tense."
+      },
+      {
+        "id": "w17-q07",
+        "unitId": "verbs-agreement",
+        "lessonIndex": 6,
+        "format": "editing",
+        "prompt": "Correct the Subject–Verb Agreement. Rewrite the complete sentence: “The list of names are on the desk.”",
+        "acceptedAnswers": [
+          "The list of names is on the desk.",
+          "The list of names is on the desk"
+        ],
+        "placeholder": "Rewrite the complete sentence",
+        "explanation": "The head noun of the subject is list, which is singular. The phrase of names does not make the subject plural."
+      },
+      {
+        "id": "w17-q08",
+        "unitId": "verbs-agreement",
+        "lessonIndex": 3,
+        "format": "editing",
+        "prompt": "Correct the tense. Rewrite the complete sentence: “Yesterday, the children walk to school.”",
+        "acceptedAnswers": [
+          "Yesterday, the children walked to school.",
+          "Yesterday, the children walked to school"
+        ],
+        "placeholder": "Rewrite the complete sentence",
+        "explanation": "Yesterday places the action in the past, so the regular verb walk changes to walked."
+      }
+    ],
+    "weekly-18": [
+      {
+        "id": "w18-q01",
+        "unitId": "verbs-agreement",
+        "lessonIndex": 4,
+        "format": "multiple_choice",
+        "prompt": "Choose the correct -ing form of “hope”.",
+        "options": [
+          "hopeing",
+          "hoping",
+          "hoped"
+        ],
+        "answer": 1,
+        "explanation": "When a verb ends in a silent e, the e is usually dropped before adding -ing: hope → hoping."
+      },
+      {
+        "id": "w18-q02",
+        "unitId": "verbs-agreement",
+        "lessonIndex": 4,
+        "format": "multiple_choice",
+        "prompt": "Choose the correct Past form of “stop”.",
+        "options": [
+          "stoped",
+          "stopped",
+          "stopt"
+        ],
+        "answer": 1,
+        "explanation": "Stop has a short-vowel, consonant-ending pattern. The final consonant is doubled before adding -ed: stop → stopped."
+      },
+      {
+        "id": "w18-q03",
+        "unitId": "verbs-agreement",
+        "lessonIndex": 5,
+        "format": "multiple_choice",
+        "prompt": "Choose the standard Past form of “bring”.",
+        "options": [
+          "bringed",
+          "brought",
+          "brung"
+        ],
+        "answer": 1,
+        "explanation": "Bring is irregular. Its standard Past form is brought, not bringed. Brung occurs in some nonstandard speech but is not the expected form in this school exercise."
+      },
+      {
+        "id": "w18-q04",
+        "unitId": "verbs-agreement",
+        "lessonIndex": 8,
+        "format": "multiple_choice",
+        "prompt": "Which verb most accurately completes the sentence? “The wind ___ the branches during the storm.”",
+        "options": [
+          "shook",
+          "did",
+          "made"
+        ],
+        "answer": 0,
+        "explanation": "Shook names the action more directly. Effective verb choice adds useful information without changing the facts."
+      },
+      {
+        "id": "w18-q05",
+        "unitId": "verbs-agreement",
+        "lessonIndex": 4,
+        "format": "short_answer",
+        "prompt": "Write the Past form of “carry”.",
+        "acceptedAnswers": [
+          "carried"
+        ],
+        "placeholder": "Write the Past form",
+        "explanation": "When a verb ends in a consonant + y, the y usually changes to i before -ed: carry → carried."
+      },
+      {
+        "id": "w18-q06",
+        "unitId": "verbs-agreement",
+        "lessonIndex": 5,
+        "format": "short_answer",
+        "prompt": "Write the Past Participle of “eat”.",
+        "acceptedAnswers": [
+          "eaten"
+        ],
+        "placeholder": "Write the Past Participle",
+        "explanation": "Eat is irregular: eat → ate → eaten. Eaten is the Past Participle."
+      },
+      {
+        "id": "w18-q07",
+        "unitId": "verbs-agreement",
+        "lessonIndex": 4,
+        "format": "short_answer",
+        "prompt": "Write the Past form of “try”.",
+        "acceptedAnswers": [
+          "tried"
+        ],
+        "placeholder": "Write the Past form",
+        "explanation": "Try ends in a consonant + y, so y changes to i before -ed: try → tried."
+      },
+      {
+        "id": "w18-q08",
+        "unitId": "verbs-agreement",
+        "lessonIndex": 5,
+        "format": "editing",
+        "prompt": "Correct the irregular verb. Rewrite the complete sentence: “The boy goed home after school.”",
+        "acceptedAnswers": [
+          "The boy went home after school.",
+          "The boy went home after school"
+        ],
+        "placeholder": "Rewrite the complete sentence",
+        "explanation": "Go is irregular. Its Past form is went, not goed."
+      }
     ]
   },
   "biweeklyTests": {
@@ -3037,6 +3364,205 @@ window.LG_FORMAL_ASSESSMENTS = {
         ],
         "placeholder": "Rewrite the complete sentence",
         "explanation": "Use an before a vowel sound. Orange begins with a vowel sound, so the correct phrase is an orange umbrella."
+      }
+    ],
+    "test-06": [
+      {
+        "id": "t06-q01",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 3,
+        "format": "multiple_choice",
+        "prompt": "In “The players packed their bags. They placed them by the door.”, what is the antecedent of “They”?",
+        "options": [
+          "their bags",
+          "The players",
+          "the door"
+        ],
+        "answer": 1,
+        "explanation": "They refers to The players. The noun phrase The players is the antecedent."
+      },
+      {
+        "id": "t06-q02",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 2,
+        "format": "multiple_choice",
+        "prompt": "Choose the correct pronoun: “The coach thanked Olivia and ___.”",
+        "options": [
+          "I",
+          "me",
+          "mine"
+        ],
+        "answer": 1,
+        "explanation": "Me is in the Objective Case because it is part of the Direct Object of thanked. Remove Olivia and check: The coach thanked me."
+      },
+      {
+        "id": "t06-q03",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 8,
+        "format": "multiple_choice",
+        "prompt": "Choose the correct verb: “Each of the students ___ a pencil.”",
+        "options": [
+          "have",
+          "has",
+          "are"
+        ],
+        "answer": 1,
+        "explanation": "Each is a singular indefinite pronoun in this sentence, so it takes has."
+      },
+      {
+        "id": "t06-q04",
+        "unitId": "verbs-agreement",
+        "lessonIndex": 2,
+        "format": "multiple_choice",
+        "prompt": "In “They have taken the field.”, which word is the Past Participle?",
+        "options": [
+          "They",
+          "have",
+          "taken"
+        ],
+        "answer": 2,
+        "explanation": "Taken is the Past Participle of take. Have is the Helping Verb."
+      },
+      {
+        "id": "t06-q05",
+        "unitId": "verbs-agreement",
+        "lessonIndex": 8,
+        "format": "multiple_choice",
+        "prompt": "Choose the most accurate verb: “The tired hikers ___ up the steep trail.”",
+        "options": [
+          "climbed",
+          "did",
+          "made"
+        ],
+        "answer": 0,
+        "explanation": "Climbed names the action precisely. Did and made do not tell the reader what the hikers actually did."
+      },
+      {
+        "id": "t06-q06",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 1,
+        "format": "short_answer",
+        "prompt": "In “Mr. Lee, our science teacher, opened the lab.”, write the Appositive.",
+        "acceptedAnswers": [
+          "our science teacher"
+        ],
+        "placeholder": "Write the Appositive",
+        "explanation": "Our science teacher renames Mr. Lee and is therefore an Appositive."
+      },
+      {
+        "id": "t06-q07",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 3,
+        "format": "short_answer",
+        "prompt": "In “Which of these belongs to you?”, write the Interrogative Pronoun.",
+        "acceptedAnswers": [
+          "Which"
+        ],
+        "placeholder": "Write the Interrogative Pronoun",
+        "explanation": "Which asks the question and stands in for the thing being identified. It is an Interrogative Pronoun."
+      },
+      {
+        "id": "t06-q08",
+        "unitId": "verbs-agreement",
+        "lessonIndex": 2,
+        "format": "short_answer",
+        "prompt": "Write the four Principal Parts of “take” in order.",
+        "acceptedAnswers": [
+          "take, taking, took, taken",
+          "take / taking / took / taken",
+          "take taking took taken"
+        ],
+        "placeholder": "Write all four forms in order",
+        "explanation": "The four Principal Parts are take, taking, took, and taken. Took is the Past form; taken is the Past Participle."
+      },
+      {
+        "id": "t06-q09",
+        "unitId": "verbs-agreement",
+        "lessonIndex": 4,
+        "format": "short_answer",
+        "prompt": "Write the Past form of “plan”.",
+        "acceptedAnswers": [
+          "planned"
+        ],
+        "placeholder": "Write the Past form",
+        "explanation": "Plan follows the consonant-vowel-consonant doubling pattern before -ed: plan → planned."
+      },
+      {
+        "id": "t06-q10",
+        "unitId": "verbs-agreement",
+        "lessonIndex": 1,
+        "format": "short_answer",
+        "prompt": "In “The class will be waiting outside.”, write the complete Verb Phrase.",
+        "acceptedAnswers": [
+          "will be waiting"
+        ],
+        "placeholder": "Write the Verb Phrase",
+        "explanation": "Will and be are Helping Verbs; waiting is the Main Verb. Together, all three form the Verb Phrase will be waiting."
+      },
+      {
+        "id": "t06-q11",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 2,
+        "format": "editing",
+        "prompt": "Correct the pronoun case. Rewrite the complete sentence: “The guide spoke to Olivia and I.”",
+        "acceptedAnswers": [
+          "The guide spoke to Olivia and me.",
+          "The guide spoke to Olivia and me"
+        ],
+        "placeholder": "Rewrite the complete sentence",
+        "explanation": "Me is the Objective Case form required after the preposition to. Remove Olivia and check: The guide spoke to me."
+      },
+      {
+        "id": "t06-q12",
+        "unitId": "verbs-agreement",
+        "lessonIndex": 6,
+        "format": "editing",
+        "prompt": "Correct the Subject–Verb Agreement. Rewrite the complete sentence: “The box of crayons are on the shelf.”",
+        "acceptedAnswers": [
+          "The box of crayons is on the shelf.",
+          "The box of crayons is on the shelf"
+        ],
+        "placeholder": "Rewrite the complete sentence",
+        "explanation": "The subject's head noun is box, which is singular. The prepositional phrase of crayons does not change the subject."
+      },
+      {
+        "id": "t06-q13",
+        "unitId": "verbs-agreement",
+        "lessonIndex": 5,
+        "format": "editing",
+        "prompt": "Correct the irregular verb. Rewrite the complete sentence: “Last night, we goed home early.”",
+        "acceptedAnswers": [
+          "Last night, we went home early.",
+          "Last night, we went home early"
+        ],
+        "placeholder": "Rewrite the complete sentence",
+        "explanation": "Go is irregular. Its Past form is went, so goed must be replaced."
+      },
+      {
+        "id": "t06-q14",
+        "unitId": "verbs-agreement",
+        "lessonIndex": 4,
+        "format": "editing",
+        "prompt": "Correct the verb spelling. Rewrite the complete sentence: “The puppy stoped near the gate.”",
+        "acceptedAnswers": [
+          "The puppy stopped near the gate.",
+          "The puppy stopped near the gate"
+        ],
+        "placeholder": "Rewrite the complete sentence",
+        "explanation": "Stop doubles its final consonant before -ed: stop → stopped."
+      },
+      {
+        "id": "t06-q15",
+        "unitId": "verbs-agreement",
+        "lessonIndex": 8,
+        "format": "editing",
+        "prompt": "Replace the vague phrase with one accurate verb. Use the Past form of “shake” to rewrite: “The wind made the branches move.”",
+        "acceptedAnswers": [
+          "The wind shook the branches.",
+          "The wind shook the branches"
+        ],
+        "placeholder": "Rewrite the complete sentence",
+        "explanation": "Shook replaces the vague phrase made the branches move with a precise verb while preserving the stated action."
       }
     ]
   }
