@@ -17,11 +17,12 @@ A checkpoint is a diagnostic, not a grade and not proof of full mastery.
 
 The file **assessments.js** contains **47 independently authored checkpoint questions** across all 12 active learning paths (3–5 questions per path). These remain short diagnostic checks attached to the learning paths.
 
-The separate **formal-assessments.js** bank currently contains **73 independently authored questions** for the first nine weekly quizzes (8, 8, 9, 8, 8, 8, 8, 8, and 8 items) and **45 new questions** across the first three cumulative tests (15 each). The cumulative test bank is separate from the weekly bank; no weekly question is reused as a supposedly independent test item. The formal sessions support:
+The separate **formal-assessments.js** bank currently contains **97 independently authored questions** for the first twelve weekly quizzes (8, 8, 9, followed by nine banks of 8 items) and **60 new questions** across the first four cumulative tests (15 each). The cumulative test bank is separate from the weekly bank; no weekly question is reused as a supposedly independent test item. The formal sessions support:
 
 - **Multiple choice:** one keyed option.
 - **Short answer:** constrained term or phrase with normalized case / whitespace matching.
 - **Editing:** a specific sentence transformation with an explicit accepted answer.
+- **Structured diagramming:** labelled role fields for Subjects, Predicates, complements, Prepositions, and their Objects; current diagrams support three to six fields and are scored field by field.
 
 Each item has a stable ID, source lesson, prompt, response format, answer key, explanation, and a scope mapping in **scope-coverage.js**. The learner-facing session saves attempts locally, scores responses, updates linked skill evidence, and adds incorrect items to the spaced-review queue. Written-response review is supported as well as multiple-choice review.
 
@@ -70,7 +71,7 @@ The blueprint defines:
 
 The deterministic scope-based assembly function and readiness dashboard are implemented. Each weekly quiz reads only its own item bank; cumulative tests read their separate test bank. Readiness requires both the target number of distinct questions and every required response format.
 
-Current status: **9 of 37 weekly quizzes and 3 of 14 cumulative tests are ready and available as learner sessions.** The six weekly banks contain 49 questions total; the first two cumulative test banks contain 30 additional independent questions. Both assessment types use multiple choice, short answer, and constrained editing. The remaining 28 weekly banks and 11 cumulative test banks still need authored items. Do not present the blueprint or readiness dashboard as a completed assessment program.
+Current status: **12 of 37 weekly quizzes and 4 of 14 cumulative tests are ready and available as learner sessions.** The twelve weekly banks contain 97 questions total; the four cumulative test banks contain 60 additional independent questions. Weekly and cumulative sessions support multiple choice, short answer, constrained editing, and structured diagramming where required. The remaining 25 weekly banks and 10 cumulative test banks still need authored items. Do not present the blueprint or readiness dashboard as a completed assessment program.
 
 ## 6. Data integrity rules
 
@@ -85,18 +86,18 @@ The automated validator checks:
 7. The application JavaScript parses successfully.
 8. `index.html` loads the checkpoint bank, scope map, assessment plan, formal bank, and engine before `app.js`.
 9. Every formal question has a unique ID, valid source lesson, supported response format, answer key, and scope mapping.
-10. The first three weekly quizzes assemble to their exact target counts and support all required formats.
+10. The first twelve weekly quizzes and first four cumulative tests assemble to their exact target counts and support all required formats.
 11. Runtime tests cover formal quiz scoring, persistence, scope evidence, and written-response review.
 
 ## 7. Current limitations
 
 Not yet implemented:
 
-- The remaining 31 weekly quiz banks and 12 biweekly test banks, with sufficient tagged items for every scheduled assessment.
+- The remaining 25 weekly quiz banks and 10 biweekly test banks, with sufficient tagged items for every scheduled assessment.
 - Larger question pools and calibrated equivalent forms.
 - Randomized but reproducible assessment forms.
 - Comprehensive cross-path tests and explicit coverage weighting.
-- Diagramming and writing-response scoring; the current short-answer and editing support is limited to constrained accepted-answer sets.
+- Freehand sentence-diagram drawing and rubric-scored writing-response evaluation; current diagramming uses structured answer fields, while short-answer and editing checks use constrained accepted-answer sets.
 - A complete Book Report portfolio workflow for five reports.
 - A complete Library Research Essay workflow and rubric.
 - Teacher / parent review, exports, learner accounts, and cross-device synchronization.
@@ -104,10 +105,10 @@ Not yet implemented:
 
 ## 8. Next build sequence
 
-1. Complete Weeks 4–6 with independent multi-format item banks and learner sessions.
-2. Build the third separate cumulative test bank after Week 9; do not count reused weekly questions as independent test items.
+1. Complete Weeks 13–15 with independent multi-format item banks and learner sessions.
+2. Build the fifth separate cumulative test bank after Week 15; do not count reused weekly questions as independent test items.
 3. Continue in three-week blocks, adding item variants and exact scope mappings.
-4. Add sentence diagramming and rubric-scored writing responses where the curriculum requires constructed work.
+4. Add rubric-scored writing responses and richer diagramming interactions where the curriculum requires constructed work.
 5. Build the five-report portfolio and the research essay workflow.
 6. Add learner-facing history, progress trends, and export / backup.
 
