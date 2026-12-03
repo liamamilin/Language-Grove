@@ -69,7 +69,8 @@ window.LG_SCOPE_COVERAGE = {
         ]
       ],
       "questions": [
-        "u02-q02"
+        "u02-q02",
+        "u01-q03"
       ],
       "status": "mapped_pending_review"
     },
@@ -107,7 +108,8 @@ window.LG_SCOPE_COVERAGE = {
         ]
       ],
       "questions": [
-        "u02-q03"
+        "u02-q03",
+        "u01-q03"
       ],
       "status": "mapped_pending_review"
     },
@@ -226,7 +228,8 @@ window.LG_SCOPE_COVERAGE = {
       ],
       "questions": [
         "u07-q01",
-        "u07-q04"
+        "u07-q04",
+        "u03-q03"
       ],
       "status": "mapped_pending_review"
     },
@@ -547,7 +550,8 @@ window.LG_SCOPE_COVERAGE = {
       "questions": [
         "u07-q01",
         "u07-q02",
-        "u07-q04"
+        "u07-q04",
+        "u03-q03"
       ],
       "status": "mapped_pending_review"
     },
@@ -680,7 +684,9 @@ window.LG_SCOPE_COVERAGE = {
           6
         ]
       ],
-      "questions": [],
+      "questions": [
+        "u08-q03"
+      ],
       "status": "mapped_pending_review"
     },
     {
@@ -916,6 +922,21 @@ window.LG_SCOPE_COVERAGE = {
         "u12-q04"
       ],
       "status": "portfolio_pending"
+    },
+    {
+      "id": "verbs.subject-verb-agreement",
+      "area": "Grammar / Verbs",
+      "scope": "Subject–verb agreement, including subjects separated from verbs by prepositional phrases",
+      "lessons": [
+        [
+          "verbs-agreement",
+          6
+        ]
+      ],
+      "questions": [
+        "u05-q03"
+      ],
+      "status": "mapped_pending_review"
     },
     {
       "id": "assessment.weekly-biweekly",
