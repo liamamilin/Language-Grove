@@ -182,5 +182,6 @@ window.LG_FORMAL_ASSESSMENTS = {
         explanation: "Keep one subject, Mia, and connect the two actions with and. Do not create two independent clauses."
       }
     ]
-  }
+  },
+  biweeklyTests: {}
 };
