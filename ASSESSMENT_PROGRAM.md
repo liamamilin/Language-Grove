@@ -1,6 +1,6 @@
 # Language Grove — 37 Weekly Quizzes & 14 Biweekly Tests
 
-> Status: machine-readable assessment blueprint with deterministic question-pool readiness checks; full quiz/test sessions and required question-bank sizes are not yet implemented. The 37-week sequence below is a proposed teaching and assessment arrangement for Language Grove. It is **not** claimed to reproduce Abeka's unpublished week-by-week pacing.
+> Status: first three weekly quizzes are authored and learner-facing; remaining 34 weekly quizzes and all 14 cumulative tests still need their own item banks and sessions. The 37-week sequence below is a proposed teaching and assessment arrangement for Language Grove. It is **not** claimed to reproduce Abeka's unpublished week-by-week pacing.
 
 The canonical machine-readable week and test definitions live in `assessment-program.js`. The dashboard reads these definitions and shows how many distinct linked questions are available for each assessment. A form is not marked ready until its pool reaches the target size. It also checks the required response formats. The current 47-question checkpoint bank is multiple-choice only; therefore, despite a few weeks having enough raw items, none of the 37 weekly quizzes or 14 tests is yet formally ready.
 
@@ -125,4 +125,6 @@ An item without a traceable scope ID and source lesson must not enter a scored a
 
 ## Current implementation boundary
 
-The repository currently has 47 path-checkpoint questions, local result history, an incorrect-answer queue, and a deterministic 1 / 3 / 7 / 14 day review schedule. Those are diagnostic and review features. The 37 weekly quizzes and 14 biweekly tests above are planned assessments; they are not yet interactive, populated tests. Do not present the blueprint as a finished assessment bank.
+The repository has 47 path-checkpoint questions and a separate formal bank with 25 questions across the first three weekly quizzes (8, 8, and 9 items). These sessions are learner-facing and support multiple choice, short answer, and constrained editing. Attempts are saved locally; incorrect written responses can be reviewed through the spaced-review queue.
+
+Current readiness is **3 / 37 weekly quizzes** and **0 / 14 biweekly tests**. Cumulative tests have a separate item bank and are not allowed to borrow weekly quiz questions to appear ready. The remaining 34 weekly banks and all 14 cumulative test banks still need authored items, scoring, and learner sessions. Do not present the blueprint as a finished assessment program.
