@@ -1469,6 +1469,326 @@ window.LG_FORMAL_ASSESSMENTS = {
         },
         "explanation": "Mia is the Subject; placed is the Verb; the book is the Direct Object; on is the Preposition; the desk is its Object."
       }
+    ],
+    "weekly-13": [
+      {
+        "id": "w13-q01",
+        "unitId": "parts-of-speech",
+        "lessonIndex": 1,
+        "format": "multiple_choice",
+        "prompt": "In “Honesty matters.”, which word is a Noun?",
+        "options": [
+          "Honesty",
+          "matters",
+          "very"
+        ],
+        "answer": 0,
+        "explanation": "Honesty names an abstract quality. A Noun can name a person, place, thing, or idea."
+      },
+      {
+        "id": "w13-q02",
+        "unitId": "parts-of-speech",
+        "lessonIndex": 4,
+        "format": "multiple_choice",
+        "prompt": "In “The red kite floated above the trees.”, which word is an Adjective?",
+        "options": [
+          "floated",
+          "red",
+          "above"
+        ],
+        "answer": 1,
+        "explanation": "Red describes the noun kite. It tells the reader what kind of kite it is."
+      },
+      {
+        "id": "w13-q03",
+        "unitId": "parts-of-speech",
+        "lessonIndex": 3,
+        "format": "multiple_choice",
+        "prompt": "In “The baby sleeps.”, which word is the Verb?",
+        "options": [
+          "The",
+          "baby",
+          "sleeps"
+        ],
+        "answer": 2,
+        "explanation": "Sleeps expresses what the baby does. It is the Verb in this sentence."
+      },
+      {
+        "id": "w13-q04",
+        "unitId": "parts-of-speech",
+        "lessonIndex": 2,
+        "format": "multiple_choice",
+        "prompt": "In “Maya found the notebook. She put it in her bag.”, which word is a Pronoun referring to the notebook?",
+        "options": [
+          "Maya",
+          "it",
+          "bag"
+        ],
+        "answer": 1,
+        "explanation": "It refers back to the notebook. The noun notebook is its Antecedent."
+      },
+      {
+        "id": "w13-q05",
+        "unitId": "parts-of-speech",
+        "lessonIndex": 5,
+        "format": "short_answer",
+        "prompt": "In “The dog barked loudly.”, write the Adverb that tells how the dog barked.",
+        "acceptedAnswers": [
+          "loudly"
+        ],
+        "placeholder": "Write the Adverb",
+        "explanation": "Loudly modifies the Verb barked and tells how the action happened."
+      },
+      {
+        "id": "w13-q06",
+        "unitId": "parts-of-speech",
+        "lessonIndex": 7,
+        "format": "short_answer",
+        "prompt": "In “I wanted to play, but it began to rain.”, write the Conjunction.",
+        "acceptedAnswers": [
+          "but"
+        ],
+        "placeholder": "Write the Conjunction",
+        "explanation": "But connects two contrasting independent clauses."
+      },
+      {
+        "id": "w13-q07",
+        "unitId": "parts-of-speech",
+        "lessonIndex": 8,
+        "format": "short_answer",
+        "prompt": "In “Oops! I dropped the glass.”, write the Interjection.",
+        "acceptedAnswers": [
+          "Oops",
+          "oops!"
+        ],
+        "placeholder": "Write the Interjection",
+        "explanation": "Oops expresses a sudden reaction. It is an Interjection."
+      },
+      {
+        "id": "w13-q08",
+        "unitId": "parts-of-speech",
+        "lessonIndex": 6,
+        "format": "short_answer",
+        "prompt": "In “The shoes are under the bed.”, write the Preposition.",
+        "acceptedAnswers": [
+          "under"
+        ],
+        "placeholder": "Write the Preposition",
+        "explanation": "Under expresses the position relationship between the shoes and the bed."
+      }
+    ],
+    "weekly-14": [
+      {
+        "id": "w14-q01",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 0,
+        "format": "multiple_choice",
+        "prompt": "Choose the correct plural form: “one child, two ___.”",
+        "options": [
+          "childs",
+          "children",
+          "childes"
+        ],
+        "answer": 1,
+        "explanation": "Children is the standard irregular plural of child. It does not follow the usual -s rule."
+      },
+      {
+        "id": "w14-q02",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 0,
+        "format": "multiple_choice",
+        "prompt": "Choose the correct plural form of city.",
+        "options": [
+          "citys",
+          "cities",
+          "cityes"
+        ],
+        "answer": 1,
+        "explanation": "A noun ending in a consonant + y usually changes y to i and adds -es: city → cities."
+      },
+      {
+        "id": "w14-q03",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 1,
+        "format": "multiple_choice",
+        "prompt": "Which word is an Abstract Noun in “Her kindness encouraged the team.”?",
+        "options": [
+          "Her",
+          "kindness",
+          "encouraged"
+        ],
+        "answer": 1,
+        "explanation": "Kindness names a quality rather than a person, place, or physical object. It is an Abstract Noun."
+      },
+      {
+        "id": "w14-q04",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 1,
+        "format": "multiple_choice",
+        "prompt": "In “My sister, a skilled swimmer, won the race.”, what is “a skilled swimmer”?",
+        "options": [
+          "A Verb Phrase",
+          "An Appositive",
+          "A Proper Noun"
+        ],
+        "answer": 1,
+        "explanation": "A skilled swimmer sits beside My sister and renames or further identifies her. It is an Appositive."
+      },
+      {
+        "id": "w14-q05",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 1,
+        "format": "short_answer",
+        "prompt": "In “The toothbrush is beside the sink.”, write the Compound Noun.",
+        "acceptedAnswers": [
+          "toothbrush"
+        ],
+        "placeholder": "Write the Compound Noun",
+        "explanation": "Toothbrush combines tooth and brush into one noun naming an object."
+      },
+      {
+        "id": "w14-q06",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 1,
+        "format": "short_answer",
+        "prompt": "In “Mrs. Green visited Paris.”, write one Proper Noun.",
+        "acceptedAnswers": [
+          "Mrs. Green",
+          "Paris"
+        ],
+        "placeholder": "Write one Proper Noun",
+        "explanation": "Mrs. Green names a particular person, and Paris names a particular place. Both are Proper Nouns."
+      },
+      {
+        "id": "w14-q07",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 2,
+        "format": "short_answer",
+        "prompt": "Complete the sentence with the correct pronoun: “The teacher spoke to Sarah and ___.”",
+        "acceptedAnswers": [
+          "me"
+        ],
+        "placeholder": "Write the correct pronoun",
+        "explanation": "Me is Objective Case because it is part of the object of the preposition to. Remove Sarah and check: The teacher spoke to me."
+      },
+      {
+        "id": "w14-q08",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 2,
+        "format": "short_answer",
+        "prompt": "In “The notebooks are ours.”, write the Possessive Pronoun.",
+        "acceptedAnswers": [
+          "ours"
+        ],
+        "placeholder": "Write the Possessive Pronoun",
+        "explanation": "Ours expresses ownership and stands alone without a noun after it. It is a Possessive Pronoun."
+      }
+    ],
+    "weekly-15": [
+      {
+        "id": "w15-q01",
+        "unitId": "verbs-agreement",
+        "lessonIndex": 0,
+        "format": "multiple_choice",
+        "prompt": "In “The child is tired.”, what kind of Verb is “is”?",
+        "options": [
+          "Action Verb",
+          "Linking Verb",
+          "Helping Verb"
+        ],
+        "answer": 1,
+        "explanation": "Is links the Subject the child to the description tired. It is a Linking Verb here."
+      },
+      {
+        "id": "w15-q02",
+        "unitId": "verbs-agreement",
+        "lessonIndex": 1,
+        "format": "multiple_choice",
+        "prompt": "In “The students have finished their work.”, which word is the Helping Verb?",
+        "options": [
+          "students",
+          "have",
+          "finished"
+        ],
+        "answer": 1,
+        "explanation": "Have helps the Main Verb finished form the Verb Phrase have finished."
+      },
+      {
+        "id": "w15-q03",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 6,
+        "format": "multiple_choice",
+        "prompt": "In “The careful driver stopped.”, which word is an Adjective?",
+        "options": [
+          "careful",
+          "driver",
+          "stopped"
+        ],
+        "answer": 0,
+        "explanation": "Careful describes the noun driver. It is an Adjective."
+      },
+      {
+        "id": "w15-q04",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 6,
+        "format": "multiple_choice",
+        "prompt": "In “The musician played beautifully.”, which word is an Adverb?",
+        "options": [
+          "musician",
+          "played",
+          "beautifully"
+        ],
+        "answer": 2,
+        "explanation": "Beautifully modifies the Verb played and tells how the musician played."
+      },
+      {
+        "id": "w15-q05",
+        "unitId": "verbs-agreement",
+        "lessonIndex": 1,
+        "format": "short_answer",
+        "prompt": "In “The horse will run tomorrow.”, write the complete Verb Phrase.",
+        "acceptedAnswers": [
+          "will run"
+        ],
+        "placeholder": "Write the Verb Phrase",
+        "explanation": "Will is the Helping Verb and run is the Main Verb. Together they form the Verb Phrase will run."
+      },
+      {
+        "id": "w15-q06",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 6,
+        "format": "short_answer",
+        "prompt": "In “The soup tastes good.”, write the Adjective that describes the soup.",
+        "acceptedAnswers": [
+          "good"
+        ],
+        "placeholder": "Write the Adjective",
+        "explanation": "Good describes the Subject soup after the Linking Verb tastes. It is an Adjective, not an Adverb."
+      },
+      {
+        "id": "w15-q07",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 6,
+        "format": "short_answer",
+        "prompt": "In “The extremely small puppy slept.”, which word does “extremely” modify?",
+        "acceptedAnswers": [
+          "small"
+        ],
+        "placeholder": "Write the word",
+        "explanation": "Extremely is an Adverb that modifies the Adjective small and tells how small."
+      },
+      {
+        "id": "w15-q08",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 6,
+        "format": "short_answer",
+        "prompt": "In “She ran very quickly.”, which word does “very” modify?",
+        "acceptedAnswers": [
+          "quickly"
+        ],
+        "placeholder": "Write the word",
+        "explanation": "Very is an Adverb modifying the Adverb quickly. It tells the degree of speed."
+      }
     ]
   },
   "biweeklyTests": {
@@ -2519,6 +2839,204 @@ window.LG_FORMAL_ASSESSMENTS = {
           "objectOfPreposition": "camp"
         },
         "explanation": "Her cousin receives the postcard and is the Indirect Object; a postcard is the Direct Object; camp is the Object of from."
+      }
+    ],
+    "test-05": [
+      {
+        "id": "t05-q01",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 1,
+        "format": "multiple_choice",
+        "prompt": "In “Honesty matters.”, what kind of Noun is “honesty”?",
+        "options": [
+          "Proper Noun",
+          "Abstract Noun",
+          "Compound Noun"
+        ],
+        "answer": 1,
+        "explanation": "Honesty names a quality or idea. It is an Abstract Noun."
+      },
+      {
+        "id": "t05-q02",
+        "unitId": "parts-of-speech",
+        "lessonIndex": 7,
+        "format": "multiple_choice",
+        "prompt": "In “Mia smiled, but Leo frowned.”, what is the job of “but”?",
+        "options": [
+          "It is a Conjunction joining two clauses",
+          "It is a Preposition showing place",
+          "It is an Interjection showing surprise"
+        ],
+        "answer": 0,
+        "explanation": "But is a coordinating Conjunction connecting two contrasting independent clauses."
+      },
+      {
+        "id": "t05-q03",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 2,
+        "format": "multiple_choice",
+        "prompt": "Choose the correct pronoun: “The teacher spoke to Sarah and ___.”",
+        "options": [
+          "I",
+          "me",
+          "mine"
+        ],
+        "answer": 1,
+        "explanation": "Me is Objective Case because it is part of the object of the Preposition to."
+      },
+      {
+        "id": "t05-q04",
+        "unitId": "verbs-agreement",
+        "lessonIndex": 0,
+        "format": "multiple_choice",
+        "prompt": "In “The child is running.”, what is the job of “is”?",
+        "options": [
+          "Action Verb",
+          "Linking Verb",
+          "Helping Verb"
+        ],
+        "answer": 2,
+        "explanation": "Is helps the Main Verb running form the Verb Phrase is running. It is a Helping Verb here."
+      },
+      {
+        "id": "t05-q05",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 6,
+        "format": "multiple_choice",
+        "prompt": "In “She drove carefully.”, what does “carefully” do?",
+        "options": [
+          "It names the person driving",
+          "It modifies the Verb drove",
+          "It describes the noun She"
+        ],
+        "answer": 1,
+        "explanation": "Carefully is an Adverb modifying drove. It tells how she drove."
+      },
+      {
+        "id": "t05-q06",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 1,
+        "format": "short_answer",
+        "prompt": "In “My brother, a talented artist, painted the mural.”, write the Appositive.",
+        "acceptedAnswers": [
+          "a talented artist"
+        ],
+        "placeholder": "Write the Appositive",
+        "explanation": "A talented artist renames or further identifies My brother, so it is the Appositive."
+      },
+      {
+        "id": "t05-q07",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 1,
+        "format": "short_answer",
+        "prompt": "In “Mrs. Green visited Paris.”, write one Proper Noun.",
+        "acceptedAnswers": [
+          "Mrs. Green",
+          "Paris"
+        ],
+        "placeholder": "Write one Proper Noun",
+        "explanation": "Mrs. Green is a particular person and Paris is a particular place. Either is a Proper Noun."
+      },
+      {
+        "id": "t05-q08",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 2,
+        "format": "short_answer",
+        "prompt": "In “The notebook is mine.”, write the Possessive Pronoun.",
+        "acceptedAnswers": [
+          "mine"
+        ],
+        "placeholder": "Write the Possessive Pronoun",
+        "explanation": "Mine expresses ownership and stands alone without a noun after it. It is a Possessive Pronoun."
+      },
+      {
+        "id": "t05-q09",
+        "unitId": "verbs-agreement",
+        "lessonIndex": 1,
+        "format": "short_answer",
+        "prompt": "In “They have finished the project.”, write the complete Verb Phrase.",
+        "acceptedAnswers": [
+          "have finished"
+        ],
+        "placeholder": "Write the Verb Phrase",
+        "explanation": "Have is the Helping Verb and finished is the Main Verb. Together they form have finished."
+      },
+      {
+        "id": "t05-q10",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 6,
+        "format": "short_answer",
+        "prompt": "In “The soup is very cold.”, which word does “very” modify?",
+        "acceptedAnswers": [
+          "cold"
+        ],
+        "placeholder": "Write the word",
+        "explanation": "Very is an Adverb modifying the Adjective cold. It indicates degree."
+      },
+      {
+        "id": "t05-q11",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 0,
+        "format": "editing",
+        "prompt": "Correct the plural noun in this sentence. Rewrite the complete sentence: “The two childs played outside.”",
+        "acceptedAnswers": [
+          "The two children played outside.",
+          "The two children played outside"
+        ],
+        "placeholder": "Rewrite the complete sentence",
+        "explanation": "Child has the irregular plural children. The corrected sentence is The two children played outside."
+      },
+      {
+        "id": "t05-q12",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 2,
+        "format": "editing",
+        "prompt": "Correct the pronoun case. Rewrite the complete sentence: “The teacher spoke to Sarah and I.”",
+        "acceptedAnswers": [
+          "The teacher spoke to Sarah and me.",
+          "The teacher spoke to Sarah and me"
+        ],
+        "placeholder": "Rewrite the complete sentence",
+        "explanation": "Me is Objective Case because it follows the Preposition to. Remove Sarah and check: The teacher spoke to me."
+      },
+      {
+        "id": "t05-q13",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 6,
+        "format": "editing",
+        "prompt": "Correct the Adverb form. Rewrite the complete sentence: “The musician played beautiful.”",
+        "acceptedAnswers": [
+          "The musician played beautifully.",
+          "The musician played beautifully"
+        ],
+        "placeholder": "Rewrite the complete sentence",
+        "explanation": "Beautiful describes a noun; beautifully modifies the Verb played and tells how the musician played."
+      },
+      {
+        "id": "t05-q14",
+        "unitId": "verbs-agreement",
+        "lessonIndex": 1,
+        "format": "editing",
+        "prompt": "Correct the Verb Phrase. Rewrite the complete sentence: “She can sings well.”",
+        "acceptedAnswers": [
+          "She can sing well.",
+          "She can sing well"
+        ],
+        "placeholder": "Rewrite the complete sentence",
+        "explanation": "A modal Helping Verb such as can is followed by the Main Verb in its base form: can sing, not can sings."
+      },
+      {
+        "id": "t05-q15",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 4,
+        "format": "editing",
+        "prompt": "Correct the article. Rewrite the complete sentence: “She carried a orange umbrella.”",
+        "acceptedAnswers": [
+          "She carried an orange umbrella.",
+          "She carried an orange umbrella"
+        ],
+        "placeholder": "Rewrite the complete sentence",
+        "explanation": "Use an before a vowel sound. Orange begins with a vowel sound, so the correct phrase is an orange umbrella."
       }
     ]
   }
