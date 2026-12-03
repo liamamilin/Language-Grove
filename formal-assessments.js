@@ -374,18 +374,18 @@ window.LG_FORMAL_ASSESSMENTS = {
         explanation: "The rain is the Subject and stopped is the Predicate, but although introduces a dependent clause."
       },
       {
-        id: "t01-q03", unitId: "sentence-foundation", lessonIndex: 0, format: "short_answer",
-        prompt: "In “When the bell rang, the students lined up.”, write the Dependent Clause.",
-        acceptedAnswers: ["when the bell rang"],
-        placeholder: "Write the Dependent Clause",
-        explanation: "When the bell rang has a Subject and Predicate, but when makes it dependent."
+        id: "t01-q03", unitId: "sentence-foundation", lessonIndex: 1, format: "short_answer",
+        prompt: "In “The players shook hands.”, write the Subject.",
+        acceptedAnswers: ["the players"],
+        placeholder: "Write the Subject",
+        explanation: "The players names who the sentence is about, so it is the Subject."
       },
       {
-        id: "t01-q04", unitId: "sentence-foundation", lessonIndex: 0, format: "short_answer",
-        prompt: "In “When the bell rang, the students lined up.”, write the Independent Clause.",
-        acceptedAnswers: ["the students lined up"],
-        placeholder: "Write the Independent Clause",
-        explanation: "The students lined up can stand alone as a complete sentence."
+        id: "t01-q04", unitId: "sentence-foundation", lessonIndex: 1, format: "short_answer",
+        prompt: "In “The players shook hands.”, write the Predicate.",
+        acceptedAnswers: ["shook hands"],
+        placeholder: "Write the Predicate",
+        explanation: "Shook hands tells what the Subject did, so it is the Predicate."
       },
       {
         id: "t01-q05", unitId: "sentence-foundation", lessonIndex: 0, format: "editing",
