@@ -120,10 +120,13 @@ function assessmentCenter() {
   const nextDue = all.find(item=>item.dueAt>Date.now())?.dueAt || null;
   const skillReport = assessmentEngine.buildReport(learning.skillStats);
   const skillSummary = skillReport.summary;
+  const programReadiness = assessmentEngine.getProgramReadiness(window.LG_ASSESSMENT_PROGRAM, assessments);
   const observedSkills = skillReport.items.filter(item=>item.attempts>0).sort((a,b)=>(a.accuracy??1)-(b.accuracy??1));
   const statusLabel = {needs_review:"需要复习",developing:"正在建立",observed:"已有初步证据",secure:"多次表现稳定",not_assessed:"尚未检测"};
   const skillRows = observedSkills.slice(0,8).map(item=>'<div class="skill-row"><div><strong>'+esc(item.scope)+'</strong><small>'+esc(item.area)+' · '+item.attempts+' 次作答 · '+item.correct+' 次正确</small></div><span class="skill-status '+item.status+'">'+statusLabel[item.status]+'</span></div>').join("");
   const allSkillRows = skillReport.items.filter(item=>item.questionCount>0).map(item=>'<div class="skill-row"><div><strong>'+esc(item.scope)+'</strong><small>'+(item.attempts?item.attempts+' 次作答 · '+Math.round(item.accuracy*100)+'% 正确':"尚无作答记录") +'</small></div><span class="skill-status '+item.status+'">'+statusLabel[item.status]+'</span></div>').join("");
+  const weeklyPlanRows = programReadiness.weekly.map(item=>'<div class="plan-row"><div><strong>第 '+String(item.week).padStart(2,"0")+' 周 · '+esc(item.title)+'</strong><small>'+esc(item.focus)+'</small></div><span class="plan-status '+(item.ready?"ready":"pending")+'">'+item.poolSize+' / '+item.questionTarget+' 题'+(item.ready?" · 可组卷":" · 还缺 "+item.missingCount)+'</span></div>').join("");
+  const testPlanRows = programReadiness.tests.map(item=>'<div class="plan-row"><div><strong>阶段测试 '+String(item.number).padStart(2,"0")+' · '+esc(item.title)+'</strong><small>第 '+item.weeks.join("、")+' 周范围</small></div><span class="plan-status '+(item.ready?"ready":"pending")+'">'+item.poolSize+' / '+item.questionTarget+' 题'+(item.ready?" · 可组卷":" · 还缺 "+item.missingCount)+'</span></div>').join("");
   app.innerHTML = '<div class="back-row">'+button("← 返回课程","home","button secondary")+'<span class="muted">ASSESSMENT & REVIEW</span></div>'+
     '<section class="chapter fade-in"><div class="step-kicker">RETRIEVAL PRACTICE</div><h2>测验与复习中心</h2><p class="chapter-intro">先独立提取知识，再根据错误安排复习。这里的路径检查是第一轮诊断，不等同于完整的周测和阶段考试。</p>'+
     '<div class="assessment-metrics"><div><strong>'+due.length+'</strong><span>现在到期</span></div><div><strong>'+all.length+'</strong><span>复习队列</span></div><div><strong>'+(recent?recent.score+"/"+recent.total:"—")+'</strong><span>最近一次路径检查</span></div></div>'+
@@ -134,6 +137,11 @@ function assessmentCenter() {
     (observedSkills.length?'<div class="skill-list">'+skillRows+'</div>':'<p class="skill-empty">完成任意一条路径检查后，这里会显示知识点级别的诊断结果。</p>')+
     '<details class="skill-all"><summary>查看全部可测知识点（'+skillSummary.assessableCount+'）</summary><div class="skill-list">'+allSkillRows+'</div></details>'+
     '<p class="skill-footnote">当前只有已经关联检查题的知识点可以生成诊断。尚未建立题目的官方范围项目仍显示为待检测，不会被误报为已掌握。另有 '+skillSummary.notAssessableCount+' 项范围暂时没有关联检查题。</p></section>'+
+    '<section class="program-readiness"><div class="section-heading"><div><div class="eyebrow">ASSESSMENT PROGRAM</div><h2>37 周测验与 14 次阶段测试</h2><p>课程周次与范围已经结构化；系统按知识点自动汇总可用题目。只有题量达到设计要求，才允许生成正式测验，避免用重复题凑数。</p></div></div>'+
+    '<div class="skill-summary"><div><strong>'+programReadiness.weeklyReadyCount+' / '+programReadiness.weekly.length+'</strong><span>周测题库已达标</span></div><div><strong>'+programReadiness.tests.filter(item=>item.ready).length+' / '+programReadiness.tests.length+'</strong><span>阶段测试题库已达标</span></div><div><strong>'+programReadiness.weekly.reduce((sum,item)=>sum+item.poolSize,0)+'</strong><span>周测范围题目关联数</span></div><div><strong>'+programReadiness.tests.reduce((sum,item)=>sum+item.poolSize,0)+'</strong><span>阶段测试范围题目关联数</span></div></div>'+
+    '<details class="plan-details"><summary>查看 37 周测验安排与题库缺口</summary><div class="plan-list">'+weeklyPlanRows+'</div></details>'+
+    '<details class="plan-details"><summary>查看 14 次阶段测试安排与题库缺口</summary><div class="plan-list">'+testPlanRows+'</div></details>'+
+    '<p class="skill-footnote">题库缺口不是学习者的缺课或未掌握，而是项目尚未编写足够的独立测评题。当前路径检查仍可正常使用。</p></section>'+
     '<div class="section-heading"><div><div class="eyebrow">12 PATH CHECKPOINTS</div><h2>路径知识检查</h2><p>每条路径 3–5 道独立检查题。提交后显示解析，答错题自动加入复习队列。</p></div></div>'+
     '<div class="checkpoint-grid">'+course.units.filter(u=>u.status==="active").map(u=>{
       const qs=assessments[u.id]||[];
