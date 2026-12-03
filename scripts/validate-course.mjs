@@ -85,6 +85,11 @@ const repeatProbe = {};
 for (let i = 0; i < 4; i++) assessmentEngine.recordAnswer(repeatProbe, "u04-q01", true, "validator_probe", 3000 + i);
 const repeatProbeReport = assessmentEngine.buildReport(repeatProbe);
 check(repeatProbeReport.items.find(item => item.id === "parts-of-speech.all-eight")?.status !== "secure", "Repeating one question must not be mistaken for independent mastery evidence");
+const legacySkillProbe = { "sentences.core": {attempts:2,correct:2,incorrect:0,consecutiveCorrect:2,lastResult:"correct"} };
+assessmentEngine.recordAnswer(legacySkillProbe, "u01-q02", true, "validator_probe", 4000);
+check(Number.isFinite(legacySkillProbe["sentences.core"].evidenceAccuracy), "Legacy skill records must migrate to finite evidence metrics");
+check(assessmentEngine.buildReport(legacySkillProbe).items.find(item => item.id === "sentences.core")?.status !== "secure", "Legacy aggregate attempts must not be miscounted as distinct question evidence");
+
 
 const coverageIds = new Set();
 const referencedUnits = new Set();
