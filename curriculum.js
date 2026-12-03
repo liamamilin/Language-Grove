@@ -1815,11 +1815,216 @@ window.LG_COURSE = {
       number: "12",
       title: "怎样完成真实的写作任务？",
       question: "当读者、目的和材料都不同时，如何选择合适的文本结构与写作流程？",
-      reason: "掌握句子和段落后，最终要能把它们用于真实的通信、报告和研究任务。",
-      status: "planned",
+      reason: "句子、段落和书写规则最终要服务于真实沟通。写作任务会改变读者、目的、格式和证据要求，因此需要把已有能力组合成完整作品。",
+      status: "active",
       lessonCount: 8,
-      topics: ["Writing Process", "5 Book Reports with Character Sketch", "Friendly Letters", "Postcards", "Thank-you Notes", "Business Letters", "Email", "Five-paragraph Library Research Essay", "Bibliography Cards", "Persuasive Writing"]
-    }
+      topics: ["Writing Process", "Friendly Letter", "Postcard", "Thank-you Note", "Business Letter", "Email", "Book Report with Character Sketch", "Library Research Essay", "Preliminary / Final Outline", "Notes and Bibliography Cards", "Rough / Second Rough / Final Draft"],
+      lessons: [
+        {
+          title: "写作不是一次写完：从准备到交付的过程",
+          question: "为什么第一稿通常不应该直接当作最终稿？",
+          explanation: "Writing Process（写作过程）把复杂任务拆成可检查的阶段。Prewriting（写前准备）明确目的、读者、主题并搜集想法；Drafting（起草）先把主要意思写出来；Revising（修改）检查内容、结构和证据；Editing（编辑）检查语法、拼写、标点和格式；Publishing / Sharing（交付）把完成的作品交给读者。不同任务可能来回循环，不必每一步只做一次。",
+          examples: [
+            { label: "Prewriting", text: "Who will read this? What do I want them to understand?", note: "先明确读者和写作目的。" },
+            { label: "Drafting", text: "Write the main ideas without polishing every sentence.", note: "先形成完整草稿。" },
+            { label: "Revising", text: "Move a paragraph, add evidence, remove repetition.", note: "修改内容和组织结构。" },
+            { label: "Editing", text: "Correct spelling, punctuation, and grammar.", note: "处理语言和格式准确性。" }
+          ],
+          misconception: "Revising 和 Editing 不是同一件事。修改主要检查内容和结构；编辑主要检查语言规范。只改拼写，不能解决论证缺失或段落顺序混乱。",
+          toy: {
+            title: "写作流程调度台",
+            instruction: "发现第二段缺少证据，需要增加一个例子。应该优先进入哪个阶段？",
+            sentence: "草稿已经写完，但第二段的理由没有支持细节。",
+            options: ["Prewriting", "Revising", "Editing"],
+            answer: 1,
+            success: "判断正确。缺少证据是内容与结构问题，应先 Revising，而不是只检查拼写。",
+            failure: "先判断问题属于内容组织，还是语法拼写。缺少支持细节属于修改内容。"
+          },
+          practice: {
+            prompt: "发现句子中把 because 拼错了，最直接属于哪个阶段？",
+            options: ["Revising", "Editing", "Publishing"],
+            answer: 1,
+            feedback: ["Revising 主要检查内容和组织结构。", "正确。拼写错误属于 Editing。", "Publishing 是把完成作品交付或分享。"],
+            transfer: "如果一篇文章的结论与前文证据不一致，应该先修改什么？",
+            transferAnswer: "先 Revising：检查论点、证据和结论之间的关系；语言校对放在内容调整之后。"
+          }
+        },
+        {
+          title: "友好信件、明信片和感谢便条",
+          question: "写给朋友的信，为什么需要固定的组成部分？",
+          explanation: "Friendly Letter（友好信件）通常包含 Heading（日期/寄信人信息）、Greeting（称呼）、Body（正文）、Closing（结束语）和 Signature（署名）。Postcard（明信片）空间有限，通常包含简短正文和收件人地址；Thank-you Note（感谢便条）要明确表达感谢对象、感谢原因和具体细节。格式是读者共享的约定，需要按任务选择。",
+          examples: [
+            { label: "Heading", text: "May 12, 2026", note: "写信日期。" },
+            { label: "Greeting", text: "Dear Anna,", note: "友好信件称呼后使用逗号。" },
+            { label: "Body", text: "Thank you for inviting me to your concert.", note: "正文表达主要信息。" },
+            { label: "Closing + Signature", text: "Your friend, / Mia", note: "结束语与署名完成信件。" }
+          ],
+          misconception: "感谢便条不只是写一句 Thank you。要说明感谢什么，以及对方的行为为什么对你有帮助。",
+          toy: {
+            title: "信件格式拼图",
+            instruction: "选择友好信件中通常放在正文前面的部分。",
+            sentence: "Dear Anna,",
+            options: ["Heading", "Greeting", "Closing"],
+            answer: 1,
+            success: "拼图正确。Dear Anna 是 Greeting，位于正文之前。",
+            failure: "看它是否在向收信人打招呼。日期是 Heading，结束语是 Closing。"
+          },
+          practice: {
+            prompt: "Which part of a friendly letter contains the main message?",
+            options: ["Heading", "Body", "Signature"],
+            answer: 1,
+            feedback: ["Heading 提供日期或寄信人信息。", "正确。Body 承载信件的主要内容。", "Signature 是署名。"],
+            transfer: "写感谢便条时，除了表达感谢，还应加入什么具体信息？",
+            transferAnswer: "说明感谢的具体事情，以及它给你带来的帮助或影响，让感谢真实、清楚。"
+          }
+        },
+        {
+          title: "商务信件与电子邮件：正式沟通怎样组织？",
+          question: "给朋友写信和联系一个机构，为什么格式与语气需要变化？",
+          explanation: "Business Letter（商务信件）面向正式对象，通常包含 Heading、Inside Address（收件人地址）、Greeting、Body、Closing 和 Signature。正式信件称呼后按教材约定使用冒号。Email（电子邮件）通常包含 Email Address、Subject Line（主题行）、Greeting、Body、Closing 和 Signature。主题行应准确概括目的；正文要清楚、礼貌，并根据收件人调整正式程度。",
+          examples: [
+            { label: "Business Letter", text: "Dear Ms. Carter:", note: "正式信件称呼后使用冒号。" },
+            { label: "Inside Address", text: "Ms. Carter / Green Valley Library", note: "提供收件人和机构信息。" },
+            { label: "Email Subject", text: "Question About Library Hours", note: "主题行简短说明邮件目的。" },
+            { label: "Email Body", text: "Could you please confirm the Saturday opening hours?", note: "正文直接、礼貌地提出请求。" }
+          ],
+          misconception: "邮件不是可以忽略格式的随意聊天。主题、称呼、正文和结尾仍然帮助收件人理解目的和语气。",
+          practice: {
+            prompt: "哪一个最适合作为询问图书馆开放时间的邮件主题？",
+            options: ["Hello", "Question About Saturday Hours", "Please Read This Immediately!!!"],
+            answer: 1,
+            feedback: ["Hello 太宽泛，不能说明邮件目的。", "正确。主题简洁并准确概括内容。", "语气过强，也没有清楚概括具体事项。"],
+            transfer: "给学校办公室写一封正式邮件，主题行应该包含什么？",
+            transferAnswer: "应简短说明邮件的具体事项，例如 Request for a Transcript 或 Question About Enrollment。"
+          }
+        },
+        {
+          title: "读书报告：怎样用人物和文本证据介绍一本书？",
+          question: "为什么 Book Report 不能只是按顺序复述故事？",
+          explanation: "Book Report（读书报告）要帮助读者了解作品内容，并通过人物、情节和具体文本细节展示理解。Character Sketch（人物素描）重点描述一个人物的特点，并用其言行或事件作为证据。报告通常包括书名、作者、主要内容、人物分析和个人评价；具体要求应按教师或任务清单执行。课程评估范围要求完成五份 Book Reports，因此应建立作品集，而不是只写一份样例。",
+          examples: [
+            { label: "Character Trait", text: "The main character is courageous.", note: "提出人物特征，但还需要证据。" },
+            { label: "Text Evidence", text: "She returned to help her friend despite the danger.", note: "人物在危险中帮助朋友，支持“勇敢”这一判断。" },
+            { label: "Explanation", text: "Her choice shows that she values her friend’s safety.", note: "解释证据如何支持人物特征。" }
+          ],
+          misconception: "人物评价不能只写 brave、kind、selfish 等形容词。要用具体行动或对话证明，并解释为什么这些证据支持你的判断。",
+          toy: {
+            title: "人物证据配对",
+            instruction: "为“勇敢”这一人物特征选择最有力的文本证据。",
+            sentence: "Character trait: courageous",
+            options: ["She returned to help her friend during the storm.", "She wore a blue coat.", "She ate breakfast early."],
+            answer: 0,
+            success: "配对成功。面对危险仍帮助朋友，直接支持 courageous。",
+            failure: "证据要体现人物特征，而不是只提供与人物有关的普通细节。"
+          },
+          practice: {
+            prompt: "Which sentence best supports the claim that a character is generous?",
+            options: ["He shared his lunch with a new student.", "He has brown hair.", "He lives near the school."],
+            answer: 0,
+            feedback: ["正确。分享食物体现了慷慨行为。", "外貌信息不能证明慷慨。", "居住地点不能证明慷慨。"],
+            transfer: "为一个人物写出“诚实”的特征，并设计一条可以支持它的行为证据。",
+            transferAnswer: "例如：Trait — honest. Evidence — She admitted that she had broken the vase even though no one had seen it. 证据展示了诚实行为。"
+          }
+        },
+        {
+          title: "研究论文：怎样提出问题并寻找可靠资料？",
+          question: "为什么研究论文不能只把搜索到的句子复制到一起？",
+          explanation: "Library Research Essay（图书馆研究论文）从一个可研究的问题开始。研究者需要搜集与问题相关的资料，判断来源是否可信，记录有用信息，并用自己的结构组织答案。资料中的事实、作者观点和自己的解释要区分开；直接引用、转述和自己的分析也要区分。课程要求完成一篇 Library Research Essay，具体题目、篇幅和引用格式需要根据当期教材与教师要求核对。",
+          examples: [
+            { label: "Broad Topic", text: "Ocean animals", note: "主题范围太大，暂时无法确定研究方向。" },
+            { label: "Research Question", text: "How do sea turtles find their way back to nesting beaches?", note: "问题更具体，可以指导资料搜集。" },
+            { label: "Useful Source Note", text: "Record the author, title, publisher, date, and the relevant information.", note: "搜集信息时同步记录来源，避免之后找不到出处。" }
+          ],
+          misconception: "研究不是收集越多网页越好。资料必须与研究问题相关、来源可核查，并且要记录出处。",
+          practice: {
+            prompt: "Which is the best research question for a short library essay?",
+            options: ["Animals", "How do bees help flowering plants?", "Everything about nature"],
+            answer: 1,
+            feedback: ["范围过宽，难以形成清晰论点。", "正确。问题具体，能够通过资料搜集回答。", "范围过大，也没有明确研究方向。"],
+            transfer: "把“天气”改成一个可以研究的具体问题。",
+            transferAnswer: "例如：How do hurricanes form over warm ocean water? 它明确了对象和需要解释的过程。"
+          }
+        },
+        {
+          title: "笔记卡与书目卡：怎样保存资料而不丢失出处？",
+          question: "为什么研究笔记和资料来源信息应该分开记录？",
+          explanation: "Bibliography Card（书目卡）记录资料来源信息，帮助作者之后准确找到并识别来源；Note Card（笔记卡）记录从来源中得到的一个事实、观点、例子或引用，并标明它来自哪一张书目卡。分开记录可以避免把自己的想法误当成来源原话，也能减少遗漏出处的风险。具体书目格式要按教材或老师指定的规范执行。",
+          examples: [
+            { label: "Bibliography Card", text: "Author · Title · Publisher · Publication Date", note: "记录来源是谁写的、叫什么、由谁出版以及何时出版。" },
+            { label: "Note Card", text: "One useful fact about sea turtles + source card ID", note: "一张笔记卡集中记录一个主要信息，并注明来源。" },
+            { label: "Own Thinking", text: "This fact supports my second main point.", note: "自己的分析要与来源信息区分开。" }
+          ],
+          misconception: "只复制资料内容却不记录出处，会让作者无法核查信息来源。书目卡记录来源；笔记卡记录从来源中取出的信息。",
+          toy: {
+            title: "卡片分类器",
+            instruction: "把“作者、书名、出版日期”放进正确的卡片。",
+            sentence: "Author · Title · Publication Date",
+            options: ["Bibliography Card", "Note Card", "Final Draft"],
+            answer: 0,
+            success: "分类正确。这些是识别资料来源的信息，属于 Bibliography Card。",
+            failure: "想想这组信息是用来找到一本资料，还是记录资料中的一个具体观点。"
+          },
+          practice: {
+            prompt: "一张 Note Card 最应该记录什么？",
+            options: ["一个有用的信息点及其来源编号", "只记录作者姓名", "整篇论文的最终结论"],
+            answer: 0,
+            feedback: ["正确。笔记卡记录一个信息点，并保留来源线索。", "作者姓名属于来源识别信息，通常记在书目卡。", "最终结论属于作者综合研究后的写作内容。"],
+            transfer: "从一本书里记录一个事实时，怎样避免之后忘记它来自哪里？",
+            transferAnswer: "把事实写在 Note Card 上，同时标记对应 Bibliography Card 的编号或来源信息。"
+          }
+        },
+        {
+          title: "从初步提纲到最终稿：研究论文怎样逐步成形？",
+          question: "为什么研究论文要经过 preliminary outline、final outline、rough draft 和 revision？",
+          explanation: "研究论文通常先形成 Preliminary Outline（初步提纲），在资料搜集后根据证据调整为 Final Outline（最终提纲），再写 Rough Draft（初稿）。Second Rough Draft（第二稿）吸收修改意见，调整结构、论证和表达；Final Draft（终稿）完成语言校对、格式和来源检查。实际写作中可能反复修改，不是每一步都只发生一次。",
+          examples: [
+            { label: "Preliminary Outline", text: "先安排研究问题和初步观点。", note: "资料尚未完全搜集时的初始结构。" },
+            { label: "Final Outline", text: "根据资料证据重新排列主要观点。", note: "让最终论证结构与证据相匹配。" },
+            { label: "Rough Draft → Second Draft", text: "先写完整内容，再修改组织、证据和表达。", note: "第二稿不只是把错别字改掉。" },
+            { label: "Final Draft", text: "完成校对、格式和书目核查。", note: "确认作品可以交给读者。" }
+          ],
+          misconception: "初稿不是终稿。若证据改变了原来的观点，提纲和段落也要跟着调整，不能为了保留原文而忽略新证据。",
+          toy: {
+            title: "论文流程排序",
+            instruction: "选择最合理的研究论文写作顺序。",
+            sentence: "初步提纲 → ? → 初稿 → 第二稿 → 终稿",
+            options: ["最终提纲", "先交终稿", "先做封面"],
+            answer: 0,
+            success: "顺序正确。搜集和整理资料后，调整为最终提纲，再开始写初稿。",
+            failure: "最终提纲应当反映资料和证据，通常在初步提纲之后、初稿之前完成。"
+          },
+          practice: {
+            prompt: "初稿完成后发现第二段的证据不足，下一步最应该做什么？",
+            options: ["直接提交终稿", "补充或核实证据，并修改相关段落", "删除所有参考资料"],
+            answer: 1,
+            feedback: ["证据不足的问题还没有解决。", "正确。需要补充或核实证据，并根据证据修改正文。", "删除来源会让论文失去依据。"],
+            transfer: "第二稿已经修改内容，终稿前还需要检查哪些方面？",
+            transferAnswer: "检查语法、拼写、标点、格式、引用和书目是否准确完整。"
+          }
+        },
+        {
+          title: "研究论文交付：怎样检查作品是否真正完成？",
+          question: "一篇文章写完了，怎样判断它已经可以交给读者？",
+          explanation: "最终检查要同时看内容、结构、语言和资料来源。研究论文应回答研究问题；每个主要观点都要有支持材料；段落之间有清晰过渡；引用和转述能追溯到来源；书目与正文中的资料对应；拼写、标点和格式符合要求。五份 Book Reports 和一篇 Library Research Essay 是课程作品集的重要组成部分。具体评分细则、题目和格式必须以实际课程版本为准。",
+          examples: [
+            { label: "Content", text: "Does the essay answer the research question?", note: "确认论文没有偏离研究问题。" },
+            { label: "Evidence", text: "Can each major point be traced to reliable information?", note: "检查主要观点是否有依据。" },
+            { label: "Organization", text: "Does each paragraph have a clear purpose?", note: "检查段落顺序和过渡。" },
+            { label: "Sources and Mechanics", text: "Are citations, bibliography, spelling, and punctuation correct?", note: "完成资料与书写规范检查。" }
+          ],
+          misconception: "格式漂亮不等于研究完成。若论文没有回答问题、没有证据或无法追溯来源，就还没有达到交付标准。",
+          practice: {
+            prompt: "哪一项最能说明研究论文的资料来源管理已经完成？",
+            options: ["正文很长", "每个引用和转述都能对应到来源记录", "标题使用了大号字体"],
+            answer: 1,
+            feedback: ["篇幅不能证明来源可靠或可追溯。", "正确。引用和转述都能追溯到来源记录，是研究写作的基本要求。", "标题样式不能替代资料核查。"],
+            transfer: "给自己的研究论文设计三个终稿检查问题。",
+            transferAnswer: "例如：1. 我是否回答了研究问题？2. 主要观点是否有证据支持？3. 每个引用和转述是否都能追溯到书目记录？"
+          }
+        }
+      ]
+    },
+
   ],
   scope: [
     { id: "sentences", name: "Sentences & Sentence Structure", topics: ["Sentence / Subject / Predicate definitions", "Simple and compound subjects and verbs", "Kinds of sentences: declarative, interrogative, exclamatory, imperative", "Correct fragments and run-on sentences", "Run-together sentences corrected using introductory words / commas", "Complete subject and predicate", "Simple subject and verb", "Dependent and independent clauses", "Simple, compound, and complex sentences", "Diagram compound sentences", "Direct objects", "Indirect objects", "Predicate nominatives", "Predicate adjectives", "Objects of preposition", "Avoid wordiness", "Find subject and verb in inverted interrogative order", "Find subject and verb after There and other opening words"] },
