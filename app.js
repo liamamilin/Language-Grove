@@ -118,6 +118,24 @@ function formalAnswerComplete(question, response) {
   }
   return typeof response === "string" && response.trim().length > 0;
 }
+function diagramControlMarkup(diagram, response, answerAttribute, partAttribute, disabled) {
+  const slots=Array.isArray(diagram?.slots)?diagram.slots:[];
+  const inputFor=(key,label)=>{
+    return '<label class="diagram-part"><span>'+esc(label||key)+'</span><input class="formal-answer-input" type="text" '+answerAttribute+' '+partAttribute+'="'+esc(key)+'" value="'+esc(response?.[key]||'')+'" placeholder="'+esc(label||key)+'" '+(disabled?'disabled':'')+'/></label>';
+  };
+  const compoundKeys=["leftSubject","leftPredicate","connector","rightSubject","rightPredicate"];
+  let fields='';
+  if(compoundKeys.every(key=>slots.some(slot=>slot.key===key))){
+    const labelFor=key=>slots.find(slot=>slot.key===key)?.label||key;
+    fields='<div class="sentence-diagram-builder">'+
+      '<div class="diagram-clause"><div class="diagram-caption">Independent Clause 1</div>'+inputFor("leftSubject",labelFor("leftSubject"))+'<div class="diagram-rule"></div>'+inputFor("leftPredicate",labelFor("leftPredicate"))+'</div>'+
+      '<div class="diagram-connector">'+inputFor("connector",labelFor("connector"))+'</div>'+
+      '<div class="diagram-clause"><div class="diagram-caption">Independent Clause 2</div>'+inputFor("rightSubject",labelFor("rightSubject"))+'<div class="diagram-rule"></div>'+inputFor("rightPredicate",labelFor("rightPredicate"))+'</div></div>';
+  }else{
+    fields='<div class="diagram-grid">'+slots.map(slot=>inputFor(slot.key,slot.label)).join('')+'</div>';
+  }
+  return '<div class="diagram-source">'+esc(diagram?.sentence||'')+'</div>'+fields;
+}
 function home() {
   const active = course.units.find(u=>u.status==="active");
   app.innerHTML = '<section class="portal-hero fade-in"><div><div class="eyebrow">A COMPLETE LANGUAGE LEARNING JOURNEY</div><h1>从理解一句话，<br><em>到写出一篇文章。</em></h1><p class="hero-copy">完整覆盖 Grade 5 Language 的句子结构、词类、动词、书写规范、词语选择、推断与写作。不是术语清单，而是一条条由真实问题推动的学习路径。</p><div class="hero-actions">'+button("继续学习 →","continue")+' '+button("测验与复习 →","assessment-center","button secondary")+'<span class="muted">本地保存学习进度</span></div></div><div class="portal-progress"><div class="eyebrow">YOUR LEARNING GROVE</div><div class="progress-ring"><strong>'+doneCount()+'</strong><span>/ '+course.units.length+'</span></div><p>已完成学习路径</p><div class="meter"><span style="width:'+completionPct()+'%"></span></div><small>'+completionPct()+'% 路径完成 · '+totalLessons+' 个规划课时（含待开发单元）</small></div></section>'+
@@ -247,7 +265,7 @@ function formalQuizPage(quizId) {
   const score=questions.filter(question=>formalAnswerCorrect(question,view.formalQuizAnswers[question.id])).length;
   const focus=plan.focus||plan.title;
   app.innerHTML='<div class="back-row">'+button("← 测验与复习中心","assessment-center","button secondary")+'<span class="muted">'+sessionLabel+' · '+sessionNumber+'</span></div>'+
-    '<section class="chapter fade-in"><div class="step-kicker">'+sessionLabel+' · '+sessionNumber+'</div><h2>'+esc(plan.title)+'</h2><p class="chapter-intro">'+esc(focus)+'。独立完成全部 '+questions.length+' 道题。选择题、简答题与编辑修订混合出现；提交前不显示答案。</p>'+
+    '<section class="chapter fade-in"><div class="step-kicker">'+sessionLabel+' · '+sessionNumber+'</div><h2>'+esc(plan.title)+'</h2><p class="chapter-intro">'+esc(focus)+'。独立完成全部 '+questions.length+' 道题。根据题型完成选择、简答、编辑修订或结构图解；提交前不显示答案。</p>'+
     '<div class="quiz-progress"><span>'+questions.length+' 道正式测评题</span><span>'+(view.formalQuizSubmitted?"已提交":answered+" / "+questions.length+" 已作答")+'</span></div>'+
     '<div class="quiz-question-list">'+questions.map((question,index)=>{
       const response=view.formalQuizAnswers[question.id];
@@ -260,14 +278,7 @@ function formalQuizPage(quizId) {
           return '<button class="quiz-option '+cls+'" data-formal-question="'+esc(question.id)+'" data-formal-option="'+optionIndex+'" '+(view.formalQuizSubmitted?"disabled":"")+'>'+esc(option)+'</button>';
         }).join("")+'</div>';
       }else if(question.format==="diagramming"){
-        const diagram=question.diagram||{};
-        const partInput=(key,label)=>{
-          return '<label class="diagram-part"><span>'+label+'</span><input class="formal-answer-input" type="text" data-formal-answer="'+esc(question.id)+'" data-formal-part="'+key+'" value="'+esc(response?.[key]||"")+'" placeholder="'+label+'" '+(view.formalQuizSubmitted?"disabled":"")+'/></label>';
-        };
-        control='<div class="diagram-source">'+esc(diagram.sentence||"")+'</div><div class="sentence-diagram-builder">'+
-          '<div class="diagram-clause"><div class="diagram-caption">Independent Clause 1</div>'+partInput("leftSubject","Subject")+'<div class="diagram-rule"></div>'+partInput("leftPredicate","Predicate")+'</div>'+
-          '<div class="diagram-connector">'+partInput("connector","Connector")+'</div>'+
-          '<div class="diagram-clause"><div class="diagram-caption">Independent Clause 2</div>'+partInput("rightSubject","Subject")+'<div class="diagram-rule"></div>'+partInput("rightPredicate","Predicate")+'</div></div>';
+        control=diagramControlMarkup(question.diagram,response,'data-formal-answer="'+esc(question.id)+'"',"data-formal-part",view.formalQuizSubmitted);
       }else if(question.format==="editing"){
         control='<textarea class="formal-answer-input" rows="2" data-formal-answer="'+esc(question.id)+'" placeholder="'+esc(question.placeholder||"Write your answer")+'" '+(view.formalQuizSubmitted?"disabled":"")+'>'+esc(response||"")+'</textarea>';
       }else{
@@ -351,13 +362,7 @@ function reviewSession() {
       return '<button class="quiz-option '+cls+'" data-review-option="'+index+'" '+(view.reviewSubmitted?"disabled":"")+'>'+esc(option)+'</button>';
     }).join("")+'</div>';
   }else if(item.format==="diagramming"){
-    const partInput=(key,label)=>{
-      return '<label class="diagram-part"><span>'+label+'</span><input class="formal-answer-input" type="text" data-review-answer data-review-part="'+key+'" value="'+esc(view.reviewAnswer?.[key]||"")+'" placeholder="'+label+'" '+(view.reviewSubmitted?"disabled":"")+'/></label>';
-    };
-    control='<div class="diagram-source">'+esc(item.diagram?.sentence||"")+'</div><div class="sentence-diagram-builder">'+
-      '<div class="diagram-clause"><div class="diagram-caption">Independent Clause 1</div>'+partInput("leftSubject","Subject")+'<div class="diagram-rule"></div>'+partInput("leftPredicate","Predicate")+'</div>'+
-      '<div class="diagram-connector">'+partInput("connector","Connector")+'</div>'+
-      '<div class="diagram-clause"><div class="diagram-caption">Independent Clause 2</div>'+partInput("rightSubject","Subject")+'<div class="diagram-rule"></div>'+partInput("rightPredicate","Predicate")+'</div></div>';
+    control=diagramControlMarkup(item.diagram,view.reviewAnswer,"data-review-answer","data-review-part",view.reviewSubmitted);
   }else if(item.format==="editing"){
     control='<textarea class="formal-answer-input" rows="3" data-review-answer placeholder="Rewrite or repair the sentence" '+(view.reviewSubmitted?"disabled":"")+'>'+esc(view.reviewAnswer||"")+'</textarea>';
   }else{
