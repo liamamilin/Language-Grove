@@ -96,11 +96,10 @@ The research essay lessons teach the stages and a five-paragraph structure, but 
 Not yet implemented:
 
 - Complete item banks and learner sessions for the remaining 25 weekly quizzes and 10 cumulative biweekly tests.
-- Rubric-scored writing-response tasks and richer diagramming interactions, plus sufficient varied items for the remaining scheduled assessments.
-- Multiple equivalent question forms for each concept.
+- Larger, calibrated question pools and equivalent forms for each concept.
 - Fully populated cumulative retrieval across earlier paths.
-- Freehand diagram drawing and rubric-scored writing tasks; structured diagram-response fields are now implemented.
-- Scored writing responses with analytic rubrics.
+- Freehand diagram drawing beyond the current structured answer fields.
+- Rubric-scored writing responses with analytic rubrics.
 - Teacher / parent review and progress exports.
 - Cross-device learner accounts or server synchronization.
 - External reminders for due reviews.
