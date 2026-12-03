@@ -5,7 +5,7 @@ const STORE = "language-grove-learning-v2";
 const DAY_MS = 24 * 60 * 60 * 1000;
 
 function emptyLearning() {
-  return { completedUnits: {}, completedLessons: {}, reviewItems: {}, quizResults: [], skillStats: {} };
+  return { completedUnits: {}, completedLessons: {}, reviewItems: {}, quizResults: [], formalQuizResults: [], skillStats: {} };
 }
 function loadLearning() {
   try {
@@ -18,6 +18,7 @@ function loadLearning() {
         completedLessons: saved.completedLessons || {},
         reviewItems: saved.reviewItems || {},
         quizResults: Array.isArray(saved.quizResults) ? saved.quizResults : [],
+        formalQuizResults: Array.isArray(saved.formalQuizResults) ? saved.formalQuizResults : [],
         skillStats: saved.skillStats && typeof saved.skillStats === "object" ? saved.skillStats : {}
       };
     }
@@ -33,11 +34,14 @@ let learning = loadLearning();
 let view = {
   page: "home", unitId: null, lessonIndex: 0, answer: null, toyAnswer: null,
   transferOpen: false, quizAnswers: {}, quizSubmitted: false,
-  quizUnitId: null, reviewQueue: [], reviewIndex: 0, reviewSelected: null,
+  quizUnitId: null, formalQuizId: null, formalQuizAnswers: {}, formalQuizSubmitted: false, formalQuizQuestions: [],
+  reviewQueue: [], reviewIndex: 0, reviewSelected: null, reviewAnswer: "",
   reviewSubmitted: false
 };
 const assessments = window.LG_ASSESSMENTS?.checkpoints || {};
 const assessmentEngine = window.LG_ASSESSMENT_ENGINE;
+const formalAssessments = window.LG_FORMAL_ASSESSMENTS || { weeklyQuizzes: {} };
+const assessmentProgram = window.LG_ASSESSMENT_PROGRAM;
 const scopeCoverage = window.LG_SCOPE_COVERAGE?.items || [];
 const esc = value => String(value).replace(/[&<>"']/g, c => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[c]));
 const doneCount = () => Object.values(learning.completedUnits).filter(Boolean).length;
@@ -65,8 +69,10 @@ function recordWrongAnswer(question, unit) {
     unitTitle: unit.title,
     lessonIndex: question.lessonIndex,
     prompt: question.prompt,
-    options: question.options.slice(),
-    answer: question.answer,
+    options: Array.isArray(question.options) ? question.options.slice() : [],
+    format: question.format || (Array.isArray(question.options) ? "multiple_choice" : "short_answer"),
+    answer: question.answer ?? (question.acceptedAnswers || [])[0] ?? null,
+    acceptedAnswers: Array.isArray(question.acceptedAnswers) ? question.acceptedAnswers.slice() : [],
     explanation: question.explanation,
     wrongCount: old.wrongCount + 1,
     correctCount: 0,
@@ -77,6 +83,30 @@ function recordWrongAnswer(question, unit) {
     scopeIds: assessmentEngine?.scopeIdsForQuestion(question.id) || old.scopeIds || [],
     lastReviewedAt: old.lastReviewedAt || null
   };
+}
+function normalizeShortAnswer(value) {
+  return String(value ?? "").trim().toLowerCase().replace(/[.!?]+$/g, "").replace(/\s+/g, " ");
+}
+function normalizeEditedAnswer(value) {
+  return String(value ?? "").trim().toLowerCase()
+    .replace(/[“”]/g, '"').replace(/[‘’]/g, "'")
+    .replace(/\s*\|\s*/g, " | ")
+    .replace(/\s+([,.!?;:])/g, "$1")
+    .replace(/\s+/g, " ");
+}
+function formalAnswerCorrect(question, response) {
+  if (question.format === "multiple_choice" || Array.isArray(question.options) && question.options.length) {
+    return Number(response) === question.answer;
+  }
+  const accepted = Array.isArray(question.acceptedAnswers) && question.acceptedAnswers.length
+    ? question.acceptedAnswers
+    : question.answer != null ? [question.answer] : [];
+  const normalize = question.format === "editing" ? normalizeEditedAnswer : normalizeShortAnswer;
+  return accepted.some(answer => normalize(answer) === normalize(response));
+}
+function formalAnswerComplete(question, response) {
+  if (question.format === "multiple_choice" || Array.isArray(question.options) && question.options.length) return Number.isInteger(response);
+  return typeof response === "string" && response.trim().length > 0;
 }
 function home() {
   const active = course.units.find(u=>u.status==="active");
