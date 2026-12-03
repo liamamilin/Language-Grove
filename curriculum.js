@@ -470,7 +470,7 @@ window.LG_COURSE = {
       reason: "理解句子成分后，需要把词语自身的类别与它在句子中承担的功能联系起来，才能识别和组织更复杂的表达。先建立八大词类的识别地图，后续再深入每一类的变化规则和句子功能。",
       status: "active",
       lessonCount: 9,
-      topics: ["Parts of Speech", "Noun", "Pronoun", "Verb", "Adjective", "Adverb", "Preposition", "Conjunction", "Interjection"],
+      topics: ["Parts of Speech", "Noun", "Pronoun", "Verb", "Adjective", "Adverb", "Preposition", "Conjunction", "Interjection", "Parts of Speech Diagramming"],
       lessons: [
         {
           title: "词类是词语的固定身份，还是它在句子里的工作？",
