@@ -19,7 +19,7 @@ Source: https://static.abeka.com/ABeka/InteractivePDF/ScopeSequence/HomeschoolSS
 
 These counts describe authored software and content. They do not mean that every official scope item has passed final subject-matter review.
 
-The machine-readable mapping is stored in **scope-coverage.js**. It currently contains 50 grouped scope entries, with lesson and checkpoint references where available. All 47 checkpoint questions and all 49 formal weekly questions now map to at least one scope item. Of the 50 entries, 39 have linked questions and 11 do not; the 11 include 8 instructional scope gaps and 3 formal-assessment / portfolio requirements. The validator checks that every reference resolves to an existing lesson or question. Entries remain pending review until item-level content and assessment acceptance is complete.
+The machine-readable mapping is stored in **scope-coverage.js**. It currently contains 50 grouped scope entries, with lesson and checkpoint references where available. All 47 checkpoint questions, 49 formal weekly questions, and 30 cumulative test questions now map to at least one scope item. Of the 50 entries, 39 have linked questions and 11 do not; the 11 include 8 instructional scope gaps and 3 formal-assessment / portfolio requirements. The validator checks that every reference resolves to an existing lesson or question. Entries remain pending review until item-level content and assessment acceptance is complete.
 
 ## 2. Where the first teaching pass lives
 
@@ -95,7 +95,7 @@ The research essay lessons teach the stages and a five-paragraph structure, but 
 
 Not yet implemented:
 
-- Complete item banks and learner sessions for the remaining 34 weekly quizzes and all 14 cumulative biweekly tests.
+- Complete item banks and learner sessions for the remaining 31 weekly quizzes and 12 cumulative biweekly tests.
 - Diagramming and writing-response tasks, plus sufficient varied items for the remaining scheduled assessments.
 - Multiple equivalent question forms for each concept.
 - Fully populated cumulative retrieval across earlier paths.
@@ -107,7 +107,7 @@ Not yet implemented:
 
 ## 6. Next acceptance sequence
 
-1. Review technical accuracy and answer keys for the first three formal weekly quizzes.
+1. Review technical accuracy and answer keys for the first six formal weekly quizzes and two cumulative tests.
 2. Complete Weeks 7–9 with independent multi-format item banks and learner sessions.
 3. Build the third separate cumulative test bank after Week 9 with new items and transfer tasks.
 4. Close the 8 instructional scope entries that still have no linked checkpoint questions.
