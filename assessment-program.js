@@ -37,7 +37,7 @@
     {week:35,title:"Usage：易混词选择",focus:"between/among、can/may、less/fewer、amount/number",scopeIds:["diction.usage"],questionTarget:8},
     {week:36,title:"Inference、Evidence 与 Summary",focus:"从文本线索推断并区分证据与猜测",scopeIds:["inference.evidence-summary"],questionTarget:8},
     {week:37,title:"Paragraph 与 Composition",focus:"段落组织、提纲、说服性表达和真实写作",scopeIds:["composition.paragraphs","composition.outlines-alliteration","composition.persuasion","composition.correspondence","composition.book-reports","composition.research-essay"],questionTarget:8}
-  ].map(item => ({...item,id:"weekly-"+String(item.week).padStart(2,"0")}));
+  ].map(item => ({...item,id:"weekly-"+String(item.week).padStart(2,"0"),requiredFormats:["multiple_choice",([7,31,32,33].includes(item.week)?"editing":([8,12].includes(item.week)?"diagramming":(item.week===37?"writing":"short_answer")))]}));
 
   const testWindows = [
     {afterWeek:3,weeks:[1,2,3],title:"句子基础与表达目的"},
@@ -62,7 +62,8 @@
     weeks:test.weeks,
     title:test.title,
     scopeIds:[...new Set(test.weeks.flatMap(week => weeklyQuizzes.find(item=>item.week===week)?.scopeIds || []))],
-    questionTarget:15
+    questionTarget:15,
+    requiredFormats:["multiple_choice","short_answer",test.afterWeek===12?"diagramming":"editing",...(test.afterWeek===37?["writing"]:[])]
   }));
 
   window.LG_ASSESSMENT_PROGRAM = {version:1,weeklyQuizzes,biweeklyTests};
