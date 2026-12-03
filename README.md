@@ -127,6 +127,8 @@ Paths 02–09 and 11 each include three interactive mini-labs; Path 10 includes 
 
 The current implementation contains 78 authored lessons and 36 interactive mini-labs across all 12 learning paths. This means the first authored teaching pass now exists for every path; it does **not** mean the course has passed final completeness review. The curriculum coverage checkboxes remain open until each requirement is verified against the source, taught with examples, practiced, assessed, and connected to review.
 
+Still outstanding: the full bank of 37 weekly quizzes and 14 biweekly tests, an error-review / spaced-review system, and complete portfolio workflows and rubrics for five book reports and one library research essay. Lesson-level practice is not a substitute for these course assessments.
+
 The next-lesson action requires the learner to answer the lesson check correctly and complete any associated mini-lab.
 
 ## Run locally
