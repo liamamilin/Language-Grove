@@ -99,14 +99,33 @@ Learning paths grow from this question. The curriculum map is the coverage audit
 4. Between / among; can / may
 5. Less / fewer; amount / number
 
-**Path 10 — Inference and Evidence (3 lessons)**
+**Path 10 — Inference, Evidence, and Summary (4 lessons)**
 1. Inference from textual clues
 2. Evidence vs. unsupported guesses
 3. Cause and effect vs. mere sequence
+4. Summarizing without retelling every detail
 
-Paths 02–10 each include three interactive mini-labs. Path 02 includes a compound-sentence structure map; Path 03 includes a sentence-role map; Path 07 includes a role map showing how an interjection sits outside the main clause.
+**Path 11 — Paragraphs and Persuasive Writing (6 lessons)**
+1. Topic Sentence and Paragraph Unity
+2. Supporting Details and Concluding Sentence
+3. Transitional Words
+4. Topic and Sentence Outlines
+5. Alliteration
+6. Fact vs. Opinion and Persuasive Paragraphs
 
-The current implementation contains 63 authored lessons and 27 interactive mini-labs across 10 learning paths. These are authored drafts, not yet marked as fully complete. Other paths are mapped but remain planned. The eight-parts-of-speech path is an introductory map; detailed noun forms, pronoun cases, verb forms, comparison, prepositional phrase functions, and conjunction subtypes are developed further in later paths.
+**Path 12 — Real Writing Projects (8 lessons)**
+1. Writing Process
+2. Friendly Letters, Postcards, and Thank-you Notes
+3. Business Letters and Email
+4. Book Reports with Character Sketches
+5. Library Research Questions and Sources
+6. Note Cards and Bibliography Cards
+7. Preliminary / Final Outlines and Drafting
+8. Research Essay Final Review and Delivery
+
+Paths 02–09 and 11 each include three interactive mini-labs; Path 10 includes four; Path 12 includes five. Path 02 includes a compound-sentence structure map; Path 03 includes a sentence-role map; Path 07 includes a role map showing how an interjection sits outside the main clause.
+
+The current implementation contains 78 authored lessons and 36 interactive mini-labs across all 12 learning paths. This means the first authored teaching pass now exists for every path; it does **not** mean the course has passed final completeness review. The curriculum coverage checkboxes remain open until each requirement is verified against the source, taught with examples, practiced, assessed, and connected to review.
 
 The next-lesson action requires the learner to answer the lesson check correctly and complete any associated mini-lab.
 
