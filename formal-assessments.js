@@ -619,6 +619,53 @@ window.LG_FORMAL_ASSESSMENTS = {
         placeholder: "Rewrite with the Dependent Clause first",
         explanation: "Because the wind was strong is Dependent. When it begins the sentence, separate it from the Independent Clause with a comma."
       }
+    ],
+    "test-03": [
+      {id:"t03-q01",unitId:"clauses-sentences",lessonIndex:3,format:"multiple_choice",prompt:"Which group of words is a Sentence Fragment?",options:["The players celebrated after the game.","Because the final whistle sounded.","The final whistle sounded."],answer:1,explanation:"Because the final whistle sounded is a Dependent Clause and cannot stand alone in this form."},
+      {id:"t03-q02",unitId:"clauses-sentences",lessonIndex:4,format:"multiple_choice",prompt:"What error appears in “The lights came on, the audience applauded.”?",options:["Fused Sentence","Comma Splice","Sentence Fragment"],answer:1,explanation:"A comma alone cannot join two Independent Clauses. This is a Comma Splice."},
+      {id:"t03-q03",unitId:"clauses-sentences",lessonIndex:4,format:"multiple_choice",prompt:"Which is a correct repair of the Fused Sentence “The rain stopped we went outside.”?",options:["The rain stopped, we went outside.","The rain stopped, and we went outside.","The rain stopped we went outside."],answer:1,explanation:"Comma + and correctly joins the two Independent Clauses."},
+      {id:"t03-q04",unitId:"complements-diagramming",lessonIndex:0,format:"multiple_choice",prompt:"In “The chef served the guests dinner.”, what is the Direct Object?",options:["The chef","the guests","dinner"],answer:2,explanation:"Served what? Dinner is the Direct Object. The guests is the receiver, or Indirect Object."},
+      {id:"t03-q05",unitId:"complements-diagramming",lessonIndex:1,format:"multiple_choice",prompt:"In “The chef served the guests dinner.”, what is the Indirect Object?",options:["The chef","the guests","dinner"],answer:1,explanation:"The guests are the people receiving dinner, so they are the Indirect Object."},
+      {id:"t03-q06",unitId:"clauses-sentences",lessonIndex:3,format:"short_answer",prompt:"In “Although the game ended, the players stayed.”, write the Dependent Clause.",acceptedAnswers:["although the game ended"],placeholder:"Write the Dependent Clause",explanation:"Although the game ended is Dependent. The players stayed is the Independent Clause."},
+      {id:"t03-q07",unitId:"clauses-sentences",lessonIndex:4,format:"short_answer",prompt:"In “The rain stopped, so we went outside.”, write the coordinating conjunction.",acceptedAnswers:["so"],placeholder:"Write the conjunction",explanation:"So joins the two Independent Clauses and shows a result relationship."},
+      {id:"t03-q08",unitId:"complements-diagramming",lessonIndex:0,format:"short_answer",prompt:"In “The gardener watered the flowers.”, write the Direct Object.",acceptedAnswers:["the flowers"],placeholder:"Write the Direct Object",explanation:"Watered what? The flowers receives the action and is the Direct Object."},
+      {id:"t03-q09",unitId:"complements-diagramming",lessonIndex:1,format:"short_answer",prompt:"In “The teacher gave the class a quiz.”, write the Indirect Object.",acceptedAnswers:["the class"],placeholder:"Write the Indirect Object",explanation:"The class is the receiver of the quiz, so it is the Indirect Object."},
+      {id:"t03-q10",unitId:"clauses-sentences",lessonIndex:5,format:"short_answer",prompt:"Classify “The bell rang, and the class began.” as Simple, Compound, or Complex.",acceptedAnswers:["compound","compound sentence"],placeholder:"Write the sentence type",explanation:"The bell rang and the class began are two Independent Clauses joined by and."},
+      {
+        id:"t03-q11",unitId:"clauses-sentences",lessonIndex:5,format:"diagramming",
+        prompt:"Complete the diagram for this Compound Sentence.",
+        diagram:{sentence:"The rain stopped, so we went outside.",slots:[{key:"leftSubject",label:"Clause 1 · Subject"},{key:"leftPredicate",label:"Clause 1 · Predicate"},{key:"connector",label:"Coordinating conjunction"},{key:"rightSubject",label:"Clause 2 · Subject"},{key:"rightPredicate",label:"Clause 2 · Predicate"}]},
+        diagramAnswer:{leftSubject:"The rain",leftPredicate:"stopped",connector:"so",rightSubject:"we",rightPredicate:"went outside"},
+        explanation:"The rain / stopped is the first Independent Clause. So connects it to we / went outside."
+      },
+      {
+        id:"t03-q12",unitId:"clauses-sentences",lessonIndex:5,format:"diagramming",
+        prompt:"Complete the diagram and separate the two clause structures.",
+        diagram:{sentence:"The teacher explained the lesson, and the students took notes.",slots:[{key:"leftSubject",label:"Clause 1 · Subject"},{key:"leftPredicate",label:"Clause 1 · Predicate"},{key:"connector",label:"Coordinating conjunction"},{key:"rightSubject",label:"Clause 2 · Subject"},{key:"rightPredicate",label:"Clause 2 · Predicate"}]},
+        diagramAnswer:{leftSubject:"The teacher",leftPredicate:"explained the lesson",connector:"and",rightSubject:"the students",rightPredicate:"took notes"},
+        explanation:"The teacher / explained the lesson is joined to the students / took notes by and."
+      },
+      {
+        id:"t03-q13",unitId:"clauses-sentences",lessonIndex:5,format:"diagramming",
+        prompt:"Complete the diagram for this Compound Sentence.",
+        diagram:{sentence:"The dog barked, but the cat stayed calm.",slots:[{key:"leftSubject",label:"Clause 1 · Subject"},{key:"leftPredicate",label:"Clause 1 · Predicate"},{key:"connector",label:"Coordinating conjunction"},{key:"rightSubject",label:"Clause 2 · Subject"},{key:"rightPredicate",label:"Clause 2 · Predicate"}]},
+        diagramAnswer:{leftSubject:"The dog",leftPredicate:"barked",connector:"but",rightSubject:"the cat",rightPredicate:"stayed calm"},
+        explanation:"The dog / barked is the first Independent Clause. But connects it to the cat / stayed calm."
+      },
+      {
+        id:"t03-q14",unitId:"clauses-sentences",lessonIndex:5,format:"diagramming",
+        prompt:"Complete the diagram, identifying both Subjects and Predicates.",
+        diagram:{sentence:"The girl opened the window, and her brother closed the door.",slots:[{key:"leftSubject",label:"Clause 1 · Subject"},{key:"leftPredicate",label:"Clause 1 · Predicate"},{key:"connector",label:"Coordinating conjunction"},{key:"rightSubject",label:"Clause 2 · Subject"},{key:"rightPredicate",label:"Clause 2 · Predicate"}]},
+        diagramAnswer:{leftSubject:"The girl",leftPredicate:"opened the window",connector:"and",rightSubject:"her brother",rightPredicate:"closed the door"},
+        explanation:"The girl / opened the window is joined to her brother / closed the door by and."
+      },
+      {
+        id:"t03-q15",unitId:"clauses-sentences",lessonIndex:5,format:"diagramming",
+        prompt:"Complete the diagram for this Compound Sentence.",
+        diagram:{sentence:"The coach praised the team, and the players celebrated the victory.",slots:[{key:"leftSubject",label:"Clause 1 · Subject"},{key:"leftPredicate",label:"Clause 1 · Predicate"},{key:"connector",label:"Coordinating conjunction"},{key:"rightSubject",label:"Clause 2 · Subject"},{key:"rightPredicate",label:"Clause 2 · Predicate"}]},
+        diagramAnswer:{leftSubject:"The coach",leftPredicate:"praised the team",connector:"and",rightSubject:"the players",rightPredicate:"celebrated the victory"},
+        explanation:"The coach / praised the team is joined to the players / celebrated the victory by and."
+      }
     ]
   }
 };
