@@ -76,13 +76,16 @@ for (const [quizId, questions] of Object.entries(formalAssessments.weeklyQuizzes
     check(!assessmentIds.has(question.id), "Duplicate question ID across checkpoint and formal banks: " + question.id);
     assessmentIds.add(question.id);
     formalQuestionIds.add(question.id);
-    check(["multiple_choice","short_answer","editing"].includes(question.format), question.id + " uses an unsupported formal response format");
+    check(["multiple_choice","short_answer","editing","diagramming"].includes(question.format), question.id + " uses an unsupported formal response format");
     const unit = course.units.find(item => item.id === question.unitId && item.status === "active");
     check(Boolean(unit), question.id + " references an unknown or inactive learning path");
     if (unit) check(Number.isInteger(question.lessonIndex) && question.lessonIndex >= 0 && question.lessonIndex < unit.lessons.length, question.id + " points to an invalid lesson index");
     if (question.format === "multiple_choice") {
       check(Array.isArray(question.options) && question.options.length >= 2, question.id + " needs at least two options");
       check(Number.isInteger(question.answer) && question.answer >= 0 && question.answer < (question.options || []).length, question.id + " has an invalid answer index");
+    } else if (question.format === "diagramming") {
+      check(Boolean(question.diagram?.sentence) && Array.isArray(question.diagram?.slots) && question.diagram.slots.length === 5, question.id + " needs a five-part sentence diagram");
+      check(Boolean(question.diagramAnswer) && Object.keys(question.diagramAnswer).length === 5 && Object.values(question.diagramAnswer).every(value => typeof value === "string" && value.length > 0), question.id + " needs all five diagram answer fields");
     } else {
       check(Array.isArray(question.acceptedAnswers) && question.acceptedAnswers.length > 0, question.id + " needs at least one accepted response");
     }
@@ -105,12 +108,15 @@ for (const [testId, questions] of Object.entries(formalAssessments.biweeklyTests
     if (question.format === "multiple_choice") {
       check(Array.isArray(question.options) && question.options.length >= 2, question.id + " needs at least two options");
       check(Number.isInteger(question.answer) && question.answer >= 0 && question.answer < (question.options || []).length, question.id + " has an invalid answer index");
+    } else if (question.format === "diagramming") {
+      check(Boolean(question.diagram?.sentence) && Array.isArray(question.diagram?.slots) && question.diagram.slots.length === 5, question.id + " needs a five-part sentence diagram");
+      check(Boolean(question.diagramAnswer) && Object.keys(question.diagramAnswer).length === 5 && Object.values(question.diagramAnswer).every(value => typeof value === "string" && value.length > 0), question.id + " needs all five diagram answer fields");
     } else {
       check(Array.isArray(question.acceptedAnswers) && question.acceptedAnswers.length > 0, question.id + " needs at least one accepted response");
     }
   }
 }
-check(Object.keys(formalAssessments.weeklyQuizzes).length === 6, "The first two build blocks must contain exactly six authored weekly quiz banks");
+check(Object.keys(formalAssessments.weeklyQuizzes).length === 9, "The first three build blocks must contain exactly nine authored weekly quiz banks");
 check(Object.keys(formalAssessments.biweeklyTests).length === 2, "The first two cumulative test banks must be independently authored");
 const weeklyQuestionIds = new Set(Object.values(formalAssessments.weeklyQuizzes).flat().map(question => question.id));
 for (const question of Object.values(formalAssessments.biweeklyTests).flat()) check(!weeklyQuestionIds.has(question.id), question.id + " must not reuse a weekly quiz item");
@@ -122,7 +128,7 @@ for (const planItem of [...assessmentProgram.weeklyQuizzes, ...assessmentProgram
   for (const question of assembled.questions) check(question.matchedScopeIds.some(scopeId => planItem.scopeIds.includes(scopeId)), planItem.id + " contains a question outside its scope blueprint");
 }
 check(programReadiness.weekly.length === 37 && programReadiness.tests.length === 14, "Assessment readiness must cover all planned assessments");
-check(programReadiness.weeklyReadyCount === 6, "Exactly the first six weekly quizzes should be ready after this build");
+check(programReadiness.weeklyReadyCount === 9, "Exactly the first nine weekly quizzes should be ready after this build");
 check(programReadiness.testReadyCount === 2, "Exactly the first two cumulative tests should be ready after this build");
 const sampleWeek = assessmentProgram.weeklyQuizzes[0];
 const sampleAssemblyA = assessmentEngine.assembleAssessment(sampleWeek.scopeIds, {}, sampleWeek.questionTarget, sampleWeek.id, sampleWeek.requiredFormats, formalAssessments, [sampleWeek.id]);
@@ -246,13 +252,15 @@ try {
   const afterFormalQuiz = JSON.parse(memory["language-grove-learning-v2"]);
   check(afterFormalQuiz.formalQuizResults.length === 1 && afterFormalQuiz.formalQuizResults[0].score === 8 && afterFormalQuiz.formalQuizResults[0].total === 8, "Formal Week 1 quiz did not score and persist all response formats");
   check(afterFormalQuiz.skillStats["sentences.core"].distinctQuestionCount >= 8, "Formal quiz responses did not update scope-level evidence");
-  for (const planItem of assessmentProgram.weeklyQuizzes.slice(2,6)) {
+  for (const planItem of assessmentProgram.weeklyQuizzes.slice(2,9)) {
     click({ action: "formal-quiz:" + planItem.id });
     const assembly = assessmentEngine.assembleAssessment(planItem.scopeIds, {}, planItem.questionTarget, planItem.id, planItem.requiredFormats, formalAssessments, [planItem.id]);
     check(appNode.innerHTML.includes("WEEKLY QUIZ"), planItem.id + " learner session did not render");
     for (const question of assembly.questions) {
       if (question.format === "multiple_choice") click({ formalQuestion: question.id, formalOption: String(question.answer) });
-      else input({ formalAnswer: question.id }, question.acceptedAnswers[0]);
+      else if (question.format === "diagramming") {
+        for (const [part, value] of Object.entries(question.diagramAnswer)) input({ formalAnswer: question.id, formalPart: part }, value);
+      } else input({ formalAnswer: question.id }, question.acceptedAnswers[0]);
     }
     click({ action: "submit-formal-quiz" });
     const latest = JSON.parse(memory["language-grove-learning-v2"]).formalQuizResults[0];
