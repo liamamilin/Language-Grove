@@ -121,7 +121,7 @@
       for (const question of questions || []) {
         const linked = questionScopes[question.id] || [];
         const matched = linked.filter(id => selectedScopes.has(id));
-        if (matched.length) pool.push({...question, unitId, scopeIds: linked.slice(), matchedScopeIds: matched});
+        if (matched.length) pool.push({...question, unitId, format: question.format || (Array.isArray(question.options) ? "multiple_choice" : "short_answer"), scopeIds: linked.slice(), matchedScopeIds: matched});
       }
     }
     return [...new Map(pool.map(question => [question.id, question])).values()];
@@ -136,13 +136,22 @@
     return hash >>> 0;
   }
 
-  function assembleAssessment(scopeIds, checkpoints, targetCount, seed = "language-grove") {
+  function assembleAssessment(scopeIds, checkpoints, targetCount, seed = "language-grove", requiredFormats = []) {
     const pool = buildQuestionPool(scopeIds, checkpoints);
     const buckets = (scopeIds || []).map(scopeId => pool
       .filter(question => question.matchedScopeIds.includes(scopeId))
       .sort((a,b) => stableHash(seed + a.id) - stableHash(seed + b.id)));
     const chosen = [];
     const seen = new Set();
+    const required = [...new Set(requiredFormats || [])];
+    for (const format of required) {
+      const candidate = pool.filter(question => question.format === format)
+        .sort((a,b) => stableHash(seed + a.id) - stableHash(seed + b.id))[0];
+      if (candidate && !seen.has(candidate.id) && chosen.length < targetCount) {
+        chosen.push(candidate);
+        seen.add(candidate.id);
+      }
+    }
     while (chosen.length < targetCount) {
       let added = false;
       for (const bucket of buckets) {
@@ -156,12 +165,15 @@
       }
       if (!added) break;
     }
+    const missingFormats = required.filter(format => !pool.some(question => question.format === format));
     return {
       questions: chosen,
       poolSize: pool.length,
       selectedCount: chosen.length,
       requestedCount: targetCount,
-      ready: chosen.length >= targetCount,
+      requiredFormats: required,
+      missingFormats,
+      ready: chosen.length >= targetCount && missingFormats.length === 0,
       missingCount: Math.max(0, targetCount - chosen.length),
       scopeIds: (scopeIds || []).slice()
     };
@@ -169,8 +181,8 @@
 
   function getProgramReadiness(program, checkpoints) {
     const weekly = (program?.weeklyQuizzes || []).map(item => {
-      const assembly = assembleAssessment(item.scopeIds, checkpoints, item.questionTarget, item.id);
-      return {...item, poolSize: assembly.poolSize, assembledCount: assembly.selectedCount, ready: assembly.ready, missingCount: assembly.missingCount};
+      const assembly = assembleAssessment(item.scopeIds, checkpoints, item.questionTarget, item.id, item.requiredFormats);
+      return {...item, poolSize: assembly.poolSize, assembledCount: assembly.selectedCount, ready: assembly.ready, missingCount: assembly.missingCount, missingFormats: assembly.missingFormats};
     });
     const tests = (program?.biweeklyTests || []).map(item => {
       const assembly = assembleAssessment(item.scopeIds, checkpoints, item.questionTarget, item.id);
