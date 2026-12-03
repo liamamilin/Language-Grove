@@ -40,7 +40,7 @@ function unitPage(id) {
   '<div class="task-block"><div class="eyebrow">CHECK YOUR UNDERSTANDING</div><h3>'+esc(lesson.practice.prompt)+'</h3><div class="choice-list">'+lesson.practice.options.map((o,i)=>'<button class="choice '+(view.answer===i?(i===lesson.practice.answer?"is-correct":"is-wrong"):"")+'" data-answer="'+i+'">'+esc(o)+'</button>').join("")+'</div>'+
   (view.answer!==null?'<div class="feedback '+(view.answer===lesson.practice.answer?"":"bad")+'">'+esc(lesson.practice.feedback[view.answer])+'</div>': '<div class="feedback">选择答案后，查看判断依据。</div>')+'</div>'+
   '<details class="transfer-box" '+(view.transferOpen?"open":"")+'><summary>迁移测试：换一个新例子</summary><p>'+esc(lesson.practice.transfer)+'</p><button class="button secondary" data-action="show-transfer">显示推理提示</button>'+(view.transferOpen?'<div class="reveal-note">'+esc(lesson.practice.transferAnswer)+'</div>':"")+'</details>'+
-  '<div class="next-row"><span class="muted">'+(progress[unit.id]?"本路径已标记完成":"完成练习后再继续")+'</span>+'<button class="button" data-action="next-lesson" '+(view.answer===lesson.practice.answer?'':'disabled')+'>'+(view.lessonIndex===total-1?"完成本路径 ✓":"下一课 →")+'</button>'+'</div></article></div></section>';
+  '<div class="next-row"><span class="muted">'+(progress[unit.id]?"本路径已标记完成":"完成练习后再继续")+'</span>'+'<button class="button" data-action="next-lesson" '+(view.answer===lesson.practice.answer?'':'disabled')+'>'+(view.lessonIndex===total-1?"完成本路径 ✓":"下一课 →")+'</button>'+'</div></article></div></section>';
 }
 function render() { if(view.page==="home") home(); else if(view.page==="unit") unitPage(view.unitId); }
 app.addEventListener("click",e=>{
