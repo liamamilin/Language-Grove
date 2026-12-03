@@ -28,6 +28,10 @@
         lastResult: null, lastAt: null, lastSource: null
       };
       previous.questionEvidence = previous.questionEvidence || {};
+      previous.distinctQuestionCount = previous.distinctQuestionCount || Object.keys(previous.questionEvidence).length;
+      previous.evidenceCorrectCount = previous.evidenceCorrectCount || Object.values(previous.questionEvidence).filter(item => item.correct).length;
+      previous.evidenceAccuracy = previous.distinctQuestionCount ? previous.evidenceCorrectCount / previous.distinctQuestionCount : 0;
+      previous.consecutiveUniqueCorrect = previous.consecutiveUniqueCorrect || 0;
       const isNewQuestion = !Object.prototype.hasOwnProperty.call(previous.questionEvidence, questionId);
       previous.attempts += 1;
       if (correct) {
