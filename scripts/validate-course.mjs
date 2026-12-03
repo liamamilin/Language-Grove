@@ -130,11 +130,11 @@ try {
     }
   };
   vm.runInNewContext(read("app.js"), runtimeContext, { filename: "app.js" });
+  const click = (dataset) => appNode.clickHandler({ target: { closest() { return { dataset }; } } });
   check(appNode.innerHTML.includes("测验与复习"), "Assessment center entry point did not render");
   click({ action: "assessment-center" });
   check(appNode.innerHTML.includes("37 周测验与 14 次阶段测试"), "Assessment program readiness dashboard did not render");
   check(appNode.innerHTML.includes("知识点掌握情况"), "Skill-level diagnostic panel did not render");
-  const click = (dataset) => appNode.clickHandler({ target: { closest() { return { dataset }; } } });
   click({ action: "path-quiz:sentence-foundation" });
   check(appNode.innerHTML.includes("CHECKPOINT"), "Path checkpoint did not render");
   const checkpointQuestions = context.window.LG_ASSESSMENTS.checkpoints["sentence-foundation"];
