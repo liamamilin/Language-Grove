@@ -11,6 +11,7 @@ Source: https://static.abeka.com/ABeka/InteractivePDF/ScopeSequence/HomeschoolSS
 - 37 interactive mini-labs.
 - 47 independent path-checkpoint questions.
 - 49 independent formal weekly-quiz questions across Weeks 1–6.
+- 30 independent cumulative-test questions across Tests 1–2.
 - Browser-local quiz history and incorrect-answer review with 1 / 3 / 7 / 14-day intervals.
 - Scope-level skill diagnosis from checkpoint, formal quiz, and spaced-review responses.
 - Learner-facing Week 1–6 formal quizzes with multiple-choice, short-answer, and constrained editing responses.
@@ -82,7 +83,7 @@ Language Grove now has a machine-readable proposed 37-week schedule and 14 cumul
 
 The 47 path-checkpoint questions remain diagnostic checks attached to learning paths. A separate bank in **formal-assessments.js** now contains 49 independent questions for Weeks 1–6 (8, 8, 9, 8, 8, and 8 items). These are available as learner-facing sessions with multiple choice, short answer, and constrained editing; attempts update scope-level evidence, and incorrect responses enter spaced review.
 
-Current formal readiness is **6 of 37 weekly quizzes** and **0 of 14 cumulative tests**. The 14 tests have a separate item bank; they cannot count weekly quiz items as independent test questions. The remaining 31 weekly quizzes and all 14 cumulative tests still need complete item banks and learner sessions.
+Current formal readiness is **6 of 37 weekly quizzes** and **2 of 14 cumulative tests**. The 14 tests have a separate item bank; they cannot count weekly quiz items as independent test questions. The remaining 31 weekly quizzes and 12 cumulative tests still need complete item banks and learner sessions.
 
 ### Writing portfolio
 
@@ -108,7 +109,7 @@ Not yet implemented:
 
 1. Review technical accuracy and answer keys for the first three formal weekly quizzes.
 2. Complete Weeks 7–9 with independent multi-format item banks and learner sessions.
-3. Build the first separate cumulative test bank with new items and transfer tasks.
+3. Build the third separate cumulative test bank after Week 9 with new items and transfer tasks.
 4. Close the 8 instructional scope entries that still have no linked checkpoint questions.
 5. Continue through the remaining weekly quizzes and cumulative tests in scope-based blocks.
 6. Implement five Book Report portfolio slots and the research essay workspace.
