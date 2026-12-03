@@ -119,7 +119,7 @@ function assessmentCenter() {
     '<div class="assessment-metrics"><div><strong>'+due.length+'</strong><span>现在到期</span></div><div><strong>'+all.length+'</strong><span>复习队列</span></div><div><strong>'+(recent?recent.score+"/"+recent.total:"—")+'</strong><span>最近一次路径检查</span></div></div>'+
     '<section class="review-panel"><div><div class="eyebrow">SPACED REVIEW</div><h3>错题复习</h3><p>'+(due.length?"有 "+due.length+" 道题已经到复习时间。":"目前没有到期题目。")+(nextDue?" 下次计划复习："+formatDate(nextDue)+"。":all.length?" 其余题目目前均已到期。":" 完成路径检查后，答错的题会自动进入队列。")+'</p></div>'+
     (all.length?button(due.length?"开始到期复习 →":"提前复习待巩固题目 →","start-review"):'<span class="muted">暂无复习题目</span>')+'</section>'+
-    '<div class="section-heading"><div><div class="eyebrow">12 PATH CHECKPOINTS</div><h2>路径知识检查</h2><p>每条路径 3 道独立检查题。提交后显示解析，答错题自动加入复习队列。</p></div></div>'+
+    '<div class="section-heading"><div><div class="eyebrow">12 PATH CHECKPOINTS</div><h2>路径知识检查</h2><p>每条路径 3–5 道独立检查题。提交后显示解析，答错题自动加入复习队列。</p></div></div>'+
     '<div class="checkpoint-grid">'+course.units.filter(u=>u.status==="active").map(u=>{
       const qs=assessments[u.id]||[];
       const latest=learning.quizResults.find(r=>r.unitId===u.id);
