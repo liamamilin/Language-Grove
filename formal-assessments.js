@@ -464,6 +464,113 @@ window.LG_FORMAL_ASSESSMENTS = {
         placeholder: "Write one sentence with a Compound Predicate",
         explanation: "Keep one Subject, the dog, and connect the two actions with and."
       }
+    ],
+    "test-02": [
+      {
+        id: "t02-q01", unitId: "sentence-foundation", lessonIndex: 4, format: "multiple_choice",
+        prompt: "In “Why did the baby cry?”, what is the Subject?",
+        options: ["Why", "did", "the baby"],
+        answer: 2,
+        explanation: "The baby is the Subject. Did appears before it because the sentence is a question."
+      },
+      {
+        id: "t02-q02", unitId: "sentence-foundation", lessonIndex: 4, format: "multiple_choice",
+        prompt: "In “There are five apples in the bowl.”, what is the true Subject?",
+        options: ["There", "are", "five apples"],
+        answer: 2,
+        explanation: "There introduces the pattern; five apples is the Subject and controls the plural verb are."
+      },
+      {
+        id: "t02-q03", unitId: "clauses-sentences", lessonIndex: 0, format: "multiple_choice",
+        prompt: "In “The dog barked when the door opened.”, which part is Dependent?",
+        options: ["The dog barked", "when the door opened", "the door opened"],
+        answer: 1,
+        explanation: "When makes the clause dependent. The dog barked can stand alone."
+      },
+      {
+        id: "t02-q04", unitId: "clauses-sentences", lessonIndex: 2, format: "multiple_choice",
+        prompt: "What kind of sentence is “The puppy slept while the children played.”?",
+        options: ["Simple", "Compound", "Complex"],
+        answer: 2,
+        explanation: "It contains one Independent Clause and one Dependent Clause."
+      },
+      {
+        id: "t02-q05", unitId: "clauses-sentences", lessonIndex: 2, format: "multiple_choice",
+        prompt: "What kind of sentence is “Mia packed lunch, and Leo filled the bottles.”?",
+        options: ["Simple", "Compound", "Complex"],
+        answer: 1,
+        explanation: "Two Independent Clauses are joined by the coordinating conjunction and."
+      },
+      {
+        id: "t02-q06", unitId: "sentence-foundation", lessonIndex: 4, format: "short_answer",
+        prompt: "In “Where are the keys?”, write the verb.",
+        acceptedAnswers: ["are"],
+        placeholder: "Write the verb",
+        explanation: "Are is the verb. It appears before the Subject the keys in this question."
+      },
+      {
+        id: "t02-q07", unitId: "clauses-sentences", lessonIndex: 1, format: "short_answer",
+        prompt: "In “Although the road was wet, the driver slowed down.”, write the Independent Clause.",
+        acceptedAnswers: ["the driver slowed down"],
+        placeholder: "Write the Independent Clause",
+        explanation: "The driver slowed down can stand alone. Although the road was wet is dependent."
+      },
+      {
+        id: "t02-q08", unitId: "clauses-sentences", lessonIndex: 1, format: "short_answer",
+        prompt: "In “The team stayed indoors because the rain was heavy.”, write the Dependent Clause.",
+        acceptedAnswers: ["because the rain was heavy"],
+        placeholder: "Write the Dependent Clause",
+        explanation: "Because introduces the reason clause and makes it dependent."
+      },
+      {
+        id: "t02-q09", unitId: "clauses-sentences", lessonIndex: 2, format: "short_answer",
+        prompt: "How many Independent Clauses are in “The rain stopped, so we went outside.”? Write the number as a word.",
+        acceptedAnswers: ["two"],
+        placeholder: "Write the number",
+        explanation: "The rain stopped and we went outside can each stand alone, so there are two Independent Clauses."
+      },
+      {
+        id: "t02-q10", unitId: "clauses-sentences", lessonIndex: 2, format: "short_answer",
+        prompt: "Why is “The puppy slept and dreamed.” a Simple Sentence? Answer with the key clause-count idea.",
+        acceptedAnswers: ["one independent clause", "it has one independent clause"],
+        placeholder: "Write the reason",
+        explanation: "The sentence has one Independent Clause with a Compound Predicate. Two actions do not automatically mean two clauses."
+      },
+      {
+        id: "t02-q11", unitId: "sentence-foundation", lessonIndex: 4, format: "editing",
+        prompt: "Rewrite the statement using inverted order and keep its meaning: “The bus comes here.”",
+        acceptedAnswers: ["Here comes the bus."],
+        placeholder: "Rewrite the sentence",
+        explanation: "Here comes the bus places the introductory adverb here before the verb; the Subject the bus follows the verb."
+      },
+      {
+        id: "t02-q12", unitId: "sentence-foundation", lessonIndex: 4, format: "editing",
+        prompt: "Turn this There sentence into a yes-or-no question: “There are two letters in the mailbox.”",
+        acceptedAnswers: ["Are there two letters in the mailbox?"],
+        placeholder: "Rewrite the sentence as a question",
+        explanation: "Move are before there. Two letters remains the true Subject."
+      },
+      {
+        id: "t02-q13", unitId: "clauses-sentences", lessonIndex: 2, format: "editing",
+        prompt: "Combine these into one Compound Sentence using and: “The bell rang. The students lined up.”",
+        acceptedAnswers: ["The bell rang, and the students lined up."],
+        placeholder: "Write one Compound Sentence",
+        explanation: "Each side of and is an Independent Clause. Use a comma before the coordinating conjunction."
+      },
+      {
+        id: "t02-q14", unitId: "clauses-sentences", lessonIndex: 2, format: "editing",
+        prompt: "Combine these ideas into one Complex Sentence using while: “The children played outside. The rain fell.”",
+        acceptedAnswers: ["The children played outside while the rain fell."],
+        placeholder: "Write one Complex Sentence",
+        explanation: "The children played outside is Independent; while the rain fell is Dependent."
+      },
+      {
+        id: "t02-q15", unitId: "clauses-sentences", lessonIndex: 1, format: "editing",
+        prompt: "Move the Dependent Clause to the beginning and add the needed comma: “We stayed inside because the wind was strong.”",
+        acceptedAnswers: ["Because the wind was strong, we stayed inside."],
+        placeholder: "Rewrite with the Dependent Clause first",
+        explanation: "Because the wind was strong is Dependent. When it begins the sentence, separate it from the Independent Clause with a comma."
+      }
     ]
   }
 };
