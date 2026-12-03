@@ -5,7 +5,7 @@ const STORE = "language-grove-learning-v2";
 const DAY_MS = 24 * 60 * 60 * 1000;
 
 function emptyLearning() {
-  return { completedUnits: {}, completedLessons: {}, reviewItems: {}, quizResults: [] };
+  return { completedUnits: {}, completedLessons: {}, reviewItems: {}, quizResults: [], skillStats: {} };
 }
 function loadLearning() {
   try {
@@ -17,7 +17,8 @@ function loadLearning() {
         completedUnits: saved.completedUnits || {},
         completedLessons: saved.completedLessons || {},
         reviewItems: saved.reviewItems || {},
-        quizResults: Array.isArray(saved.quizResults) ? saved.quizResults : []
+        quizResults: Array.isArray(saved.quizResults) ? saved.quizResults : [],
+        skillStats: saved.skillStats && typeof saved.skillStats === "object" ? saved.skillStats : {}
       };
     }
   } catch {}
@@ -36,6 +37,8 @@ let view = {
   reviewSubmitted: false
 };
 const assessments = window.LG_ASSESSMENTS?.checkpoints || {};
+const assessmentEngine = window.LG_ASSESSMENT_ENGINE;
+const scopeCoverage = window.LG_SCOPE_COVERAGE?.items || [];
 const esc = value => String(value).replace(/[&<>"']/g, c => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[c]));
 const doneCount = () => Object.values(learning.completedUnits).filter(Boolean).length;
 const totalLessons = course.units.reduce((n,u)=>n+(u.lessons?.length || u.lessonCount || 0),0);
@@ -71,6 +74,7 @@ function recordWrongAnswer(question, unit) {
     dueAt: now + DAY_MS,
     lastResult: "wrong",
     lastSelected: question.lastSelected,
+    scopeIds: assessmentEngine?.scopeIdsForQuestion(question.id) || old.scopeIds || [],
     lastReviewedAt: old.lastReviewedAt || null
   };
 }
@@ -114,11 +118,22 @@ function assessmentCenter() {
   const all = allReviewItems();
   const recent = learning.quizResults[0];
   const nextDue = all.find(item=>item.dueAt>Date.now())?.dueAt || null;
+  const skillReport = assessmentEngine.buildReport(learning.skillStats);
+  const skillSummary = skillReport.summary;
+  const observedSkills = skillReport.items.filter(item=>item.attempts>0).sort((a,b)=>(a.accuracy??1)-(b.accuracy??1));
+  const statusLabel = {needs_review:"需要复习",developing:"正在建立",observed:"已有初步证据",secure:"多次表现稳定",not_assessed:"尚未检测"};
+  const skillRows = observedSkills.slice(0,8).map(item=>'<div class="skill-row"><div><strong>'+esc(item.scope)+'</strong><small>'+esc(item.area)+' · '+item.attempts+' 次作答 · '+item.correct+' 次正确</small></div><span class="skill-status '+item.status+'">'+statusLabel[item.status]+'</span></div>').join("");
+  const allSkillRows = skillReport.items.filter(item=>item.questionCount>0).map(item=>'<div class="skill-row"><div><strong>'+esc(item.scope)+'</strong><small>'+(item.attempts?item.attempts+' 次作答 · '+Math.round(item.accuracy*100)+'% 正确':"尚无作答记录") +'</small></div><span class="skill-status '+item.status+'">'+statusLabel[item.status]+'</span></div>').join("");
   app.innerHTML = '<div class="back-row">'+button("← 返回课程","home","button secondary")+'<span class="muted">ASSESSMENT & REVIEW</span></div>'+
     '<section class="chapter fade-in"><div class="step-kicker">RETRIEVAL PRACTICE</div><h2>测验与复习中心</h2><p class="chapter-intro">先独立提取知识，再根据错误安排复习。这里的路径检查是第一轮诊断，不等同于完整的周测和阶段考试。</p>'+
     '<div class="assessment-metrics"><div><strong>'+due.length+'</strong><span>现在到期</span></div><div><strong>'+all.length+'</strong><span>复习队列</span></div><div><strong>'+(recent?recent.score+"/"+recent.total:"—")+'</strong><span>最近一次路径检查</span></div></div>'+
     '<section class="review-panel"><div><div class="eyebrow">SPACED REVIEW</div><h3>错题复习</h3><p>'+(due.length?"有 "+due.length+" 道题已经到复习时间。":"目前没有到期题目。")+(nextDue?" 下次计划复习："+formatDate(nextDue)+"。":all.length?" 其余题目目前均已到期。":" 完成路径检查后，答错的题会自动进入队列。")+'</p></div>'+
     (all.length?button(due.length?"开始到期复习 →":"提前复习待巩固题目 →","start-review"):'<span class="muted">暂无复习题目</span>')+'</section>'+
+    '<section class="skill-report"><div class="section-heading"><div><div class="eyebrow">SKILL-LEVEL DIAGNOSIS</div><h2>知识点掌握情况</h2><p>系统根据路径检查与间隔复习中的真实作答记录，追踪具体知识点。没有足够证据时，不会把一次答对标记为掌握。</p></div></div>'+
+    '<div class="skill-summary"><div><strong>'+skillSummary.observedCount+' / '+skillSummary.assessableCount+'</strong><span>已有作答证据</span></div><div><strong>'+skillSummary.secureCount+'</strong><span>多次表现稳定</span></div><div><strong>'+skillSummary.needsReviewCount+'</strong><span>需要优先复习</span></div><div><strong>'+skillSummary.notAssessedCount+'</strong><span>尚未检测</span></div></div>'+
+    (observedSkills.length?'<div class="skill-list">'+skillRows+'</div>':'<p class="skill-empty">完成任意一条路径检查后，这里会显示知识点级别的诊断结果。</p>')+
+    '<details class="skill-all"><summary>查看全部可测知识点（'+skillSummary.assessableCount+'）</summary><div class="skill-list">'+allSkillRows+'</div></details>'+
+    '<p class="skill-footnote">当前只有已经关联检查题的知识点可以生成诊断。尚未建立题目的官方范围项目仍显示为待检测，不会被误报为已掌握。另有 '+skillSummary.notAssessableCount+' 项范围暂时没有关联检查题。</p></section>'+
     '<div class="section-heading"><div><div class="eyebrow">12 PATH CHECKPOINTS</div><h2>路径知识检查</h2><p>每条路径 3–5 道独立检查题。提交后显示解析，答错题自动加入复习队列。</p></div></div>'+
     '<div class="checkpoint-grid">'+course.units.filter(u=>u.status==="active").map(u=>{
       const qs=assessments[u.id]||[];
@@ -161,12 +176,16 @@ function submitQuiz() {
   const now=Date.now();
   let score=0;
   questions.forEach((q,i)=>{
-    if(view.quizAnswers[i]===q.answer)score++;
+    const correct=view.quizAnswers[i]===q.answer;
+    if(correct)score++;
     else recordWrongAnswer({...q,lastSelected:view.quizAnswers[i]},unit);
+    assessmentEngine.recordAnswer(learning.skillStats,q.id,correct,"path_checkpoint",now);
   });
+  const answers=questions.map((q,i)=>view.quizAnswers[i]);
   learning.quizResults.unshift({
     unitId:unit.id,unitTitle:unit.title,score,total:questions.length,at:now,
-    answers:questions.map((q,i)=>({questionId:q.id,selected:view.quizAnswers[i],correct:view.quizAnswers[i]===q.answer}))
+    answers:questions.map((q,i)=>({questionId:q.id,selected:answers[i],correct:answers[i]===q.answer})),
+    skillResults:assessmentEngine.summarizeAttempt(questions,answers)
   });
   learning.quizResults=learning.quizResults.slice(0,100);
   save();
@@ -212,6 +231,7 @@ function submitReview() {
   item.lastSelected=view.reviewSelected;
   item.lastReviewedAt=now;
   item.dueAt=now+item.intervalDays*DAY_MS;
+  assessmentEngine.recordAnswer(learning.skillStats,item.id,correct,"spaced_review",now);
   save();
   view.reviewSubmitted=true;
   render();
