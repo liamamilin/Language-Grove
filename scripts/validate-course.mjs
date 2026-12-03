@@ -387,7 +387,7 @@ try {
   };
   vm.runInNewContext(read("app.js"), sixthTestRuntime, { filename: "app.js sixth-test-runtime" });
   const clickSixth = (dataset) => sixthTestNode.handlers.click({ target: { closest() { return { dataset }; } } });
-  const inputSixth = (dataset, value) => sixthTestNode.handlers.input({ target: { closest() { return { dataset }; }, value } });
+  const inputSixth = (dataset, value) => sixthTestNode.handlers.input({ target: { dataset, value } });
   clickSixth({ action: "assessment-center" });
   check(sixthTestNode.innerHTML.includes('data-action="formal-test:test-06"'), "Sixth cumulative test launch card did not render");
   clickSixth({ action: "formal-test:test-06" });
