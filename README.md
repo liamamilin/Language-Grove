@@ -74,9 +74,17 @@ Learning paths grow from this question. The curriculum map is the coverage audit
 7. Adjective vs. Adverb; Good / Well
 8. Adverb Comparison and Negatives
 
-Paths 02–06 each include three interactive mini-labs. Path 02 includes a compound-sentence structure map; Path 03 includes a sentence-role map.
+**Path 07 — Prepositions, Conjunctions, and Interjections (6 lessons)**
+1. Prepositions and Prepositional Phrases
+2. Preposition vs. Adverb
+3. Adjective Phrases vs. Adverb Phrases
+4. Coordinating Conjunctions
+5. Subordinating and Correlative Conjunctions
+6. Interjection Punctuation and Structure
 
-The current implementation contains 41 authored lessons and 15 interactive mini-labs across 6 learning paths. These are authored drafts, not yet marked as fully complete. Other paths are mapped but remain planned. The eight-parts-of-speech path is an introductory map; detailed noun forms, pronoun cases, verb forms, comparison, prepositional phrase functions, and conjunction subtypes are developed further in later paths.
+Paths 02–07 each include three interactive mini-labs. Path 02 includes a compound-sentence structure map; Path 03 includes a sentence-role map; Path 07 includes a role map showing how an interjection sits outside the main clause.
+
+The current implementation contains 47 authored lessons and 18 interactive mini-labs across 7 learning paths. These are authored drafts, not yet marked as fully complete. Other paths are mapped but remain planned. The eight-parts-of-speech path is an introductory map; detailed noun forms, pronoun cases, verb forms, comparison, prepositional phrase functions, and conjunction subtypes are developed further in later paths.
 
 The next-lesson action requires the learner to answer the lesson check correctly and complete any associated mini-lab.
 
