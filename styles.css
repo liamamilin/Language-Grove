@@ -192,3 +192,20 @@
  .quiz-question{padding:18px}
  .quiz-submit-row{align-items:flex-start;flex-direction:column}
 }
+
+
+/* Prepositional phrase structure diagram */
+.phrase-diagram-card{margin:22px 0;padding:22px;background:#f2f3e9;border:1px solid var(--line);border-radius:15px}
+.phrase-diagram-sentence{font:600 16px/1.7 Georgia,serif;text-align:center;margin:17px 0 23px;color:var(--green-dark)}
+.phrase-diagram-tree{display:grid;grid-template-columns:1fr 1fr 2fr;gap:10px;align-items:stretch}
+.phrase-main-node,.phrase-prep-node,.phrase-object-node{background:var(--cream);border:1px solid #d9dfcf;border-radius:11px;padding:14px;display:flex;flex-direction:column;gap:7px;justify-content:center;min-width:0}
+.phrase-main-node small,.phrase-prep-node small,.phrase-object-node small{font:9px "DM Mono",monospace;letter-spacing:.8px;color:var(--green)}
+.phrase-main-node strong,.phrase-prep-node strong,.phrase-object-node strong{font-size:13px;line-height:1.5;overflow-wrap:anywhere}
+.phrase-attachment{grid-column:1/-1;margin-top:7px;padding:16px;border:1px dashed #a8b69b;border-radius:12px;background:#e8eddc}
+.phrase-branch-label{font:9px "DM Mono",monospace;letter-spacing:.8px;color:var(--green-dark);margin-bottom:11px}
+.phrase-branch-nodes{display:grid;grid-template-columns:.8fr 1.6fr;gap:10px;position:relative}
+.phrase-branch-nodes:before{content:"";position:absolute;left:25%;top:-12px;height:12px;border-left:1px solid #8da181}
+.phrase-modifiers{display:flex;flex-wrap:wrap;gap:5px;margin-top:4px}
+.phrase-modifiers span{font-size:10px;padding:4px 7px;background:#e9edda;border-radius:6px;color:#53694d}
+.phrase-attachment>p{font-size:11px;line-height:1.7;color:#58675a;margin:12px 0 0}
+@media(max-width:600px){.phrase-diagram-tree{grid-template-columns:1fr 1fr}.phrase-attachment{grid-column:1/-1}.phrase-branch-nodes{grid-template-columns:1fr 1.4fr}}
