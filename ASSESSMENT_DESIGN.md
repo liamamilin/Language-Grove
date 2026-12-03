@@ -2,33 +2,34 @@
 
 ## 1. Purpose
 
-The assessment system answers a different question from the lesson pages:
+The assessment system answers a different question from lesson pages:
 
-- Lesson: Can the learner understand the explanation and complete a guided check?
-- Path checkpoint: Can the learner retrieve and apply the important distinctions without seeing the lesson explanation?
-- Spaced review: Can the learner still retrieve a concept after time has passed?
-- Comprehensive assessment: Can the learner combine concepts across paths?
-- Writing portfolio: Can the learner produce a complete piece of work for a real reader and purpose?
+- **Lesson practice:** Can the learner follow the explanation and complete a guided check?
+- **Path checkpoint:** Can the learner retrieve and apply key distinctions without seeing the lesson explanation?
+- **Spaced review:** Can the learner still retrieve a concept after time has passed?
+- **Weekly quiz:** Can the learner consolidate the current learning block while retrieving earlier material?
+- **Biweekly test:** Can the learner combine concepts across paths and transfer them to unfamiliar examples?
+- **Writing portfolio:** Can the learner produce a complete piece of work for a real reader and purpose?
 
 A checkpoint is a diagnostic, not a grade and not proof of full mastery.
 
 ## 2. Current implementation
 
-The file **assessments.js** contains 47 independently authored checkpoint questions: three to five for each of the twelve active learning paths.
+The file **assessments.js** contains **47 independently authored checkpoint questions** across all 12 active learning paths (3–5 questions per path).
 
 Each question has:
 
-- **id**: stable question identifier.
-- **lessonIndex**: the lesson whose concept the question checks.
-- **prompt**: the question shown to the learner.
-- **options** and **answer**: multiple-choice options and the zero-based correct answer index.
-- **explanation**: why the answer is correct.
+- `id`: stable question identifier.
+- `lessonIndex`: lesson whose concept the question checks.
+- `prompt`: question shown to the learner.
+- `options` and `answer`: multiple-choice options and zero-based correct answer index.
+- `explanation`: why the answer is correct.
 
-The learner submits the whole path checkpoint at once. Correct answers and explanations are revealed only after submission. Incorrect answers are added to the review queue.
+The learner submits a whole path checkpoint. Correct answers and explanations are revealed after submission. Incorrect answers are added to the review queue.
+
+The course currently has 85 authored lessons and 37 interactive mini-labs. These are lesson-level learning materials, not a substitute for formal assessment forms.
 
 ## 3. Spaced-review schedule
-
-The current schedule is deliberately simple and visible:
 
 | Event | Next interval |
 |---|---:|
@@ -39,58 +40,70 @@ The current schedule is deliberately simple and visible:
 | Correct on a review after a 14-day interval | 14 days |
 | Incorrect during review | Reset to 1 day |
 
-A correct review advances the interval. An incorrect review resets the interval and the consecutive-correct streak.
+A correct review advances the interval. An incorrect review resets the interval and consecutive-correct streak.
 
-The review center distinguishes items that are due from items scheduled for later. When no item is due, the learner may choose to review an upcoming item early.
-
-This is a first-pass deterministic schedule, not a claim that the intervals are optimal for every learner or every concept. Later versions can adapt intervals using response time, repeated errors, confidence, and concept difficulty.
+This is a deterministic first-pass schedule, not a claim that the intervals are optimal for every learner or concept. Later versions can adapt intervals using response time, repeated errors, confidence, and concept difficulty.
 
 ## 4. Persistence and privacy boundary
 
-Learning state is stored in the learner's browser using localStorage.
+Learning state is stored in the learner's browser using `localStorage`.
 
-- Existing language-grove-progress-v1 path-completion data is migrated into the new learning record on first load.
-- New state is stored under language-grove-learning-v2.
+- Existing `language-grove-progress-v1` path-completion data is migrated into the new learning record on first load.
+- New state is stored under `language-grove-learning-v2`.
 - The current implementation does not sync across browsers or devices.
 - Clearing site data or browser storage can remove local progress.
 - No account system, server-side learner profile, push reminder, or email reminder is implemented.
 
-## 5. Data integrity rules
+## 5. Assessment program blueprint
 
-The automated validator must check:
+See **ASSESSMENT_PROGRAM.md** for the proposed 37-week sequence and 14-test cumulative plan.
+
+Important boundary: the public Scope & Sequence establishes the required counts (37 Weekly Quizzes and 14 Biweekly Tests), but it does not establish the exact week-by-week distribution in this project. The schedule in that file is a proposed Language Grove teaching plan, not a claim about Abeka's original pacing.
+
+The blueprint defines:
+- 8–10 items per weekly quiz, including current learning, earlier retrieval, and transfer.
+- 15–20 items plus a constructed-response task per biweekly test.
+- Cumulative coverage, varied response formats, skill-level feedback, and traceable item metadata.
+- Proposed mastery bands for instructional use only, not official Abeka grading thresholds.
+
+The weekly quizzes and biweekly tests are **not yet implemented or populated**. Do not present the blueprint as a completed question bank.
+
+## 6. Data integrity rules
+
+The automated validator checks:
 
 1. Every active learning path has at least three checkpoint questions.
 2. Every question ID is unique.
 3. Every question has a prompt, at least two options, a valid answer index, and an explanation.
-4. Every lessonIndex points to a real lesson in the same path.
-5. The application JavaScript parses successfully.
-6. index.html loads the assessment bank before app.js.
+4. Every `lessonIndex` points to a real lesson in the same path.
+5. Every active path is represented in the scope coverage matrix.
+6. Every coverage reference points to a valid path, lesson, or question.
+7. The application JavaScript parses successfully.
+8. `index.html` loads the assessment bank before `app.js`.
 
-## 6. Current limitations
-
-The 36 questions are a first diagnostic layer only.
+## 7. Current limitations
 
 Not yet implemented:
 
-- The complete 37 Weekly Quizzes and 14 Biweekly Tests.
-- Larger question pools and randomized equivalent forms.
-- Coverage weighting and difficulty calibration.
+- The full bank of 37 weekly quizzes and 14 biweekly tests.
+- Larger question pools and calibrated equivalent forms.
+- Randomized but reproducible assessment forms.
+- Comprehensive cross-path tests and explicit coverage weighting.
 - Short-answer, sentence analysis, diagramming, and writing-response scoring.
 - A complete Book Report portfolio workflow for five reports.
 - A complete Library Research Essay workflow and rubric.
 - Teacher / parent review, exports, learner accounts, and cross-device synchronization.
 - Automated reminders outside the website.
 
-Do not describe the current 36-question bank as the official assessment program or as complete mastery measurement.
+## 8. Next build sequence
 
-## 7. Next build sequence
-
-1. Expand each path checkpoint into a question pool with multiple equivalent items per concept.
-2. Define a blueprint mapping every official scope item to instruction, practice, checkpoint, and review questions.
-3. Build weekly quizzes and biweekly tests from that blueprint, with cumulative retrieval across earlier paths.
-4. Add written-response tasks, sentence diagramming, and analytic rubrics.
-5. Build the five-report portfolio and the research essay workflow.
-6. Add learner-facing history, progress trends, and export / backup.
+1. Turn the proposed 37-week and 14-test blueprint into machine-readable assessment slots.
+2. Expand checkpoint concepts into tagged item pools with equivalent variants.
+3. Link every item to exact scope-coverage IDs and source lessons.
+4. Implement quiz and test sessions with saved attempts, scoring, and skill diagnosis.
+5. Add written-response tasks, sentence diagramming, and analytic rubrics.
+6. Build the five-report portfolio and the research essay workflow.
+7. Add learner-facing history, progress trends, and export / backup.
 
 The progression is:
 
