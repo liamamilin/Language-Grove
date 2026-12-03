@@ -327,6 +327,43 @@ try {
   clickWritten({ action: "submit-review" });
   const writtenReviewState = JSON.parse(writtenMemory["language-grove-learning-v2"]).reviewItems["w02-q07"];
   check(writtenReviewState.intervalDays === 3 && writtenReviewState.correctCount === 1, "Correct written-response review did not advance the interval");
+  const diagramMemory = { "language-grove-progress-v1": "{}" };
+  const diagramAppNode = {
+    innerHTML: "",
+    handlers: {},
+    submitButton: {disabled:true},
+    addEventListener(type, handler) { this.handlers[type] = handler; },
+    querySelector() { return this.submitButton; }
+  };
+  const diagramRuntimeContext = {
+    window: { ...context.window, scrollTo() {} },
+    document: { querySelector() { return diagramAppNode; } },
+    localStorage: {
+      getItem(key) { return diagramMemory[key] ?? null; },
+      setItem(key, value) { diagramMemory[key] = value; }
+    }
+  };
+  vm.runInNewContext(read("app.js"), diagramRuntimeContext, { filename: "app.js diagram-review-test" });
+  const clickDiagram = (dataset) => diagramAppNode.handlers.click({ target: { closest() { return { dataset }; } } });
+  const inputDiagram = (dataset, value) => diagramAppNode.handlers.input({ target: { dataset, value } });
+  clickDiagram({ action: "formal-quiz:weekly-08" });
+  const diagramWeek = assessmentEngine.assembleAssessment(assessmentProgram.weeklyQuizzes[7].scopeIds, {}, assessmentProgram.weeklyQuizzes[7].questionTarget, "weekly-08", assessmentProgram.weeklyQuizzes[7].requiredFormats, formalAssessments, ["weekly-08"]);
+  for (const question of diagramWeek.questions) {
+    if (question.format === "multiple_choice") clickDiagram({ formalQuestion: question.id, formalOption: String(question.answer) });
+    else if (question.format === "diagramming") {
+      for (const [part, value] of Object.entries(question.diagramAnswer)) inputDiagram({ formalAnswer: question.id, formalPart: part }, question.id === "w08-q06" && part === "leftSubject" ? "wrong subject" : value);
+    } else inputDiagram({ formalAnswer: question.id }, question.acceptedAnswers[0]);
+  }
+  clickDiagram({ action: "submit-formal-quiz" });
+  const diagramState = JSON.parse(diagramMemory["language-grove-learning-v2"]);
+  check(diagramState.formalQuizResults[0].score === 7 && diagramState.formalQuizResults[0].total === 8, "Sentence diagram responses were not scored field by field");
+  check(Boolean(diagramState.reviewItems["w08-q06"]?.diagramAnswer), "Incorrect diagram was not saved with its answer structure");
+  clickDiagram({ action: "start-review" });
+  check(diagramAppNode.innerHTML.includes("data-review-part"), "Sentence diagram review fields did not render");
+  for (const [part, value] of Object.entries(diagramState.reviewItems["w08-q06"].diagramAnswer)) inputDiagram({ reviewAnswer: "", reviewPart: part }, value);
+  clickDiagram({ action: "submit-review" });
+  const diagramReviewState = JSON.parse(diagramMemory["language-grove-learning-v2"]).reviewItems["w08-q06"];
+  check(diagramReviewState.intervalDays === 3 && diagramReviewState.correctCount === 1, "Correct sentence-diagram review did not advance the interval");
 } catch (error) {
   errors.push("Assessment runtime smoke test failed: " + error.message);
 }
