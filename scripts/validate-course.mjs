@@ -24,6 +24,10 @@ for (const unit of course.units) {
     check(Array.isArray(unit.lessons) && unit.lessons.length > 0, "Active unit " + unit.id + " has no authored lessons");
     check(unit.lessonCount === unit.lessons.length, "Active unit " + unit.id + " lessonCount does not match lessons.length");
   }
+  if (unit.status === "active" && unit.number !== "01") {
+    const miniLabs = (unit.lessons || []).filter((lesson) => lesson.toy).length;
+    check(miniLabs >= 3, "Active path " + unit.id + " needs at least three interactive mini-labs");
+  }
   for (const [index, lesson] of (unit.lessons || []).entries()) {
     const prefix = unit.id + " lesson " + (index + 1);
     check(Boolean(lesson.title && lesson.question && lesson.explanation && lesson.misconception), prefix + " is missing core teaching content");
