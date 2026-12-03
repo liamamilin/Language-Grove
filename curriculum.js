@@ -1561,11 +1561,89 @@ window.LG_COURSE = {
       id: "inference",
       number: "10",
       title: "怎样从没有明说的信息中得出可靠判断？",
-      question: "读者如何根据文字线索推断，而不把猜测当成事实？",
-      reason: "准确沟通不只是理解字面内容；有时还要从线索中推出作者没有直接说出的信息，并区分证据与猜测。",
-      status: "planned",
+      question: "读者如何根据文本线索推断，而不把猜测当成事实？",
+      reason: "准确理解语言不只是复述字面信息。有时需要把文本提供的线索与已有知识结合，推断没有直接说出的内容；同时要能说明证据在哪里、结论能走多远。",
+      status: "active",
       lessonCount: 3,
-      topics: ["Textual Clues", "Inference", "Evidence vs. Guess", "Cause and Effect", "Summarization"]
+      topics: ["Textual Clues", "Inference", "Evidence vs. Guess", "Cause and Effect"],
+      lessons: [
+        {
+          title: "从线索走向推断：文本没有说完的部分怎样理解？",
+          question: "Mina shook water from her umbrella and placed it by the door. 我们能推断什么？",
+          explanation: "Inference（推断）是根据文本中明确提供的线索，结合已有知识，得出一个文本没有直接说出的合理结论。它不是随意猜测。比如湿伞可能说明 Mina 刚从雨中回来，但也可能是伞被其他水弄湿了。因此，好的推断要和线索相符，并保留适当的不确定性。",
+          examples: [
+            { label: "文本线索", text: "Mina shook water from her umbrella.", note: "伞上有水，这是文本明确提供的信息。" },
+            { label: "已有知识", text: "People often use umbrellas to stay dry in rain.", note: "我们知道雨天常用伞挡雨。" },
+            { label: "合理推断", text: "Mina may have come in from the rain.", note: "这与线索相符，但不是文本直接证明的唯一解释。" }
+          ],
+          misconception: "推断不是把最先想到的故事当成事实。要区分文本明确说了什么、你知道什么，以及你由此推断了什么。",
+          toy: {
+            title: "线索实验室",
+            instruction: "读完线索，选择最合理、又没有超出证据的推断。",
+            sentence: "The sidewalk is wet. A child is carrying an umbrella.",
+            options: ["It may have rained recently.", "The child is going to become a scientist.", "The sidewalk was painted blue."],
+            answer: 0,
+            success: "推断合理。湿地面和雨伞支持“可能刚下过雨”，但不能证明唯一原因。",
+            failure: "检查结论是否能被文本线索支持。不能把毫无关联的想象当成推断。"
+          },
+          practice: {
+            prompt: "Ava put on her coat, wrapped a scarf around her neck, and stepped outside. Which inference is best supported?",
+            options: ["The weather may be cold.", "Ava is going swimming.", "Ava lost her shoes."],
+            answer: 0,
+            feedback: ["正确。外套和围巾支持天气可能较冷，但不是绝对证明。", "文本没有提供去游泳的线索。", "文本没有提到鞋子。"],
+            transfer: "Sam yawned twice, rubbed his eyes, and closed his book. 推断 Sam 可能处于什么状态？",
+            transferAnswer: "Sam 可能累了或困了。打哈欠、揉眼睛和合上书是支持这个推断的线索。"
+          }
+        },
+        {
+          title: "证据和猜测：结论能走多远？",
+          question: "Ben checked the clock three times and kept looking at the door. 我们能确定他在等谁吗？",
+          explanation: "可靠推断必须与证据强度相匹配。文本可以支持一个范围较宽的结论，却不一定支持非常具体的故事。Ben 反复看钟、看门，支持他可能在等待某人或某件事；但不能据此断定他在等妈妈、老师或快递员。把结论限制在证据能支持的范围内，是推断能力的重要部分。",
+          examples: [
+            { label: "有依据的结论", text: "Ben may be waiting for someone.", note: "看钟和看门都与等待有关。" },
+            { label: "证据不足的结论", text: "Ben is waiting for his uncle from London.", note: "文本没有提到 uncle 或 London。" },
+            { label: "更谨慎的表达", text: "Ben seems to be expecting someone.", note: "seems / may 保留了证据无法完全确定的空间。" }
+          ],
+          misconception: "细节越多不代表推断越好。若文本没有提供支持，具体到姓名、地点、原因的结论可能只是编故事。",
+          toy: {
+            title: "推断边界裁判",
+            instruction: "判断哪一个结论没有超出文本证据。",
+            sentence: "The classroom lights were off, and the door was locked.",
+            options: ["The classroom may be closed.", "The teacher is angry with the students.", "A storm destroyed the school."],
+            answer: 0,
+            success: "判定正确。关灯和锁门支持教室可能关闭，但不说明具体原因。",
+            failure: "结论需要由可见线索支持；不要添加文本没有提供的情节。"
+          },
+          practice: {
+            prompt: "The dog stood by the empty food bowl and wagged its tail. Which conclusion is best supported?",
+            options: ["The dog may want food.", "The dog has learned to read.", "The dog is afraid of thunder."],
+            answer: 0,
+            feedback: ["正确。空碗和狗的行为支持它可能想吃东西。", "没有任何线索支持它会阅读。", "文本没有提到雷声或害怕。"],
+            transfer: "A student looked at the dark clouds and packed a raincoat. 能推断他一定知道会下雨吗？",
+            transferAnswer: "不能确定。他可能认为下雨的可能性较高，所以带上雨衣；线索支持预防准备，不证明他知道未来天气。"
+          }
+        },
+        {
+          title: "原因与结果：先后发生不一定代表因果",
+          question: "The sidewalk was wet, so the children walked slowly. 哪个是原因，哪个是结果？",
+          explanation: "Cause and Effect（因果关系）说明一件事为什么发生，以及它带来了什么结果。because、so、therefore、as a result 等词可能提示因果关系。要注意：两件事先后发生，不自动说明前一件导致后一件。必须检查文本是否给出了合理的因果联系，而不是仅仅看到时间顺序。",
+          examples: [
+            { label: "Cause", text: "The sidewalk was wet.", note: "路面湿滑，是孩子们放慢脚步的原因。" },
+            { label: "Effect", text: "The children walked slowly.", note: "孩子们放慢脚步，是结果。" },
+            { label: "因果连接词", text: "The sidewalk was wet, so the children walked slowly.", note: "so 引出结果。" },
+            { label: "只有先后顺序", text: "The bell rang. Maya opened her notebook.", note: "两件事先后发生，但句子本身没有证明铃声导致她打开笔记本。" }
+          ],
+          misconception: "不要把“先发生”自动等同于“导致”。因果判断需要机制或文本线索支持。",
+          practice: {
+            prompt: "The plants received no water for two weeks, so their leaves became dry. Which is the effect?",
+            options: ["The plants received no water.", "Their leaves became dry.", "Two weeks passed."],
+            answer: 1,
+            feedback: ["这是原因。", "正确。叶子变干是缺水带来的结果。", "这是时间信息，不是句子明确指出的结果。"],
+            transfer: "A strong wind blew, and several branches fell. 仅凭这句话，能确定风导致树枝掉落吗？",
+            transferAnswer: "可以作出有依据的因果推断：强风很可能导致树枝掉落；但若要求严格证明，还需要更多线索，例如树枝折断的描述。"
+          }
+        }
+      ]
     },
     {
       id: "paragraphs",
