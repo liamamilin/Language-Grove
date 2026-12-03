@@ -88,7 +88,7 @@ for (const [quizId, questions] of Object.entries(formalAssessments.weeklyQuizzes
     }
   }
 }
-check(Object.keys(formalAssessments.weeklyQuizzes).length === 3, "The first build must contain exactly three authored weekly quiz banks");
+check(Object.keys(formalAssessments.weeklyQuizzes).length === 6, "The first two build blocks must contain exactly six authored weekly quiz banks");
 check(Object.keys(formalAssessments.biweeklyTests).length === 0, "Cumulative tests must not reuse weekly quiz items as if they were independent test items");
 const programReadiness = assessmentEngine.getProgramReadiness(assessmentProgram, {}, formalAssessments);
 for (const planItem of [...assessmentProgram.weeklyQuizzes, ...assessmentProgram.biweeklyTests]) {
@@ -98,7 +98,7 @@ for (const planItem of [...assessmentProgram.weeklyQuizzes, ...assessmentProgram
   for (const question of assembled.questions) check(question.matchedScopeIds.some(scopeId => planItem.scopeIds.includes(scopeId)), planItem.id + " contains a question outside its scope blueprint");
 }
 check(programReadiness.weekly.length === 37 && programReadiness.tests.length === 14, "Assessment readiness must cover all planned assessments");
-check(programReadiness.weeklyReadyCount === 3, "Exactly the first three weekly quizzes should be ready after this build");
+check(programReadiness.weeklyReadyCount === 6, "Exactly the first six weekly quizzes should be ready after this build");
 check(programReadiness.testReadyCount === 0, "No cumulative test should be ready until its separate item bank exists");
 const sampleWeek = assessmentProgram.weeklyQuizzes[0];
 const sampleAssemblyA = assessmentEngine.assembleAssessment(sampleWeek.scopeIds, {}, sampleWeek.questionTarget, sampleWeek.id, sampleWeek.requiredFormats, formalAssessments, [sampleWeek.id]);
@@ -222,6 +222,18 @@ try {
   const afterFormalQuiz = JSON.parse(memory["language-grove-learning-v2"]);
   check(afterFormalQuiz.formalQuizResults.length === 1 && afterFormalQuiz.formalQuizResults[0].score === 8 && afterFormalQuiz.formalQuizResults[0].total === 8, "Formal Week 1 quiz did not score and persist all response formats");
   check(afterFormalQuiz.skillStats["sentences.core"].distinctQuestionCount >= 8, "Formal quiz responses did not update scope-level evidence");
+  for (const planItem of assessmentProgram.weeklyQuizzes.slice(2,6)) {
+    click({ action: "formal-quiz:" + planItem.id });
+    const assembly = assessmentEngine.assembleAssessment(planItem.scopeIds, {}, planItem.questionTarget, planItem.id, planItem.requiredFormats, formalAssessments, [planItem.id]);
+    check(appNode.innerHTML.includes("WEEKLY QUIZ"), planItem.id + " learner session did not render");
+    for (const question of assembly.questions) {
+      if (question.format === "multiple_choice") click({ formalQuestion: question.id, formalOption: String(question.answer) });
+      else input({ formalAnswer: question.id }, question.acceptedAnswers[0]);
+    }
+    click({ action: "submit-formal-quiz" });
+    const latest = JSON.parse(memory["language-grove-learning-v2"]).formalQuizResults[0];
+    check(latest.quizId === planItem.id && latest.score === latest.total, planItem.id + " did not complete and score all response formats");
+  }
   const writtenMemory = { "language-grove-progress-v1": "{}" };
   const writtenAppNode = {
     innerHTML: "",
