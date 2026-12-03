@@ -20,6 +20,14 @@ const assessmentProgram = context.window.LG_ASSESSMENT_PROGRAM;
 const formalAssessments = context.window.LG_FORMAL_ASSESSMENTS;
 const errors = [];
 const check = (condition, message) => { if (!condition) errors.push(message); };
+const checkDiagramQuestion = (question) => {
+  const slots = question.diagram?.slots;
+  const keys = Array.isArray(slots) ? slots.map(slot => slot?.key) : [];
+  const answers = question.diagramAnswer || {};
+  check(Boolean(question.diagram?.sentence) && Array.isArray(slots) && slots.length >= 3, question.id + " needs a sentence and at least three diagram slots");
+  check(keys.every(key => typeof key === "string" && key.length > 0) && new Set(keys).size === keys.length, question.id + " diagram slots need unique non-empty keys");
+  check(Object.keys(answers).length === keys.length && keys.every(key => typeof answers[key] === "string" && answers[key].length > 0), question.id + " needs one accepted answer for every diagram slot");
+};
 
 check(course && Array.isArray(course.units), "LG_COURSE.units must be an array");
 check(Array.isArray(course.scope) && course.scope.length > 0, "Course scope audit must not be empty");
@@ -84,8 +92,7 @@ for (const [quizId, questions] of Object.entries(formalAssessments.weeklyQuizzes
       check(Array.isArray(question.options) && question.options.length >= 2, question.id + " needs at least two options");
       check(Number.isInteger(question.answer) && question.answer >= 0 && question.answer < (question.options || []).length, question.id + " has an invalid answer index");
     } else if (question.format === "diagramming") {
-      check(Boolean(question.diagram?.sentence) && Array.isArray(question.diagram?.slots) && question.diagram.slots.length === 5, question.id + " needs a five-part sentence diagram");
-      check(Boolean(question.diagramAnswer) && Object.keys(question.diagramAnswer).length === 5 && Object.values(question.diagramAnswer).every(value => typeof value === "string" && value.length > 0), question.id + " needs all five diagram answer fields");
+      checkDiagramQuestion(question);
     } else {
       check(Array.isArray(question.acceptedAnswers) && question.acceptedAnswers.length > 0, question.id + " needs at least one accepted response");
     }
@@ -109,15 +116,14 @@ for (const [testId, questions] of Object.entries(formalAssessments.biweeklyTests
       check(Array.isArray(question.options) && question.options.length >= 2, question.id + " needs at least two options");
       check(Number.isInteger(question.answer) && question.answer >= 0 && question.answer < (question.options || []).length, question.id + " has an invalid answer index");
     } else if (question.format === "diagramming") {
-      check(Boolean(question.diagram?.sentence) && Array.isArray(question.diagram?.slots) && question.diagram.slots.length === 5, question.id + " needs a five-part sentence diagram");
-      check(Boolean(question.diagramAnswer) && Object.keys(question.diagramAnswer).length === 5 && Object.values(question.diagramAnswer).every(value => typeof value === "string" && value.length > 0), question.id + " needs all five diagram answer fields");
+      checkDiagramQuestion(question);
     } else {
       check(Array.isArray(question.acceptedAnswers) && question.acceptedAnswers.length > 0, question.id + " needs at least one accepted response");
     }
   }
 }
-check(Object.keys(formalAssessments.weeklyQuizzes).length === 9, "The first three build blocks must contain exactly nine authored weekly quiz banks");
-check(Object.keys(formalAssessments.biweeklyTests).length === 3, "The first three cumulative test banks must be independently authored");
+check(Object.keys(formalAssessments.weeklyQuizzes).length === 12, "The first four build blocks must contain exactly twelve authored weekly quiz banks");
+check(Object.keys(formalAssessments.biweeklyTests).length === 4, "The first four cumulative test banks must be independently authored");
 const weeklyQuestionIds = new Set(Object.values(formalAssessments.weeklyQuizzes).flat().map(question => question.id));
 for (const question of Object.values(formalAssessments.biweeklyTests).flat()) check(!weeklyQuestionIds.has(question.id), question.id + " must not reuse a weekly quiz item");
 const programReadiness = assessmentEngine.getProgramReadiness(assessmentProgram, {}, formalAssessments);
@@ -128,8 +134,8 @@ for (const planItem of [...assessmentProgram.weeklyQuizzes, ...assessmentProgram
   for (const question of assembled.questions) check(question.matchedScopeIds.some(scopeId => planItem.scopeIds.includes(scopeId)), planItem.id + " contains a question outside its scope blueprint");
 }
 check(programReadiness.weekly.length === 37 && programReadiness.tests.length === 14, "Assessment readiness must cover all planned assessments");
-check(programReadiness.weeklyReadyCount === 9, "Exactly the first nine weekly quizzes should be ready after this build");
-check(programReadiness.testReadyCount === 3, "Exactly the first three cumulative tests should be ready after this build");
+check(programReadiness.weeklyReadyCount === 12, "Exactly the first twelve weekly quizzes should be ready after this build");
+check(programReadiness.testReadyCount === 4, "Exactly the first four cumulative tests should be ready after this build");
 const sampleWeek = assessmentProgram.weeklyQuizzes[0];
 const sampleAssemblyA = assessmentEngine.assembleAssessment(sampleWeek.scopeIds, {}, sampleWeek.questionTarget, sampleWeek.id, sampleWeek.requiredFormats, formalAssessments, [sampleWeek.id]);
 const sampleAssemblyB = assessmentEngine.assembleAssessment(sampleWeek.scopeIds, {}, sampleWeek.questionTarget, sampleWeek.id, sampleWeek.requiredFormats, formalAssessments, [sampleWeek.id]);
@@ -240,7 +246,7 @@ try {
   const afterReviewState = JSON.parse(memory["language-grove-learning-v2"]);
   check(afterReviewState.skillStats[reviewedScopeId].attempts >= 2, "Spaced review did not add new skill-level evidence");
   click({ action: "assessment-center" });
-  check(appNode.innerHTML.includes("已开放正式周测 · Week 1–9") && appNode.innerHTML.includes("8 / 8 道题已备妥") && appNode.innerHTML.includes('data-action="formal-quiz:weekly-09"'), "Formal weekly quiz launch cards did not render all nine weeks");
+  check(appNode.innerHTML.includes("已开放正式周测 · Week 1–9") && appNode.innerHTML.includes("8 / 8 道题已备妥") && appNode.innerHTML.includes('data-action="formal-quiz:weekly-09"') && appNode.innerHTML.includes('data-action="formal-quiz:weekly-12"'), "Formal weekly quiz launch cards did not render all nine weeks");
   click({ action: "formal-quiz:weekly-01" });
   check(appNode.innerHTML.includes("WEEKLY QUIZ") && appNode.innerHTML.includes("提交正式周测"), "Formal weekly quiz session did not render");
   const firstWeek = assessmentEngine.assembleAssessment(assessmentProgram.weeklyQuizzes[0].scopeIds, {}, assessmentProgram.weeklyQuizzes[0].questionTarget, "weekly-01", assessmentProgram.weeklyQuizzes[0].requiredFormats, formalAssessments, ["weekly-01"]);
@@ -252,7 +258,7 @@ try {
   const afterFormalQuiz = JSON.parse(memory["language-grove-learning-v2"]);
   check(afterFormalQuiz.formalQuizResults.length === 1 && afterFormalQuiz.formalQuizResults[0].score === 8 && afterFormalQuiz.formalQuizResults[0].total === 8, "Formal Week 1 quiz did not score and persist all response formats");
   check(afterFormalQuiz.skillStats["sentences.core"].distinctQuestionCount >= 8, "Formal quiz responses did not update scope-level evidence");
-  for (const planItem of assessmentProgram.weeklyQuizzes.slice(2,9)) {
+  for (const planItem of assessmentProgram.weeklyQuizzes.slice(2,12)) {
     click({ action: "formal-quiz:" + planItem.id });
     const assembly = assessmentEngine.assembleAssessment(planItem.scopeIds, {}, planItem.questionTarget, planItem.id, planItem.requiredFormats, formalAssessments, [planItem.id]);
     check(appNode.innerHTML.includes("WEEKLY QUIZ"), planItem.id + " learner session did not render");
@@ -267,7 +273,7 @@ try {
     check(latest.quizId === planItem.id && latest.score === latest.total, planItem.id + " did not complete and score all response formats");
   }
   click({ action: "assessment-center" });
-  check(appNode.innerHTML.includes("CUMULATIVE TESTS") && appNode.innerHTML.includes('data-action="formal-test:test-01"') && appNode.innerHTML.includes('data-action="formal-test:test-03"'), "Ready cumulative test launch cards did not render all three tests");
+  check(appNode.innerHTML.includes("CUMULATIVE TESTS") && appNode.innerHTML.includes('data-action="formal-test:test-01"') && appNode.innerHTML.includes('data-action="formal-test:test-03"') && appNode.innerHTML.includes('data-action="formal-test:test-04"'), "Ready cumulative test launch cards did not render all three tests");
   click({ action: "formal-test:test-01" });
   check(appNode.innerHTML.includes("BIWEEKLY TEST") && appNode.innerHTML.includes("提交阶段测试"), "Cumulative test session did not render");
   const firstTest = assessmentEngine.assembleAssessment(assessmentProgram.biweeklyTests[0].scopeIds, {}, assessmentProgram.biweeklyTests[0].questionTarget, "test-01", assessmentProgram.biweeklyTests[0].requiredFormats, formalAssessments, ["test-01"]);
