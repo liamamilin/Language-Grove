@@ -2,7 +2,7 @@
 
 > Status: first six weekly quizzes and first two cumulative tests are authored and learner-facing; remaining 31 weekly quizzes and 12 cumulative tests still need their own item banks and sessions. The 37-week sequence below is a proposed teaching and assessment arrangement for Language Grove. It is **not** claimed to reproduce Abeka's unpublished week-by-week pacing.
 
-The canonical machine-readable week and test definitions live in `assessment-program.js`. The dashboard reads these definitions and shows how many distinct linked questions are available for each assessment. A form is not marked ready until its pool reaches the target size. It also checks the required response formats. The current 47-question checkpoint bank is multiple-choice only; therefore, despite a few weeks having enough raw items, none of the 37 weekly quizzes or 14 tests is yet formally ready.
+The canonical machine-readable week and test definitions live in `assessment-program.js`. The dashboard reads these definitions and shows how many distinct linked questions are available for each assessment. A form is not marked ready until its pool reaches the target size. It also checks the required response formats. The 47-question checkpoint bank remains a separate multiple-choice diagnostic bank. The first six weekly quizzes and first two cumulative tests now have their own item banks, meet their question-count and response-format requirements, and are available as learner sessions. Current readiness is 6 / 37 weekly quizzes and 2 / 14 cumulative tests.
 
 ## Design rules
 
