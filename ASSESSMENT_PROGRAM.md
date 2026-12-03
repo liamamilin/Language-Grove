@@ -1,8 +1,8 @@
 # Language Grove — 37 Weekly Quizzes & 14 Biweekly Tests
 
-> Status: first fifteen weekly quizzes and first five cumulative tests are authored and learner-facing; remaining 22 weekly quizzes and 9 cumulative tests still need their own item banks and sessions. The 37-week sequence below is a proposed teaching and assessment arrangement for Language Grove. It is **not** claimed to reproduce Abeka's unpublished week-by-week pacing.
+> Status: first eighteen weekly quizzes and first six cumulative tests are authored and learner-facing; remaining 19 weekly quizzes and 8 cumulative tests still need their own item banks and sessions. The 37-week sequence below is a proposed teaching and assessment arrangement for Language Grove. It is **not** claimed to reproduce Abeka's unpublished week-by-week pacing.
 
-The canonical machine-readable week and test definitions live in `assessment-program.js`. The dashboard reads these definitions and shows how many distinct linked questions are available for each assessment. A form is not marked ready until its pool reaches the target size. It also checks the required response formats. The 47-question checkpoint bank remains a separate multiple-choice diagnostic bank. The first fifteen weekly quizzes and first five cumulative tests now have their own independent item banks, meet their question-count and response-format requirements, and are available as learner sessions. Current readiness is 15 / 37 weekly quizzes and 5 / 14 cumulative tests.
+The canonical machine-readable week and test definitions live in `assessment-program.js`. The dashboard reads these definitions and shows how many distinct linked questions are available for each assessment. A form is not marked ready until its pool reaches the target size. It also checks the required response formats. The 47-question checkpoint bank remains a separate multiple-choice diagnostic bank. The first eighteen weekly quizzes and first six cumulative tests now have their own independent item banks, meet their question-count and response-format requirements, and are available as learner sessions. Current readiness is 18 / 37 weekly quizzes and 6 / 14 cumulative tests.
 
 ## Design rules
 
@@ -35,9 +35,9 @@ The weekly quiz is a short retrieval check (target: 8–10 items, 10–15 minute
 | 13 | Parts of speech as contextual functions | Classify a word in context | Sentence roles |
 | 14 | Nouns and pronouns | Identify noun/pronoun functions | Parts of speech |
 | 15 | Verbs, adjectives, adverbs | Distinguish word functions in context | Nouns / pronouns |
-| 16 | Prepositions, conjunctions, interjections | Identify relationships and connectors | Sentence structure |
-| 17 | Parts-of-speech integration | Mixed classification in unfamiliar sentences | All prior word classes |
-| 18 | Action, linking, helping verbs; verb phrases | Identify complete verb groups | Subject / predicate |
+| 16 | Advanced nouns and pronouns | Apply appositives, pronoun case, antecedents, and pronoun agreement | Parts of speech and sentence roles |
+| 17 | Verb forms, tense, and subject–verb agreement | Select forms by tense and match verbs to true subjects | Verb phrases |
+| 18 | Verb spelling, irregular forms, and effective verbs | Apply spelling patterns and choose accurate verbs | Principal parts and tense |
 | 19 | Four principal parts; regular and irregular forms | Select correct verb forms | Helping verbs |
 | 20 | Past, present, future; verb spelling | Tense and form selection | Principal parts |
 | 21 | Subject–verb agreement | Resolve agreement with intervening phrases | Sentence core |
@@ -69,7 +69,7 @@ The source specifies a count of 14 tests, but the public scope sequence does not
 | 03 | After Week 09 | Sentence roles and direct/indirect objects | Parse a new sentence |
 | 04 | After Week 12 | Complements, prepositional objects, diagramming | Integrated sentence analysis |
 | 05 | After Week 15 | Parts of speech | Contextual word classification |
-| 06 | After Week 18 | Verb groups and parts of speech | Analyze verb phrase in a sentence |
+| 06 | After Week 18 | Nouns, pronouns, and verbs | Apply reference, case, agreement, tense, and spelling in context |
 | 07 | After Week 21 | Principal parts, tense, agreement | Edit a short paragraph for verb errors |
 | 08 | After Week 24 | Nouns, noun forms, appositives | Explain form and function |
 | 09 | After Week 27 | Pronouns and modifiers | Edit ambiguous pronouns and modifiers |
@@ -125,6 +125,6 @@ An item without a traceable scope ID and source lesson must not enter a scored a
 
 ## Current implementation boundary
 
-The repository has 47 path-checkpoint questions and a separate formal bank with 121 questions across the first fifteen weekly quizzes (8, 8, 9, followed by twelve banks of 8 items) plus 75 independent questions across the first five cumulative tests (15 each). These sessions are learner-facing and support multiple choice, short answer, constrained editing, and structured diagramming. Attempts are saved locally; incorrect written responses can be reviewed through the spaced-review queue.
+The repository has 47 path-checkpoint questions and a separate formal bank with 145 questions across the first eighteen weekly quizzes (8, 8, 9, followed by fifteen banks of 8 items) plus 90 independent questions across the first six cumulative tests (15 each). These sessions are learner-facing and support multiple choice, short answer, constrained editing, and structured diagramming. Attempts are saved locally; incorrect written responses can be reviewed through the spaced-review queue.
 
-Current readiness is **15 / 37 weekly quizzes** and **5 / 14 biweekly tests**. Cumulative tests have a separate item bank and are not allowed to borrow weekly quiz questions to appear ready. The remaining 22 weekly banks and 9 cumulative test banks still need authored items, scoring, and learner sessions. Do not present the blueprint as a finished assessment program.
+Current readiness is **18 / 37 weekly quizzes** and **6 / 14 biweekly tests**. Cumulative tests have a separate item bank and are not allowed to borrow weekly quiz questions to appear ready. The remaining 19 weekly banks and 8 cumulative test banks still need authored items, scoring, and learner sessions. Do not present the blueprint as a finished assessment program.
