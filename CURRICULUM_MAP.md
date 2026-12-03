@@ -311,6 +311,8 @@
 
 Language Grove 不必机械复制原教材的题目或评分方式，但应提供覆盖同等知识范围的阶段测验、综合测验、写作作品集和最终能力检查。
 
+**当前实现状态：** 上述 37 次 Weekly Quizzes、14 次 Biweekly Tests、5 份 Book Reports 和 1 篇 Research Essay 是最终验收目标；目前仓库已有课时练习与写作任务教学，但尚未建立完整的 37+14 套测评题库、错题复习系统和作品集提交/评分流程。不得把课程范围清单当成已完成的测评功能。
+
 ## 7. 课程来源与边界
 
 - Abeka 2026–2027 Homeschool Scope & Sequence：
