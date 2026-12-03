@@ -92,9 +92,21 @@ Learning paths grow from this question. The curriculum map is the coverage audit
 7. Apostrophes, colons, semicolons, and underlining
 8. Proofreader's marks
 
-Paths 02–08 each include three interactive mini-labs. Path 02 includes a compound-sentence structure map; Path 03 includes a sentence-role map; Path 07 includes a role map showing how an interjection sits outside the main clause.
+**Path 09 — Diction and Word Usage (5 lessons)**
+1. Specific words and avoiding wordiness
+2. Synonyms, antonyms, and homonyms
+3. Dictionary and thesaurus use
+4. Between / among; can / may
+5. Less / fewer; amount / number
 
-The current implementation contains 55 authored lessons and 21 interactive mini-labs across 8 learning paths. These are authored drafts, not yet marked as fully complete. Other paths are mapped but remain planned. The eight-parts-of-speech path is an introductory map; detailed noun forms, pronoun cases, verb forms, comparison, prepositional phrase functions, and conjunction subtypes are developed further in later paths.
+**Path 10 — Inference and Evidence (3 lessons)**
+1. Inference from textual clues
+2. Evidence vs. unsupported guesses
+3. Cause and effect vs. mere sequence
+
+Paths 02–10 each include three interactive mini-labs. Path 02 includes a compound-sentence structure map; Path 03 includes a sentence-role map; Path 07 includes a role map showing how an interjection sits outside the main clause.
+
+The current implementation contains 63 authored lessons and 27 interactive mini-labs across 10 learning paths. These are authored drafts, not yet marked as fully complete. Other paths are mapped but remain planned. The eight-parts-of-speech path is an introductory map; detailed noun forms, pronoun cases, verb forms, comparison, prepositional phrase functions, and conjunction subtypes are developed further in later paths.
 
 The next-lesson action requires the learner to answer the lesson check correctly and complete any associated mini-lab.
 
