@@ -135,7 +135,7 @@ Path 01 includes one interactive mini-lab; Paths 02–09 and 11 each include thr
 
 The current implementation contains 85 authored lessons and 37 interactive mini-labs across all 12 learning paths. This means the first authored teaching pass now exists for every path; it does **not** mean the course has passed final completeness review. The curriculum coverage checkboxes remain open until each requirement is verified against the source, taught with examples, practiced, assessed, and connected to review.
 
-Implemented in this phase: 36 path-checkpoint questions (three per active path), a checkpoint assessment center, local quiz history, an incorrect-answer queue, and a first-pass spaced-review schedule (1 / 3 / 7 / 14 days). See ASSESSMENT_DESIGN.md. This is diagnostic infrastructure, not the complete assessment program.
+Implemented in this phase: 44 path-checkpoint questions (3–5 per active path), a checkpoint assessment center, local quiz history, an incorrect-answer queue, and a first-pass spaced-review schedule (1 / 3 / 7 / 14 days). See ASSESSMENT_DESIGN.md. This is diagnostic infrastructure, not the complete assessment program.
 
 Still outstanding: the full bank of 37 weekly quizzes and 14 biweekly tests, expanded question pools, comprehensive cross-path tests, written-response scoring, and complete portfolio workflows and rubrics for five book reports and one library research essay. The current review queue is browser-local and does not send external reminders.
 
