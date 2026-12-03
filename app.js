@@ -159,8 +159,12 @@ function assessmentCenter() {
   const weeklyPlanRows = programReadiness.weekly.map(item=>'<div class="plan-row"><div><strong>第 '+String(item.week).padStart(2,"0")+' 周 · '+esc(item.title)+'</strong><small>'+esc(item.focus)+'</small></div><span class="plan-status '+(item.ready?"ready":"pending")+'">'+item.poolSize+' / '+item.questionTarget+' 题'+(item.ready?" · 可组卷":" · 还缺 "+item.missingCount+" 题"+(item.missingFormats?.length?"；缺少"+item.missingFormats.map(format=>formatLabel[format]||format).join("、"):""))+'</span></div>').join("");
   const testPlanRows = programReadiness.tests.map(item=>'<div class="plan-row"><div><strong>阶段测试 '+String(item.number).padStart(2,"0")+' · '+esc(item.title)+'</strong><small>第 '+item.weeks.join("、")+' 周范围</small></div><span class="plan-status '+(item.ready?"ready":"pending")+'">'+item.poolSize+' / '+item.questionTarget+' 题'+(item.ready?" · 可组卷":" · 还缺 "+item.missingCount+" 题"+(item.missingFormats?.length?"；缺少"+item.missingFormats.map(format=>formatLabel[format]||format).join("、"):""))+'</span></div>').join("");
   const formalQuizCards = programReadiness.weekly.slice(0,6).map(item=>{
-    const latest=learning.formalQuizResults.find(result=>result.quizId===item.id);
+    const latest=learning.formalQuizResults.find(result=>(!result.assessmentType||result.assessmentType==="weekly")&&result.quizId===item.id);
     return '<article class="formal-quiz-card"><div class="eyebrow">WEEK '+String(item.week).padStart(2,"0")+'</div><h3>'+esc(item.title)+'</h3><p>'+esc(item.focus)+'</p><div class="formal-quiz-meta"><span>'+item.assembledCount+' / '+item.questionTarget+' 道题已备妥</span><span>'+item.requiredFormats.map(format=>formatLabel[format]||format).join(' · ')+'</span></div>'+(latest?'<small>最近成绩：'+latest.score+'/'+latest.total+' · '+formatDate(latest.at)+'</small>':'<small>尚未完成</small>')+(item.ready?'<button class="button" data-action="formal-quiz:'+item.id+'">开始正式周测 →</button>':'<button class="button" disabled>题库准备中</button>')+'</article>';
+  }).join("");
+  const formalTestCards = programReadiness.tests.slice(0,2).map(item=>{
+    const latest=learning.formalQuizResults.find(result=>result.assessmentType==="biweekly"&&result.quizId===item.id);
+    return '<article class="formal-quiz-card"><div class="eyebrow">TEST '+String(item.number).padStart(2,"0")+'</div><h3>'+esc(item.title)+'</h3><p>覆盖第 '+item.weeks.join("、")+' 周的累计知识</p><div class="formal-quiz-meta"><span>'+item.assembledCount+' / '+item.questionTarget+' 道题已备妥</span><span>'+item.requiredFormats.map(format=>formatLabel[format]||format).join(' · ')+'</span></div>'+(latest?'<small>最近成绩：'+latest.score+'/'+latest.total+' · '+formatDate(latest.at)+'</small>':'<small>尚未完成</small>')+(item.ready?'<button class="button" data-action="formal-test:'+item.id+'">开始阶段测试 →</button>':'<button class="button" disabled>独立题库建设中</button>')+'</article>';
   }).join("");
   app.innerHTML = '<div class="back-row">'+button("← 返回课程","home","button secondary")+'<span class="muted">ASSESSMENT & REVIEW</span></div>'+
     '<section class="chapter fade-in"><div class="step-kicker">RETRIEVAL PRACTICE</div><h2>测验与复习中心</h2><p class="chapter-intro">先独立提取知识，再根据错误安排复习。这里的路径检查是第一轮诊断，不等同于完整的周测和阶段考试。</p>'+
@@ -177,7 +181,8 @@ function assessmentCenter() {
     '<details class="plan-details"><summary>查看 37 周测验安排与题库缺口</summary><div class="plan-list">'+weeklyPlanRows+'</div></details>'+
     '<details class="plan-details"><summary>查看 14 次阶段测试安排与题库缺口</summary><div class="plan-list">'+testPlanRows+'</div></details>'+
     '<p class="skill-footnote">题库缺口不是学习者的缺课或未掌握，而是项目尚未编写足够的独立测评题。当前路径检查仍可正常使用。</p></section>'+
-    '<section class="formal-quiz-launch"><div class="section-heading"><div><div class="eyebrow">FORMAL WEEKLY QUIZZES · PHASE 1</div><h2>已开放正式周测 · Week 1–6</h2><p>前六周测验包含选择、简答与编辑修订。每道题都关联到具体课程知识点；提交后会更新诊断并安排错题复习。</p></div></div><div class="formal-quiz-grid">'+formalQuizCards+'</div></section>'+
+    '<section class="formal-quiz-launch"><div class="section-heading"><div><div class="eyebrow">FORMAL WEEKLY QUIZZES · WEEKS 1–6</div><h2>已开放正式周测 · Week 1–6</h2><p>前六周测验包含选择、简答与编辑修订。每道题都关联到具体课程知识点；提交后会更新诊断并安排错题复习。</p></div></div><div class="formal-quiz-grid">'+formalQuizCards+'</div></section>'+
+    '<section class="formal-quiz-launch"><div class="section-heading"><div><div class="eyebrow">CUMULATIVE TESTS</div><h2>阶段测试</h2><p>阶段测试使用独立题库，考查跨周整合与迁移。不会把周测原题重复计入新题数量。</p></div></div><div class="formal-quiz-grid">'+formalTestCards+'</div></section>'+
     '<div class="section-heading"><div><div class="eyebrow">12 PATH CHECKPOINTS</div><h2>路径知识检查</h2><p>每条路径 3–5 道独立检查题。提交后显示解析，答错题自动加入复习队列。</p></div></div>'+
     '<div class="checkpoint-grid">'+course.units.filter(u=>u.status==="active").map(u=>{
       const qs=assessments[u.id]||[];
