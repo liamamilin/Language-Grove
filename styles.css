@@ -277,3 +277,17 @@
 .formal-answer-input:disabled{background:#f2f2ed;color:var(--muted)}
 .formal-question .assessment-explanation small{display:block;margin-top:8px;line-height:1.7}
 @media(max-width:760px){.formal-quiz-launch{padding:19px}.formal-quiz-grid{grid-template-columns:1fr}}
+
+
+/* Structured sentence diagram response */
+.diagram-source{margin:12px 0;padding:12px 14px;background:#f4f3ec;border-left:3px solid var(--green-dark);border-radius:6px;font-size:13px;line-height:1.7;color:var(--ink)}
+.sentence-diagram-builder{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:12px;margin-top:14px}
+.diagram-clause{min-width:0;padding:13px;background:#f8f7f1;border:1px solid var(--line);border-radius:12px;display:grid;gap:8px}
+.diagram-caption{font-size:10px;color:var(--muted);font-weight:700;letter-spacing:.05em;text-transform:uppercase}
+.diagram-part{display:grid;gap:5px;font-size:10px;font-weight:600;color:var(--muted)}
+.diagram-part .formal-answer-input{margin:0;padding:9px 10px;font-size:12px}
+.diagram-rule{height:1px;background:var(--ink);opacity:.35;margin:1px 0}
+.diagram-connector{min-width:100px;max-width:125px}
+.diagram-connector .diagram-part{text-align:center}
+.diagram-connector .formal-answer-input{text-align:center}
+@media(max-width:620px){.sentence-diagram-builder{grid-template-columns:1fr;gap:8px}.diagram-connector{max-width:none;min-width:0}.diagram-connector .diagram-part{text-align:left}}
