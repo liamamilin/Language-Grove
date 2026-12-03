@@ -38,7 +38,9 @@ window.LG_SCOPE_COVERAGE = {
         "w02-q05",
         "w02-q06",
         "w02-q07",
-        "w02-q08"
+        "w02-q08",
+        "w03-q06",
+        "w03-q07"
       ],
       "status": "mapped_pending_review"
     },
@@ -178,10 +180,7 @@ window.LG_SCOPE_COVERAGE = {
           4
         ]
       ],
-      "questions": [
-        "w03-q06",
-        "w03-q07"
-      ],
+      "questions": [],
       "status": "mapped_pending_review"
     },
     {
