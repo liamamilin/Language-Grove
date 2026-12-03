@@ -15,7 +15,7 @@ Learning paths grow from this question. The curriculum map is the coverage audit
 - CURRICULUM_MAP.md: full scope coverage blueprint and acceptance criteria.
 - ASSESSMENT_PROGRAM.md: proposed 37-week quiz sequence and 14-test cumulative assessment blueprint.
 - assessment-program.js: machine-readable week-by-week scope mapping and 14 cumulative test windows.
-- formal-assessments.js: independently authored multi-format banks for the first nine weekly quizzes and first three cumulative tests.
+- formal-assessments.js: independently authored multi-format banks for the first twelve weekly quizzes and first four cumulative tests.
 - ASSESSMENT_DESIGN.md: checkpoint/review behavior, data rules, limitations, and next build sequence.
 - assessment-engine.js: maps checkpoint and formal responses to official scope items, calculates evidence-based skill status, and assembles deterministic assessment forms.
 - SCOPE_COVERAGE_AUDIT.md: verified content additions, remaining gaps, and completion rules.
@@ -30,7 +30,7 @@ Learning paths grow from this question. The curriculum map is the coverage audit
 
 The assessment center tracks evidence at the scope-item level and reports readiness for all 37 weekly quizzes and 14 cumulative tests. Checkpoint, formal quiz, and spaced-review answers update linked skill records. A skill is marked **secure** only after at least three distinct question IDs, at least 80% accuracy across those distinct items, and two consecutive correct responses to different questions. Repeating one review question improves retrieval practice but does not count as independent mastery evidence.
 
-The first nine formal weekly quizzes are learner-facing and contain 73 independently authored questions (8, 8, 9, 8, 8, 8, 8, 8, and 8). The first three cumulative tests have a separate bank of 45 new questions (15 each). All 12 sessions are learner-facing. Week 8 includes structured sentence-diagramming tasks with five answer fields. They mix multiple choice, short answer, and constrained editing tasks. Attempts are saved locally; wrong answers enter the same spaced-review queue, including written-response items. Current readiness is **9 / 37 weekly quizzes** and **3 / 14 cumulative tests**. The cumulative tests have a separate item bank and do not borrow weekly questions to falsely claim readiness.
+The first twelve formal weekly quizzes are learner-facing and contain 97 independently authored questions (8, 8, 9, followed by nine banks of 8). The first four cumulative tests have a separate bank of 60 new questions (15 each). All 16 sessions are learner-facing. Assessment formats include multiple choice, short answer, constrained editing, and structured diagramming. Week 8 diagrams use five clause-structure fields; Week 12 and Test 4 use flexible diagrams with three to six role fields. Attempts are saved locally; wrong answers enter the same spaced-review queue, including written-response items. Current readiness is **12 / 37 weekly quizzes** and **4 / 14 cumulative tests**. The cumulative tests have a separate item bank and do not borrow weekly questions to falsely claim readiness.
 
 ### Authored lessons
 
