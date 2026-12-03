@@ -71,7 +71,7 @@ The blueprint defines:
 
 The deterministic scope-based assembly function and readiness dashboard are implemented. Each weekly quiz reads only its own item bank; cumulative tests read their separate test bank. Readiness requires both the target number of distinct questions and every required response format.
 
-Current status: **15 of 37 weekly quizzes and 5 of 14 cumulative tests are ready and available as learner sessions.** The fifteen weekly banks contain 121 questions total; the five cumulative test banks contain 75 additional independent questions. Weekly and cumulative sessions support multiple choice, short answer, constrained editing, and structured diagramming where required. The remaining 25 weekly banks and 10 cumulative test banks still need authored items. Do not present the blueprint or readiness dashboard as a completed assessment program.
+Current status: **15 of 37 weekly quizzes and 5 of 14 cumulative tests are ready and available as learner sessions.** The fifteen weekly banks contain 121 questions total; the five cumulative test banks contain 75 additional independent questions. Weekly and cumulative sessions support multiple choice, short answer, constrained editing, and structured diagramming where required. The remaining 22 weekly banks and 9 cumulative test banks still need authored items. Do not present the blueprint or readiness dashboard as a completed assessment program.
 
 ## 6. Data integrity rules
 
