@@ -46,6 +46,45 @@ try {
   errors.push("app.js syntax error: " + error.message);
 }
 
+try {
+  const memory = { "language-grove-progress-v1": JSON.stringify({ "sentence-foundation": true }) };
+  const appNode = {
+    innerHTML: "",
+    clickHandler: null,
+    addEventListener(type, handler) { if (type === "click") this.clickHandler = handler; }
+  };
+  const runtimeContext = {
+    window: { ...context.window, scrollTo() {} },
+    document: { querySelector() { return appNode; } },
+    localStorage: {
+      getItem(key) { return memory[key] ?? null; },
+      setItem(key, value) { memory[key] = value; }
+    }
+  };
+  vm.runInNewContext(read("app.js"), runtimeContext, { filename: "app.js" });
+  check(appNode.innerHTML.includes("测验与复习"), "Assessment center entry point did not render");
+  const click = (dataset) => appNode.clickHandler({ target: { closest() { return { dataset }; } } });
+  click({ action: "path-quiz:sentence-foundation" });
+  check(appNode.innerHTML.includes("CHECKPOINT"), "Path checkpoint did not render");
+  click({ quizQuestion: "0", quizOption: "1" });
+  click({ quizQuestion: "1", quizOption: "2" });
+  click({ quizQuestion: "2", quizOption: "0" });
+  click({ action: "submit-quiz" });
+  const afterQuiz = JSON.parse(memory["language-grove-learning-v2"]);
+  check(afterQuiz.quizResults.length === 1 && afterQuiz.quizResults[0].score === 1, "Checkpoint score was not persisted correctly");
+  check(Object.keys(afterQuiz.reviewItems).length === 2, "Incorrect answers were not added to the review queue");
+  check(afterQuiz.completedUnits["sentence-foundation"] === true, "Legacy path progress was not migrated");
+  const firstWrong = afterQuiz.quizResults[0].answers.find((answer) => !answer.correct);
+  click({ action: "start-review" });
+  const correctIndex = afterQuiz.reviewItems[firstWrong.questionId].answer;
+  click({ reviewOption: String(correctIndex) });
+  click({ action: "submit-review" });
+  const afterReview = JSON.parse(memory["language-grove-learning-v2"]).reviewItems[firstWrong.questionId];
+  check(afterReview.intervalDays === 3 && afterReview.correctCount === 1, "Correct review did not advance to the 3-day interval");
+} catch (error) {
+  errors.push("Assessment runtime smoke test failed: " + error.message);
+}
+
 for (const unit of course.units) {
   check(Boolean(unit.id && unit.number && unit.title && unit.question && unit.reason), "Unit " + (unit.id || "(unknown)") + " is missing required metadata");
   if (unit.status === "active") {
