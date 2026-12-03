@@ -10,16 +10,16 @@ Source: https://static.abeka.com/ABeka/InteractivePDF/ScopeSequence/HomeschoolSS
 - 85 authored lessons.
 - 37 interactive mini-labs.
 - 47 independent path-checkpoint questions.
-- 121 independent formal weekly-quiz questions across Weeks 1–15.
-- 75 independent cumulative-test questions across Tests 1–5.
+- 145 independent formal weekly-quiz questions across Weeks 1–18.
+- 90 independent cumulative-test questions across Tests 1–6.
 - Browser-local quiz history and incorrect-answer review with 1 / 3 / 7 / 14-day intervals.
 - Scope-level skill diagnosis from checkpoint, formal quiz, and spaced-review responses.
-- Learner-facing Week 1–15 formal quizzes and Tests 1–5 with multiple-choice, short-answer, constrained editing, and structured diagramming responses.
+- Learner-facing Week 1–18 formal quizzes and Tests 1–6 with multiple-choice, short-answer, constrained editing, and structured diagramming responses.
 - Machine-readable 37-week quiz and 14-test blueprint, deterministic scope-based question assembly, and readiness checks for item count plus response formats.
 
 These counts describe authored software and content. They do not mean that every official scope item has passed final subject-matter review.
 
-The machine-readable mapping is stored in **scope-coverage.js**. It currently contains 50 grouped scope entries, with lesson and assessment-question references where available. All 47 checkpoint questions, 121 formal weekly questions, and 75 cumulative test questions now map to at least one scope item. Of the 50 entries, 42 have linked questions and 8 do not; the 8 include 5 instructional scope gaps and 3 formal-assessment / portfolio requirements. The validator checks that every reference resolves to an existing lesson or question. Entries remain pending review until item-level content and assessment acceptance is complete.
+The machine-readable mapping is stored in **scope-coverage.js**. It currently contains 50 grouped scope entries, with lesson and assessment-question references where available. All 47 checkpoint questions, 145 formal weekly questions, and 90 cumulative test questions now map to at least one scope item. Of the 50 entries, 42 have linked questions and 8 do not; the 8 include 5 instructional scope gaps and 3 formal-assessment / portfolio requirements. The validator checks that every reference resolves to an existing lesson or question. Entries remain pending review until item-level content and assessment acceptance is complete.
 
 ## 2. Where the first teaching pass lives
 
@@ -81,9 +81,9 @@ The official Scope & Sequence lists:
 
 Language Grove now has a machine-readable proposed 37-week schedule and 14 cumulative test windows in **assessment-program.js**, documented in **ASSESSMENT_PROGRAM.md**. This is our proposed teaching plan, not a claim to reproduce Abeka's unpublished week-by-week pacing.
 
-The 47 path-checkpoint questions remain diagnostic checks attached to learning paths. A separate bank in **formal-assessments.js** now contains 121 independent questions for Weeks 1–15 (8, 8, 9, followed by twelve banks of 8 items) and 75 additional independent questions across Tests 1–5 (15 each). These are learner-facing sessions with multiple choice, short answer, constrained editing, and structured sentence-role diagrams. Attempts update scope-level evidence, and incorrect responses enter spaced review.
+The 47 path-checkpoint questions remain diagnostic checks attached to learning paths. A separate bank in **formal-assessments.js** now contains 145 independent questions for Weeks 1–18 (8, 8, 9, followed by fifteen banks of 8 items) and 90 additional independent questions across Tests 1–6 (15 each). These are learner-facing sessions with multiple choice, short answer, constrained editing, and structured sentence-role diagrams. Attempts update scope-level evidence, and incorrect responses enter spaced review.
 
-Current formal readiness is **15 of 37 weekly quizzes** and **5 of 14 cumulative tests**. The 14 tests have a separate item bank; they cannot count weekly quiz items as independent test questions. The remaining 22 weekly quizzes and 9 cumulative tests still need complete item banks and learner sessions.
+Current formal readiness is **18 of 37 weekly quizzes** and **6 of 14 cumulative tests**. The 14-test program has a separate item bank; they cannot count weekly quiz items as independent test questions. The remaining 19 weekly quizzes and 8 cumulative tests still need complete item banks and learner sessions.
 
 ### Writing portfolio
 
@@ -95,7 +95,7 @@ The research essay lessons teach the stages and a five-paragraph structure, but 
 
 Not yet implemented:
 
-- Complete item banks and learner sessions for the remaining 22 weekly quizzes and 9 cumulative biweekly tests.
+- Complete item banks and learner sessions for the remaining 19 weekly quizzes and 8 cumulative biweekly tests.
 - Larger, calibrated question pools and equivalent forms for each concept.
 - Fully populated cumulative retrieval across earlier paths.
 - Freehand diagram drawing beyond the current structured answer fields.
@@ -106,9 +106,9 @@ Not yet implemented:
 
 ## 6. Next acceptance sequence
 
-1. Review technical accuracy and answer keys for the first fifteen formal weekly quizzes and five cumulative tests.
-2. Complete Weeks 16–18 with independent multi-format item banks and learner sessions.
-3. Build the sixth separate cumulative test bank after Week 18 with new items and transfer tasks.
+1. Review technical accuracy and answer keys for the first eighteen formal weekly quizzes and six cumulative tests.
+2. Complete Weeks 19–21 with independent multi-format item banks and learner sessions.
+3. Build the seventh separate cumulative test bank after Week 21 with new items and transfer tasks.
 4. Close the 5 instructional scope entries that still have no linked assessment questions.
 5. Continue through the remaining weekly quizzes and cumulative tests in scope-based blocks.
 6. Implement five Book Report portfolio slots and the research essay workspace.
