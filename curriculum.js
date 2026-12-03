@@ -321,7 +321,6 @@ window.LG_COURSE = {
             { label: "代词也可以作直接宾语", text: "The coach praised them.", note: "praised whom? them。them 是 Objective Case Pronoun，作 Direct Object。" },
             { label: "不带直接宾语的动词", text: "The baby slept.", note: "slept 后面没有 Direct Object；句子仍然完整。" }
           ],
-          misconception: "不要把动词后面的第一个名词一律判成 Direct Object。先判断它是不是介词的宾语，或是不是在说明主语的身份、性质。",
           toy: {
             title: "宾语捕捉器",
             instruction: "找出动作直接指向的对象。不要抓主语，也不要抓介词短语里的名词。",
@@ -376,7 +375,7 @@ window.LG_COURSE = {
             answer: 2,
             feedback: ["这是 Subject。", "is 是 Linking Verb。", "正确。a dentist 说明 Her brother 的身份，是 Predicate Nominative。"],
             transfer: "判断 The soup became dinner. 中的 dinner 是什么成分。",
-            transferAnswer: "dinner 是 Predicate Nominative：它把 soup 重新说明为 dinner。"
+            transferAnswer: "the team captain 是 Predicate Nominative：它重新说明 Her sister 的身份。"
           }
         },
         {
@@ -430,11 +429,13 @@ window.LG_COURSE = {
           title: "把句子里的角色放回同一张结构图",
           question: "Maya sent her cousin a postcard from camp. 怎样同时区分主语、动词、两个宾语和介词宾语？",
           explanation: "现在可以把不同成分放在一起分析。先找句子主干：谁做了什么？再看动作涉及的直接对象、接收者，以及介词短语补充的关系信息。一个名词的身份取决于它在当前结构中承担的工作，不取决于它本身是不是“人”或“物”。",
-          diagram: {
-            left: { label: "Sentence Subject", subject: "Maya", predicate: "sent" },
-            connector: "sent →",
-            right: { label: "Complements & Phrase", subject: "her cousin (Indirect Object)", predicate: "a postcard (Direct Object) · from camp (Prepositional Phrase)" }
-          },
+          roleMap: [
+            { role: "Subject", value: "Maya" },
+            { role: "Verb", value: "sent" },
+            { role: "Indirect Object", value: "her cousin" },
+            { role: "Direct Object", value: "a postcard" },
+            { role: "Object of Preposition", value: "camp (after from)" }
+          ],
           examples: [
             { label: "Subject + Verb", text: "Maya sent", note: "Maya 是 Subject；sent 是 Verb。" },
             { label: "Indirect + Direct Object", text: "her cousin a postcard", note: "her cousin 是接收者；a postcard 是发送的东西。" },
