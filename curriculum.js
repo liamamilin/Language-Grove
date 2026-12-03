@@ -1424,10 +1424,138 @@ window.LG_COURSE = {
       number: "09",
       title: "怎样选到更准确的词？",
       question: "意思相近的词，为什么不能在所有场合互换？",
-      reason: "句子结构正确，并不保证意思准确；还要选择具体、符合语境、符合习惯用法的词。",
-      status: "planned",
+      reason: "句子结构正确，并不保证意思准确。读者还需要具体、符合语境、符合习惯用法的词；选词时要兼顾意义、语气和使用场景。",
+      status: "active",
       lessonCount: 5,
-      topics: ["Specific Words", "Synonyms / Homonyms / Antonyms", "Dictionary", "Thesaurus", "Between / Among", "Can / May", "Less / Fewer", "Amount / Number"]
+      topics: ["Specific Words", "Avoid Wordiness", "Synonyms", "Homonyms", "Antonyms", "Dictionary", "Thesaurus", "Between / Among", "Can / May", "Less / Fewer", "Amount / Number"],
+      lessons: [
+        {
+          title: "具体的词，怎样减少读者猜测？",
+          question: "The thing was good. 为什么不如 The lemonade tasted tart. 清楚？",
+          explanation: "准确选词首先要让读者知道你指的是什么、发生了什么、有什么特点。thing、good、nice 这类宽泛词在某些语境中有用，但如果它们没有提供足够信息，就需要换成更具体的名词、动词或形容词。Avoid Wordiness（避免冗余）也属于表达准确性：删掉不增加意思的重复词，但不要为了短而删掉必要信息。",
+          examples: [
+            { label: "模糊表达", text: "The thing was good.", note: "thing 和 good 都很宽泛，读者不知道具体是什么、好在哪里。" },
+            { label: "具体表达", text: "The lemonade tasted tart.", note: "lemonade 指明对象；tart 描述具体味道。" },
+            { label: "冗长表达", text: "At this point in time, we should begin.", note: "at this point in time 可以压缩成 now。" },
+            { label: "简洁准确", text: "We should begin now.", note: "保留了核心意思，删掉没有增加信息的词。" }
+          ],
+          misconception: "具体不等于堆砌形容词，简洁也不等于删掉细节。选词标准是信息是否准确、是否足够，而不是句子越短越好。",
+          toy: {
+            title: "模糊句子清晰化",
+            instruction: "选择更具体、能让读者直接想象画面的表达。",
+            sentence: "The animal moved quickly.",
+            options: ["The thing went fast.", "The fox darted across the field.", "The animal did a movement."],
+            answer: 1,
+            success: "表达升级。fox 指明对象，darted 传达快速动作，across the field 补充路径。",
+            failure: "更具体的表达应减少猜测，而不是换成更模糊或更冗长的词。"
+          },
+          practice: {
+            prompt: "哪一句最能避免不必要的冗余？",
+            options: ["We returned back to the house.", "We returned to the house.", "We went back again to return to the house."],
+            answer: 1,
+            feedback: ["returned 已经包含“回去”的意思，back 通常多余。", "正确。句子保留了完整意思，没有重复表达。", "多个词重复表达同一个动作。"],
+            transfer: "把 due to the fact that it rained 压缩成更直接的表达。",
+            transferAnswer: "because it rained。because 保留原因关系，去掉冗长结构。"
+          }
+        },
+        {
+          title: "近义词、反义词和同形同音词",
+          question: "big 和 large 意思相近，为什么有时不能直接替换？",
+          explanation: "Synonyms（近义词）意义相近，但语气、搭配或使用场景可能不同；Antonyms（反义词）表达相反或对立的意义；Homonyms（同形/同音异义词）在发音或拼写相同的情况下可能有不同意思。认识这些关系能帮助我们理解词义、避免误读，也能在写作时选择更合适的表达。",
+          examples: [
+            { label: "Synonyms", text: "big / large", note: "意义接近，但固定搭配和语气不一定完全相同。" },
+            { label: "Antonyms", text: "ancient / modern", note: "在描述时代特征时表达相反意义。" },
+            { label: "Homonyms", text: "bat", note: "可以指一种动物，也可以指球棒；要结合语境判断。" },
+            { label: "语气差异", text: "slim / skinny", note: "都可能描述身材瘦，但语气和褒贬色彩不同。" }
+          ],
+          misconception: "近义词不是完全相同的词；同形同音异义词也不能只靠字典中的第一个释义来判断。上下文会限定词义。",
+          toy: {
+            title: "词义配对实验室",
+            instruction: "句子在描述一只蝙蝠。选择 bat 在这里的意思。",
+            sentence: "A bat flew out of the cave at dusk.",
+            options: ["一种动物", "一种球棒", "一种乐器"],
+            answer: 0,
+            success: "判断正确。flew out of the cave 提供了语境线索，说明 bat 是动物。",
+            failure: "观察 flew、cave 等上下文线索；它们指向会飞的动物。"
+          },
+          practice: {
+            prompt: "Which pair contains antonyms?",
+            options: ["tiny / small", "begin / start", "ancient / modern"],
+            answer: 2,
+            feedback: ["tiny 和 small 是近义词。", "begin 和 start 是近义词。", "正确。ancient 与 modern 在时间特征上形成对立。"],
+            transfer: "解释 bat 在 The player swung the bat. 中的意思，并指出线索。",
+            transferAnswer: "bat 指球棒。player 和 swung 提示这是运动场景中的器材。"
+          }
+        },
+        {
+          title: "字典和同义词词典：怎样查到真正需要的信息？",
+          question: "查到一个单词的中文意思，为什么有时仍然不知道怎样正确使用它？",
+          explanation: "Dictionary（字典）不仅提供释义，还可能给出 pronunciation（发音）、part of speech（词类）、不同义项、usage labels（使用标记）和例句。Thesaurus（同义词词典）帮助寻找近义词或反义词，但它不能替你判断哪个词最适合当前语境。查词时先确认词类和义项，再看例句与搭配；使用同义词词典时，必须回到上下文验证。",
+          examples: [
+            { label: "Dictionary entry", text: "record", note: "先看发音、词类和具体义项；record 作名词和动词时重音与发音可能不同。" },
+            { label: "Part of Speech", text: "light (noun / adjective / verb)", note: "同一个拼写可以有不同词类，需按当前句子选择义项。" },
+            { label: "Thesaurus", text: "happy → glad / cheerful / delighted", note: "候选词语气和强度不同，不能在所有句子中机械替换。" }
+          ],
+          misconception: "不要看到一个同义词就直接替换原词。必须检查词类、搭配、语气、具体义项和例句。",
+          practice: {
+            prompt: "使用字典查一个陌生词时，哪一步最有助于避免选错意思？",
+            options: ["只看第一个中文释义", "核对词类、当前义项和例句", "只记住单词长度"],
+            answer: 1,
+            feedback: ["同一个词可能有多个义项，第一个不一定适合当前语境。", "正确。词类、义项和例句共同帮助判断用法。", "单词长度不能说明它的意思或用法。"],
+            transfer: "你想把 happy 换成 delighted，应该检查什么？",
+            transferAnswer: "检查句子语境、词类、情绪强度和搭配；delighted 通常比 happy 表达更强烈的愉悦。"
+          }
+        },
+        {
+          title: "Between、among、can、may：相近用法怎样区分？",
+          question: "为什么 between 和 among 不能只靠“两个或三个”机械区分？",
+          explanation: "Between 常用于分别考虑两个或多个明确对象之间的关系；among 常用于把对象看作一个群体。Can 常表示能力，也可用于日常请求；may 常表示许可或可能性，在正式请求许可时尤其常见。实际英语使用存在重叠，学习时先掌握教材中的典型区别，再根据语境判断。",
+          examples: [
+            { label: "Between", text: "The agreement is between the three schools.", note: "这里强调三所学校之间分别建立的关系；between 不只限于两个对象。" },
+            { label: "Among", text: "She felt comfortable among friends.", note: "friends 被看作一个群体。" },
+            { label: "Can", text: "Can you swim?", note: "询问能力。" },
+            { label: "May", text: "May I leave the room?", note: "礼貌地请求许可。" }
+          ],
+          misconception: "不要把 between = 两个、among = 三个当作绝对规则。真正重要的是把对象作为独立关系来考虑，还是作为群体来考虑。",
+          practice: {
+            prompt: "在 May I borrow your pencil? 中，may 表达什么？",
+            options: ["身体能力", "请求许可", "过去时间"],
+            answer: 1,
+            feedback: ["能力通常可以用 can 表达。", "正确。may 在这里用于礼貌地请求许可。", "may 不是过去时标记。"],
+            transfer: "选择更合适的词：The prize was divided ___ the four winners.",
+            transferAnswer: "among。这里把四位获奖者看作一个群体进行分配；在强调各方之间的具体分配关系时，也可能使用 between。"
+          }
+        },
+        {
+          title: "Less、fewer、amount、number：数量词怎样搭配？",
+          question: "为什么 fewer books 和 less water 更自然？",
+          explanation: "Fewer 通常修饰可以逐个计数的复数名词；less 通常修饰不可数名词或整体数量。Number 常与可数名词搭配；amount 常与不可数名词搭配。判断前先看名词能否自然地逐个计数：books、apples 是可数；water、sand、time（作为整体时）通常不可数。实际英语中，时间、金钱、距离等度量单位有时会使用 less，不必把规则扩大成没有例外的绝对命令。",
+          examples: [
+            { label: "Fewer + count nouns", text: "fewer books · fewer apples", note: "书和苹果可以逐个计数。" },
+            { label: "Less + noncount nouns", text: "less water · less sand", note: "水和沙通常作为整体数量看待。" },
+            { label: "Number", text: "the number of students", note: "students 是可数复数名词。" },
+            { label: "Amount", text: "the amount of water", note: "water 是不可数名词。" }
+          ],
+          misconception: "不要只看名词后面有没有 -s。先判断名词在当前语境中是可数还是不可数，再选择 fewer / less、number / amount。",
+          toy: {
+            title: "数量词分拣器",
+            instruction: "给可数名词 books 选择合适的数量词。",
+            sentence: "There are ___ books on the shelf.",
+            options: ["less", "fewer", "amount of"],
+            answer: 1,
+            success: "分拣正确。books 可以逐个计数，使用 fewer。",
+            failure: "books 是可数复数名词，检查哪一个词通常修饰可数项目。"
+          },
+          practice: {
+            prompt: "选择正确表达：The ___ of traffic increased.",
+            options: ["number", "amount"],
+            answer: 1,
+            feedback: ["traffic 通常作为不可数整体来理解。", "正确。amount of traffic 表示交通流量的总量。"],
+            transfer: "改正：We need less chairs for the meeting.",
+            transferAnswer: "We need fewer chairs for the meeting. chairs 是可数复数名词。"
+          }
+        }
+      ]
     },
     {
       id: "inference",
