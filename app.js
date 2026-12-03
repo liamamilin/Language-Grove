@@ -427,14 +427,23 @@ app.addEventListener("click",e=>{
 app.addEventListener("input",e=>{
  const target=e.target;
  if(target?.dataset?.formalAnswer!==undefined){
-   view.formalQuizAnswers[target.dataset.formalAnswer]=target.value;
+   const question=(view.formalQuizQuestions||[]).find(item=>item.id===target.dataset.formalAnswer);
+   if(question?.format==="diagramming"){
+     view.formalQuizAnswers[target.dataset.formalAnswer]={...(view.formalQuizAnswers[target.dataset.formalAnswer]||{}),[target.dataset.formalPart]:target.value};
+   }else{
+     view.formalQuizAnswers[target.dataset.formalAnswer]=target.value;
+   }
    const submit=app.querySelector('[data-action="submit-formal-quiz"]');
    if(submit)submit.disabled=!(view.formalQuizQuestions||[]).every(question=>formalAnswerComplete(question,view.formalQuizAnswers[question.id]));
  }
  if(target?.dataset?.reviewAnswer!==undefined){
-   view.reviewAnswer=target.value;
-   const submit=app.querySelector('[data-action="submit-review"]');
    const item=learning.reviewItems[view.reviewQueue[view.reviewIndex]];
+   if(item?.format==="diagramming"){
+     view.reviewAnswer={...(view.reviewAnswer&&typeof view.reviewAnswer==="object"?view.reviewAnswer:{}),[target.dataset.reviewPart]:target.value};
+   }else{
+     view.reviewAnswer=target.value;
+   }
+   const submit=app.querySelector('[data-action="submit-review"]');
    if(submit)submit.disabled=!item||!formalAnswerComplete(item,view.reviewAnswer);
  }
 });
