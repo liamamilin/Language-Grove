@@ -1216,10 +1216,189 @@ window.LG_COURSE = {
       number: "08",
       title: "书面语言怎样让读者读得准确？",
       question: "当声音变成文字，读者怎样知道句子边界、语气、引用和专有名称？",
-      reason: "口头表达可以借助语调和停顿；书面表达需要共享的大小写和标点约定来减少误读。",
-      status: "planned",
+      reason: "口头表达可以借助语调和停顿；书面表达需要共享的大小写和标点约定来减少误读。这里有些规则来自约定，不能只靠因果推导，需要明确学习并记忆。",
+      status: "active",
       lessonCount: 8,
-      topics: ["Capitalization", "Periods / Question Marks / Exclamation Points", "Quotation Marks", "Commas", "Apostrophes", "Colons", "Semicolons", "Underlining", "Proofreader’s Marks"]
+      topics: ["Capitalization", "Periods / Question Marks / Exclamation Points", "Quotation Marks", "Commas", "Apostrophes", "Colons", "Semicolons", "Underlining / Italics", "Proofreader’s Marks"],
+      lessons: [
+        {
+          title: "句子从哪里开始？大小写怎样标出边界？",
+          question: "为什么句子开头通常大写，而句子里的普通单词不需要全部大写？",
+          explanation: "Capitalization（大写规则）是一套读者共享的书写约定。句子的第一个词通常大写；直接引语的第一个词也通常大写；代词 I 无论出现在句子什么位置都大写。大写帮助读者识别句子起点、特定名称和固定写法。这些规则主要需要记忆，不是每一条都能从句子意思推导出来。",
+          examples: [
+            { label: "句首", text: "Tomorrow we will visit the museum.", note: "句子的第一个词 Tomorrow 大写。" },
+            { label: "代词 I", text: "My brother and I play chess.", note: "I 无论位于句首还是句中，都大写。" },
+            { label: "直接引语", text: "She said, “Please wait here.”", note: "直接引语以大写字母开头。" }
+          ],
+          misconception: "不要把所有看起来重要的词都大写。句首、专有名称和特定约定需要大写；普通名词通常不大写。",
+          toy: {
+            title: "大小写巡逻队",
+            instruction: "找出句子中必须大写、却被写成小写的代词。",
+            sentence: "my sister and i went home.",
+            options: ["my", "sister", "i"],
+            answer: 2,
+            success: "巡逻正确。代词 I 在任何位置都必须大写。",
+            failure: "检查专门的代词 I；它不是普通的小写字母 i。"
+          },
+          practice: {
+            prompt: "选择符合标准书写规则的句子。",
+            options: ["My friend and i went home.", "My friend and I went home.", "my Friend and I went home."],
+            answer: 1,
+            feedback: ["I 必须大写。", "正确。句首 My 大写，代词 I 也大写。", "句首需要大写，但 friend 是普通名词，不应无故大写。"],
+            transfer: "改正：yesterday, emma told me, “i am ready.”",
+            transferAnswer: "Yesterday, Emma told me, “I am ready.” 句首、专有姓名和代词 I 都需要大写。"
+          }
+        },
+        {
+          title: "哪些名称必须大写？",
+          question: "为什么 Monday、Seattle、Mrs. Green 要大写，而 season、city、teacher 通常不用？",
+          explanation: "Proper Nouns（专有名词）指特定的人、地点、组织、节日或事物名称，通常首字母大写。常见规则包括：人名、头衔放在人名前、星期、月份、节日、街道/城市/州/国家、河流/海洋，以及由专有名词形成的 Proper Adjectives。家庭称谓作为姓名使用时大写（I asked Mother.）；前面有 my 等限定词时通常小写（I asked my mother.）。Abeka 的基督教书写规范还要求大写 God、Bible 以及指代 God 的特定词语；其他风格指南可能不同。",
+          examples: [
+            { label: "人名与头衔", text: "Dr. Green teaches Emma.", note: "Dr. 位于姓名前；Green 和 Emma 是专有姓名。" },
+            { label: "星期、月份、节日", text: "We will meet on Friday in July.", note: "Friday、July 大写；seasons 通常小写。" },
+            { label: "地理名称", text: "the Pacific Ocean · Seattle · Washington", note: "特定海洋、城市、州名称大写。" },
+            { label: "家庭称谓", text: "I asked Mother. / I asked my mother.", note: "作为称呼代替姓名时大写；由 my 限定时通常小写。" }
+          ],
+          misconception: "专有名词不是“看起来重要的名词”，而是特定名称。普通的 month、river、teacher 不因为重要就大写。",
+          practice: {
+            prompt: "选择大小写正确的一组。",
+            options: ["the pacific ocean", "the Pacific Ocean", "The Pacific ocean"],
+            answer: 1,
+            feedback: ["Pacific 和 Ocean 都属于专有名称的一部分，需要大写。", "正确。Pacific Ocean 是特定海洋名称。", "Ocean 也属于名称的一部分，应大写。"],
+            transfer: "改正：we visited grandma in june.",
+            transferAnswer: "We visited Grandma in June. 句首和月份大写；Grandma 在这里作为称呼使用。"
+          }
+        },
+        {
+          title: "标题为什么有自己的大写规则？",
+          question: "为什么书名 The Secret Garden 中，the、secret、garden 的大小写不能随意处理？",
+          explanation: "英文标题通常遵循 Title Capitalization（标题式大写）。在 Abeka 教学约定中，标题的第一个词、最后一个词和重要词大写；较短的冠词、介词和连词通常小写，除非它们位于标题开头或结尾。人名前的头衔大写；直接称呼中代替姓名使用的头衔也大写。不同出版风格会有细节差异，本课程先按教材所教的规则练习。",
+          examples: [
+            { label: "书名", text: "The Secret Garden", note: "The 是标题首词；Secret 和 Garden 是重要词。" },
+            { label: "短介词", text: "A Walk in the Woods", note: "in 是短介词，通常小写。" },
+            { label: "头衔", text: "President Lincoln · Thank you, Doctor.", note: "头衔在人名前或作为直接称呼时大写。" }
+          ],
+          misconception: "不要把标题中的每个词都大写，也不要把标题中所有短词都小写。首词、末词和重要词需要大写。",
+          practice: {
+            prompt: "选择符合标题式大写的写法。",
+            options: ["the wind in the willows", "The Wind in the Willows", "The wind In The Willows"],
+            answer: 1,
+            feedback: ["标题首词和重要词需要大写。", "正确。The、Wind、Willows 大写；短介词 in 小写。", "in 不应无故大写，第二个 The 也不应大写。"],
+            transfer: "把 a wrinkle in time 改成标题式大写。",
+            transferAnswer: "A Wrinkle in Time。A 是首词，Wrinkle 和 Time 是重要词，in 是短介词。"
+          }
+        },
+        {
+          title: "句号、问号和感叹号：句子如何告诉读者语气？",
+          question: "读者看不到说话者的声音，怎样知道一句话已经结束、是在提问还是在感叹？",
+          explanation: "Period（句号）通常结束陈述句、祈使句，也用于姓名首字母、尊称缩写和某些缩略语。Question Mark（问号）结束直接提问。Exclamation Point（感叹号）表达强烈情绪或强调。标点不能只根据句子里有没有疑问词判断；要看整句话的交际功能。间接疑问句通常不以问号结束，例如 I wonder where he went.",
+          examples: [
+            { label: "Period", text: "The library closes at six.", note: "陈述一个信息，以句号结束。" },
+            { label: "Question Mark", text: "When does the library close?", note: "直接提出问题，以问号结束。" },
+            { label: "Exclamation Point", text: "What a wonderful surprise!", note: "表达强烈惊喜。" },
+            { label: "Indirect Question", text: "I wonder when the library closes.", note: "整句是在陈述“我想知道”，不是直接提问。" }
+          ],
+          misconception: "间接疑问句里即使出现 when、where、why，也不一定使用问号。看整句是在问别人，还是在陈述一个想法。",
+          practice: {
+            prompt: "选择正确的标点：I wonder where the bus is___",
+            options: [".", "?", "!"],
+            answer: 0,
+            feedback: ["正确。整句是在陈述 I wonder，不是直接向别人提问。", "这里不是直接疑问句。", "句子没有表达强烈感叹。"],
+            transfer: "给句子加标点：Could you tell me when the store opens",
+            transferAnswer: "Could you tell me when the store opens? 这是一个直接请求/提问，整句以问号结束。"
+          }
+        },
+        {
+          title: "引号：怎样准确标出别人说过的话？",
+          question: "读者怎样知道哪些词是说话者原话，而不是作者转述？",
+          explanation: "Quotation Marks（引号）用于标出直接引语，也用于某些短篇作品标题。直接引语要保留说话者实际说出的内容；引述语与说话者说明部分之间的逗号、句号和问号按美式书写约定放置。直接引语的第一个词通常大写。书籍、报纸、杂志、长篇作品通常使用斜体或手写下划线；诗歌、歌曲、短篇文章等短作品标题常使用引号。",
+          examples: [
+            { label: "直接引语", text: "Maya said, “I found the key.”", note: "引号内是 Maya 的原话。" },
+            { label: "引语在前", text: "“I found the key,” Maya said.", note: "逗号放在美式引号内。" },
+            { label: "短作品标题", text: "We read “The Road Not Taken.”", note: "诗歌标题使用引号。" }
+          ],
+          misconception: "不要把直接引语和间接转述混在一起。She said that she was ready. 是转述，不需要用引号框住整句。",
+          toy: {
+            title: "引语边界修复器",
+            instruction: "选择正确标出直接引语的句子。",
+            sentence: "Maya said, I am ready.",
+            options: ["Maya said, “I am ready.”", "Maya said “I am ready”.", "“Maya said, I am ready.”"],
+            answer: 0,
+            success: "修复成功。引号准确框住 Maya 说出的原话。",
+            failure: "引号应该只框住直接引语；说话者说明部分不放进引号里。"
+          },
+          practice: {
+            prompt: "选择直接引语标点正确的一项。",
+            options: ["“Please sit down”, the teacher said.", "“Please sit down,” the teacher said.", "Please “sit down,” the teacher said."],
+            answer: 1,
+            feedback: ["美式书写中，逗号放在结束引号内。", "正确。引语末尾的逗号放在引号内。", "引号没有正确框住完整的直接引语。"],
+            transfer: "把 The coach said, We are ready. 改成直接引语。",
+            transferAnswer: "The coach said, “We are ready.” 引号框住 coach 的原话，首词 We 大写。"
+          }
+        },
+        {
+          title: "逗号：怎样标出停顿、列表和句子连接？",
+          question: "为什么逗号有时分隔物品，有时放在句首短语后，有时出现在两个完整句子之间？",
+          explanation: "Comma（逗号）有多种约定用途，必须结合结构判断。常见情况包括：列举三个或更多项目；两个或更多并列形容词之间；并列连词连接两个 Independent Clauses 时，连词前；句首从属分句或引导词之后；直接称呼前后；直接引语与说话者说明之间；城市与州、日期与地址的组成部分之间；友好信件称呼和结尾格式中。逗号不是“哪里想停顿就放哪里”，要先识别结构。",
+          examples: [
+            { label: "列举", text: "We packed apples, bread, and water.", note: "逗号分隔列表中的项目。" },
+            { label: "句首从属分句", text: "When the bell rang, the students left.", note: "句首 Dependent Clause 结束后使用逗号。" },
+            { label: "并列句", text: "The rain stopped, and the sun appeared.", note: "两个 Independent Clauses 由 and 连接，and 前加逗号。" },
+            { label: "直接称呼", text: "Maya, please close the door.", note: "Maya 是被直接称呼的人，与句子主体隔开。" },
+            { label: "城市与州", text: "Portland, Oregon", note: "城市与州之间使用逗号。" }
+          ],
+          misconception: "两个独立分句之间不能只用逗号连接；那会形成 Comma Splice。逗号需要与并列连词、分号或句号等结构配合。",
+          practice: {
+            prompt: "选择逗号使用正确的句子。",
+            options: ["Because it was late we went home.", "Because it was late, we went home.", "Because, it was late we went home."],
+            answer: 1,
+            feedback: ["句首从属分句结束后需要逗号。", "正确。Because it was late 是句首从属分句。", "逗号不应放在 Because 和它引出的从句之间。"],
+            transfer: "给直接称呼加逗号：Please listen, children.",
+            transferAnswer: "Please listen, children. children 是直接称呼，放在句末时前面用逗号隔开。"
+          }
+        },
+        {
+          title: "撇号、冒号、分号和作品标题格式",
+          question: "为什么 it's、its、dogs' 和 dog's 不能互换？",
+          explanation: "Apostrophe（撇号）常用于 Contractions（缩写形式）和 Possessives（所有格）。it's = it is 或 it has；its 表示所属。单数名词所有格通常加 's；以 s 结尾的规则复数名词所有格通常只加撇号；不规则复数名词所有格通常加 's。Colon（冒号）在本课程范围内用于圣经章节/节编号、书面时间和商务信件称呼之后。Semicolon（分号）可连接关系紧密、没有并列连词连接的两个独立分句；过渡词 however、therefore 等前面常用分号，后面用逗号。作品标题在手写作业中可按教材要求使用下划线；数字排版通常使用斜体。",
+          examples: [
+            { label: "Contraction", text: "it's = it is / it has", note: "撇号代替被省略的字母。" },
+            { label: "Possessive", text: "the dog's collar · the dogs' collars · the children's books", note: "所有格形式取决于名词的单复数形式。" },
+            { label: "Colon", text: "The meeting begins at 3:30. / John 3:16", note: "时间与圣经章节/节编号使用冒号。" },
+            { label: "Semicolon", text: "The road was icy; therefore, we drove slowly.", note: "therefore 前用分号，后面用逗号。" },
+            { label: "Long work title", text: "Charlotte's Web", note: "手写时可按教材要求加下划线；排版时通常用斜体。" }
+          ],
+          misconception: "撇号不是复数标记：apple's 通常表示一个苹果的所属关系，不是 apples 的复数。it's 和 its 的区别也不能靠发音判断。",
+          practice: {
+            prompt: "选择正确表达“狗的项圈”的形式。",
+            options: ["the dogs collar", "the dog's collar", "the dogs' collar"],
+            answer: 1,
+            feedback: ["缺少所有格标记。", "正确。dog 是单数名词，所有格通常加 's。", "dogs' 表示多个 dogs 的所有格。"],
+            transfer: "选择正确形式：The cat cleaned ___ paws. (its / it's)",
+            transferAnswer: "its。这里表示猫的爪子；it's 是 it is 或 it has 的缩写。"
+          }
+        },
+        {
+          title: "校对符号：怎样把错误变成明确的修改动作？",
+          question: "当一篇文章有拼写、标点或格式问题，怎样让修改者准确知道要改哪里？",
+          explanation: "Proofreader's Marks（校对符号）是编辑和校对时使用的一套视觉约定。不同教材或出版规范可能略有差异，但常见动作包括：删除多余内容、插入遗漏内容、交换相邻字母或词语、补大写、改小写、添加标点、分段或合并不必要的空格。学习时要把符号看成“修改指令”，而不是装饰性记号。具体符号形状需要按教材图例记忆。",
+          examples: [
+            { label: "Delete", text: "删除符号", note: "表示去掉多余的字母、词或标点。" },
+            { label: "Insert", text: "插入符号", note: "表示在指定位置补入遗漏的字母、词或标点。" },
+            { label: "Transpose", text: "交换符号", note: "表示交换字母或词语的顺序。" },
+            { label: "Capitalize / Lowercase", text: "改大小写", note: "表示把字母改为大写或小写。" }
+          ],
+          misconception: "校对符号的形状是人为约定，不能只靠猜测。要先学会符号对应的修改动作，再练习在稿件中定位它。",
+          practice: {
+            prompt: "如果句子中多打了一个 the，校对者应该使用哪种修改动作？",
+            options: ["Delete", "Insert", "Transpose"],
+            answer: 0,
+            feedback: ["正确。多余的词应删除。", "Insert 用于补入缺失内容。", "Transpose 用于交换顺序。"],
+            transfer: "如果句子漏掉了句号，应使用哪类校对动作？",
+            transferAnswer: "Insert / Add Punctuation：在句末补入句号。"
+          }
+        }
+      ]
     },
     {
       id: "diction",
