@@ -1347,7 +1347,11 @@ window.LG_COURSE = {
             { label: "句首从属分句", text: "When the bell rang, the students left.", note: "句首 Dependent Clause 结束后使用逗号。" },
             { label: "并列句", text: "The rain stopped, and the sun appeared.", note: "两个 Independent Clauses 由 and 连接，and 前加逗号。" },
             { label: "直接称呼", text: "Maya, please close the door.", note: "Maya 是被直接称呼的人，与句子主体隔开。" },
-            { label: "城市与州", text: "Portland, Oregon", note: "城市与州之间使用逗号。" }
+            { label: "城市与州", text: "Portland, Oregon", note: "城市与州之间使用逗号。" },
+            { label: "并列形容词", text: "a cold, rainy morning", note: "两个并列形容词共同修饰 morning，中间用逗号。" },
+            { label: "引导词", text: "Yes, I can help. / Well, let us begin.", note: "句首 Yes、Well 等引导词后常用逗号。" },
+            { label: "日期与地址", text: "On May 5, 2026, we moved to 10 Pine Street, Denver, Colorado.", note: "日期和地址中的组成部分按约定使用逗号。" },
+            { label: "友好信件", text: "Dear Anna, / Your friend,", note: "友好信件称呼和结尾格式后使用逗号。" }
           ],
           misconception: "两个独立分句之间不能只用逗号连接；那会形成 Comma Splice。逗号需要与并列连词、分号或句号等结构配合。",
           practice: {
