@@ -222,6 +222,40 @@ try {
   const afterFormalQuiz = JSON.parse(memory["language-grove-learning-v2"]);
   check(afterFormalQuiz.formalQuizResults.length === 1 && afterFormalQuiz.formalQuizResults[0].score === 8 && afterFormalQuiz.formalQuizResults[0].total === 8, "Formal Week 1 quiz did not score and persist all response formats");
   check(afterFormalQuiz.skillStats["sentences.core"].distinctQuestionCount >= 8, "Formal quiz responses did not update scope-level evidence");
+  const writtenMemory = { "language-grove-progress-v1": "{}" };
+  const writtenAppNode = {
+    innerHTML: "",
+    handlers: {},
+    submitButton: {disabled:true},
+    addEventListener(type, handler) { this.handlers[type] = handler; },
+    querySelector() { return this.submitButton; }
+  };
+  const writtenRuntimeContext = {
+    window: { ...context.window, scrollTo() {} },
+    document: { querySelector() { return writtenAppNode; } },
+    localStorage: {
+      getItem(key) { return writtenMemory[key] ?? null; },
+      setItem(key, value) { writtenMemory[key] = value; }
+    }
+  };
+  vm.runInNewContext(read("app.js"), writtenRuntimeContext, { filename: "app.js written-review-test" });
+  const clickWritten = (dataset) => writtenAppNode.handlers.click({ target: { closest() { return { dataset }; } } });
+  const inputWritten = (dataset, value) => writtenAppNode.handlers.input({ target: { dataset, value } });
+  clickWritten({ action: "formal-quiz:weekly-02" });
+  const secondWeek = assessmentEngine.assembleAssessment(assessmentProgram.weeklyQuizzes[1].scopeIds, {}, assessmentProgram.weeklyQuizzes[1].questionTarget, "weekly-02", assessmentProgram.weeklyQuizzes[1].requiredFormats, formalAssessments, ["weekly-02"]);
+  const writtenTarget = secondWeek.questions.find(question => question.id === "w02-q07");
+  for (const question of secondWeek.questions) {
+    if (question.format === "multiple_choice") clickWritten({ formalQuestion: question.id, formalOption: String(question.answer) });
+    else inputWritten({ formalAnswer: question.id }, question.id === writtenTarget.id ? "not the required subject-predicate split" : question.acceptedAnswers[0]);
+  }
+  clickWritten({ action: "submit-formal-quiz" });
+  check(Boolean(JSON.parse(writtenMemory["language-grove-learning-v2"]).reviewItems["w02-q07"]), "Incorrect editing response was not added to spaced review");
+  clickWritten({ action: "start-review" });
+  check(writtenAppNode.innerHTML.includes("data-review-answer"), "Written-response review input did not render");
+  inputWritten({ reviewAnswer: "" }, writtenTarget.acceptedAnswers[0]);
+  clickWritten({ action: "submit-review" });
+  const writtenReviewState = JSON.parse(writtenMemory["language-grove-learning-v2"]).reviewItems["w02-q07"];
+  check(writtenReviewState.intervalDays === 3 && writtenReviewState.correctCount === 1, "Correct written-response review did not advance the interval");
 } catch (error) {
   errors.push("Assessment runtime smoke test failed: " + error.message);
 }
@@ -285,4 +319,4 @@ if (errors.length) {
 const authored = course.units.filter((unit) => Array.isArray(unit.lessons));
 const lessons = authored.reduce((sum, unit) => sum + unit.lessons.length, 0);
 const toys = authored.reduce((sum, unit) => sum + unit.lessons.filter((lesson) => lesson.toy).length, 0);
-console.log("Course validation passed: " + course.units.length + " paths, " + authored.length + " authored paths, " + lessons + " lessons, " + toys + " interactive mini-labs, " + assessmentQuestionCount + " checkpoint questions, " + coverageIds.size + " scope coverage entries.");
+console.log("Course validation passed: " + course.units.length + " paths, " + authored.length + " authored paths, " + lessons + " lessons, " + toys + " interactive mini-labs, " + assessmentQuestionCount + " checkpoint questions, " + formalQuestionCount + " formal weekly questions, " + coverageIds.size + " scope coverage entries.");
