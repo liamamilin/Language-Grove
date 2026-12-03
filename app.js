@@ -341,7 +341,7 @@ function reviewSession() {
   const isChoice=item.format==="multiple_choice" || Array.isArray(item.options)&&item.options.length>0;
   const response=isChoice?view.reviewSelected:view.reviewAnswer;
   const correct=view.reviewSubmitted?formalAnswerCorrect(item,response):false;
-  const reference=isChoice?(item.options||[])[item.answer]:(item.acceptedAnswers||[])[0]||item.answer;
+  const reference=isChoice?(item.options||[])[item.answer]:(item.format==="diagramming"?Object.entries(item.diagramAnswer||{}).map(([key,value])=>key+": "+value).join(" · "):(item.acceptedAnswers||[])[0]||item.answer);
   let control="";
   if(isChoice){
     control='<div class="quiz-options">'+(item.options||[]).map((option,index)=>{
@@ -350,6 +350,14 @@ function reviewSession() {
       else if(view.reviewSubmitted&&view.reviewSelected===index&&view.reviewSelected!==item.answer)cls="is-wrong";
       return '<button class="quiz-option '+cls+'" data-review-option="'+index+'" '+(view.reviewSubmitted?"disabled":"")+'>'+esc(option)+'</button>';
     }).join("")+'</div>';
+  }else if(item.format==="diagramming"){
+    const partInput=(key,label)=>{
+      return '<label class="diagram-part"><span>'+label+'</span><input class="formal-answer-input" type="text" data-review-answer data-review-part="'+key+'" value="'+esc(view.reviewAnswer?.[key]||"")+'" placeholder="'+label+'" '+(view.reviewSubmitted?"disabled":"")+'/></label>';
+    };
+    control='<div class="diagram-source">'+esc(item.diagram?.sentence||"")+'</div><div class="sentence-diagram-builder">'+
+      '<div class="diagram-clause"><div class="diagram-caption">Independent Clause 1</div>'+partInput("leftSubject","Subject")+'<div class="diagram-rule"></div>'+partInput("leftPredicate","Predicate")+'</div>'+
+      '<div class="diagram-connector">'+partInput("connector","Connector")+'</div>'+
+      '<div class="diagram-clause"><div class="diagram-caption">Independent Clause 2</div>'+partInput("rightSubject","Subject")+'<div class="diagram-rule"></div>'+partInput("rightPredicate","Predicate")+'</div></div>';
   }else if(item.format==="editing"){
     control='<textarea class="formal-answer-input" rows="3" data-review-answer placeholder="Rewrite or repair the sentence" '+(view.reviewSubmitted?"disabled":"")+'>'+esc(view.reviewAnswer||"")+'</textarea>';
   }else{
