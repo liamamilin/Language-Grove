@@ -6,9 +6,9 @@
     {week:4,title:"倒装与 There 开头的句子",focus:"在疑问句和 There / Here 开头的句子中定位真正的主语与动词",scopeIds:["sentences.inverted-there"],questionTarget:8},
     {week:5,title:"Independent 与 Dependent Clauses",focus:"判断分句能否独立表达",scopeIds:["clauses.independent-dependent"],questionTarget:8},
     {week:6,title:"Simple / Compound / Complex",focus:"按分句关系识别句子结构",scopeIds:["sentences.simple-compound-complex"],questionTarget:8},
-    {week:7,title:"Fragments 与 Run-ons",focus:"诊断并修复不完整或错误连接的句子",scopeIds:["sentences.fragments-runons","sentences.introductory-repair"],questionTarget:8},
-    {week:8,title:"Compound Sentence Diagramming",focus:"把两个独立分句的结构关系画出来",scopeIds:["sentences.diagramming"],questionTarget:8},
-    {week:9,title:"Direct 与 Indirect Objects",focus:"区分动作对象与接受者",scopeIds:["complements.objects"],questionTarget:8},
+    {week:7,title:"Fragments 与 Run-ons",focus:"诊断并修复句子残片、Fused Sentences 与 Comma Splices",scopeIds:["sentences.fragments-runons","sentences.introductory-repair"],questionTarget:8},
+    {week:8,title:"Compound Sentence Diagramming",focus:"把两个独立分句的主谓结构与连接词放进句子图解",scopeIds:["sentences.diagramming"],questionTarget:8},
+    {week:9,title:"Direct 与 Indirect Objects",focus:"区分动作直接指向的对象与动作接收者",scopeIds:["complements.objects"],questionTarget:8},
     {week:10,title:"Predicate Nominatives 与 Adjectives",focus:"理解 Linking Verb 后的主语补足关系",scopeIds:["complements.predicate"],questionTarget:8},
     {week:11,title:"Objects of Prepositions",focus:"区分介词宾语与动词补足成分",scopeIds:["complements.prepositional-object","prepositions"],questionTarget:8},
     {week:12,title:"句子成分综合分析",focus:"组合主谓、补足成分、介词短语与句子图解",scopeIds:["sentences.core","sentences.compound","complements.objects","complements.predicate","complements.prepositional-object","sentences.diagramming"],questionTarget:8},
@@ -37,7 +37,7 @@
     {week:35,title:"Usage：易混词选择",focus:"between/among、can/may、less/fewer、amount/number",scopeIds:["diction.usage"],questionTarget:8},
     {week:36,title:"Inference、Evidence 与 Summary",focus:"从文本线索推断并区分证据与猜测",scopeIds:["inference.evidence-summary"],questionTarget:8},
     {week:37,title:"Paragraph 与 Composition",focus:"段落组织、提纲、说服性表达和真实写作",scopeIds:["composition.paragraphs","composition.outlines-alliteration","composition.persuasion","composition.correspondence","composition.book-reports","composition.research-essay"],questionTarget:8}
-  ].map(item => ({...item,id:"weekly-"+String(item.week).padStart(2,"0"),requiredFormats:["multiple_choice",([1,2,3,4,5,6].includes(item.week)?"short_answer":([7,31,32,33].includes(item.week)?"editing":([8,12].includes(item.week)?"diagramming":(item.week===37?"writing":"short_answer")))),...([1,2,3,4,5,6].includes(item.week)?["editing"]:[])]}));
+  ].map(item => ({...item,id:"weekly-"+String(item.week).padStart(2,"0"),requiredFormats:["multiple_choice",([1,2,3,4,5,6,7,9].includes(item.week)?"short_answer":([8,12].includes(item.week)?"diagramming":([31,32,33].includes(item.week)?"editing":(item.week===37?"writing":"short_answer")))),...([1,2,3,4,5,6,7,9].includes(item.week)?["editing"]:[])]}));
 
   const testWindows = [
     {afterWeek:3,weeks:[1,2,3],title:"句子基础与表达目的"},
@@ -63,7 +63,7 @@
     title:test.title,
     scopeIds:[...new Set(test.weeks.flatMap(week => weeklyQuizzes.find(item=>item.week===week)?.scopeIds || []))],
     questionTarget:15,
-    requiredFormats:["multiple_choice","short_answer",test.afterWeek===12?"diagramming":"editing",...(test.afterWeek===37?["writing"]:[])]
+    requiredFormats:["multiple_choice","short_answer",[9,12].includes(test.afterWeek)?"diagramming":"editing",...(test.afterWeek===37?["writing"]:[])]
   }));
 
   window.LG_ASSESSMENT_PROGRAM = {version:1,weeklyQuizzes,biweeklyTests};
