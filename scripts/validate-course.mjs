@@ -78,9 +78,13 @@ check(assessmentEngine.summarizeAttempt(
   [0, 2]
 ).length >= 1, "Assessment engine must summarize skill results for an attempt");
 const masteryProbe = {};
-for (let i = 0; i < 3; i++) assessmentEngine.recordAnswer(masteryProbe, "u01-q01", true, "validator_probe", 2000 + i);
+for (const [index, questionId] of ["u04-q01", "u04-q02", "u04-q03"].entries()) assessmentEngine.recordAnswer(masteryProbe, questionId, true, "validator_probe", 2000 + index);
 const masteryProbeReport = assessmentEngine.buildReport(masteryProbe);
-check(masteryProbeReport.items.find(item => item.id === assessmentEngine.scopeIdsForQuestion("u01-q01")[0])?.status === "secure", "Three correct attempts with a two-answer streak should reach secure status");
+check(masteryProbeReport.items.find(item => item.id === "parts-of-speech.all-eight")?.status === "secure", "Three distinct correct questions with a two-question streak should reach secure status");
+const repeatProbe = {};
+for (let i = 0; i < 4; i++) assessmentEngine.recordAnswer(repeatProbe, "u04-q01", true, "validator_probe", 3000 + i);
+const repeatProbeReport = assessmentEngine.buildReport(repeatProbe);
+check(repeatProbeReport.items.find(item => item.id === "parts-of-speech.all-eight")?.status !== "secure", "Repeating one question must not be mistaken for independent mastery evidence");
 
 const coverageIds = new Set();
 const referencedUnits = new Set();
