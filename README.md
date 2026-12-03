@@ -14,7 +14,7 @@ Learning paths grow from this question. The curriculum map is the coverage audit
 
 - CURRICULUM_MAP.md: full scope coverage blueprint and acceptance criteria.
 - curriculum.js: 12 learning paths, official scope audit dimensions, and authored lesson content.
-- app.js: course portal, path navigation, lesson renderer, answer feedback, transfer prompts, mini-labs, and local progress.
+- app.js: course portal, path navigation, lesson renderer, answer feedback, transfer prompts, mini-labs, structural maps, and local progress.
 - styles.css: responsive course, lesson, mini-lab, and structural diagram interface.
 - scripts/validate-course.mjs: validates curriculum structure and lesson data before deployment.
 - .github/workflows/pages.yml: runs the content validator before publishing to GitHub Pages.
@@ -48,7 +48,20 @@ Includes three mini-labs: Clause Scanner, Sentence Sorting Station, and Sentence
 
 Includes three mini-labs: Object Catcher, Prepositional Phrase Baggage Check, and Sentence Role Sorting Station, plus a sentence-role map.
 
-The current implementation contains 17 authored lessons and 6 mini-labs across 3 learning paths. These are authored drafts, not yet marked as fully complete. Other paths are mapped but remain planned.
+**Path 04 — Eight Parts of Speech (9 lessons)**
+1. Parts of Speech as contextual word functions
+2. Nouns
+3. Pronouns and antecedents
+4. Verbs
+5. Adjectives
+6. Adverbs
+7. Prepositions
+8. Conjunctions
+9. Interjections
+
+Includes three mini-labs: Word Costume Room, Modifier Control Panel, and Sentence Bridge Builder. This is the introductory map of the eight traditional categories; noun forms, pronoun cases, verb forms, comparison, prepositional phrase functions, and conjunction subtypes are developed further in later paths.
+
+The current implementation contains 26 authored lessons and 9 interactive mini-labs across 4 learning paths. These are authored drafts, not yet marked as fully complete. Other paths are mapped but remain planned.
 
 The next-lesson action requires the learner to answer the lesson check correctly and complete any associated mini-lab.
 
