@@ -84,6 +84,9 @@ for (const item of scopeCoverage?.items || []) {
 for (const unit of course.units.filter((candidate) => candidate.status === "active")) {
   check(referencedUnits.has(unit.id), "Active path is missing from the scope coverage matrix: " + unit.id);
 }
+for (const questionId of knownQuestionIds) {
+  check(scopeCoverage.items.some((item) => (item.questions || []).includes(questionId)), "Checkpoint question is not mapped to an official scope item: " + questionId);
+}
 try {
   new vm.Script(read("app.js"), { filename: "app.js" });
 } catch (error) {
