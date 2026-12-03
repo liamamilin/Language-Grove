@@ -90,6 +90,7 @@ for (const unit of course.units) {
   if (unit.status === "active") {
     check(Array.isArray(unit.lessons) && unit.lessons.length > 0, "Active unit " + unit.id + " has no authored lessons");
     check(unit.lessonCount === unit.lessons.length, "Active unit " + unit.id + " lessonCount does not match lessons.length");
+    check(unit.lessons.filter((lesson) => lesson.toy).length >= 1, "Active unit " + unit.id + " needs at least one interactive mini-lab");
   }
   if (unit.status === "active" && unit.number !== "01") {
     const miniLabs = (unit.lessons || []).filter((lesson) => lesson.toy).length;
@@ -118,6 +119,11 @@ for (const unit of course.units) {
     if (lesson.roleMap) {
       check(Array.isArray(lesson.roleMap) && lesson.roleMap.length >= 3, prefix + " role map needs at least three components");
       for (const item of lesson.roleMap) check(Boolean(item.role && item.value), prefix + " role map item is incomplete");
+    }
+    if (lesson.phraseDiagram) {
+      const diagram = lesson.phraseDiagram;
+      check(Boolean(diagram.sentence && diagram.mainSubject && diagram.mainVerb && diagram.preposition && diagram.object && diagram.phraseFunction), prefix + " phrase diagram is incomplete");
+      check(Array.isArray(diagram.objectModifiers), prefix + " phrase diagram objectModifiers must be an array");
     }
   }
 }
