@@ -17,7 +17,7 @@ A checkpoint is a diagnostic, not a grade and not proof of full mastery.
 
 The file **assessments.js** contains **47 independently authored checkpoint questions** across all 12 active learning paths (3–5 questions per path). These remain short diagnostic checks attached to the learning paths.
 
-The separate **formal-assessments.js** bank currently contains **49 independently authored questions** for the first six weekly quizzes (8, 8, 9, 8, 8, and 8 items) and **30 new questions** across the first two cumulative tests (15 each). The cumulative test bank is separate from the weekly bank; no weekly question is reused as a supposedly independent test item. The formal sessions support:
+The separate **formal-assessments.js** bank currently contains **73 independently authored questions** for the first nine weekly quizzes (8, 8, 9, 8, 8, 8, 8, 8, and 8 items) and **45 new questions** across the first three cumulative tests (15 each). The cumulative test bank is separate from the weekly bank; no weekly question is reused as a supposedly independent test item. The formal sessions support:
 
 - **Multiple choice:** one keyed option.
 - **Short answer:** constrained term or phrase with normalized case / whitespace matching.
@@ -70,7 +70,7 @@ The blueprint defines:
 
 The deterministic scope-based assembly function and readiness dashboard are implemented. Each weekly quiz reads only its own item bank; cumulative tests read their separate test bank. Readiness requires both the target number of distinct questions and every required response format.
 
-Current status: **6 of 37 weekly quizzes and 2 of 14 cumulative tests are ready and available as learner sessions.** The six weekly banks contain 49 questions total; the first two cumulative test banks contain 30 additional independent questions. Both assessment types use multiple choice, short answer, and constrained editing. The remaining 31 weekly banks and 12 cumulative test banks still need authored items. Do not present the blueprint or readiness dashboard as a completed assessment program.
+Current status: **9 of 37 weekly quizzes and 3 of 14 cumulative tests are ready and available as learner sessions.** The six weekly banks contain 49 questions total; the first two cumulative test banks contain 30 additional independent questions. Both assessment types use multiple choice, short answer, and constrained editing. The remaining 28 weekly banks and 11 cumulative test banks still need authored items. Do not present the blueprint or readiness dashboard as a completed assessment program.
 
 ## 6. Data integrity rules
 
