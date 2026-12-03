@@ -1375,6 +1375,16 @@ window.LG_COURSE = {
             { label: "Long work title", text: "Charlotte's Web", note: "手写时可按教材要求加下划线；排版时通常用斜体。" }
           ],
           misconception: "撇号不是复数标记：apple's 通常表示一个苹果的所属关系，不是 apples 的复数。it's 和 its 的区别也不能靠发音判断。",
+          toy: {
+            title: "撇号侦探",
+            instruction: "句子要表达“猫的爪子”。找出正确的所有格形式。",
+            sentence: "The cat cleaned ___ paws.",
+            options: ["it's", "its", "its'"],
+            answer: 1,
+            success: "侦破成功。its 表示所属；it's 是 it is 或 it has 的缩写。",
+            failure: "这里需要表达所属关系，不是 it is。注意 its 不带撇号。"
+          },
+
           practice: {
             prompt: "选择正确表达“狗的项圈”的形式。",
             options: ["the dogs collar", "the dog's collar", "the dogs' collar"],
