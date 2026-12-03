@@ -61,14 +61,14 @@ for (const item of [...assessmentProgram.weeklyQuizzes, ...assessmentProgram.biw
 }
 const programReadiness = assessmentEngine.getProgramReadiness(assessmentProgram, assessments.checkpoints);
 for (const planItem of [...assessmentProgram.weeklyQuizzes, ...assessmentProgram.biweeklyTests]) {
-  const assembled = assessmentEngine.assembleAssessment(planItem.scopeIds, assessments.checkpoints, planItem.questionTarget, planItem.id);
+  const assembled = assessmentEngine.assembleAssessment(planItem.scopeIds, assessments.checkpoints, planItem.questionTarget, planItem.id, planItem.requiredFormats);
   check(new Set(assembled.questions.map(question => question.id)).size === assembled.questions.length, planItem.id + " assembly must not repeat question IDs");
-  check(assembled.ready === (assembled.questions.length >= planItem.questionTarget), planItem.id + " readiness must reflect the number of questions actually assembled");
+  check(assembled.ready === (assembled.questions.length >= planItem.questionTarget && assembled.missingFormats.length === 0), planItem.id + " readiness must require both enough questions and every required response format");
   for (const question of assembled.questions) check(question.matchedScopeIds.some(scopeId => planItem.scopeIds.includes(scopeId)), planItem.id + " contains a question outside its scope blueprint");
 }
 check(programReadiness.weekly.length === 37 && programReadiness.tests.length === 14, "Assessment readiness must cover all planned assessments");
 const sampleWeek = assessmentProgram.weeklyQuizzes[0];
-const sampleAssemblyA = assessmentEngine.assembleAssessment(sampleWeek.scopeIds, assessments.checkpoints, sampleWeek.questionTarget, sampleWeek.id);
+const sampleAssemblyA = assessmentEngine.assembleAssessment(sampleWeek.scopeIds, assessments.checkpoints, sampleWeek.questionTarget, sampleWeek.id, sampleWeek.requiredFormats);
 const sampleAssemblyB = assessmentEngine.assembleAssessment(sampleWeek.scopeIds, assessments.checkpoints, sampleWeek.questionTarget, sampleWeek.id);
 check(sampleAssemblyA.poolSize > 0, "First weekly plan should resolve to mapped checkpoint questions");
 check(sampleAssemblyA.questions.map(q => q.id).join(",") === sampleAssemblyB.questions.map(q => q.id).join(","), "Assessment assembly must be deterministic for a fixed seed");
