@@ -8,8 +8,10 @@ const read = (name) => fs.readFileSync(path.join(root, name), "utf8");
 const context = { window: {} };
 vm.runInNewContext(read("curriculum.js"), context, { filename: "curriculum.js" });
 vm.runInNewContext(read("assessments.js"), context, { filename: "assessments.js" });
+vm.runInNewContext(read("scope-coverage.js"), context, { filename: "scope-coverage.js" });
 const course = context.window.LG_COURSE;
 const assessments = context.window.LG_ASSESSMENTS;
+const scopeCoverage = context.window.LG_SCOPE_COVERAGE;
 const errors = [];
 const check = (condition, message) => { if (!condition) errors.push(message); };
 
@@ -39,6 +41,31 @@ for (const unit of course.units.filter((item) => item.status === "active")) {
 }
 for (const unitId of Object.keys(assessments?.checkpoints || {})) {
   check(course.units.some((unit) => unit.id === unitId && unit.status === "active"), "Assessment bank references unknown or inactive path: " + unitId);
+}
+
+check(scopeCoverage && scopeCoverage.version === 1 && Array.isArray(scopeCoverage.items), "Scope coverage matrix must expose version 1 items");
+const coverageIds = new Set();
+const referencedUnits = new Set();
+const knownQuestionIds = new Set(Object.values(assessments?.checkpoints || {}).flat().map((question) => question.id));
+const coverageStatuses = new Set(["mapped_pending_review", "formal_assessment_pending", "portfolio_pending"]);
+for (const item of scopeCoverage?.items || []) {
+  check(Boolean(item.id && item.area && item.scope), "Scope coverage item is missing metadata");
+  check(!coverageIds.has(item.id), "Duplicate scope coverage ID: " + item.id);
+  coverageIds.add(item.id);
+  check(coverageStatuses.has(item.status), item.id + " has an unknown coverage status");
+  check(Array.isArray(item.lessons) && Array.isArray(item.questions), item.id + " must declare lesson and question reference arrays");
+  for (const [unitId, lessonIndex] of item.lessons || []) {
+    const unit = course.units.find((candidate) => candidate.id === unitId && candidate.status === "active");
+    check(Boolean(unit), item.id + " references an unknown or inactive lesson path: " + unitId);
+    if (unit) check(Number.isInteger(lessonIndex) && lessonIndex >= 0 && lessonIndex < (unit.lessons || []).length, item.id + " references an invalid lesson index in " + unitId);
+    referencedUnits.add(unitId);
+  }
+  for (const questionId of item.questions || []) {
+    check(knownQuestionIds.has(questionId), item.id + " references an unknown checkpoint question: " + questionId);
+  }
+}
+for (const unit of course.units.filter((candidate) => candidate.status === "active")) {
+  check(referencedUnits.has(unit.id), "Active path is missing from the scope coverage matrix: " + unit.id);
 }
 try {
   new vm.Script(read("app.js"), { filename: "app.js" });
@@ -145,4 +172,4 @@ if (errors.length) {
 const authored = course.units.filter((unit) => Array.isArray(unit.lessons));
 const lessons = authored.reduce((sum, unit) => sum + unit.lessons.length, 0);
 const toys = authored.reduce((sum, unit) => sum + unit.lessons.filter((lesson) => lesson.toy).length, 0);
-console.log("Course validation passed: " + course.units.length + " paths, " + authored.length + " authored paths, " + lessons + " lessons, " + toys + " interactive mini-labs, " + assessmentQuestionCount + " checkpoint questions.");
+console.log("Course validation passed: " + course.units.length + " paths, " + authored.length + " authored paths, " + lessons + " lessons, " + toys + " interactive mini-labs, " + assessmentQuestionCount + " checkpoint questions, " + coverageIds.size + " scope coverage entries.");
