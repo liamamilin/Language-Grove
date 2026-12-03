@@ -357,5 +357,113 @@ window.LG_FORMAL_ASSESSMENTS = {
       }
     ]
   },
-  biweeklyTests: {}
+  biweeklyTests: {
+    "test-01": [
+      {
+        id: "t01-q01", unitId: "sentence-foundation", lessonIndex: 0, format: "multiple_choice",
+        prompt: "Which group of words is a complete sentence?",
+        options: ["After the game.", "The players shook hands.", "Because the game ended."],
+        answer: 1,
+        explanation: "The players shook hands expresses a complete thought and can stand independently. The other choices are fragments."
+      },
+      {
+        id: "t01-q02", unitId: "sentence-foundation", lessonIndex: 0, format: "multiple_choice",
+        prompt: "Why is “Although the rain stopped.” not a complete sentence?",
+        options: ["It has no Subject.", "Although makes the clause dependent, so the reader expects a main clause.", "It contains too many verbs."],
+        answer: 1,
+        explanation: "The rain is the Subject and stopped is the Predicate, but although introduces a dependent clause."
+      },
+      {
+        id: "t01-q03", unitId: "sentence-foundation", lessonIndex: 0, format: "short_answer",
+        prompt: "In “When the bell rang, the students lined up.”, write the Dependent Clause.",
+        acceptedAnswers: ["when the bell rang"],
+        placeholder: "Write the Dependent Clause",
+        explanation: "When the bell rang has a Subject and Predicate, but when makes it dependent."
+      },
+      {
+        id: "t01-q04", unitId: "sentence-foundation", lessonIndex: 0, format: "short_answer",
+        prompt: "In “When the bell rang, the students lined up.”, write the Independent Clause.",
+        acceptedAnswers: ["the students lined up"],
+        placeholder: "Write the Independent Clause",
+        explanation: "The students lined up can stand alone as a complete sentence."
+      },
+      {
+        id: "t01-q05", unitId: "sentence-foundation", lessonIndex: 0, format: "editing",
+        prompt: "Complete the fragment using exactly the words “the players shook hands”: “After the game ended, ...”",
+        acceptedAnswers: ["After the game ended, the players shook hands."],
+        placeholder: "Write the complete sentence",
+        explanation: "After the game ended is a dependent clause. The players shook hands supplies the Independent Clause."
+      },
+      {
+        id: "t01-q06", unitId: "sentence-foundation", lessonIndex: 0, format: "editing",
+        prompt: "Complete the sentence using exactly the words “we used flashlights”: “Because the lights went out, ...”",
+        acceptedAnswers: ["Because the lights went out, we used flashlights."],
+        placeholder: "Write the complete sentence",
+        explanation: "Because the lights went out is dependent. We used flashlights completes the thought."
+      },
+      {
+        id: "t01-q07", unitId: "sentence-foundation", lessonIndex: 1, format: "multiple_choice",
+        prompt: "In “The young artist from our town painted a mural carefully.”, which words form the Complete Subject?",
+        options: ["artist", "The young artist from our town", "painted a mural carefully"],
+        answer: 1,
+        explanation: "The Complete Subject includes artist and the words that describe or identify the artist."
+      },
+      {
+        id: "t01-q08", unitId: "sentence-foundation", lessonIndex: 2, format: "multiple_choice",
+        prompt: "In “The young artist from our town painted a mural carefully.”, what is the Simple Subject?",
+        options: ["The young artist from our town", "artist", "mural"],
+        answer: 1,
+        explanation: "Artist is the central noun in the Complete Subject."
+      },
+      {
+        id: "t01-q09", unitId: "sentence-foundation", lessonIndex: 1, format: "multiple_choice",
+        prompt: "In “The young artist from our town painted a mural carefully.”, which words form the Complete Predicate?",
+        options: ["The young artist from our town", "painted", "painted a mural carefully"],
+        answer: 2,
+        explanation: "The Complete Predicate includes the verb and all the words that tell what the subject did and how."
+      },
+      {
+        id: "t01-q10", unitId: "sentence-foundation", lessonIndex: 2, format: "short_answer",
+        prompt: "In “The young artist from our town painted a mural carefully.”, write the Simple Verb.",
+        acceptedAnswers: ["painted"],
+        placeholder: "Write the Simple Verb",
+        explanation: "Painted is the verb core. A mural carefully adds information to the predicate."
+      },
+      {
+        id: "t01-q11", unitId: "sentence-foundation", lessonIndex: 1, format: "editing",
+        prompt: "Insert one vertical bar (|) between the Complete Subject and Complete Predicate: “The little brown dog chased the ball.”",
+        acceptedAnswers: ["The little brown dog | chased the ball.", "The little brown dog|chased the ball."],
+        placeholder: "The little brown dog | chased the ball.",
+        explanation: "The little brown dog is the Complete Subject. Chased the ball is the Complete Predicate."
+      },
+      {
+        id: "t01-q12", unitId: "sentence-foundation", lessonIndex: 3, format: "multiple_choice",
+        prompt: "What kind of sentence is “Please place the books on the shelf.”?",
+        options: ["Declarative", "Interrogative", "Imperative", "Exclamatory"],
+        answer: 2,
+        explanation: "It gives a polite command or request, so it is Imperative. The understood Subject is you."
+      },
+      {
+        id: "t01-q13", unitId: "sentence-foundation", lessonIndex: 3, format: "multiple_choice",
+        prompt: "What kind of sentence is “What a beautiful painting!”?",
+        options: ["Declarative", "Interrogative", "Imperative", "Exclamatory"],
+        answer: 3,
+        explanation: "It expresses strong feeling, so it is Exclamatory."
+      },
+      {
+        id: "t01-q14", unitId: "sentence-foundation", lessonIndex: 3, format: "short_answer",
+        prompt: "Classify this sentence: “Is the train ready?” Write Declarative, Interrogative, Imperative, or Exclamatory.",
+        acceptedAnswers: ["interrogative", "interrogative sentence"],
+        placeholder: "Write the sentence type",
+        explanation: "It asks a question, so it is Interrogative."
+      },
+      {
+        id: "t01-q15", unitId: "sentence-foundation", lessonIndex: 5, format: "editing",
+        prompt: "Combine these sentences into one sentence with a Compound Predicate: “The dog barked. The dog ran to the gate.”",
+        acceptedAnswers: ["The dog barked and ran to the gate."],
+        placeholder: "Write one sentence with a Compound Predicate",
+        explanation: "Keep one Subject, the dog, and connect the two actions with and."
+      }
+    ]
+  }
 };
