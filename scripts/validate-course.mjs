@@ -9,9 +9,11 @@ const context = { window: {} };
 vm.runInNewContext(read("curriculum.js"), context, { filename: "curriculum.js" });
 vm.runInNewContext(read("assessments.js"), context, { filename: "assessments.js" });
 vm.runInNewContext(read("scope-coverage.js"), context, { filename: "scope-coverage.js" });
+vm.runInNewContext(read("assessment-engine.js"), context, { filename: "assessment-engine.js" });
 const course = context.window.LG_COURSE;
 const assessments = context.window.LG_ASSESSMENTS;
 const scopeCoverage = context.window.LG_SCOPE_COVERAGE;
+const assessmentEngine = context.window.LG_ASSESSMENT_ENGINE;
 const errors = [];
 const check = (condition, message) => { if (!condition) errors.push(message); };
 
@@ -44,6 +46,21 @@ for (const unitId of Object.keys(assessments?.checkpoints || {})) {
 }
 
 check(scopeCoverage && scopeCoverage.version === 1 && Array.isArray(scopeCoverage.items), "Scope coverage matrix must expose version 1 items");
+check(assessmentEngine && assessmentEngine.version === 1, "Assessment engine must expose version 1");
+const engineProbe = {};
+assessmentEngine.recordAnswer(engineProbe, "u01-q01", true, "validator_probe", 1000);
+const engineProbeReport = assessmentEngine.buildReport(engineProbe);
+check(assessmentEngine.scopeIdsForQuestion("u01-q01").length >= 1, "Checkpoint questions must map to at least one scope item");
+check(engineProbeReport.summary.observedCount >= 1, "Assessment engine must create scope-level evidence");
+check(assessmentEngine.summarizeAttempt(
+  assessments.checkpoints["sentence-foundation"].slice(0, 2),
+  [0, 2]
+).length >= 1, "Assessment engine must summarize skill results for an attempt");
+const masteryProbe = {};
+for (let i = 0; i < 3; i++) assessmentEngine.recordAnswer(masteryProbe, "u01-q01", true, "validator_probe", 2000 + i);
+const masteryProbeReport = assessmentEngine.buildReport(masteryProbe);
+check(masteryProbeReport.items.find(item => item.id === assessmentEngine.scopeIdsForQuestion("u01-q01")[0])?.status === "secure", "Three correct attempts with a two-answer streak should reach secure status");
+
 const coverageIds = new Set();
 const referencedUnits = new Set();
 const knownQuestionIds = new Set(Object.values(assessments?.checkpoints || {}).flat().map((question) => question.id));
@@ -101,6 +118,8 @@ try {
   click({ action: "submit-quiz" });
   const afterQuiz = JSON.parse(memory["language-grove-learning-v2"]);
   check(afterQuiz.quizResults.length === 1 && afterQuiz.quizResults[0].score === checkpointQuestions.length - 2, "Checkpoint score was not persisted correctly");
+  check(Object.keys(afterQuiz.skillStats || {}).length > 0, "Checkpoint answers were not recorded against curriculum skills");
+  check(afterQuiz.quizResults[0].skillResults.length > 0, "Checkpoint result did not retain its skill-level breakdown");
   check(Object.keys(afterQuiz.reviewItems).length === 2, "Incorrect answers were not added to the review queue");
   check(afterQuiz.completedUnits["sentence-foundation"] === true, "Legacy path progress was not migrated");
   const firstWrong = afterQuiz.quizResults[0].answers.find((answer) => !answer.correct);
@@ -110,6 +129,9 @@ try {
   click({ action: "submit-review" });
   const afterReview = JSON.parse(memory["language-grove-learning-v2"]).reviewItems[firstWrong.questionId];
   check(afterReview.intervalDays === 3 && afterReview.correctCount === 1, "Correct review did not advance to the 3-day interval");
+  const reviewedScopeId = assessmentEngine.scopeIdsForQuestion(firstWrong.questionId)[0];
+  const afterReviewState = JSON.parse(memory["language-grove-learning-v2"]);
+  check(afterReviewState.skillStats[reviewedScopeId].attempts >= 2, "Spaced review did not add new skill-level evidence");
 } catch (error) {
   errors.push("Assessment runtime smoke test failed: " + error.message);
 }
@@ -158,7 +180,8 @@ for (const unit of course.units) {
 }
 
 const html = read("index.html");
-for (const asset of ["curriculum.js", "assessments.js", "app.js", "styles.css"]) {
+check(html.indexOf("./scope-coverage.js") < html.indexOf("./assessment-engine.js") && html.indexOf("./assessment-engine.js") < html.indexOf("./app.js"), "index.html must load scope coverage and assessment engine before app.js");
+for (const asset of ["curriculum.js", "assessments.js", "scope-coverage.js", "assessment-engine.js", "app.js", "styles.css"]) {
   check(html.includes("./" + asset), "index.html does not load " + asset);
   check(fs.existsSync(path.join(root, asset)), "Missing referenced asset " + asset);
 }
