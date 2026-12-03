@@ -99,6 +99,18 @@ window.LG_ASSESSMENTS = {
         ],
         "answer": 0,
         "explanation": "First 是句首顺序引导词，后面通常用逗号；它本身不连接两个独立分句。"
+      },
+      {
+        "id": "u02-q05",
+        "lessonIndex": 4,
+        "prompt": "The bell rang. ___, the students left. 选择正确的句首引导词写法。",
+        "options": [
+          "Then",
+          "then",
+          "Then;"
+        ],
+        "answer": 0,
+        "explanation": "Then 位于新句句首需要大写；作为引导词后用逗号。"
       }
     ],
     "complements-diagramming": [
@@ -287,6 +299,18 @@ window.LG_ASSESSMENTS = {
         ],
         "answer": 1,
         "explanation": "everyone 通常按单数不定代词处理，因此使用 has。"
+      },
+      {
+        "id": "u06-q05",
+        "lessonIndex": 2,
+        "prompt": "Mia and ___ cleaned the room. 应填什么？",
+        "options": [
+          "me",
+          "I",
+          "my"
+        ],
+        "answer": 1,
+        "explanation": "I 是并列主语的一部分；去掉 Mia 后，句子是 I cleaned the room。"
       }
     ],
     "prepositions-conjunctions": [
@@ -375,6 +399,18 @@ window.LG_ASSESSMENTS = {
         ],
         "answer": 1,
         "explanation": "girls 是复数且以 s 结尾，复数所有格通常在词尾加撇号：girls'。"
+      },
+      {
+        "id": "u08-q04",
+        "lessonIndex": 1,
+        "prompt": "We travel in ___ and return in September. 哪种大小写正确？",
+        "options": [
+          "Summer",
+          "summer",
+          "september"
+        ],
+        "answer": 1,
+        "explanation": "季节名称通常小写；月份名称 September 大写。"
       }
     ],
     "diction": [
