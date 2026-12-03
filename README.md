@@ -13,6 +13,8 @@ Learning paths grow from this question. The curriculum map is the coverage audit
 ## Current implementation
 
 - CURRICULUM_MAP.md: full scope coverage blueprint and acceptance criteria.
+- ASSESSMENT_PROGRAM.md: proposed 37-week quiz sequence and 14-test cumulative assessment blueprint.
+- ASSESSMENT_DESIGN.md: implemented checkpoint/review behavior, data rules, limitations, and next build sequence.
 - ASSESSMENT_DESIGN.md: checkpoint assessment, local persistence, and spaced-review rules.
 - SCOPE_COVERAGE_AUDIT.md: verified content additions, remaining gaps, and completion rules.
 - scope-coverage.js: machine-readable mapping from grouped official scope items to lessons and checkpoint questions.
