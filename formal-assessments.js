@@ -1,670 +1,2524 @@
 window.LG_FORMAL_ASSESSMENTS = {
-  version: 1,
-  weeklyQuizzes: {
+  "version": 1,
+  "weeklyQuizzes": {
     "weekly-01": [
       {
-        id: "w01-q01", unitId: "sentence-foundation", lessonIndex: 0, format: "multiple_choice",
-        prompt: "Which group of words is a complete sentence?",
-        options: ["The little brown dog.", "The little brown dog chased the ball.", "Because the little brown dog chased the ball."],
-        answer: 1,
-        explanation: "The second group expresses a complete thought. The first only names an object; the third begins with Because and leaves the reader waiting for the main clause."
+        "id": "w01-q01",
+        "unitId": "sentence-foundation",
+        "lessonIndex": 0,
+        "format": "multiple_choice",
+        "prompt": "Which group of words is a complete sentence?",
+        "options": [
+          "The little brown dog.",
+          "The little brown dog chased the ball.",
+          "Because the little brown dog chased the ball."
+        ],
+        "answer": 1,
+        "explanation": "The second group expresses a complete thought. The first only names an object; the third begins with Because and leaves the reader waiting for the main clause."
       },
       {
-        id: "w01-q02", unitId: "sentence-foundation", lessonIndex: 0, format: "multiple_choice",
-        prompt: "Why is “Because the lights went out.” not a complete sentence?",
-        options: ["It has no verb.", "Because makes the clause dependent, so the reader expects a main clause.", "It has fewer than five words."],
-        answer: 1,
-        explanation: "The clause has a subject (the lights) and a verb (went out), but Because marks it as dependent. A complete sentence needs an independent clause."
+        "id": "w01-q02",
+        "unitId": "sentence-foundation",
+        "lessonIndex": 0,
+        "format": "multiple_choice",
+        "prompt": "Why is “Because the lights went out.” not a complete sentence?",
+        "options": [
+          "It has no verb.",
+          "Because makes the clause dependent, so the reader expects a main clause.",
+          "It has fewer than five words."
+        ],
+        "answer": 1,
+        "explanation": "The clause has a subject (the lights) and a verb (went out), but Because marks it as dependent. A complete sentence needs an independent clause."
       },
       {
-        id: "w01-q03", unitId: "sentence-foundation", lessonIndex: 0, format: "multiple_choice",
-        prompt: "Which sentence can stand alone and express a complete thought?",
-        options: ["After the long trip.", "The children unpacked their bags.", "Although the rain stopped."],
-        answer: 1,
-        explanation: "The children unpacked their bags has a subject and a predicate and does not depend on another clause."
+        "id": "w01-q03",
+        "unitId": "sentence-foundation",
+        "lessonIndex": 0,
+        "format": "multiple_choice",
+        "prompt": "Which sentence can stand alone and express a complete thought?",
+        "options": [
+          "After the long trip.",
+          "The children unpacked their bags.",
+          "Although the rain stopped."
+        ],
+        "answer": 1,
+        "explanation": "The children unpacked their bags has a subject and a predicate and does not depend on another clause."
       },
       {
-        id: "w01-q04", unitId: "sentence-foundation", lessonIndex: 0, format: "multiple_choice",
-        prompt: "What is the most useful test for deciding whether a group of words is a complete sentence?",
-        options: ["Does it express a complete thought and stand independently?", "Does it contain at least five words?", "Does it contain an adjective?"],
-        answer: 0,
-        explanation: "Length and adjectives do not determine sentence completeness. Check whether the expression is complete and independent."
+        "id": "w01-q04",
+        "unitId": "sentence-foundation",
+        "lessonIndex": 0,
+        "format": "multiple_choice",
+        "prompt": "What is the most useful test for deciding whether a group of words is a complete sentence?",
+        "options": [
+          "Does it express a complete thought and stand independently?",
+          "Does it contain at least five words?",
+          "Does it contain an adjective?"
+        ],
+        "answer": 0,
+        "explanation": "Length and adjectives do not determine sentence completeness. Check whether the expression is complete and independent."
       },
       {
-        id: "w01-q05", unitId: "sentence-foundation", lessonIndex: 0, format: "short_answer",
-        prompt: "In “Because the lights went out.”, which single word makes the clause dependent?",
-        acceptedAnswers: ["because"],
-        placeholder: "Type one word",
-        explanation: "Because introduces a reason clause and makes it dependent on a main clause."
+        "id": "w01-q05",
+        "unitId": "sentence-foundation",
+        "lessonIndex": 0,
+        "format": "short_answer",
+        "prompt": "In “Because the lights went out.”, which single word makes the clause dependent?",
+        "acceptedAnswers": [
+          "because"
+        ],
+        "placeholder": "Type one word",
+        "explanation": "Because introduces a reason clause and makes it dependent on a main clause."
       },
       {
-        id: "w01-q06", unitId: "sentence-foundation", lessonIndex: 0, format: "short_answer",
-        prompt: "What kind of clause is “Because the lights went out”? Answer with the grammar term.",
-        acceptedAnswers: ["dependent clause", "a dependent clause", "subordinate clause", "a subordinate clause"],
-        placeholder: "Type the clause type",
-        explanation: "It is a dependent (subordinate) clause. It contains a subject and verb but cannot stand alone in this form."
+        "id": "w01-q06",
+        "unitId": "sentence-foundation",
+        "lessonIndex": 0,
+        "format": "short_answer",
+        "prompt": "What kind of clause is “Because the lights went out”? Answer with the grammar term.",
+        "acceptedAnswers": [
+          "dependent clause",
+          "a dependent clause",
+          "subordinate clause",
+          "a subordinate clause"
+        ],
+        "placeholder": "Type the clause type",
+        "explanation": "It is a dependent (subordinate) clause. It contains a subject and verb but cannot stand alone in this form."
       },
       {
-        id: "w01-q07", unitId: "sentence-foundation", lessonIndex: 0, format: "editing",
-        prompt: "Use exactly the words “the family rested” to complete the fragment. Keep the opening words and comma: “After the long trip, ...”",
-        acceptedAnswers: ["After the long trip, the family rested."],
-        placeholder: "Write the complete sentence",
-        explanation: "The opening phrase gives a time relationship but does not say what happened. Adding an independent clause completes the thought. Other grammatically sound answers may also work."
+        "id": "w01-q07",
+        "unitId": "sentence-foundation",
+        "lessonIndex": 0,
+        "format": "editing",
+        "prompt": "Use exactly the words “the family rested” to complete the fragment. Keep the opening words and comma: “After the long trip, ...”",
+        "acceptedAnswers": [
+          "After the long trip, the family rested."
+        ],
+        "placeholder": "Write the complete sentence",
+        "explanation": "The opening phrase gives a time relationship but does not say what happened. Adding an independent clause completes the thought. Other grammatically sound answers may also work."
       },
       {
-        id: "w01-q08", unitId: "sentence-foundation", lessonIndex: 0, format: "editing",
-        prompt: "Complete the sentence using exactly the words “we lit candles”: “Because the lights went out, ...”",
-        acceptedAnswers: ["Because the lights went out, we lit candles."],
-        placeholder: "Write the complete sentence",
-        explanation: "Because the lights went out is not the whole message. The added main clause tells what happened as a result. Other grammatically sound answers may also work."
+        "id": "w01-q08",
+        "unitId": "sentence-foundation",
+        "lessonIndex": 0,
+        "format": "editing",
+        "prompt": "Complete the sentence using exactly the words “we lit candles”: “Because the lights went out, ...”",
+        "acceptedAnswers": [
+          "Because the lights went out, we lit candles."
+        ],
+        "placeholder": "Write the complete sentence",
+        "explanation": "Because the lights went out is not the whole message. The added main clause tells what happened as a result. Other grammatically sound answers may also work."
       }
     ],
     "weekly-02": [
       {
-        id: "w02-q01", unitId: "sentence-foundation", lessonIndex: 1, format: "multiple_choice",
-        prompt: "In “The three excited children from our street built a treehouse.”, which words form the Complete Subject?",
-        options: ["children", "The three excited children from our street", "built a treehouse"],
-        answer: 1,
-        explanation: "The Complete Subject includes the simple subject children and all words that identify or describe it."
+        "id": "w02-q01",
+        "unitId": "sentence-foundation",
+        "lessonIndex": 1,
+        "format": "multiple_choice",
+        "prompt": "In “The three excited children from our street built a treehouse.”, which words form the Complete Subject?",
+        "options": [
+          "children",
+          "The three excited children from our street",
+          "built a treehouse"
+        ],
+        "answer": 1,
+        "explanation": "The Complete Subject includes the simple subject children and all words that identify or describe it."
       },
       {
-        id: "w02-q02", unitId: "sentence-foundation", lessonIndex: 1, format: "multiple_choice",
-        prompt: "In “The teacher placed the books on the shelf.”, which words form the Complete Predicate?",
-        options: ["The teacher", "placed", "placed the books on the shelf"],
-        answer: 2,
-        explanation: "The Complete Predicate says everything about the subject. It includes the verb and the words completing or modifying the action."
+        "id": "w02-q02",
+        "unitId": "sentence-foundation",
+        "lessonIndex": 1,
+        "format": "multiple_choice",
+        "prompt": "In “The teacher placed the books on the shelf.”, which words form the Complete Predicate?",
+        "options": [
+          "The teacher",
+          "placed",
+          "placed the books on the shelf"
+        ],
+        "answer": 2,
+        "explanation": "The Complete Predicate says everything about the subject. It includes the verb and the words completing or modifying the action."
       },
       {
-        id: "w02-q03", unitId: "sentence-foundation", lessonIndex: 2, format: "multiple_choice",
-        prompt: "In “The bright red kite near the fence belongs to Anna.”, what is the Simple Subject?",
-        options: ["The bright red kite near the fence", "kite", "belongs"],
-        answer: 1,
-        explanation: "Kite is the central noun in the subject. The other words in the Complete Subject describe or locate it."
+        "id": "w02-q03",
+        "unitId": "sentence-foundation",
+        "lessonIndex": 2,
+        "format": "multiple_choice",
+        "prompt": "In “The bright red kite near the fence belongs to Anna.”, what is the Simple Subject?",
+        "options": [
+          "The bright red kite near the fence",
+          "kite",
+          "belongs"
+        ],
+        "answer": 1,
+        "explanation": "Kite is the central noun in the subject. The other words in the Complete Subject describe or locate it."
       },
       {
-        id: "w02-q04", unitId: "sentence-foundation", lessonIndex: 2, format: "multiple_choice",
-        prompt: "In “The bright red kite near the fence belongs to Anna.”, what is the Simple Verb?",
-        options: ["The bright red kite", "belongs", "belongs to Anna"],
-        answer: 1,
-        explanation: "Belongs is the verb core. To Anna completes the predicate but is not part of the verb itself."
+        "id": "w02-q04",
+        "unitId": "sentence-foundation",
+        "lessonIndex": 2,
+        "format": "multiple_choice",
+        "prompt": "In “The bright red kite near the fence belongs to Anna.”, what is the Simple Verb?",
+        "options": [
+          "The bright red kite",
+          "belongs",
+          "belongs to Anna"
+        ],
+        "answer": 1,
+        "explanation": "Belongs is the verb core. To Anna completes the predicate but is not part of the verb itself."
       },
       {
-        id: "w02-q05", unitId: "sentence-foundation", lessonIndex: 2, format: "short_answer",
-        prompt: "Write the Simple Subject in this sentence: “The bright red kite near the fence belongs to Anna.”",
-        acceptedAnswers: ["kite"],
-        placeholder: "Write the simple subject",
-        explanation: "Kite is the noun at the center of the complete subject. Bright, red, and near the fence add information about it."
+        "id": "w02-q05",
+        "unitId": "sentence-foundation",
+        "lessonIndex": 2,
+        "format": "short_answer",
+        "prompt": "Write the Simple Subject in this sentence: “The bright red kite near the fence belongs to Anna.”",
+        "acceptedAnswers": [
+          "kite"
+        ],
+        "placeholder": "Write the simple subject",
+        "explanation": "Kite is the noun at the center of the complete subject. Bright, red, and near the fence add information about it."
       },
       {
-        id: "w02-q06", unitId: "sentence-foundation", lessonIndex: 1, format: "short_answer",
-        prompt: "Write the Complete Predicate in this sentence: “The teacher placed the books on the shelf.”",
-        acceptedAnswers: ["placed the books on the shelf"],
-        placeholder: "Write the complete predicate",
-        explanation: "The complete predicate includes placed and all the words that tell what the teacher did and where the books were placed."
+        "id": "w02-q06",
+        "unitId": "sentence-foundation",
+        "lessonIndex": 1,
+        "format": "short_answer",
+        "prompt": "Write the Complete Predicate in this sentence: “The teacher placed the books on the shelf.”",
+        "acceptedAnswers": [
+          "placed the books on the shelf"
+        ],
+        "placeholder": "Write the complete predicate",
+        "explanation": "The complete predicate includes placed and all the words that tell what the teacher did and where the books were placed."
       },
       {
-        id: "w02-q07", unitId: "sentence-foundation", lessonIndex: 1, format: "editing",
-        prompt: "Insert one vertical bar (|) between the Complete Subject and Complete Predicate: “The small boat crossed the lake.”",
-        acceptedAnswers: ["The small boat | crossed the lake.", "The small boat|crossed the lake."],
-        placeholder: "The small boat | crossed the lake.",
-        explanation: "The small boat is the Complete Subject. Crossed the lake is the Complete Predicate."
+        "id": "w02-q07",
+        "unitId": "sentence-foundation",
+        "lessonIndex": 1,
+        "format": "editing",
+        "prompt": "Insert one vertical bar (|) between the Complete Subject and Complete Predicate: “The small boat crossed the lake.”",
+        "acceptedAnswers": [
+          "The small boat | crossed the lake.",
+          "The small boat|crossed the lake."
+        ],
+        "placeholder": "The small boat | crossed the lake.",
+        "explanation": "The small boat is the Complete Subject. Crossed the lake is the Complete Predicate."
       },
       {
-        id: "w02-q08", unitId: "sentence-foundation", lessonIndex: 1, format: "editing",
-        prompt: "Insert one vertical bar (|) between the Complete Subject and Complete Predicate: “The careful pilot landed the plane safely.”",
-        acceptedAnswers: ["The careful pilot | landed the plane safely.", "The careful pilot|landed the plane safely."],
-        placeholder: "The careful pilot | landed the plane safely.",
-        explanation: "The careful pilot is the Complete Subject. Landed the plane safely is the Complete Predicate."
+        "id": "w02-q08",
+        "unitId": "sentence-foundation",
+        "lessonIndex": 1,
+        "format": "editing",
+        "prompt": "Insert one vertical bar (|) between the Complete Subject and Complete Predicate: “The careful pilot landed the plane safely.”",
+        "acceptedAnswers": [
+          "The careful pilot | landed the plane safely.",
+          "The careful pilot|landed the plane safely."
+        ],
+        "placeholder": "The careful pilot | landed the plane safely.",
+        "explanation": "The careful pilot is the Complete Subject. Landed the plane safely is the Complete Predicate."
       }
     ],
     "weekly-03": [
       {
-        id: "w03-q01", unitId: "sentence-foundation", lessonIndex: 3, format: "multiple_choice",
-        prompt: "What kind of sentence is “The train is late.”?",
-        options: ["Declarative", "Interrogative", "Imperative", "Exclamatory"],
-        answer: 0,
-        explanation: "A declarative sentence makes a statement."
+        "id": "w03-q01",
+        "unitId": "sentence-foundation",
+        "lessonIndex": 3,
+        "format": "multiple_choice",
+        "prompt": "What kind of sentence is “The train is late.”?",
+        "options": [
+          "Declarative",
+          "Interrogative",
+          "Imperative",
+          "Exclamatory"
+        ],
+        "answer": 0,
+        "explanation": "A declarative sentence makes a statement."
       },
       {
-        id: "w03-q02", unitId: "sentence-foundation", lessonIndex: 3, format: "multiple_choice",
-        prompt: "What kind of sentence is “Is the train late?”?",
-        options: ["Declarative", "Interrogative", "Imperative", "Exclamatory"],
-        answer: 1,
-        explanation: "An interrogative sentence asks a question. The helping verb is placed before the subject."
+        "id": "w03-q02",
+        "unitId": "sentence-foundation",
+        "lessonIndex": 3,
+        "format": "multiple_choice",
+        "prompt": "What kind of sentence is “Is the train late?”?",
+        "options": [
+          "Declarative",
+          "Interrogative",
+          "Imperative",
+          "Exclamatory"
+        ],
+        "answer": 1,
+        "explanation": "An interrogative sentence asks a question. The helping verb is placed before the subject."
       },
       {
-        id: "w03-q03", unitId: "sentence-foundation", lessonIndex: 3, format: "multiple_choice",
-        prompt: "What kind of sentence is “What a long delay!”?",
-        options: ["Declarative", "Interrogative", "Imperative", "Exclamatory"],
-        answer: 3,
-        explanation: "An exclamatory sentence expresses strong feeling. Its purpose—not merely the exclamation mark—determines the sentence type."
+        "id": "w03-q03",
+        "unitId": "sentence-foundation",
+        "lessonIndex": 3,
+        "format": "multiple_choice",
+        "prompt": "What kind of sentence is “What a long delay!”?",
+        "options": [
+          "Declarative",
+          "Interrogative",
+          "Imperative",
+          "Exclamatory"
+        ],
+        "answer": 3,
+        "explanation": "An exclamatory sentence expresses strong feeling. Its purpose—not merely the exclamation mark—determines the sentence type."
       },
       {
-        id: "w03-q04", unitId: "sentence-foundation", lessonIndex: 3, format: "multiple_choice",
-        prompt: "What kind of sentence is “Please wait here.”?",
-        options: ["Declarative", "Interrogative", "Imperative", "Exclamatory"],
-        answer: 2,
-        explanation: "An imperative sentence gives a command or request. The subject you is understood even when it is not written."
+        "id": "w03-q04",
+        "unitId": "sentence-foundation",
+        "lessonIndex": 3,
+        "format": "multiple_choice",
+        "prompt": "What kind of sentence is “Please wait here.”?",
+        "options": [
+          "Declarative",
+          "Interrogative",
+          "Imperative",
+          "Exclamatory"
+        ],
+        "answer": 2,
+        "explanation": "An imperative sentence gives a command or request. The subject you is understood even when it is not written."
       },
       {
-        id: "w03-q05", unitId: "sentence-foundation", lessonIndex: 5, format: "multiple_choice",
-        prompt: "Which sentence has a Compound Predicate?",
-        options: ["Mia and Leo packed lunch.", "Mia packed lunch and filled the bottles.", "Mia packed lunch, and Leo filled the bottles."],
-        answer: 1,
-        explanation: "Mia is one subject performing two actions: packed and filled. The third choice has two independent clauses and is a compound sentence."
+        "id": "w03-q05",
+        "unitId": "sentence-foundation",
+        "lessonIndex": 5,
+        "format": "multiple_choice",
+        "prompt": "Which sentence has a Compound Predicate?",
+        "options": [
+          "Mia and Leo packed lunch.",
+          "Mia packed lunch and filled the bottles.",
+          "Mia packed lunch, and Leo filled the bottles."
+        ],
+        "answer": 1,
+        "explanation": "Mia is one subject performing two actions: packed and filled. The third choice has two independent clauses and is a compound sentence."
       },
       {
-        id: "w03-q06", unitId: "sentence-foundation", lessonIndex: 2, format: "short_answer",
-        prompt: "In “The bright red kite near the fence belongs to Anna.”, write the Simple Subject.",
-        acceptedAnswers: ["kite"],
-        placeholder: "Write the simple subject",
-        explanation: "Kite is the central noun of the subject. The other words describe or locate it."
+        "id": "w03-q06",
+        "unitId": "sentence-foundation",
+        "lessonIndex": 2,
+        "format": "short_answer",
+        "prompt": "In “The bright red kite near the fence belongs to Anna.”, write the Simple Subject.",
+        "acceptedAnswers": [
+          "kite"
+        ],
+        "placeholder": "Write the simple subject",
+        "explanation": "Kite is the central noun of the subject. The other words describe or locate it."
       },
       {
-        id: "w03-q07", unitId: "sentence-foundation", lessonIndex: 2, format: "short_answer",
-        prompt: "In “The bright red kite near the fence belongs to Anna.”, write the Simple Verb.",
-        acceptedAnswers: ["belongs"],
-        placeholder: "Write the simple verb",
-        explanation: "Belongs is the verb core. To Anna completes the predicate but is not part of the verb itself."
+        "id": "w03-q07",
+        "unitId": "sentence-foundation",
+        "lessonIndex": 2,
+        "format": "short_answer",
+        "prompt": "In “The bright red kite near the fence belongs to Anna.”, write the Simple Verb.",
+        "acceptedAnswers": [
+          "belongs"
+        ],
+        "placeholder": "Write the simple verb",
+        "explanation": "Belongs is the verb core. To Anna completes the predicate but is not part of the verb itself."
       },
       {
-        id: "w03-q08", unitId: "sentence-foundation", lessonIndex: 3, format: "editing",
-        prompt: "Change this statement into a yes-or-no question without changing its basic meaning: “The train is late.”",
-        acceptedAnswers: ["Is the train late?"],
-        placeholder: "Rewrite the sentence as a question",
-        explanation: "Move the linking verb is before the subject the train and use a question mark."
+        "id": "w03-q08",
+        "unitId": "sentence-foundation",
+        "lessonIndex": 3,
+        "format": "editing",
+        "prompt": "Change this statement into a yes-or-no question without changing its basic meaning: “The train is late.”",
+        "acceptedAnswers": [
+          "Is the train late?"
+        ],
+        "placeholder": "Rewrite the sentence as a question",
+        "explanation": "Move the linking verb is before the subject the train and use a question mark."
       },
       {
-        id: "w03-q09", unitId: "sentence-foundation", lessonIndex: 5, format: "editing",
-        prompt: "Combine these two sentences into one sentence with a Compound Predicate: “Mia packed lunch. Mia filled the bottles.”",
-        acceptedAnswers: ["Mia packed lunch and filled the bottles."],
-        placeholder: "Write one sentence with a Compound Predicate",
-        explanation: "Keep one subject, Mia, and connect the two actions with and. Do not create two independent clauses."
+        "id": "w03-q09",
+        "unitId": "sentence-foundation",
+        "lessonIndex": 5,
+        "format": "editing",
+        "prompt": "Combine these two sentences into one sentence with a Compound Predicate: “Mia packed lunch. Mia filled the bottles.”",
+        "acceptedAnswers": [
+          "Mia packed lunch and filled the bottles."
+        ],
+        "placeholder": "Write one sentence with a Compound Predicate",
+        "explanation": "Keep one subject, Mia, and connect the two actions with and. Do not create two independent clauses."
       }
     ],
     "weekly-04": [
       {
-        id: "w04-q01", unitId: "sentence-foundation", lessonIndex: 4, format: "multiple_choice",
-        prompt: "In “Where are the keys?”, which words are the Subject?",
-        options: ["Where", "are", "the keys"],
-        answer: 2,
-        explanation: "The keys is the Subject. In this question, the verb are comes before the Subject, so the first word is not automatically the Subject."
+        "id": "w04-q01",
+        "unitId": "sentence-foundation",
+        "lessonIndex": 4,
+        "format": "multiple_choice",
+        "prompt": "In “Where are the keys?”, which words are the Subject?",
+        "options": [
+          "Where",
+          "are",
+          "the keys"
+        ],
+        "answer": 2,
+        "explanation": "The keys is the Subject. In this question, the verb are comes before the Subject, so the first word is not automatically the Subject."
       },
       {
-        id: "w04-q02", unitId: "sentence-foundation", lessonIndex: 4, format: "multiple_choice",
-        prompt: "In “Why did the baby cry?”, which words are the Subject?",
-        options: ["Why", "did", "the baby"],
-        answer: 2,
-        explanation: "The baby is the Subject. Did is a helping verb placed before the Subject in this question; cry is the main verb."
+        "id": "w04-q02",
+        "unitId": "sentence-foundation",
+        "lessonIndex": 4,
+        "format": "multiple_choice",
+        "prompt": "In “Why did the baby cry?”, which words are the Subject?",
+        "options": [
+          "Why",
+          "did",
+          "the baby"
+        ],
+        "answer": 2,
+        "explanation": "The baby is the Subject. Did is a helping verb placed before the Subject in this question; cry is the main verb."
       },
       {
-        id: "w04-q03", unitId: "sentence-foundation", lessonIndex: 4, format: "multiple_choice",
-        prompt: "In “There are three books on the table.”, what is the true Subject?",
-        options: ["There", "are", "three books"],
-        answer: 2,
-        explanation: "There introduces the sentence pattern. Three books is the Subject and determines the plural verb are."
+        "id": "w04-q03",
+        "unitId": "sentence-foundation",
+        "lessonIndex": 4,
+        "format": "multiple_choice",
+        "prompt": "In “There are three books on the table.”, what is the true Subject?",
+        "options": [
+          "There",
+          "are",
+          "three books"
+        ],
+        "answer": 2,
+        "explanation": "There introduces the sentence pattern. Three books is the Subject and determines the plural verb are."
       },
       {
-        id: "w04-q04", unitId: "sentence-foundation", lessonIndex: 4, format: "multiple_choice",
-        prompt: "In “Here comes the bus.”, which words are the Subject?",
-        options: ["Here", "comes", "the bus"],
-        answer: 2,
-        explanation: "The bus is the Subject. Here comes is an inverted pattern; the Subject follows the verb."
+        "id": "w04-q04",
+        "unitId": "sentence-foundation",
+        "lessonIndex": 4,
+        "format": "multiple_choice",
+        "prompt": "In “Here comes the bus.”, which words are the Subject?",
+        "options": [
+          "Here",
+          "comes",
+          "the bus"
+        ],
+        "answer": 2,
+        "explanation": "The bus is the Subject. Here comes is an inverted pattern; the Subject follows the verb."
       },
       {
-        id: "w04-q05", unitId: "sentence-foundation", lessonIndex: 4, format: "short_answer",
-        prompt: "In “Where are the keys?”, write the verb that appears before the Subject.",
-        acceptedAnswers: ["are"],
-        placeholder: "Write the verb",
-        explanation: "Are is the verb. The Subject, the keys, follows it in this question."
+        "id": "w04-q05",
+        "unitId": "sentence-foundation",
+        "lessonIndex": 4,
+        "format": "short_answer",
+        "prompt": "In “Where are the keys?”, write the verb that appears before the Subject.",
+        "acceptedAnswers": [
+          "are"
+        ],
+        "placeholder": "Write the verb",
+        "explanation": "Are is the verb. The Subject, the keys, follows it in this question."
       },
       {
-        id: "w04-q06", unitId: "sentence-foundation", lessonIndex: 4, format: "short_answer",
-        prompt: "In “There were two letters in the mailbox.”, write the true Subject. Do not write There.",
-        acceptedAnswers: ["two letters"],
-        placeholder: "Write the Subject",
-        explanation: "Two letters is the true Subject. There is an introductory word in this pattern."
+        "id": "w04-q06",
+        "unitId": "sentence-foundation",
+        "lessonIndex": 4,
+        "format": "short_answer",
+        "prompt": "In “There were two letters in the mailbox.”, write the true Subject. Do not write There.",
+        "acceptedAnswers": [
+          "two letters"
+        ],
+        "placeholder": "Write the Subject",
+        "explanation": "Two letters is the true Subject. There is an introductory word in this pattern."
       },
       {
-        id: "w04-q07", unitId: "sentence-foundation", lessonIndex: 4, format: "editing",
-        prompt: "Rewrite this statement as a yes-or-no question: “The keys are under the table.”",
-        acceptedAnswers: ["Are the keys under the table?"],
-        placeholder: "Rewrite the sentence as a question",
-        explanation: "Move are before the Subject the keys and add a question mark."
+        "id": "w04-q07",
+        "unitId": "sentence-foundation",
+        "lessonIndex": 4,
+        "format": "editing",
+        "prompt": "Rewrite this statement as a yes-or-no question: “The keys are under the table.”",
+        "acceptedAnswers": [
+          "Are the keys under the table?"
+        ],
+        "placeholder": "Rewrite the sentence as a question",
+        "explanation": "Move are before the Subject the keys and add a question mark."
       },
       {
-        id: "w04-q08", unitId: "sentence-foundation", lessonIndex: 4, format: "editing",
-        prompt: "Rewrite this statement as a yes-or-no question, keeping the introductory word There: “There are two letters in the mailbox.”",
-        acceptedAnswers: ["Are there two letters in the mailbox?"],
-        placeholder: "Rewrite the sentence as a question",
-        explanation: "Move are before there to form the question. Two letters remains the true Subject."
+        "id": "w04-q08",
+        "unitId": "sentence-foundation",
+        "lessonIndex": 4,
+        "format": "editing",
+        "prompt": "Rewrite this statement as a yes-or-no question, keeping the introductory word There: “There are two letters in the mailbox.”",
+        "acceptedAnswers": [
+          "Are there two letters in the mailbox?"
+        ],
+        "placeholder": "Rewrite the sentence as a question",
+        "explanation": "Move are before there to form the question. Two letters remains the true Subject."
       }
     ],
     "weekly-05": [
       {
-        id: "w05-q01", unitId: "clauses-sentences", lessonIndex: 0, format: "multiple_choice",
-        prompt: "In “The dog barked when the door opened.”, which part can stand alone as a complete sentence?",
-        options: ["The dog barked", "when the door opened", "when the door"],
-        answer: 0,
-        explanation: "The dog barked is an Independent Clause. When the door opened has its own Subject and Predicate, but when makes it dependent."
+        "id": "w05-q01",
+        "unitId": "clauses-sentences",
+        "lessonIndex": 0,
+        "format": "multiple_choice",
+        "prompt": "In “The dog barked when the door opened.”, which part can stand alone as a complete sentence?",
+        "options": [
+          "The dog barked",
+          "when the door opened",
+          "when the door"
+        ],
+        "answer": 0,
+        "explanation": "The dog barked is an Independent Clause. When the door opened has its own Subject and Predicate, but when makes it dependent."
       },
       {
-        id: "w05-q02", unitId: "clauses-sentences", lessonIndex: 1, format: "multiple_choice",
-        prompt: "Which group of words is a Dependent Clause?",
-        options: ["the team practiced indoors", "While the rain fell", "my sister baked cookies"],
-        answer: 1,
-        explanation: "While introduces a time relationship and makes the clause dependent on a main clause."
+        "id": "w05-q02",
+        "unitId": "clauses-sentences",
+        "lessonIndex": 1,
+        "format": "multiple_choice",
+        "prompt": "Which group of words is a Dependent Clause?",
+        "options": [
+          "the team practiced indoors",
+          "While the rain fell",
+          "my sister baked cookies"
+        ],
+        "answer": 1,
+        "explanation": "While introduces a time relationship and makes the clause dependent on a main clause."
       },
       {
-        id: "w05-q03", unitId: "clauses-sentences", lessonIndex: 1, format: "multiple_choice",
-        prompt: "“Because the lights went out.” is which kind of clause?",
-        options: ["Independent Clause", "Dependent Clause", "It is not a clause because it has no verb"],
-        answer: 1,
-        explanation: "The lights is the Subject and went out is the Predicate. Because makes the clause dependent."
+        "id": "w05-q03",
+        "unitId": "clauses-sentences",
+        "lessonIndex": 1,
+        "format": "multiple_choice",
+        "prompt": "“Because the lights went out.” is which kind of clause?",
+        "options": [
+          "Independent Clause",
+          "Dependent Clause",
+          "It is not a clause because it has no verb"
+        ],
+        "answer": 1,
+        "explanation": "The lights is the Subject and went out is the Predicate. Because makes the clause dependent."
       },
       {
-        id: "w05-q04", unitId: "clauses-sentences", lessonIndex: 1, format: "multiple_choice",
-        prompt: "Which word commonly introduces a Dependent Clause?",
-        options: ["because", "and", "therefore"],
-        answer: 0,
-        explanation: "Because is a subordinating conjunction. And is coordinating; therefore is a conjunctive adverb."
+        "id": "w05-q04",
+        "unitId": "clauses-sentences",
+        "lessonIndex": 1,
+        "format": "multiple_choice",
+        "prompt": "Which word commonly introduces a Dependent Clause?",
+        "options": [
+          "because",
+          "and",
+          "therefore"
+        ],
+        "answer": 0,
+        "explanation": "Because is a subordinating conjunction. And is coordinating; therefore is a conjunctive adverb."
       },
       {
-        id: "w05-q05", unitId: "clauses-sentences", lessonIndex: 1, format: "short_answer",
-        prompt: "In “We stayed inside because the wind was strong.”, write the Independent Clause.",
-        acceptedAnswers: ["we stayed inside"],
-        placeholder: "Write the Independent Clause",
-        explanation: "We stayed inside can stand alone as a complete thought."
+        "id": "w05-q05",
+        "unitId": "clauses-sentences",
+        "lessonIndex": 1,
+        "format": "short_answer",
+        "prompt": "In “We stayed inside because the wind was strong.”, write the Independent Clause.",
+        "acceptedAnswers": [
+          "we stayed inside"
+        ],
+        "placeholder": "Write the Independent Clause",
+        "explanation": "We stayed inside can stand alone as a complete thought."
       },
       {
-        id: "w05-q06", unitId: "clauses-sentences", lessonIndex: 1, format: "short_answer",
-        prompt: "In “We stayed inside because the wind was strong.”, write the Dependent Clause.",
-        acceptedAnswers: ["because the wind was strong"],
-        placeholder: "Write the Dependent Clause",
-        explanation: "Because the wind was strong contains a Subject and Predicate, but because makes it dependent."
+        "id": "w05-q06",
+        "unitId": "clauses-sentences",
+        "lessonIndex": 1,
+        "format": "short_answer",
+        "prompt": "In “We stayed inside because the wind was strong.”, write the Dependent Clause.",
+        "acceptedAnswers": [
+          "because the wind was strong"
+        ],
+        "placeholder": "Write the Dependent Clause",
+        "explanation": "Because the wind was strong contains a Subject and Predicate, but because makes it dependent."
       },
       {
-        id: "w05-q07", unitId: "clauses-sentences", lessonIndex: 1, format: "editing",
-        prompt: "Complete the sentence using exactly the words “the driver slowed down”: “Although the road was wet, ...”",
-        acceptedAnswers: ["Although the road was wet, the driver slowed down."],
-        placeholder: "Write the complete sentence",
-        explanation: "Although the road was wet is dependent. The driver slowed down supplies the Independent Clause."
+        "id": "w05-q07",
+        "unitId": "clauses-sentences",
+        "lessonIndex": 1,
+        "format": "editing",
+        "prompt": "Complete the sentence using exactly the words “the driver slowed down”: “Although the road was wet, ...”",
+        "acceptedAnswers": [
+          "Although the road was wet, the driver slowed down."
+        ],
+        "placeholder": "Write the complete sentence",
+        "explanation": "Although the road was wet is dependent. The driver slowed down supplies the Independent Clause."
       },
       {
-        id: "w05-q08", unitId: "clauses-sentences", lessonIndex: 1, format: "editing",
-        prompt: "Complete the sentence using exactly the words “everyone stood up”: “When the movie ended, ...”",
-        acceptedAnswers: ["When the movie ended, everyone stood up."],
-        placeholder: "Write the complete sentence",
-        explanation: "When the movie ended is dependent. Everyone stood up completes the thought with an Independent Clause."
+        "id": "w05-q08",
+        "unitId": "clauses-sentences",
+        "lessonIndex": 1,
+        "format": "editing",
+        "prompt": "Complete the sentence using exactly the words “everyone stood up”: “When the movie ended, ...”",
+        "acceptedAnswers": [
+          "When the movie ended, everyone stood up."
+        ],
+        "placeholder": "Write the complete sentence",
+        "explanation": "When the movie ended is dependent. Everyone stood up completes the thought with an Independent Clause."
       }
     ],
     "weekly-06": [
       {
-        id: "w06-q01", unitId: "clauses-sentences", lessonIndex: 2, format: "multiple_choice",
-        prompt: "What kind of sentence is “Mia and Leo packed lunch.”?",
-        options: ["Simple", "Compound", "Complex"],
-        answer: 0,
-        explanation: "It has one Independent Clause. A Compound Subject does not automatically make a Compound Sentence."
+        "id": "w06-q01",
+        "unitId": "clauses-sentences",
+        "lessonIndex": 2,
+        "format": "multiple_choice",
+        "prompt": "What kind of sentence is “Mia and Leo packed lunch.”?",
+        "options": [
+          "Simple",
+          "Compound",
+          "Complex"
+        ],
+        "answer": 0,
+        "explanation": "It has one Independent Clause. A Compound Subject does not automatically make a Compound Sentence."
       },
       {
-        id: "w06-q02", unitId: "clauses-sentences", lessonIndex: 2, format: "multiple_choice",
-        prompt: "What kind of sentence is “Mia packed lunch, and Leo filled the bottles.”?",
-        options: ["Simple", "Compound", "Complex"],
-        answer: 1,
-        explanation: "It contains two Independent Clauses joined by the coordinating conjunction and."
+        "id": "w06-q02",
+        "unitId": "clauses-sentences",
+        "lessonIndex": 2,
+        "format": "multiple_choice",
+        "prompt": "What kind of sentence is “Mia packed lunch, and Leo filled the bottles.”?",
+        "options": [
+          "Simple",
+          "Compound",
+          "Complex"
+        ],
+        "answer": 1,
+        "explanation": "It contains two Independent Clauses joined by the coordinating conjunction and."
       },
       {
-        id: "w06-q03", unitId: "clauses-sentences", lessonIndex: 2, format: "multiple_choice",
-        prompt: "What kind of sentence is “Mia packed lunch because the trip was long.”?",
-        options: ["Simple", "Compound", "Complex"],
-        answer: 2,
-        explanation: "It contains one Independent Clause and one Dependent Clause introduced by because."
+        "id": "w06-q03",
+        "unitId": "clauses-sentences",
+        "lessonIndex": 2,
+        "format": "multiple_choice",
+        "prompt": "What kind of sentence is “Mia packed lunch because the trip was long.”?",
+        "options": [
+          "Simple",
+          "Compound",
+          "Complex"
+        ],
+        "answer": 2,
+        "explanation": "It contains one Independent Clause and one Dependent Clause introduced by because."
       },
       {
-        id: "w06-q04", unitId: "clauses-sentences", lessonIndex: 2, format: "multiple_choice",
-        prompt: "Why is “The puppy slept and dreamed.” still a Simple Sentence?",
-        options: ["It has one Independent Clause with a Compound Predicate.", "It has two Independent Clauses.", "It has one Dependent Clause."],
-        answer: 0,
-        explanation: "The same Subject, the puppy, performs two actions. Slept and dreamed form a Compound Predicate, not two clauses."
+        "id": "w06-q04",
+        "unitId": "clauses-sentences",
+        "lessonIndex": 2,
+        "format": "multiple_choice",
+        "prompt": "Why is “The puppy slept and dreamed.” still a Simple Sentence?",
+        "options": [
+          "It has one Independent Clause with a Compound Predicate.",
+          "It has two Independent Clauses.",
+          "It has one Dependent Clause."
+        ],
+        "answer": 0,
+        "explanation": "The same Subject, the puppy, performs two actions. Slept and dreamed form a Compound Predicate, not two clauses."
       },
       {
-        id: "w06-q05", unitId: "clauses-sentences", lessonIndex: 2, format: "short_answer",
-        prompt: "Classify this sentence: “The puppy slept while the children played.” Write Simple, Compound, or Complex.",
-        acceptedAnswers: ["complex", "complex sentence"],
-        placeholder: "Write the sentence type",
-        explanation: "The puppy slept is Independent. While the children played is Dependent. One Independent plus one Dependent Clause makes a Complex Sentence."
+        "id": "w06-q05",
+        "unitId": "clauses-sentences",
+        "lessonIndex": 2,
+        "format": "short_answer",
+        "prompt": "Classify this sentence: “The puppy slept while the children played.” Write Simple, Compound, or Complex.",
+        "acceptedAnswers": [
+          "complex",
+          "complex sentence"
+        ],
+        "placeholder": "Write the sentence type",
+        "explanation": "The puppy slept is Independent. While the children played is Dependent. One Independent plus one Dependent Clause makes a Complex Sentence."
       },
       {
-        id: "w06-q06", unitId: "clauses-sentences", lessonIndex: 2, format: "short_answer",
-        prompt: "How many Independent Clauses are in “The rain stopped, so we went outside.”? Write the number as a word.",
-        acceptedAnswers: ["two"],
-        placeholder: "Write the number",
-        explanation: "The rain stopped and we went outside can each stand alone. They are two Independent Clauses."
+        "id": "w06-q06",
+        "unitId": "clauses-sentences",
+        "lessonIndex": 2,
+        "format": "short_answer",
+        "prompt": "How many Independent Clauses are in “The rain stopped, so we went outside.”? Write the number as a word.",
+        "acceptedAnswers": [
+          "two"
+        ],
+        "placeholder": "Write the number",
+        "explanation": "The rain stopped and we went outside can each stand alone. They are two Independent Clauses."
       },
       {
-        id: "w06-q07", unitId: "clauses-sentences", lessonIndex: 2, format: "editing",
-        prompt: "Repair this run-on by joining the two Independent Clauses with comma + and: “The sun set the stars appeared.”",
-        acceptedAnswers: ["The sun set, and the stars appeared."],
-        placeholder: "Write the corrected sentence",
-        explanation: "The sun set and the stars appeared are two Independent Clauses. Use a comma before the coordinating conjunction and."
+        "id": "w06-q07",
+        "unitId": "clauses-sentences",
+        "lessonIndex": 2,
+        "format": "editing",
+        "prompt": "Repair this run-on by joining the two Independent Clauses with comma + and: “The sun set the stars appeared.”",
+        "acceptedAnswers": [
+          "The sun set, and the stars appeared."
+        ],
+        "placeholder": "Write the corrected sentence",
+        "explanation": "The sun set and the stars appeared are two Independent Clauses. Use a comma before the coordinating conjunction and."
       },
       {
-        id: "w06-q08", unitId: "clauses-sentences", lessonIndex: 2, format: "editing",
-        prompt: "Combine these ideas into one Complex Sentence using because: “The team stayed indoors. The rain was heavy.”",
-        acceptedAnswers: ["The team stayed indoors because the rain was heavy."],
-        placeholder: "Write one Complex Sentence",
-        explanation: "The team stayed indoors is the Independent Clause. Because the rain was heavy is the Dependent Clause."
+        "id": "w06-q08",
+        "unitId": "clauses-sentences",
+        "lessonIndex": 2,
+        "format": "editing",
+        "prompt": "Combine these ideas into one Complex Sentence using because: “The team stayed indoors. The rain was heavy.”",
+        "acceptedAnswers": [
+          "The team stayed indoors because the rain was heavy."
+        ],
+        "placeholder": "Write one Complex Sentence",
+        "explanation": "The team stayed indoors is the Independent Clause. Because the rain was heavy is the Dependent Clause."
       }
     ],
     "weekly-07": [
-      {id:"w07-q01",unitId:"clauses-sentences",lessonIndex:3,format:"multiple_choice",prompt:"What is missing from “The tall building near the river.” when it is used as a complete sentence?",options:["A Subject","A Predicate","A coordinating conjunction"],answer:1,explanation:"The phrase names a building but does not say what it does or what is true about it. It is missing a Predicate."},
-      {id:"w07-q02",unitId:"clauses-sentences",lessonIndex:4,format:"multiple_choice",prompt:"What kind of sentence error appears in “The rain stopped we went outside.”?",options:["Fused Sentence","Comma Splice","Sentence Fragment"],answer:0,explanation:"Two Independent Clauses are placed together without punctuation or a connecting word. That is a Fused Sentence."},
-      {id:"w07-q03",unitId:"clauses-sentences",lessonIndex:4,format:"multiple_choice",prompt:"What kind of sentence error appears in “The rain stopped, we went outside.”?",options:["Fused Sentence","Comma Splice","Sentence Fragment"],answer:1,explanation:"A comma alone cannot join two Independent Clauses. This error is a Comma Splice."},
-      {id:"w07-q04",unitId:"clauses-sentences",lessonIndex:3,format:"short_answer",prompt:"In “After the game ended, the players shook hands.”, write the Dependent Clause.",acceptedAnswers:["after the game ended"],placeholder:"Write the Dependent Clause",explanation:"After the game ended contains a Subject and Predicate, but after makes it dependent."},
-      {id:"w07-q05",unitId:"clauses-sentences",lessonIndex:4,format:"short_answer",prompt:"In “The rain stopped, so we went outside.”, which coordinating conjunction connects the two Independent Clauses?",acceptedAnswers:["so"],placeholder:"Write the conjunction",explanation:"So joins the two Independent Clauses and shows the result relationship."},
-      {id:"w07-q06",unitId:"clauses-sentences",lessonIndex:3,format:"editing",prompt:"Complete the fragment using exactly the words “waited by the gate”: “The girl in the blue jacket ...”",acceptedAnswers:["The girl in the blue jacket waited by the gate."],placeholder:"Write the complete sentence",explanation:"The original group only names a person. Adding waited by the gate supplies the Predicate."},
-      {id:"w07-q07",unitId:"clauses-sentences",lessonIndex:4,format:"editing",prompt:"Repair the run-on by making two sentences. Begin the second sentence with Then and use the comma: “The rain stopped we went outside.”",acceptedAnswers:["The rain stopped. Then, we went outside."],placeholder:"Write the corrected two sentences",explanation:"The period ends the first Independent Clause. Then introduces the next sentence and is followed by a comma."},
-      {id:"w07-q08",unitId:"clauses-sentences",lessonIndex:4,format:"editing",prompt:"Repair this Comma Splice using comma + and: “The bell rang, the students lined up.”",acceptedAnswers:["The bell rang, and the students lined up."],placeholder:"Write the corrected sentence",explanation:"And is a coordinating conjunction. The comma before it correctly joins the two Independent Clauses."}
+      {
+        "id": "w07-q01",
+        "unitId": "clauses-sentences",
+        "lessonIndex": 3,
+        "format": "multiple_choice",
+        "prompt": "What is missing from “The tall building near the river.” when it is used as a complete sentence?",
+        "options": [
+          "A Subject",
+          "A Predicate",
+          "A coordinating conjunction"
+        ],
+        "answer": 1,
+        "explanation": "The phrase names a building but does not say what it does or what is true about it. It is missing a Predicate."
+      },
+      {
+        "id": "w07-q02",
+        "unitId": "clauses-sentences",
+        "lessonIndex": 4,
+        "format": "multiple_choice",
+        "prompt": "What kind of sentence error appears in “The rain stopped we went outside.”?",
+        "options": [
+          "Fused Sentence",
+          "Comma Splice",
+          "Sentence Fragment"
+        ],
+        "answer": 0,
+        "explanation": "Two Independent Clauses are placed together without punctuation or a connecting word. That is a Fused Sentence."
+      },
+      {
+        "id": "w07-q03",
+        "unitId": "clauses-sentences",
+        "lessonIndex": 4,
+        "format": "multiple_choice",
+        "prompt": "What kind of sentence error appears in “The rain stopped, we went outside.”?",
+        "options": [
+          "Fused Sentence",
+          "Comma Splice",
+          "Sentence Fragment"
+        ],
+        "answer": 1,
+        "explanation": "A comma alone cannot join two Independent Clauses. This error is a Comma Splice."
+      },
+      {
+        "id": "w07-q04",
+        "unitId": "clauses-sentences",
+        "lessonIndex": 3,
+        "format": "short_answer",
+        "prompt": "In “After the game ended, the players shook hands.”, write the Dependent Clause.",
+        "acceptedAnswers": [
+          "after the game ended"
+        ],
+        "placeholder": "Write the Dependent Clause",
+        "explanation": "After the game ended contains a Subject and Predicate, but after makes it dependent."
+      },
+      {
+        "id": "w07-q05",
+        "unitId": "clauses-sentences",
+        "lessonIndex": 4,
+        "format": "short_answer",
+        "prompt": "In “The rain stopped, so we went outside.”, which coordinating conjunction connects the two Independent Clauses?",
+        "acceptedAnswers": [
+          "so"
+        ],
+        "placeholder": "Write the conjunction",
+        "explanation": "So joins the two Independent Clauses and shows the result relationship."
+      },
+      {
+        "id": "w07-q06",
+        "unitId": "clauses-sentences",
+        "lessonIndex": 3,
+        "format": "editing",
+        "prompt": "Complete the fragment using exactly the words “waited by the gate”: “The girl in the blue jacket ...”",
+        "acceptedAnswers": [
+          "The girl in the blue jacket waited by the gate."
+        ],
+        "placeholder": "Write the complete sentence",
+        "explanation": "The original group only names a person. Adding waited by the gate supplies the Predicate."
+      },
+      {
+        "id": "w07-q07",
+        "unitId": "clauses-sentences",
+        "lessonIndex": 4,
+        "format": "editing",
+        "prompt": "Repair the run-on by making two sentences. Begin the second sentence with Then and use the comma: “The rain stopped we went outside.”",
+        "acceptedAnswers": [
+          "The rain stopped. Then, we went outside."
+        ],
+        "placeholder": "Write the corrected two sentences",
+        "explanation": "The period ends the first Independent Clause. Then introduces the next sentence and is followed by a comma."
+      },
+      {
+        "id": "w07-q08",
+        "unitId": "clauses-sentences",
+        "lessonIndex": 4,
+        "format": "editing",
+        "prompt": "Repair this Comma Splice using comma + and: “The bell rang, the students lined up.”",
+        "acceptedAnswers": [
+          "The bell rang, and the students lined up."
+        ],
+        "placeholder": "Write the corrected sentence",
+        "explanation": "And is a coordinating conjunction. The comma before it correctly joins the two Independent Clauses."
+      }
     ],
     "weekly-08": [
-      {id:"w08-q01",unitId:"clauses-sentences",lessonIndex:5,format:"multiple_choice",prompt:"Which sentence contains two Independent Clauses joined into a Compound Sentence?",options:["Maya packed lunch and filled the bottles.","Maya packed lunch, and Leo filled the bottles.","Maya packed lunch because the trip was long."],answer:1,explanation:"Maya packed lunch and Leo filled the bottles can each stand alone. They are two Independent Clauses."},
-      {id:"w08-q02",unitId:"clauses-sentences",lessonIndex:5,format:"multiple_choice",prompt:"In “Maya packed her lunch, and Leo filled the bottles.”, what does and connect?",options:["Two verbs with one Subject","Two Independent Clauses","A Subject and a Direct Object"],answer:1,explanation:"Each side of and has its own Subject and Predicate, so the conjunction connects two Independent Clauses."},
-      {id:"w08-q03",unitId:"clauses-sentences",lessonIndex:5,format:"multiple_choice",prompt:"In “The wind blew, but the flag stayed still.”, what is the Subject of the second Independent Clause?",options:["The wind","but","the flag"],answer:2,explanation:"The flag is the Subject of the second clause; stayed still is its Predicate."},
-      {id:"w08-q04",unitId:"clauses-sentences",lessonIndex:5,format:"multiple_choice",prompt:"Why is a comma normally placed before and in “The bell rang, and the students left.”?",options:["Because and always needs a comma","Because and joins two Independent Clauses","Because the sentence has more than five words"],answer:1,explanation:"The comma marks the boundary before the coordinating conjunction that joins two Independent Clauses."},
-      {id:"w08-q05",unitId:"clauses-sentences",lessonIndex:5,format:"multiple_choice",prompt:"In a compound-sentence diagram, what should appear on each side of the coordinating conjunction?",options:["A complete Subject–Predicate structure","Only a verb","Only a noun phrase"],answer:0,explanation:"A Compound Sentence joins Independent Clauses. Each clause has its own Subject and Predicate."},
       {
-        id:"w08-q06",unitId:"clauses-sentences",lessonIndex:5,format:"diagramming",
-        prompt:"Complete the diagram for this Compound Sentence. Place each Subject, Predicate, and connecting word in its correct slot.",
-        diagram:{sentence:"Maya packed her lunch, and Leo filled the bottles.",slots:[{key:"leftSubject",label:"Clause 1 · Subject"},{key:"leftPredicate",label:"Clause 1 · Predicate"},{key:"connector",label:"Coordinating conjunction"},{key:"rightSubject",label:"Clause 2 · Subject"},{key:"rightPredicate",label:"Clause 2 · Predicate"}]},
-        diagramAnswer:{leftSubject:"Maya",leftPredicate:"packed her lunch",connector:"and",rightSubject:"Leo",rightPredicate:"filled the bottles"},
-        explanation:"The first Independent Clause is Maya / packed her lunch. And connects it to the second Independent Clause, Leo / filled the bottles."
+        "id": "w08-q01",
+        "unitId": "clauses-sentences",
+        "lessonIndex": 5,
+        "format": "multiple_choice",
+        "prompt": "Which sentence contains two Independent Clauses joined into a Compound Sentence?",
+        "options": [
+          "Maya packed lunch and filled the bottles.",
+          "Maya packed lunch, and Leo filled the bottles.",
+          "Maya packed lunch because the trip was long."
+        ],
+        "answer": 1,
+        "explanation": "Maya packed lunch and Leo filled the bottles can each stand alone. They are two Independent Clauses."
       },
       {
-        id:"w08-q07",unitId:"clauses-sentences",lessonIndex:5,format:"diagramming",
-        prompt:"Complete the diagram for this Compound Sentence. Separate the two complete clause structures.",
-        diagram:{sentence:"The wind blew, but the flag stayed still.",slots:[{key:"leftSubject",label:"Clause 1 · Subject"},{key:"leftPredicate",label:"Clause 1 · Predicate"},{key:"connector",label:"Coordinating conjunction"},{key:"rightSubject",label:"Clause 2 · Subject"},{key:"rightPredicate",label:"Clause 2 · Predicate"}]},
-        diagramAnswer:{leftSubject:"The wind",leftPredicate:"blew",connector:"but",rightSubject:"the flag",rightPredicate:"stayed still"},
-        explanation:"The wind / blew is the first Independent Clause. But connects it to the flag / stayed still."
+        "id": "w08-q02",
+        "unitId": "clauses-sentences",
+        "lessonIndex": 5,
+        "format": "multiple_choice",
+        "prompt": "In “Maya packed her lunch, and Leo filled the bottles.”, what does and connect?",
+        "options": [
+          "Two verbs with one Subject",
+          "Two Independent Clauses",
+          "A Subject and a Direct Object"
+        ],
+        "answer": 1,
+        "explanation": "Each side of and has its own Subject and Predicate, so the conjunction connects two Independent Clauses."
       },
       {
-        id:"w08-q08",unitId:"clauses-sentences",lessonIndex:5,format:"diagramming",
-        prompt:"Complete the diagram for this Compound Sentence. Identify both Subjects, both Predicates, and the conjunction.",
-        diagram:{sentence:"The bell rang, and the students left the classroom.",slots:[{key:"leftSubject",label:"Clause 1 · Subject"},{key:"leftPredicate",label:"Clause 1 · Predicate"},{key:"connector",label:"Coordinating conjunction"},{key:"rightSubject",label:"Clause 2 · Subject"},{key:"rightPredicate",label:"Clause 2 · Predicate"}]},
-        diagramAnswer:{leftSubject:"The bell",leftPredicate:"rang",connector:"and",rightSubject:"the students",rightPredicate:"left the classroom"},
-        explanation:"The bell / rang is the first Independent Clause. And connects it to the students / left the classroom."
+        "id": "w08-q03",
+        "unitId": "clauses-sentences",
+        "lessonIndex": 5,
+        "format": "multiple_choice",
+        "prompt": "In “The wind blew, but the flag stayed still.”, what is the Subject of the second Independent Clause?",
+        "options": [
+          "The wind",
+          "but",
+          "the flag"
+        ],
+        "answer": 2,
+        "explanation": "The flag is the Subject of the second clause; stayed still is its Predicate."
+      },
+      {
+        "id": "w08-q04",
+        "unitId": "clauses-sentences",
+        "lessonIndex": 5,
+        "format": "multiple_choice",
+        "prompt": "Why is a comma normally placed before and in “The bell rang, and the students left.”?",
+        "options": [
+          "Because and always needs a comma",
+          "Because and joins two Independent Clauses",
+          "Because the sentence has more than five words"
+        ],
+        "answer": 1,
+        "explanation": "The comma marks the boundary before the coordinating conjunction that joins two Independent Clauses."
+      },
+      {
+        "id": "w08-q05",
+        "unitId": "clauses-sentences",
+        "lessonIndex": 5,
+        "format": "multiple_choice",
+        "prompt": "In a compound-sentence diagram, what should appear on each side of the coordinating conjunction?",
+        "options": [
+          "A complete Subject–Predicate structure",
+          "Only a verb",
+          "Only a noun phrase"
+        ],
+        "answer": 0,
+        "explanation": "A Compound Sentence joins Independent Clauses. Each clause has its own Subject and Predicate."
+      },
+      {
+        "id": "w08-q06",
+        "unitId": "clauses-sentences",
+        "lessonIndex": 5,
+        "format": "diagramming",
+        "prompt": "Complete the diagram for this Compound Sentence. Place each Subject, Predicate, and connecting word in its correct slot.",
+        "diagram": {
+          "sentence": "Maya packed her lunch, and Leo filled the bottles.",
+          "slots": [
+            {
+              "key": "leftSubject",
+              "label": "Clause 1 · Subject"
+            },
+            {
+              "key": "leftPredicate",
+              "label": "Clause 1 · Predicate"
+            },
+            {
+              "key": "connector",
+              "label": "Coordinating conjunction"
+            },
+            {
+              "key": "rightSubject",
+              "label": "Clause 2 · Subject"
+            },
+            {
+              "key": "rightPredicate",
+              "label": "Clause 2 · Predicate"
+            }
+          ]
+        },
+        "diagramAnswer": {
+          "leftSubject": "Maya",
+          "leftPredicate": "packed her lunch",
+          "connector": "and",
+          "rightSubject": "Leo",
+          "rightPredicate": "filled the bottles"
+        },
+        "explanation": "The first Independent Clause is Maya / packed her lunch. And connects it to the second Independent Clause, Leo / filled the bottles."
+      },
+      {
+        "id": "w08-q07",
+        "unitId": "clauses-sentences",
+        "lessonIndex": 5,
+        "format": "diagramming",
+        "prompt": "Complete the diagram for this Compound Sentence. Separate the two complete clause structures.",
+        "diagram": {
+          "sentence": "The wind blew, but the flag stayed still.",
+          "slots": [
+            {
+              "key": "leftSubject",
+              "label": "Clause 1 · Subject"
+            },
+            {
+              "key": "leftPredicate",
+              "label": "Clause 1 · Predicate"
+            },
+            {
+              "key": "connector",
+              "label": "Coordinating conjunction"
+            },
+            {
+              "key": "rightSubject",
+              "label": "Clause 2 · Subject"
+            },
+            {
+              "key": "rightPredicate",
+              "label": "Clause 2 · Predicate"
+            }
+          ]
+        },
+        "diagramAnswer": {
+          "leftSubject": "The wind",
+          "leftPredicate": "blew",
+          "connector": "but",
+          "rightSubject": "the flag",
+          "rightPredicate": "stayed still"
+        },
+        "explanation": "The wind / blew is the first Independent Clause. But connects it to the flag / stayed still."
+      },
+      {
+        "id": "w08-q08",
+        "unitId": "clauses-sentences",
+        "lessonIndex": 5,
+        "format": "diagramming",
+        "prompt": "Complete the diagram for this Compound Sentence. Identify both Subjects, both Predicates, and the conjunction.",
+        "diagram": {
+          "sentence": "The bell rang, and the students left the classroom.",
+          "slots": [
+            {
+              "key": "leftSubject",
+              "label": "Clause 1 · Subject"
+            },
+            {
+              "key": "leftPredicate",
+              "label": "Clause 1 · Predicate"
+            },
+            {
+              "key": "connector",
+              "label": "Coordinating conjunction"
+            },
+            {
+              "key": "rightSubject",
+              "label": "Clause 2 · Subject"
+            },
+            {
+              "key": "rightPredicate",
+              "label": "Clause 2 · Predicate"
+            }
+          ]
+        },
+        "diagramAnswer": {
+          "leftSubject": "The bell",
+          "leftPredicate": "rang",
+          "connector": "and",
+          "rightSubject": "the students",
+          "rightPredicate": "left the classroom"
+        },
+        "explanation": "The bell / rang is the first Independent Clause. And connects it to the students / left the classroom."
       }
     ],
     "weekly-09": [
-      {id:"w09-q01",unitId:"complements-diagramming",lessonIndex:0,format:"multiple_choice",prompt:"In “The girl opened the window.”, what is the Direct Object?",options:["The girl","opened","the window"],answer:2,explanation:"Opened what? The window receives the action and is the Direct Object."},
-      {id:"w09-q02",unitId:"complements-diagramming",lessonIndex:1,format:"multiple_choice",prompt:"In “Mia gave her brother a note.”, what is the Indirect Object?",options:["Mia","her brother","a note"],answer:1,explanation:"Her brother is the receiver of the note, so it is the Indirect Object. A note is the Direct Object."},
-      {id:"w09-q03",unitId:"complements-diagramming",lessonIndex:1,format:"multiple_choice",prompt:"In “Dad bought us tickets.”, what is the Direct Object?",options:["Dad","us","tickets"],answer:2,explanation:"Bought what? Tickets is the Direct Object. Us is the receiver, so it is the Indirect Object."},
-      {id:"w09-q04",unitId:"complements-diagramming",lessonIndex:0,format:"multiple_choice",prompt:"In “The artist painted a portrait for the school.”, which words are the Direct Object?",options:["The artist","a portrait","the school"],answer:1,explanation:"Painted what? A portrait is the Direct Object. The school is the Object of the Preposition for."},
-      {id:"w09-q05",unitId:"complements-diagramming",lessonIndex:1,format:"short_answer",prompt:"In “The teacher read the class a story.”, write the Indirect Object.",acceptedAnswers:["the class"],placeholder:"Write the Indirect Object",explanation:"The story was read to whom? The class is the Indirect Object."},
-      {id:"w09-q06",unitId:"complements-diagramming",lessonIndex:0,format:"short_answer",prompt:"In “The coach praised them.”, write the Direct Object.",acceptedAnswers:["them"],placeholder:"Write the Direct Object",explanation:"Praised whom? Them is the Direct Object."},
-      {id:"w09-q07",unitId:"complements-diagramming",lessonIndex:1,format:"editing",prompt:"Rewrite the sentence using a to-phrase: “Mia gave her brother a note.”",acceptedAnswers:["Mia gave a note to her brother."],placeholder:"Rewrite the sentence",explanation:"The Indirect Object her brother becomes the Object of the Preposition to in the rewritten sentence."},
-      {id:"w09-q08",unitId:"complements-diagramming",lessonIndex:0,format:"editing",prompt:"Put square brackets around the Direct Object in this sentence. Keep all other words and punctuation: “The farmer repaired the fence before sunset.”",acceptedAnswers:["The farmer repaired [the fence] before sunset."],placeholder:"The farmer repaired [the fence] before sunset.",explanation:"Repaired what? The fence is the Direct Object. Before sunset is a prepositional phrase, not the Direct Object."}
+      {
+        "id": "w09-q01",
+        "unitId": "complements-diagramming",
+        "lessonIndex": 0,
+        "format": "multiple_choice",
+        "prompt": "In “The girl opened the window.”, what is the Direct Object?",
+        "options": [
+          "The girl",
+          "opened",
+          "the window"
+        ],
+        "answer": 2,
+        "explanation": "Opened what? The window receives the action and is the Direct Object."
+      },
+      {
+        "id": "w09-q02",
+        "unitId": "complements-diagramming",
+        "lessonIndex": 1,
+        "format": "multiple_choice",
+        "prompt": "In “Mia gave her brother a note.”, what is the Indirect Object?",
+        "options": [
+          "Mia",
+          "her brother",
+          "a note"
+        ],
+        "answer": 1,
+        "explanation": "Her brother is the receiver of the note, so it is the Indirect Object. A note is the Direct Object."
+      },
+      {
+        "id": "w09-q03",
+        "unitId": "complements-diagramming",
+        "lessonIndex": 1,
+        "format": "multiple_choice",
+        "prompt": "In “Dad bought us tickets.”, what is the Direct Object?",
+        "options": [
+          "Dad",
+          "us",
+          "tickets"
+        ],
+        "answer": 2,
+        "explanation": "Bought what? Tickets is the Direct Object. Us is the receiver, so it is the Indirect Object."
+      },
+      {
+        "id": "w09-q04",
+        "unitId": "complements-diagramming",
+        "lessonIndex": 0,
+        "format": "multiple_choice",
+        "prompt": "In “The artist painted a portrait for the school.”, which words are the Direct Object?",
+        "options": [
+          "The artist",
+          "a portrait",
+          "the school"
+        ],
+        "answer": 1,
+        "explanation": "Painted what? A portrait is the Direct Object. The school is the Object of the Preposition for."
+      },
+      {
+        "id": "w09-q05",
+        "unitId": "complements-diagramming",
+        "lessonIndex": 1,
+        "format": "short_answer",
+        "prompt": "In “The teacher read the class a story.”, write the Indirect Object.",
+        "acceptedAnswers": [
+          "the class"
+        ],
+        "placeholder": "Write the Indirect Object",
+        "explanation": "The story was read to whom? The class is the Indirect Object."
+      },
+      {
+        "id": "w09-q06",
+        "unitId": "complements-diagramming",
+        "lessonIndex": 0,
+        "format": "short_answer",
+        "prompt": "In “The coach praised them.”, write the Direct Object.",
+        "acceptedAnswers": [
+          "them"
+        ],
+        "placeholder": "Write the Direct Object",
+        "explanation": "Praised whom? Them is the Direct Object."
+      },
+      {
+        "id": "w09-q07",
+        "unitId": "complements-diagramming",
+        "lessonIndex": 1,
+        "format": "editing",
+        "prompt": "Rewrite the sentence using a to-phrase: “Mia gave her brother a note.”",
+        "acceptedAnswers": [
+          "Mia gave a note to her brother."
+        ],
+        "placeholder": "Rewrite the sentence",
+        "explanation": "The Indirect Object her brother becomes the Object of the Preposition to in the rewritten sentence."
+      },
+      {
+        "id": "w09-q08",
+        "unitId": "complements-diagramming",
+        "lessonIndex": 0,
+        "format": "editing",
+        "prompt": "Put square brackets around the Direct Object in this sentence. Keep all other words and punctuation: “The farmer repaired the fence before sunset.”",
+        "acceptedAnswers": [
+          "The farmer repaired [the fence] before sunset."
+        ],
+        "placeholder": "The farmer repaired [the fence] before sunset.",
+        "explanation": "Repaired what? The fence is the Direct Object. Before sunset is a prepositional phrase, not the Direct Object."
+      }
+    ],
+    "weekly-10": [
+      {
+        "id": "w10-q01",
+        "unitId": "complements-diagramming",
+        "lessonIndex": 2,
+        "format": "multiple_choice",
+        "prompt": "In “My aunt is a pilot.”, which words are the Predicate Nominative?",
+        "options": [
+          "My aunt",
+          "is",
+          "a pilot"
+        ],
+        "answer": 2,
+        "explanation": "A pilot renames the Subject My aunt after the Linking Verb is. It is a Predicate Nominative, not a Direct Object."
+      },
+      {
+        "id": "w10-q02",
+        "unitId": "complements-diagramming",
+        "lessonIndex": 3,
+        "format": "multiple_choice",
+        "prompt": "In “The soup smells delicious.”, which word is the Predicate Adjective?",
+        "options": [
+          "The soup",
+          "smells",
+          "delicious"
+        ],
+        "answer": 2,
+        "explanation": "Delicious describes the Subject soup through the Linking Verb smells. It is a Predicate Adjective."
+      },
+      {
+        "id": "w10-q03",
+        "unitId": "complements-diagramming",
+        "lessonIndex": 2,
+        "format": "multiple_choice",
+        "prompt": "In “The sky became dark.”, what is the job of became?",
+        "options": [
+          "It links the Subject to a description",
+          "It shows an action done to dark",
+          "It introduces an Object of Preposition"
+        ],
+        "answer": 0,
+        "explanation": "Became is a Linking Verb here. It connects the Subject the sky with the description dark."
+      },
+      {
+        "id": "w10-q04",
+        "unitId": "complements-diagramming",
+        "lessonIndex": 3,
+        "format": "multiple_choice",
+        "prompt": "Which sentence uses smelled as a Linking Verb?",
+        "options": [
+          "The child smelled the soup.",
+          "The soup smelled delicious.",
+          "The cook smelled the spices."
+        ],
+        "answer": 1,
+        "explanation": "In The soup smelled delicious, smelled links soup to the description delicious. In the other sentences it expresses an action."
+      },
+      {
+        "id": "w10-q05",
+        "unitId": "complements-diagramming",
+        "lessonIndex": 2,
+        "format": "short_answer",
+        "prompt": "In “The winner became our captain.”, write the Predicate Nominative.",
+        "acceptedAnswers": [
+          "our captain"
+        ],
+        "placeholder": "Write the Predicate Nominative",
+        "explanation": "Our captain renames the Subject the winner after the Linking Verb became."
+      },
+      {
+        "id": "w10-q06",
+        "unitId": "complements-diagramming",
+        "lessonIndex": 3,
+        "format": "short_answer",
+        "prompt": "In “The sky became dark.”, write the Predicate Adjective.",
+        "acceptedAnswers": [
+          "dark"
+        ],
+        "placeholder": "Write the Predicate Adjective",
+        "explanation": "Dark describes the Subject the sky through the Linking Verb became."
+      },
+      {
+        "id": "w10-q07",
+        "unitId": "complements-diagramming",
+        "lessonIndex": 2,
+        "format": "short_answer",
+        "prompt": "In “Her brother is a dentist.”, write the Predicate Nominative.",
+        "acceptedAnswers": [
+          "a dentist"
+        ],
+        "placeholder": "Write the Predicate Nominative",
+        "explanation": "A dentist identifies the Subject her brother. It is a Predicate Nominative."
+      },
+      {
+        "id": "w10-q08",
+        "unitId": "complements-diagramming",
+        "lessonIndex": 3,
+        "format": "short_answer",
+        "prompt": "In “The flowers look beautiful.”, write the Predicate Adjective.",
+        "acceptedAnswers": [
+          "beautiful"
+        ],
+        "placeholder": "Write the Predicate Adjective",
+        "explanation": "Beautiful describes the Subject flowers through the Linking Verb look."
+      }
+    ],
+    "weekly-11": [
+      {
+        "id": "w11-q01",
+        "unitId": "complements-diagramming",
+        "lessonIndex": 4,
+        "format": "multiple_choice",
+        "prompt": "In “The cat slept under the table.”, what is the Object of the Preposition?",
+        "options": [
+          "The cat",
+          "slept",
+          "the table"
+        ],
+        "answer": 2,
+        "explanation": "The table is the Object of the Preposition under. The phrase under the table tells where the cat slept; it is not a Direct Object."
+      },
+      {
+        "id": "w11-q02",
+        "unitId": "prepositions-conjunctions",
+        "lessonIndex": 2,
+        "format": "multiple_choice",
+        "prompt": "In “The book on the desk is mine.”, what does on the desk modify?",
+        "options": [
+          "book",
+          "is",
+          "mine"
+        ],
+        "answer": 0,
+        "explanation": "On the desk identifies which book. The Prepositional Phrase modifies the noun book, so it functions as an Adjective Phrase."
+      },
+      {
+        "id": "w11-q03",
+        "unitId": "complements-diagramming",
+        "lessonIndex": 4,
+        "format": "multiple_choice",
+        "prompt": "In “Mia placed the book on the desk.”, which words are the Direct Object?",
+        "options": [
+          "Mia",
+          "the book",
+          "the desk"
+        ],
+        "answer": 1,
+        "explanation": "Placed what? The book is the Direct Object. The desk is the Object of the Preposition on."
+      },
+      {
+        "id": "w11-q04",
+        "unitId": "prepositions-conjunctions",
+        "lessonIndex": 1,
+        "format": "multiple_choice",
+        "prompt": "In “She went inside.”, how is inside used?",
+        "options": [
+          "As a Preposition with an Object",
+          "As an Adverb without an Object",
+          "As a Conjunction"
+        ],
+        "answer": 1,
+        "explanation": "Inside has no Object of Preposition after it. It directly tells where she went, so it functions as an Adverb."
+      },
+      {
+        "id": "w11-q05",
+        "unitId": "prepositions-conjunctions",
+        "lessonIndex": 0,
+        "format": "short_answer",
+        "prompt": "In “The hikers walked through the forest.”, write the Object of the Preposition.",
+        "acceptedAnswers": [
+          "the forest",
+          "forest"
+        ],
+        "placeholder": "Write the Object of the Preposition",
+        "explanation": "Through is the Preposition. The forest is its Object."
+      },
+      {
+        "id": "w11-q06",
+        "unitId": "prepositions-conjunctions",
+        "lessonIndex": 0,
+        "format": "short_answer",
+        "prompt": "In “The note was inside the envelope.”, write the complete Prepositional Phrase.",
+        "acceptedAnswers": [
+          "inside the envelope"
+        ],
+        "placeholder": "Write the Prepositional Phrase",
+        "explanation": "The Preposition inside and its Object the envelope form the complete Prepositional Phrase."
+      },
+      {
+        "id": "w11-q07",
+        "unitId": "complements-diagramming",
+        "lessonIndex": 4,
+        "format": "short_answer",
+        "prompt": "In “The rabbit jumped over the log.”, write the Object of the Preposition.",
+        "acceptedAnswers": [
+          "the log",
+          "log"
+        ],
+        "placeholder": "Write the Object of the Preposition",
+        "explanation": "Over is the Preposition. The log is its Object."
+      },
+      {
+        "id": "w11-q08",
+        "unitId": "prepositions-conjunctions",
+        "lessonIndex": 6,
+        "format": "short_answer",
+        "prompt": "In “The picture on the wall fell.”, write the complete Prepositional Phrase.",
+        "acceptedAnswers": [
+          "on the wall"
+        ],
+        "placeholder": "Write the Prepositional Phrase",
+        "explanation": "On is the Preposition and the wall is its Object. Together they form on the wall, which modifies picture."
+      }
+    ],
+    "weekly-12": [
+      {
+        "id": "w12-q01",
+        "unitId": "sentence-foundation",
+        "lessonIndex": 1,
+        "format": "multiple_choice",
+        "prompt": "In “The little brown dog chased the ball.”, which words form the complete Subject?",
+        "options": [
+          "The little brown dog",
+          "chased the ball",
+          "the ball"
+        ],
+        "answer": 0,
+        "explanation": "The complete Subject is the whole part that names who the sentence is about: The little brown dog."
+      },
+      {
+        "id": "w12-q02",
+        "unitId": "sentence-foundation",
+        "lessonIndex": 5,
+        "format": "multiple_choice",
+        "prompt": "In “Mia and Leo packed lunch.”, which words form the Compound Subject?",
+        "options": [
+          "Mia and Leo",
+          "packed lunch",
+          "Mia and lunch"
+        ],
+        "answer": 0,
+        "explanation": "Mia and Leo are two subjects sharing one Predicate. Together they form a Compound Subject."
+      },
+      {
+        "id": "w12-q03",
+        "unitId": "complements-diagramming",
+        "lessonIndex": 2,
+        "format": "multiple_choice",
+        "prompt": "In “My aunt is a pilot.”, why is a pilot not a Direct Object?",
+        "options": [
+          "It renames the Subject after a Linking Verb",
+          "It receives an action from my aunt",
+          "It follows a Preposition"
+        ],
+        "answer": 0,
+        "explanation": "A pilot renames the Subject my aunt. The Linking Verb is connects them; no action is being done to a pilot."
+      },
+      {
+        "id": "w12-q04",
+        "unitId": "complements-diagramming",
+        "lessonIndex": 4,
+        "format": "multiple_choice",
+        "prompt": "In “Mia placed the book on the desk.”, which pair correctly identifies the book and the desk?",
+        "options": [
+          "Direct Object; Object of Preposition",
+          "Indirect Object; Direct Object",
+          "Predicate Nominative; Predicate Adjective"
+        ],
+        "answer": 0,
+        "explanation": "The book receives the action of placed and is the Direct Object. The desk is the Object of the Preposition on."
+      },
+      {
+        "id": "w12-q05",
+        "unitId": "complements-diagramming",
+        "lessonIndex": 5,
+        "format": "diagramming",
+        "prompt": "Map the Subject, Linking Verb, and Predicate Nominative in this sentence.",
+        "diagram": {
+          "sentence": "My aunt is a pilot.",
+          "slots": [
+            {
+              "key": "subject",
+              "label": "Subject"
+            },
+            {
+              "key": "linkingVerb",
+              "label": "Linking Verb"
+            },
+            {
+              "key": "predicateNominative",
+              "label": "Predicate Nominative"
+            }
+          ]
+        },
+        "diagramAnswer": {
+          "subject": "My aunt",
+          "linkingVerb": "is",
+          "predicateNominative": "a pilot"
+        },
+        "explanation": "My aunt is the Subject; is is the Linking Verb; a pilot renames the Subject and is the Predicate Nominative."
+      },
+      {
+        "id": "w12-q06",
+        "unitId": "complements-diagramming",
+        "lessonIndex": 5,
+        "format": "diagramming",
+        "prompt": "Map the Subject, Linking Verb, and Predicate Adjective in this sentence.",
+        "diagram": {
+          "sentence": "The soup smells delicious.",
+          "slots": [
+            {
+              "key": "subject",
+              "label": "Subject"
+            },
+            {
+              "key": "linkingVerb",
+              "label": "Linking Verb"
+            },
+            {
+              "key": "predicateAdjective",
+              "label": "Predicate Adjective"
+            }
+          ]
+        },
+        "diagramAnswer": {
+          "subject": "The soup",
+          "linkingVerb": "smells",
+          "predicateAdjective": "delicious"
+        },
+        "explanation": "The soup is the Subject; smells is the Linking Verb; delicious describes the Subject and is the Predicate Adjective."
+      },
+      {
+        "id": "w12-q07",
+        "unitId": "complements-diagramming",
+        "lessonIndex": 5,
+        "format": "diagramming",
+        "prompt": "Map the Subject, Predicate, Preposition, and Object of the Preposition.",
+        "diagram": {
+          "sentence": "The cat slept under the table.",
+          "slots": [
+            {
+              "key": "subject",
+              "label": "Subject"
+            },
+            {
+              "key": "predicate",
+              "label": "Predicate"
+            },
+            {
+              "key": "preposition",
+              "label": "Preposition"
+            },
+            {
+              "key": "objectOfPreposition",
+              "label": "Object of Preposition"
+            }
+          ]
+        },
+        "diagramAnswer": {
+          "subject": "The cat",
+          "predicate": "slept",
+          "preposition": "under",
+          "objectOfPreposition": "the table"
+        },
+        "explanation": "The cat is the Subject; slept is the Predicate; under introduces the Prepositional Phrase; the table is the Object of the Preposition."
+      },
+      {
+        "id": "w12-q08",
+        "unitId": "complements-diagramming",
+        "lessonIndex": 5,
+        "format": "diagramming",
+        "prompt": "Map the Subject, Verb, Direct Object, Preposition, and Object of the Preposition.",
+        "diagram": {
+          "sentence": "Mia placed the book on the desk.",
+          "slots": [
+            {
+              "key": "subject",
+              "label": "Subject"
+            },
+            {
+              "key": "verb",
+              "label": "Verb"
+            },
+            {
+              "key": "directObject",
+              "label": "Direct Object"
+            },
+            {
+              "key": "preposition",
+              "label": "Preposition"
+            },
+            {
+              "key": "objectOfPreposition",
+              "label": "Object of Preposition"
+            }
+          ]
+        },
+        "diagramAnswer": {
+          "subject": "Mia",
+          "verb": "placed",
+          "directObject": "the book",
+          "preposition": "on",
+          "objectOfPreposition": "the desk"
+        },
+        "explanation": "Mia is the Subject; placed is the Verb; the book is the Direct Object; on is the Preposition; the desk is its Object."
+      }
     ]
   },
-  biweeklyTests: {
+  "biweeklyTests": {
     "test-01": [
       {
-        id: "t01-q01", unitId: "sentence-foundation", lessonIndex: 0, format: "multiple_choice",
-        prompt: "Which group of words is a complete sentence?",
-        options: ["After the game.", "The players shook hands.", "Because the game ended."],
-        answer: 1,
-        explanation: "The players shook hands expresses a complete thought and can stand independently. The other choices are fragments."
+        "id": "t01-q01",
+        "unitId": "sentence-foundation",
+        "lessonIndex": 0,
+        "format": "multiple_choice",
+        "prompt": "Which group of words is a complete sentence?",
+        "options": [
+          "After the game.",
+          "The players shook hands.",
+          "Because the game ended."
+        ],
+        "answer": 1,
+        "explanation": "The players shook hands expresses a complete thought and can stand independently. The other choices are fragments."
       },
       {
-        id: "t01-q02", unitId: "sentence-foundation", lessonIndex: 0, format: "multiple_choice",
-        prompt: "Why is “Although the rain stopped.” not a complete sentence?",
-        options: ["It has no Subject.", "Although makes the clause dependent, so the reader expects a main clause.", "It contains too many verbs."],
-        answer: 1,
-        explanation: "The rain is the Subject and stopped is the Predicate, but although introduces a dependent clause."
+        "id": "t01-q02",
+        "unitId": "sentence-foundation",
+        "lessonIndex": 0,
+        "format": "multiple_choice",
+        "prompt": "Why is “Although the rain stopped.” not a complete sentence?",
+        "options": [
+          "It has no Subject.",
+          "Although makes the clause dependent, so the reader expects a main clause.",
+          "It contains too many verbs."
+        ],
+        "answer": 1,
+        "explanation": "The rain is the Subject and stopped is the Predicate, but although introduces a dependent clause."
       },
       {
-        id: "t01-q03", unitId: "sentence-foundation", lessonIndex: 1, format: "short_answer",
-        prompt: "In “The players shook hands.”, write the Subject.",
-        acceptedAnswers: ["the players"],
-        placeholder: "Write the Subject",
-        explanation: "The players names who the sentence is about, so it is the Subject."
+        "id": "t01-q03",
+        "unitId": "sentence-foundation",
+        "lessonIndex": 1,
+        "format": "short_answer",
+        "prompt": "In “The players shook hands.”, write the Subject.",
+        "acceptedAnswers": [
+          "the players"
+        ],
+        "placeholder": "Write the Subject",
+        "explanation": "The players names who the sentence is about, so it is the Subject."
       },
       {
-        id: "t01-q04", unitId: "sentence-foundation", lessonIndex: 1, format: "short_answer",
-        prompt: "In “The players shook hands.”, write the Predicate.",
-        acceptedAnswers: ["shook hands"],
-        placeholder: "Write the Predicate",
-        explanation: "Shook hands tells what the Subject did, so it is the Predicate."
+        "id": "t01-q04",
+        "unitId": "sentence-foundation",
+        "lessonIndex": 1,
+        "format": "short_answer",
+        "prompt": "In “The players shook hands.”, write the Predicate.",
+        "acceptedAnswers": [
+          "shook hands"
+        ],
+        "placeholder": "Write the Predicate",
+        "explanation": "Shook hands tells what the Subject did, so it is the Predicate."
       },
       {
-        id: "t01-q05", unitId: "sentence-foundation", lessonIndex: 0, format: "editing",
-        prompt: "Complete the fragment using exactly the words “the players shook hands”: “After the game ended, ...”",
-        acceptedAnswers: ["After the game ended, the players shook hands."],
-        placeholder: "Write the complete sentence",
-        explanation: "After the game ended is a dependent clause. The players shook hands supplies the Independent Clause."
+        "id": "t01-q05",
+        "unitId": "sentence-foundation",
+        "lessonIndex": 0,
+        "format": "editing",
+        "prompt": "Complete the fragment using exactly the words “the players shook hands”: “After the game ended, ...”",
+        "acceptedAnswers": [
+          "After the game ended, the players shook hands."
+        ],
+        "placeholder": "Write the complete sentence",
+        "explanation": "After the game ended is a dependent clause. The players shook hands supplies the Independent Clause."
       },
       {
-        id: "t01-q06", unitId: "sentence-foundation", lessonIndex: 0, format: "editing",
-        prompt: "Complete the sentence using exactly the words “we used flashlights”: “Because the lights went out, ...”",
-        acceptedAnswers: ["Because the lights went out, we used flashlights."],
-        placeholder: "Write the complete sentence",
-        explanation: "Because the lights went out is dependent. We used flashlights completes the thought."
+        "id": "t01-q06",
+        "unitId": "sentence-foundation",
+        "lessonIndex": 0,
+        "format": "editing",
+        "prompt": "Complete the sentence using exactly the words “we used flashlights”: “Because the lights went out, ...”",
+        "acceptedAnswers": [
+          "Because the lights went out, we used flashlights."
+        ],
+        "placeholder": "Write the complete sentence",
+        "explanation": "Because the lights went out is dependent. We used flashlights completes the thought."
       },
       {
-        id: "t01-q07", unitId: "sentence-foundation", lessonIndex: 1, format: "multiple_choice",
-        prompt: "In “The young artist from our town painted a mural carefully.”, which words form the Complete Subject?",
-        options: ["artist", "The young artist from our town", "painted a mural carefully"],
-        answer: 1,
-        explanation: "The Complete Subject includes artist and the words that describe or identify the artist."
+        "id": "t01-q07",
+        "unitId": "sentence-foundation",
+        "lessonIndex": 1,
+        "format": "multiple_choice",
+        "prompt": "In “The young artist from our town painted a mural carefully.”, which words form the Complete Subject?",
+        "options": [
+          "artist",
+          "The young artist from our town",
+          "painted a mural carefully"
+        ],
+        "answer": 1,
+        "explanation": "The Complete Subject includes artist and the words that describe or identify the artist."
       },
       {
-        id: "t01-q08", unitId: "sentence-foundation", lessonIndex: 2, format: "multiple_choice",
-        prompt: "In “The young artist from our town painted a mural carefully.”, what is the Simple Subject?",
-        options: ["The young artist from our town", "artist", "mural"],
-        answer: 1,
-        explanation: "Artist is the central noun in the Complete Subject."
+        "id": "t01-q08",
+        "unitId": "sentence-foundation",
+        "lessonIndex": 2,
+        "format": "multiple_choice",
+        "prompt": "In “The young artist from our town painted a mural carefully.”, what is the Simple Subject?",
+        "options": [
+          "The young artist from our town",
+          "artist",
+          "mural"
+        ],
+        "answer": 1,
+        "explanation": "Artist is the central noun in the Complete Subject."
       },
       {
-        id: "t01-q09", unitId: "sentence-foundation", lessonIndex: 1, format: "multiple_choice",
-        prompt: "In “The young artist from our town painted a mural carefully.”, which words form the Complete Predicate?",
-        options: ["The young artist from our town", "painted", "painted a mural carefully"],
-        answer: 2,
-        explanation: "The Complete Predicate includes the verb and all the words that tell what the subject did and how."
+        "id": "t01-q09",
+        "unitId": "sentence-foundation",
+        "lessonIndex": 1,
+        "format": "multiple_choice",
+        "prompt": "In “The young artist from our town painted a mural carefully.”, which words form the Complete Predicate?",
+        "options": [
+          "The young artist from our town",
+          "painted",
+          "painted a mural carefully"
+        ],
+        "answer": 2,
+        "explanation": "The Complete Predicate includes the verb and all the words that tell what the subject did and how."
       },
       {
-        id: "t01-q10", unitId: "sentence-foundation", lessonIndex: 2, format: "short_answer",
-        prompt: "In “The young artist from our town painted a mural carefully.”, write the Simple Verb.",
-        acceptedAnswers: ["painted"],
-        placeholder: "Write the Simple Verb",
-        explanation: "Painted is the verb core. A mural carefully adds information to the predicate."
+        "id": "t01-q10",
+        "unitId": "sentence-foundation",
+        "lessonIndex": 2,
+        "format": "short_answer",
+        "prompt": "In “The young artist from our town painted a mural carefully.”, write the Simple Verb.",
+        "acceptedAnswers": [
+          "painted"
+        ],
+        "placeholder": "Write the Simple Verb",
+        "explanation": "Painted is the verb core. A mural carefully adds information to the predicate."
       },
       {
-        id: "t01-q11", unitId: "sentence-foundation", lessonIndex: 1, format: "editing",
-        prompt: "Insert one vertical bar (|) between the Complete Subject and Complete Predicate: “The little brown dog chased the ball.”",
-        acceptedAnswers: ["The little brown dog | chased the ball.", "The little brown dog|chased the ball."],
-        placeholder: "The little brown dog | chased the ball.",
-        explanation: "The little brown dog is the Complete Subject. Chased the ball is the Complete Predicate."
+        "id": "t01-q11",
+        "unitId": "sentence-foundation",
+        "lessonIndex": 1,
+        "format": "editing",
+        "prompt": "Insert one vertical bar (|) between the Complete Subject and Complete Predicate: “The little brown dog chased the ball.”",
+        "acceptedAnswers": [
+          "The little brown dog | chased the ball.",
+          "The little brown dog|chased the ball."
+        ],
+        "placeholder": "The little brown dog | chased the ball.",
+        "explanation": "The little brown dog is the Complete Subject. Chased the ball is the Complete Predicate."
       },
       {
-        id: "t01-q12", unitId: "sentence-foundation", lessonIndex: 3, format: "multiple_choice",
-        prompt: "What kind of sentence is “Please place the books on the shelf.”?",
-        options: ["Declarative", "Interrogative", "Imperative", "Exclamatory"],
-        answer: 2,
-        explanation: "It gives a polite command or request, so it is Imperative. The understood Subject is you."
+        "id": "t01-q12",
+        "unitId": "sentence-foundation",
+        "lessonIndex": 3,
+        "format": "multiple_choice",
+        "prompt": "What kind of sentence is “Please place the books on the shelf.”?",
+        "options": [
+          "Declarative",
+          "Interrogative",
+          "Imperative",
+          "Exclamatory"
+        ],
+        "answer": 2,
+        "explanation": "It gives a polite command or request, so it is Imperative. The understood Subject is you."
       },
       {
-        id: "t01-q13", unitId: "sentence-foundation", lessonIndex: 3, format: "multiple_choice",
-        prompt: "What kind of sentence is “What a beautiful painting!”?",
-        options: ["Declarative", "Interrogative", "Imperative", "Exclamatory"],
-        answer: 3,
-        explanation: "It expresses strong feeling, so it is Exclamatory."
+        "id": "t01-q13",
+        "unitId": "sentence-foundation",
+        "lessonIndex": 3,
+        "format": "multiple_choice",
+        "prompt": "What kind of sentence is “What a beautiful painting!”?",
+        "options": [
+          "Declarative",
+          "Interrogative",
+          "Imperative",
+          "Exclamatory"
+        ],
+        "answer": 3,
+        "explanation": "It expresses strong feeling, so it is Exclamatory."
       },
       {
-        id: "t01-q14", unitId: "sentence-foundation", lessonIndex: 3, format: "short_answer",
-        prompt: "Classify this sentence: “Is the train ready?” Write Declarative, Interrogative, Imperative, or Exclamatory.",
-        acceptedAnswers: ["interrogative", "interrogative sentence"],
-        placeholder: "Write the sentence type",
-        explanation: "It asks a question, so it is Interrogative."
+        "id": "t01-q14",
+        "unitId": "sentence-foundation",
+        "lessonIndex": 3,
+        "format": "short_answer",
+        "prompt": "Classify this sentence: “Is the train ready?” Write Declarative, Interrogative, Imperative, or Exclamatory.",
+        "acceptedAnswers": [
+          "interrogative",
+          "interrogative sentence"
+        ],
+        "placeholder": "Write the sentence type",
+        "explanation": "It asks a question, so it is Interrogative."
       },
       {
-        id: "t01-q15", unitId: "sentence-foundation", lessonIndex: 5, format: "editing",
-        prompt: "Combine these sentences into one sentence with a Compound Predicate: “The dog barked. The dog ran to the gate.”",
-        acceptedAnswers: ["The dog barked and ran to the gate."],
-        placeholder: "Write one sentence with a Compound Predicate",
-        explanation: "Keep one Subject, the dog, and connect the two actions with and."
+        "id": "t01-q15",
+        "unitId": "sentence-foundation",
+        "lessonIndex": 5,
+        "format": "editing",
+        "prompt": "Combine these sentences into one sentence with a Compound Predicate: “The dog barked. The dog ran to the gate.”",
+        "acceptedAnswers": [
+          "The dog barked and ran to the gate."
+        ],
+        "placeholder": "Write one sentence with a Compound Predicate",
+        "explanation": "Keep one Subject, the dog, and connect the two actions with and."
       }
     ],
     "test-02": [
       {
-        id: "t02-q01", unitId: "sentence-foundation", lessonIndex: 4, format: "multiple_choice",
-        prompt: "In “Why did the baby cry?”, what is the Subject?",
-        options: ["Why", "did", "the baby"],
-        answer: 2,
-        explanation: "The baby is the Subject. Did appears before it because the sentence is a question."
+        "id": "t02-q01",
+        "unitId": "sentence-foundation",
+        "lessonIndex": 4,
+        "format": "multiple_choice",
+        "prompt": "In “Why did the baby cry?”, what is the Subject?",
+        "options": [
+          "Why",
+          "did",
+          "the baby"
+        ],
+        "answer": 2,
+        "explanation": "The baby is the Subject. Did appears before it because the sentence is a question."
       },
       {
-        id: "t02-q02", unitId: "sentence-foundation", lessonIndex: 4, format: "multiple_choice",
-        prompt: "In “There are five apples in the bowl.”, what is the true Subject?",
-        options: ["There", "are", "five apples"],
-        answer: 2,
-        explanation: "There introduces the pattern; five apples is the Subject and controls the plural verb are."
+        "id": "t02-q02",
+        "unitId": "sentence-foundation",
+        "lessonIndex": 4,
+        "format": "multiple_choice",
+        "prompt": "In “There are five apples in the bowl.”, what is the true Subject?",
+        "options": [
+          "There",
+          "are",
+          "five apples"
+        ],
+        "answer": 2,
+        "explanation": "There introduces the pattern; five apples is the Subject and controls the plural verb are."
       },
       {
-        id: "t02-q03", unitId: "clauses-sentences", lessonIndex: 0, format: "multiple_choice",
-        prompt: "In “The dog barked when the door opened.”, which part is Dependent?",
-        options: ["The dog barked", "when the door opened", "the door opened"],
-        answer: 1,
-        explanation: "When makes the clause dependent. The dog barked can stand alone."
+        "id": "t02-q03",
+        "unitId": "clauses-sentences",
+        "lessonIndex": 0,
+        "format": "multiple_choice",
+        "prompt": "In “The dog barked when the door opened.”, which part is Dependent?",
+        "options": [
+          "The dog barked",
+          "when the door opened",
+          "the door opened"
+        ],
+        "answer": 1,
+        "explanation": "When makes the clause dependent. The dog barked can stand alone."
       },
       {
-        id: "t02-q04", unitId: "clauses-sentences", lessonIndex: 2, format: "multiple_choice",
-        prompt: "What kind of sentence is “The puppy slept while the children played.”?",
-        options: ["Simple", "Compound", "Complex"],
-        answer: 2,
-        explanation: "It contains one Independent Clause and one Dependent Clause."
+        "id": "t02-q04",
+        "unitId": "clauses-sentences",
+        "lessonIndex": 2,
+        "format": "multiple_choice",
+        "prompt": "What kind of sentence is “The puppy slept while the children played.”?",
+        "options": [
+          "Simple",
+          "Compound",
+          "Complex"
+        ],
+        "answer": 2,
+        "explanation": "It contains one Independent Clause and one Dependent Clause."
       },
       {
-        id: "t02-q05", unitId: "clauses-sentences", lessonIndex: 2, format: "multiple_choice",
-        prompt: "What kind of sentence is “Mia packed lunch, and Leo filled the bottles.”?",
-        options: ["Simple", "Compound", "Complex"],
-        answer: 1,
-        explanation: "Two Independent Clauses are joined by the coordinating conjunction and."
+        "id": "t02-q05",
+        "unitId": "clauses-sentences",
+        "lessonIndex": 2,
+        "format": "multiple_choice",
+        "prompt": "What kind of sentence is “Mia packed lunch, and Leo filled the bottles.”?",
+        "options": [
+          "Simple",
+          "Compound",
+          "Complex"
+        ],
+        "answer": 1,
+        "explanation": "Two Independent Clauses are joined by the coordinating conjunction and."
       },
       {
-        id: "t02-q06", unitId: "sentence-foundation", lessonIndex: 4, format: "short_answer",
-        prompt: "In “Where are the keys?”, write the verb.",
-        acceptedAnswers: ["are"],
-        placeholder: "Write the verb",
-        explanation: "Are is the verb. It appears before the Subject the keys in this question."
+        "id": "t02-q06",
+        "unitId": "sentence-foundation",
+        "lessonIndex": 4,
+        "format": "short_answer",
+        "prompt": "In “Where are the keys?”, write the verb.",
+        "acceptedAnswers": [
+          "are"
+        ],
+        "placeholder": "Write the verb",
+        "explanation": "Are is the verb. It appears before the Subject the keys in this question."
       },
       {
-        id: "t02-q07", unitId: "clauses-sentences", lessonIndex: 1, format: "short_answer",
-        prompt: "In “Although the road was wet, the driver slowed down.”, write the Independent Clause.",
-        acceptedAnswers: ["the driver slowed down"],
-        placeholder: "Write the Independent Clause",
-        explanation: "The driver slowed down can stand alone. Although the road was wet is dependent."
+        "id": "t02-q07",
+        "unitId": "clauses-sentences",
+        "lessonIndex": 1,
+        "format": "short_answer",
+        "prompt": "In “Although the road was wet, the driver slowed down.”, write the Independent Clause.",
+        "acceptedAnswers": [
+          "the driver slowed down"
+        ],
+        "placeholder": "Write the Independent Clause",
+        "explanation": "The driver slowed down can stand alone. Although the road was wet is dependent."
       },
       {
-        id: "t02-q08", unitId: "clauses-sentences", lessonIndex: 1, format: "short_answer",
-        prompt: "In “The team stayed indoors because the rain was heavy.”, write the Dependent Clause.",
-        acceptedAnswers: ["because the rain was heavy"],
-        placeholder: "Write the Dependent Clause",
-        explanation: "Because introduces the reason clause and makes it dependent."
+        "id": "t02-q08",
+        "unitId": "clauses-sentences",
+        "lessonIndex": 1,
+        "format": "short_answer",
+        "prompt": "In “The team stayed indoors because the rain was heavy.”, write the Dependent Clause.",
+        "acceptedAnswers": [
+          "because the rain was heavy"
+        ],
+        "placeholder": "Write the Dependent Clause",
+        "explanation": "Because introduces the reason clause and makes it dependent."
       },
       {
-        id: "t02-q09", unitId: "clauses-sentences", lessonIndex: 2, format: "short_answer",
-        prompt: "How many Independent Clauses are in “The rain stopped, so we went outside.”? Write the number as a word.",
-        acceptedAnswers: ["two"],
-        placeholder: "Write the number",
-        explanation: "The rain stopped and we went outside can each stand alone, so there are two Independent Clauses."
+        "id": "t02-q09",
+        "unitId": "clauses-sentences",
+        "lessonIndex": 2,
+        "format": "short_answer",
+        "prompt": "How many Independent Clauses are in “The rain stopped, so we went outside.”? Write the number as a word.",
+        "acceptedAnswers": [
+          "two"
+        ],
+        "placeholder": "Write the number",
+        "explanation": "The rain stopped and we went outside can each stand alone, so there are two Independent Clauses."
       },
       {
-        id: "t02-q10", unitId: "clauses-sentences", lessonIndex: 2, format: "short_answer",
-        prompt: "Why is “The puppy slept and dreamed.” a Simple Sentence? Answer with the key clause-count idea.",
-        acceptedAnswers: ["one independent clause", "it has one independent clause"],
-        placeholder: "Write the reason",
-        explanation: "The sentence has one Independent Clause with a Compound Predicate. Two actions do not automatically mean two clauses."
+        "id": "t02-q10",
+        "unitId": "clauses-sentences",
+        "lessonIndex": 2,
+        "format": "short_answer",
+        "prompt": "Why is “The puppy slept and dreamed.” a Simple Sentence? Answer with the key clause-count idea.",
+        "acceptedAnswers": [
+          "one independent clause",
+          "it has one independent clause"
+        ],
+        "placeholder": "Write the reason",
+        "explanation": "The sentence has one Independent Clause with a Compound Predicate. Two actions do not automatically mean two clauses."
       },
       {
-        id: "t02-q11", unitId: "sentence-foundation", lessonIndex: 4, format: "editing",
-        prompt: "Rewrite the statement using inverted order and keep its meaning: “The bus comes here.”",
-        acceptedAnswers: ["Here comes the bus."],
-        placeholder: "Rewrite the sentence",
-        explanation: "Here comes the bus places the introductory adverb here before the verb; the Subject the bus follows the verb."
+        "id": "t02-q11",
+        "unitId": "sentence-foundation",
+        "lessonIndex": 4,
+        "format": "editing",
+        "prompt": "Rewrite the statement using inverted order and keep its meaning: “The bus comes here.”",
+        "acceptedAnswers": [
+          "Here comes the bus."
+        ],
+        "placeholder": "Rewrite the sentence",
+        "explanation": "Here comes the bus places the introductory adverb here before the verb; the Subject the bus follows the verb."
       },
       {
-        id: "t02-q12", unitId: "sentence-foundation", lessonIndex: 4, format: "editing",
-        prompt: "Turn this There sentence into a yes-or-no question: “There are two letters in the mailbox.”",
-        acceptedAnswers: ["Are there two letters in the mailbox?"],
-        placeholder: "Rewrite the sentence as a question",
-        explanation: "Move are before there. Two letters remains the true Subject."
+        "id": "t02-q12",
+        "unitId": "sentence-foundation",
+        "lessonIndex": 4,
+        "format": "editing",
+        "prompt": "Turn this There sentence into a yes-or-no question: “There are two letters in the mailbox.”",
+        "acceptedAnswers": [
+          "Are there two letters in the mailbox?"
+        ],
+        "placeholder": "Rewrite the sentence as a question",
+        "explanation": "Move are before there. Two letters remains the true Subject."
       },
       {
-        id: "t02-q13", unitId: "clauses-sentences", lessonIndex: 2, format: "editing",
-        prompt: "Combine these into one Compound Sentence using and: “The bell rang. The students lined up.”",
-        acceptedAnswers: ["The bell rang, and the students lined up."],
-        placeholder: "Write one Compound Sentence",
-        explanation: "Each side of and is an Independent Clause. Use a comma before the coordinating conjunction."
+        "id": "t02-q13",
+        "unitId": "clauses-sentences",
+        "lessonIndex": 2,
+        "format": "editing",
+        "prompt": "Combine these into one Compound Sentence using and: “The bell rang. The students lined up.”",
+        "acceptedAnswers": [
+          "The bell rang, and the students lined up."
+        ],
+        "placeholder": "Write one Compound Sentence",
+        "explanation": "Each side of and is an Independent Clause. Use a comma before the coordinating conjunction."
       },
       {
-        id: "t02-q14", unitId: "clauses-sentences", lessonIndex: 2, format: "editing",
-        prompt: "Combine these ideas into one Complex Sentence using while: “The children played outside. The rain fell.”",
-        acceptedAnswers: ["The children played outside while the rain fell."],
-        placeholder: "Write one Complex Sentence",
-        explanation: "The children played outside is Independent; while the rain fell is Dependent."
+        "id": "t02-q14",
+        "unitId": "clauses-sentences",
+        "lessonIndex": 2,
+        "format": "editing",
+        "prompt": "Combine these ideas into one Complex Sentence using while: “The children played outside. The rain fell.”",
+        "acceptedAnswers": [
+          "The children played outside while the rain fell."
+        ],
+        "placeholder": "Write one Complex Sentence",
+        "explanation": "The children played outside is Independent; while the rain fell is Dependent."
       },
       {
-        id: "t02-q15", unitId: "clauses-sentences", lessonIndex: 1, format: "editing",
-        prompt: "Move the Dependent Clause to the beginning and add the needed comma: “We stayed inside because the wind was strong.”",
-        acceptedAnswers: ["Because the wind was strong, we stayed inside."],
-        placeholder: "Rewrite with the Dependent Clause first",
-        explanation: "Because the wind was strong is Dependent. When it begins the sentence, separate it from the Independent Clause with a comma."
+        "id": "t02-q15",
+        "unitId": "clauses-sentences",
+        "lessonIndex": 1,
+        "format": "editing",
+        "prompt": "Move the Dependent Clause to the beginning and add the needed comma: “We stayed inside because the wind was strong.”",
+        "acceptedAnswers": [
+          "Because the wind was strong, we stayed inside."
+        ],
+        "placeholder": "Rewrite with the Dependent Clause first",
+        "explanation": "Because the wind was strong is Dependent. When it begins the sentence, separate it from the Independent Clause with a comma."
       }
     ],
     "test-03": [
-      {id:"t03-q01",unitId:"clauses-sentences",lessonIndex:3,format:"multiple_choice",prompt:"Which group of words is a Sentence Fragment?",options:["The players celebrated after the game.","Because the final whistle sounded.","The final whistle sounded."],answer:1,explanation:"Because the final whistle sounded is a Dependent Clause and cannot stand alone in this form."},
-      {id:"t03-q02",unitId:"clauses-sentences",lessonIndex:4,format:"multiple_choice",prompt:"What error appears in “The lights came on, the audience applauded.”?",options:["Fused Sentence","Comma Splice","Sentence Fragment"],answer:1,explanation:"A comma alone cannot join two Independent Clauses. This is a Comma Splice."},
-      {id:"t03-q03",unitId:"clauses-sentences",lessonIndex:4,format:"multiple_choice",prompt:"Which is a correct repair of the Fused Sentence “The rain stopped we went outside.”?",options:["The rain stopped, we went outside.","The rain stopped, and we went outside.","The rain stopped we went outside."],answer:1,explanation:"Comma + and correctly joins the two Independent Clauses."},
-      {id:"t03-q04",unitId:"complements-diagramming",lessonIndex:0,format:"multiple_choice",prompt:"In “The chef served the guests dinner.”, what is the Direct Object?",options:["The chef","the guests","dinner"],answer:2,explanation:"Served what? Dinner is the Direct Object. The guests is the receiver, or Indirect Object."},
-      {id:"t03-q05",unitId:"complements-diagramming",lessonIndex:1,format:"multiple_choice",prompt:"In “The chef served the guests dinner.”, what is the Indirect Object?",options:["The chef","the guests","dinner"],answer:1,explanation:"The guests are the people receiving dinner, so they are the Indirect Object."},
-      {id:"t03-q06",unitId:"clauses-sentences",lessonIndex:3,format:"short_answer",prompt:"In “Although the game ended, the players stayed.”, write the Dependent Clause.",acceptedAnswers:["although the game ended"],placeholder:"Write the Dependent Clause",explanation:"Although the game ended is Dependent. The players stayed is the Independent Clause."},
-      {id:"t03-q07",unitId:"clauses-sentences",lessonIndex:4,format:"short_answer",prompt:"In “The rain stopped, so we went outside.”, write the coordinating conjunction.",acceptedAnswers:["so"],placeholder:"Write the conjunction",explanation:"So joins the two Independent Clauses and shows a result relationship."},
-      {id:"t03-q08",unitId:"complements-diagramming",lessonIndex:0,format:"short_answer",prompt:"In “The gardener watered the flowers.”, write the Direct Object.",acceptedAnswers:["the flowers"],placeholder:"Write the Direct Object",explanation:"Watered what? The flowers receives the action and is the Direct Object."},
-      {id:"t03-q09",unitId:"complements-diagramming",lessonIndex:1,format:"short_answer",prompt:"In “The teacher gave the class a quiz.”, write the Indirect Object.",acceptedAnswers:["the class"],placeholder:"Write the Indirect Object",explanation:"The class is the receiver of the quiz, so it is the Indirect Object."},
-      {id:"t03-q10",unitId:"clauses-sentences",lessonIndex:5,format:"short_answer",prompt:"Classify “The bell rang, and the class began.” as Simple, Compound, or Complex.",acceptedAnswers:["compound","compound sentence"],placeholder:"Write the sentence type",explanation:"The bell rang and the class began are two Independent Clauses joined by and."},
       {
-        id:"t03-q11",unitId:"clauses-sentences",lessonIndex:5,format:"diagramming",
-        prompt:"Complete the diagram for this Compound Sentence.",
-        diagram:{sentence:"The rain stopped, so we went outside.",slots:[{key:"leftSubject",label:"Clause 1 · Subject"},{key:"leftPredicate",label:"Clause 1 · Predicate"},{key:"connector",label:"Coordinating conjunction"},{key:"rightSubject",label:"Clause 2 · Subject"},{key:"rightPredicate",label:"Clause 2 · Predicate"}]},
-        diagramAnswer:{leftSubject:"The rain",leftPredicate:"stopped",connector:"so",rightSubject:"we",rightPredicate:"went outside"},
-        explanation:"The rain / stopped is the first Independent Clause. So connects it to we / went outside."
+        "id": "t03-q01",
+        "unitId": "clauses-sentences",
+        "lessonIndex": 3,
+        "format": "multiple_choice",
+        "prompt": "Which group of words is a Sentence Fragment?",
+        "options": [
+          "The players celebrated after the game.",
+          "Because the final whistle sounded.",
+          "The final whistle sounded."
+        ],
+        "answer": 1,
+        "explanation": "Because the final whistle sounded is a Dependent Clause and cannot stand alone in this form."
       },
       {
-        id:"t03-q12",unitId:"clauses-sentences",lessonIndex:5,format:"diagramming",
-        prompt:"Complete the diagram and separate the two clause structures.",
-        diagram:{sentence:"The teacher explained the lesson, and the students took notes.",slots:[{key:"leftSubject",label:"Clause 1 · Subject"},{key:"leftPredicate",label:"Clause 1 · Predicate"},{key:"connector",label:"Coordinating conjunction"},{key:"rightSubject",label:"Clause 2 · Subject"},{key:"rightPredicate",label:"Clause 2 · Predicate"}]},
-        diagramAnswer:{leftSubject:"The teacher",leftPredicate:"explained the lesson",connector:"and",rightSubject:"the students",rightPredicate:"took notes"},
-        explanation:"The teacher / explained the lesson is joined to the students / took notes by and."
+        "id": "t03-q02",
+        "unitId": "clauses-sentences",
+        "lessonIndex": 4,
+        "format": "multiple_choice",
+        "prompt": "What error appears in “The lights came on, the audience applauded.”?",
+        "options": [
+          "Fused Sentence",
+          "Comma Splice",
+          "Sentence Fragment"
+        ],
+        "answer": 1,
+        "explanation": "A comma alone cannot join two Independent Clauses. This is a Comma Splice."
       },
       {
-        id:"t03-q13",unitId:"clauses-sentences",lessonIndex:5,format:"diagramming",
-        prompt:"Complete the diagram for this Compound Sentence.",
-        diagram:{sentence:"The dog barked, but the cat stayed calm.",slots:[{key:"leftSubject",label:"Clause 1 · Subject"},{key:"leftPredicate",label:"Clause 1 · Predicate"},{key:"connector",label:"Coordinating conjunction"},{key:"rightSubject",label:"Clause 2 · Subject"},{key:"rightPredicate",label:"Clause 2 · Predicate"}]},
-        diagramAnswer:{leftSubject:"The dog",leftPredicate:"barked",connector:"but",rightSubject:"the cat",rightPredicate:"stayed calm"},
-        explanation:"The dog / barked is the first Independent Clause. But connects it to the cat / stayed calm."
+        "id": "t03-q03",
+        "unitId": "clauses-sentences",
+        "lessonIndex": 4,
+        "format": "multiple_choice",
+        "prompt": "Which is a correct repair of the Fused Sentence “The rain stopped we went outside.”?",
+        "options": [
+          "The rain stopped, we went outside.",
+          "The rain stopped, and we went outside.",
+          "The rain stopped we went outside."
+        ],
+        "answer": 1,
+        "explanation": "Comma + and correctly joins the two Independent Clauses."
       },
       {
-        id:"t03-q14",unitId:"clauses-sentences",lessonIndex:5,format:"diagramming",
-        prompt:"Complete the diagram, identifying both Subjects and Predicates.",
-        diagram:{sentence:"The girl opened the window, and her brother closed the door.",slots:[{key:"leftSubject",label:"Clause 1 · Subject"},{key:"leftPredicate",label:"Clause 1 · Predicate"},{key:"connector",label:"Coordinating conjunction"},{key:"rightSubject",label:"Clause 2 · Subject"},{key:"rightPredicate",label:"Clause 2 · Predicate"}]},
-        diagramAnswer:{leftSubject:"The girl",leftPredicate:"opened the window",connector:"and",rightSubject:"her brother",rightPredicate:"closed the door"},
-        explanation:"The girl / opened the window is joined to her brother / closed the door by and."
+        "id": "t03-q04",
+        "unitId": "complements-diagramming",
+        "lessonIndex": 0,
+        "format": "multiple_choice",
+        "prompt": "In “The chef served the guests dinner.”, what is the Direct Object?",
+        "options": [
+          "The chef",
+          "the guests",
+          "dinner"
+        ],
+        "answer": 2,
+        "explanation": "Served what? Dinner is the Direct Object. The guests is the receiver, or Indirect Object."
       },
       {
-        id:"t03-q15",unitId:"clauses-sentences",lessonIndex:5,format:"diagramming",
-        prompt:"Complete the diagram for this Compound Sentence.",
-        diagram:{sentence:"The coach praised the team, and the players celebrated the victory.",slots:[{key:"leftSubject",label:"Clause 1 · Subject"},{key:"leftPredicate",label:"Clause 1 · Predicate"},{key:"connector",label:"Coordinating conjunction"},{key:"rightSubject",label:"Clause 2 · Subject"},{key:"rightPredicate",label:"Clause 2 · Predicate"}]},
-        diagramAnswer:{leftSubject:"The coach",leftPredicate:"praised the team",connector:"and",rightSubject:"the players",rightPredicate:"celebrated the victory"},
-        explanation:"The coach / praised the team is joined to the players / celebrated the victory by and."
+        "id": "t03-q05",
+        "unitId": "complements-diagramming",
+        "lessonIndex": 1,
+        "format": "multiple_choice",
+        "prompt": "In “The chef served the guests dinner.”, what is the Indirect Object?",
+        "options": [
+          "The chef",
+          "the guests",
+          "dinner"
+        ],
+        "answer": 1,
+        "explanation": "The guests are the people receiving dinner, so they are the Indirect Object."
+      },
+      {
+        "id": "t03-q06",
+        "unitId": "clauses-sentences",
+        "lessonIndex": 3,
+        "format": "short_answer",
+        "prompt": "In “Although the game ended, the players stayed.”, write the Dependent Clause.",
+        "acceptedAnswers": [
+          "although the game ended"
+        ],
+        "placeholder": "Write the Dependent Clause",
+        "explanation": "Although the game ended is Dependent. The players stayed is the Independent Clause."
+      },
+      {
+        "id": "t03-q07",
+        "unitId": "clauses-sentences",
+        "lessonIndex": 4,
+        "format": "short_answer",
+        "prompt": "In “The rain stopped, so we went outside.”, write the coordinating conjunction.",
+        "acceptedAnswers": [
+          "so"
+        ],
+        "placeholder": "Write the conjunction",
+        "explanation": "So joins the two Independent Clauses and shows a result relationship."
+      },
+      {
+        "id": "t03-q08",
+        "unitId": "complements-diagramming",
+        "lessonIndex": 0,
+        "format": "short_answer",
+        "prompt": "In “The gardener watered the flowers.”, write the Direct Object.",
+        "acceptedAnswers": [
+          "the flowers"
+        ],
+        "placeholder": "Write the Direct Object",
+        "explanation": "Watered what? The flowers receives the action and is the Direct Object."
+      },
+      {
+        "id": "t03-q09",
+        "unitId": "complements-diagramming",
+        "lessonIndex": 1,
+        "format": "short_answer",
+        "prompt": "In “The teacher gave the class a quiz.”, write the Indirect Object.",
+        "acceptedAnswers": [
+          "the class"
+        ],
+        "placeholder": "Write the Indirect Object",
+        "explanation": "The class is the receiver of the quiz, so it is the Indirect Object."
+      },
+      {
+        "id": "t03-q10",
+        "unitId": "clauses-sentences",
+        "lessonIndex": 5,
+        "format": "short_answer",
+        "prompt": "Classify “The bell rang, and the class began.” as Simple, Compound, or Complex.",
+        "acceptedAnswers": [
+          "compound",
+          "compound sentence"
+        ],
+        "placeholder": "Write the sentence type",
+        "explanation": "The bell rang and the class began are two Independent Clauses joined by and."
+      },
+      {
+        "id": "t03-q11",
+        "unitId": "clauses-sentences",
+        "lessonIndex": 5,
+        "format": "diagramming",
+        "prompt": "Complete the diagram for this Compound Sentence.",
+        "diagram": {
+          "sentence": "The rain stopped, so we went outside.",
+          "slots": [
+            {
+              "key": "leftSubject",
+              "label": "Clause 1 · Subject"
+            },
+            {
+              "key": "leftPredicate",
+              "label": "Clause 1 · Predicate"
+            },
+            {
+              "key": "connector",
+              "label": "Coordinating conjunction"
+            },
+            {
+              "key": "rightSubject",
+              "label": "Clause 2 · Subject"
+            },
+            {
+              "key": "rightPredicate",
+              "label": "Clause 2 · Predicate"
+            }
+          ]
+        },
+        "diagramAnswer": {
+          "leftSubject": "The rain",
+          "leftPredicate": "stopped",
+          "connector": "so",
+          "rightSubject": "we",
+          "rightPredicate": "went outside"
+        },
+        "explanation": "The rain / stopped is the first Independent Clause. So connects it to we / went outside."
+      },
+      {
+        "id": "t03-q12",
+        "unitId": "clauses-sentences",
+        "lessonIndex": 5,
+        "format": "diagramming",
+        "prompt": "Complete the diagram and separate the two clause structures.",
+        "diagram": {
+          "sentence": "The teacher explained the lesson, and the students took notes.",
+          "slots": [
+            {
+              "key": "leftSubject",
+              "label": "Clause 1 · Subject"
+            },
+            {
+              "key": "leftPredicate",
+              "label": "Clause 1 · Predicate"
+            },
+            {
+              "key": "connector",
+              "label": "Coordinating conjunction"
+            },
+            {
+              "key": "rightSubject",
+              "label": "Clause 2 · Subject"
+            },
+            {
+              "key": "rightPredicate",
+              "label": "Clause 2 · Predicate"
+            }
+          ]
+        },
+        "diagramAnswer": {
+          "leftSubject": "The teacher",
+          "leftPredicate": "explained the lesson",
+          "connector": "and",
+          "rightSubject": "the students",
+          "rightPredicate": "took notes"
+        },
+        "explanation": "The teacher / explained the lesson is joined to the students / took notes by and."
+      },
+      {
+        "id": "t03-q13",
+        "unitId": "clauses-sentences",
+        "lessonIndex": 5,
+        "format": "diagramming",
+        "prompt": "Complete the diagram for this Compound Sentence.",
+        "diagram": {
+          "sentence": "The dog barked, but the cat stayed calm.",
+          "slots": [
+            {
+              "key": "leftSubject",
+              "label": "Clause 1 · Subject"
+            },
+            {
+              "key": "leftPredicate",
+              "label": "Clause 1 · Predicate"
+            },
+            {
+              "key": "connector",
+              "label": "Coordinating conjunction"
+            },
+            {
+              "key": "rightSubject",
+              "label": "Clause 2 · Subject"
+            },
+            {
+              "key": "rightPredicate",
+              "label": "Clause 2 · Predicate"
+            }
+          ]
+        },
+        "diagramAnswer": {
+          "leftSubject": "The dog",
+          "leftPredicate": "barked",
+          "connector": "but",
+          "rightSubject": "the cat",
+          "rightPredicate": "stayed calm"
+        },
+        "explanation": "The dog / barked is the first Independent Clause. But connects it to the cat / stayed calm."
+      },
+      {
+        "id": "t03-q14",
+        "unitId": "clauses-sentences",
+        "lessonIndex": 5,
+        "format": "diagramming",
+        "prompt": "Complete the diagram, identifying both Subjects and Predicates.",
+        "diagram": {
+          "sentence": "The girl opened the window, and her brother closed the door.",
+          "slots": [
+            {
+              "key": "leftSubject",
+              "label": "Clause 1 · Subject"
+            },
+            {
+              "key": "leftPredicate",
+              "label": "Clause 1 · Predicate"
+            },
+            {
+              "key": "connector",
+              "label": "Coordinating conjunction"
+            },
+            {
+              "key": "rightSubject",
+              "label": "Clause 2 · Subject"
+            },
+            {
+              "key": "rightPredicate",
+              "label": "Clause 2 · Predicate"
+            }
+          ]
+        },
+        "diagramAnswer": {
+          "leftSubject": "The girl",
+          "leftPredicate": "opened the window",
+          "connector": "and",
+          "rightSubject": "her brother",
+          "rightPredicate": "closed the door"
+        },
+        "explanation": "The girl / opened the window is joined to her brother / closed the door by and."
+      },
+      {
+        "id": "t03-q15",
+        "unitId": "clauses-sentences",
+        "lessonIndex": 5,
+        "format": "diagramming",
+        "prompt": "Complete the diagram for this Compound Sentence.",
+        "diagram": {
+          "sentence": "The coach praised the team, and the players celebrated the victory.",
+          "slots": [
+            {
+              "key": "leftSubject",
+              "label": "Clause 1 · Subject"
+            },
+            {
+              "key": "leftPredicate",
+              "label": "Clause 1 · Predicate"
+            },
+            {
+              "key": "connector",
+              "label": "Coordinating conjunction"
+            },
+            {
+              "key": "rightSubject",
+              "label": "Clause 2 · Subject"
+            },
+            {
+              "key": "rightPredicate",
+              "label": "Clause 2 · Predicate"
+            }
+          ]
+        },
+        "diagramAnswer": {
+          "leftSubject": "The coach",
+          "leftPredicate": "praised the team",
+          "connector": "and",
+          "rightSubject": "the players",
+          "rightPredicate": "celebrated the victory"
+        },
+        "explanation": "The coach / praised the team is joined to the players / celebrated the victory by and."
+      }
+    ],
+    "test-04": [
+      {
+        "id": "t04-q01",
+        "unitId": "sentence-foundation",
+        "lessonIndex": 1,
+        "format": "multiple_choice",
+        "prompt": "In “The small brown bird built a nest.”, which words form the complete Subject?",
+        "options": [
+          "The small brown bird",
+          "built a nest",
+          "a nest"
+        ],
+        "answer": 0,
+        "explanation": "The complete Subject includes the main noun and all words that identify it: The small brown bird."
+      },
+      {
+        "id": "t04-q02",
+        "unitId": "complements-diagramming",
+        "lessonIndex": 2,
+        "format": "multiple_choice",
+        "prompt": "In “The winner became our captain.”, what is our captain?",
+        "options": [
+          "Direct Object",
+          "Predicate Nominative",
+          "Object of Preposition"
+        ],
+        "answer": 1,
+        "explanation": "Our captain renames the Subject the winner after the Linking Verb became."
+      },
+      {
+        "id": "t04-q03",
+        "unitId": "complements-diagramming",
+        "lessonIndex": 3,
+        "format": "multiple_choice",
+        "prompt": "In “The flowers look beautiful.”, what is beautiful?",
+        "options": [
+          "Predicate Adjective",
+          "Direct Object",
+          "Predicate Nominative"
+        ],
+        "answer": 0,
+        "explanation": "Beautiful describes the Subject flowers through the Linking Verb look."
+      },
+      {
+        "id": "t04-q04",
+        "unitId": "complements-diagramming",
+        "lessonIndex": 4,
+        "format": "multiple_choice",
+        "prompt": "In “Mia placed the book on the desk.”, what is the Direct Object?",
+        "options": [
+          "Mia",
+          "the book",
+          "the desk"
+        ],
+        "answer": 1,
+        "explanation": "Placed what? The book. The desk is introduced by on and is the Object of the Preposition."
+      },
+      {
+        "id": "t04-q05",
+        "unitId": "prepositions-conjunctions",
+        "lessonIndex": 0,
+        "format": "multiple_choice",
+        "prompt": "In “The keys are inside the drawer.”, what is the Object of the Preposition?",
+        "options": [
+          "The keys",
+          "inside",
+          "the drawer"
+        ],
+        "answer": 2,
+        "explanation": "Inside is the Preposition; the drawer is its Object."
+      },
+      {
+        "id": "t04-q06",
+        "unitId": "complements-diagramming",
+        "lessonIndex": 2,
+        "format": "short_answer",
+        "prompt": "In “The winner became our captain.”, write the Predicate Nominative.",
+        "acceptedAnswers": [
+          "our captain"
+        ],
+        "placeholder": "Write the Predicate Nominative",
+        "explanation": "Our captain identifies the Subject the winner."
+      },
+      {
+        "id": "t04-q07",
+        "unitId": "complements-diagramming",
+        "lessonIndex": 3,
+        "format": "short_answer",
+        "prompt": "In “The sky became dark.”, write the Predicate Adjective.",
+        "acceptedAnswers": [
+          "dark"
+        ],
+        "placeholder": "Write the Predicate Adjective",
+        "explanation": "Dark describes the Subject the sky through became."
+      },
+      {
+        "id": "t04-q08",
+        "unitId": "complements-diagramming",
+        "lessonIndex": 0,
+        "format": "short_answer",
+        "prompt": "In “The coach praised them.”, write the Direct Object.",
+        "acceptedAnswers": [
+          "them"
+        ],
+        "placeholder": "Write the Direct Object",
+        "explanation": "Praised whom? Them is the Direct Object."
+      },
+      {
+        "id": "t04-q09",
+        "unitId": "complements-diagramming",
+        "lessonIndex": 1,
+        "format": "short_answer",
+        "prompt": "In “Mia gave her brother a note.”, write the Indirect Object.",
+        "acceptedAnswers": [
+          "her brother"
+        ],
+        "placeholder": "Write the Indirect Object",
+        "explanation": "Her brother is the receiver of the note, so it is the Indirect Object."
+      },
+      {
+        "id": "t04-q10",
+        "unitId": "prepositions-conjunctions",
+        "lessonIndex": 0,
+        "format": "short_answer",
+        "prompt": "In “The picture on the wall fell.”, write the Object of the Preposition.",
+        "acceptedAnswers": [
+          "the wall",
+          "wall"
+        ],
+        "placeholder": "Write the Object of the Preposition",
+        "explanation": "On is the Preposition; the wall is its Object."
+      },
+      {
+        "id": "t04-q11",
+        "unitId": "complements-diagramming",
+        "lessonIndex": 5,
+        "format": "diagramming",
+        "prompt": "Map the Subject, Linking Verb, and Predicate Nominative.",
+        "diagram": {
+          "sentence": "The artist is a painter.",
+          "slots": [
+            {
+              "key": "subject",
+              "label": "Subject"
+            },
+            {
+              "key": "linkingVerb",
+              "label": "Linking Verb"
+            },
+            {
+              "key": "predicateNominative",
+              "label": "Predicate Nominative"
+            }
+          ]
+        },
+        "diagramAnswer": {
+          "subject": "The artist",
+          "linkingVerb": "is",
+          "predicateNominative": "a painter"
+        },
+        "explanation": "The artist is the Subject; is is the Linking Verb; a painter renames the Subject."
+      },
+      {
+        "id": "t04-q12",
+        "unitId": "complements-diagramming",
+        "lessonIndex": 5,
+        "format": "diagramming",
+        "prompt": "Map the Subject, Linking Verb, Predicate Adjective, Preposition, and Object of the Preposition.",
+        "diagram": {
+          "sentence": "The flowers look beautiful in spring.",
+          "slots": [
+            {
+              "key": "subject",
+              "label": "Subject"
+            },
+            {
+              "key": "linkingVerb",
+              "label": "Linking Verb"
+            },
+            {
+              "key": "predicateAdjective",
+              "label": "Predicate Adjective"
+            },
+            {
+              "key": "preposition",
+              "label": "Preposition"
+            },
+            {
+              "key": "objectOfPreposition",
+              "label": "Object of Preposition"
+            }
+          ]
+        },
+        "diagramAnswer": {
+          "subject": "The flowers",
+          "linkingVerb": "look",
+          "predicateAdjective": "beautiful",
+          "preposition": "in",
+          "objectOfPreposition": "spring"
+        },
+        "explanation": "Beautiful describes the flowers through look. In introduces the time phrase in spring; spring is the Object of the Preposition."
+      },
+      {
+        "id": "t04-q13",
+        "unitId": "complements-diagramming",
+        "lessonIndex": 5,
+        "format": "diagramming",
+        "prompt": "Map the Subject, Predicate, Preposition, and Object of the Preposition.",
+        "diagram": {
+          "sentence": "The cat slept under the old table.",
+          "slots": [
+            {
+              "key": "subject",
+              "label": "Subject"
+            },
+            {
+              "key": "predicate",
+              "label": "Predicate"
+            },
+            {
+              "key": "preposition",
+              "label": "Preposition"
+            },
+            {
+              "key": "objectOfPreposition",
+              "label": "Object of Preposition"
+            }
+          ]
+        },
+        "diagramAnswer": {
+          "subject": "The cat",
+          "predicate": "slept",
+          "preposition": "under",
+          "objectOfPreposition": "the old table"
+        },
+        "explanation": "The cat is the Subject; slept is the Predicate; under introduces the phrase; the old table is its Object."
+      },
+      {
+        "id": "t04-q14",
+        "unitId": "complements-diagramming",
+        "lessonIndex": 5,
+        "format": "diagramming",
+        "prompt": "Map the Subject, Verb, Direct Object, Preposition, and Object of the Preposition.",
+        "diagram": {
+          "sentence": "The students placed the boxes beside the door.",
+          "slots": [
+            {
+              "key": "subject",
+              "label": "Subject"
+            },
+            {
+              "key": "verb",
+              "label": "Verb"
+            },
+            {
+              "key": "directObject",
+              "label": "Direct Object"
+            },
+            {
+              "key": "preposition",
+              "label": "Preposition"
+            },
+            {
+              "key": "objectOfPreposition",
+              "label": "Object of Preposition"
+            }
+          ]
+        },
+        "diagramAnswer": {
+          "subject": "The students",
+          "verb": "placed",
+          "directObject": "the boxes",
+          "preposition": "beside",
+          "objectOfPreposition": "the door"
+        },
+        "explanation": "The boxes receives the action; beside is the Preposition; the door is its Object."
+      },
+      {
+        "id": "t04-q15",
+        "unitId": "complements-diagramming",
+        "lessonIndex": 5,
+        "format": "diagramming",
+        "prompt": "Map the Subject, Verb, Indirect Object, Direct Object, Preposition, and Object of the Preposition.",
+        "diagram": {
+          "sentence": "Mia sent her cousin a postcard from camp.",
+          "slots": [
+            {
+              "key": "subject",
+              "label": "Subject"
+            },
+            {
+              "key": "verb",
+              "label": "Verb"
+            },
+            {
+              "key": "indirectObject",
+              "label": "Indirect Object"
+            },
+            {
+              "key": "directObject",
+              "label": "Direct Object"
+            },
+            {
+              "key": "preposition",
+              "label": "Preposition"
+            },
+            {
+              "key": "objectOfPreposition",
+              "label": "Object of Preposition"
+            }
+          ]
+        },
+        "diagramAnswer": {
+          "subject": "Mia",
+          "verb": "sent",
+          "indirectObject": "her cousin",
+          "directObject": "a postcard",
+          "preposition": "from",
+          "objectOfPreposition": "camp"
+        },
+        "explanation": "Her cousin receives the postcard and is the Indirect Object; a postcard is the Direct Object; camp is the Object of from."
       }
     ]
   }
