@@ -122,16 +122,6 @@ window.LG_COURSE = {
       number: "02",
       title: "多个意思怎样组合成句子？",
       question: "当一句话包含几个判断时，怎样知道它们能否独立存在、又该怎样连接？",
-      reason: "找到一个句子的主谓结构后，下一步自然会遇到：一句话可能包含多个主谓结构，但它们不一定都能独立表达。",
-      status: "planned",
-      lessonCount: 6,
-      topics: ["Independent / Dependent Clauses", "Simple / Compound / Complex Sentences", "Sentence Fragments", "Run-on Sentences", "Run-together Sentences", "Compound Sentence Diagramming", "Avoid Wordiness"]
-    },
-    {
-      id: "clauses-sentences",
-      number: "02",
-      title: "多个意思怎样组合成句子？",
-      question: "当一句话包含几个判断时，怎样知道它们能否独立存在、又该怎样连接？",
       reason: "认识了一个完整句子的主谓结构后，我们会发现：一段表达里可能出现两组甚至更多主谓关系。但每一组都不一定能独立成句。接下来要弄清楚它们之间的依赖关系。",
       status: "active",
       lessonCount: 6,
