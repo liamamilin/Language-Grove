@@ -1564,7 +1564,7 @@ window.LG_COURSE = {
       question: "读者如何根据文本线索推断，而不把猜测当成事实？",
       reason: "准确理解语言不只是复述字面信息。有时需要把文本提供的线索与已有知识结合，推断没有直接说出的内容；同时要能说明证据在哪里、结论能走多远。",
       status: "active",
-      lessonCount: 3,
+      lessonCount: 4,
       topics: ["Textual Clues", "Inference", "Evidence vs. Guess", "Cause and Effect"],
       lessons: [
         {
@@ -1650,6 +1650,34 @@ window.LG_COURSE = {
             feedback: ["这是原因。", "正确。叶子变干是缺水带来的结果。", "这是时间信息，不是句子明确指出的结果。"],
             transfer: "A strong wind blew, and several branches fell. 仅凭这句话，能确定风导致树枝掉落吗？",
             transferAnswer: "可以作出有依据的因果推断：强风很可能导致树枝掉落；但若要求严格证明，还需要更多线索，例如树枝折断的描述。"
+          }
+        },
+        {
+          title: "摘要：怎样保留重点而不重复全文？",
+          question: "一段文字有很多细节，怎样用更少的话保留最重要的信息？",
+          explanation: "Summary（摘要/概要）用自己的话简洁呈现文本的中心意思和关键支持信息。写摘要时先找 Main Idea（中心意思），再挑选最重要的 Supporting Details；删掉重复、次要例子和与中心无关的细节。摘要不应加入个人评价，也不应把原文逐句复制。它与 Retelling（复述）不同：复述可能按顺序讲出许多事件，摘要只保留理解文本所必需的核心内容。",
+          examples: [
+            { label: "原始信息", text: "A garden needs sunlight, water, and healthy soil. Plants use sunlight to make food. Water helps carry nutrients. Healthy soil provides support and minerals.", note: "文本包含中心意思和多个支持细节。" },
+            { label: "过度复述", text: "First, the garden needs sunlight. Then it needs water. It also needs soil. Plants use sunlight...", note: "重复了过多细节，没有有效压缩。" },
+            { label: "有效摘要", text: "Plants need sunlight, water, and healthy soil to grow.", note: "保留中心意思和关键条件，删去次要解释。" }
+          ],
+          misconception: "摘要不是只截取第一句话，也不是加入“我觉得”。要先理解全文，再用自己的话保留中心和关键细节。",
+          toy: {
+            title: "摘要压缩机",
+            instruction: "选择最能保留中心意思、又删去次要细节的摘要。",
+            sentence: "文章讲植物生长需要阳光、水和健康土壤，并解释各自作用。",
+            options: ["Plants need sunlight, water, and healthy soil to grow.", "Sunlight is bright. Water is wet. Soil is brown.", "I like gardens because they look beautiful."],
+            answer: 0,
+            success: "压缩成功。摘要保留中心意思，没有加入个人偏好或无关描述。",
+            failure: "摘要需要保留文本中心，不是列出无关特征或个人观点。"
+          },
+          practice: {
+            prompt: "Which sentence is the best summary of a paragraph about how bees pollinate flowers?",
+            options: ["Bees are small insects with wings.", "Bees help many plants reproduce by carrying pollen between flowers.", "I once saw a bee near my window."],
+            answer: 1,
+            feedback: ["这是一个细节，不是全文中心。", "正确。它保留了段落的主要信息和关键作用。", "这是个人经历，与文本中心无关。"],
+            transfer: "读完一段介绍海龟迁徙的文字后，写摘要前先做哪两件事？",
+            transferAnswer: "先确定段落的中心意思，再挑选最重要的支持细节；随后用自己的话压缩表达，删去次要例子和个人评价。"
           }
         }
       ]
