@@ -37,6 +37,18 @@ window.LG_ASSESSMENTS = {
         ],
         "answer": 1,
         "explanation": "Because 引出原因从句；即使有主语和动词，这个从句仍依附主句。"
+      },
+      {
+        "id": "u01-q04",
+        "lessonIndex": 5,
+        "prompt": "Which sentence has a Compound Predicate?",
+        "options": [
+          "Mia and Leo packed lunch.",
+          "Mia packed lunch and filled the bottles.",
+          "Mia packed lunch, and Leo filled the bottles."
+        ],
+        "answer": 1,
+        "explanation": "Mia 是同一个主语，packed 和 filled 是两个并列动作。第三句有两组独立分句，属于 Compound Sentence。"
       }
     ],
     "clauses-sentences": [
@@ -75,6 +87,18 @@ window.LG_ASSESSMENTS = {
         ],
         "answer": 1,
         "explanation": "两个独立分句可用逗号加并列连词 and 连接。"
+      },
+      {
+        "id": "u02-q04",
+        "lessonIndex": 4,
+        "prompt": "First ___ check the map. 句首引导词后应使用什么标点？",
+        "options": [
+          "comma",
+          "semicolon",
+          "no punctuation"
+        ],
+        "answer": 0,
+        "explanation": "First 是句首顺序引导词，后面通常用逗号；它本身不连接两个独立分句。"
       }
     ],
     "complements-diagramming": [
@@ -189,6 +213,30 @@ window.LG_ASSESSMENTS = {
         ],
         "answer": 1,
         "explanation": "主语中心词是单数 box；of markers 是介词短语，不改变主语的单复数。"
+      },
+      {
+        "id": "u05-q04",
+        "lessonIndex": 7,
+        "prompt": "The standard past tense of bring is ___.",
+        "options": [
+          "brung",
+          "brought",
+          "bringed"
+        ],
+        "answer": 1,
+        "explanation": "bring 的标准过去式是 brought；brung 常见于非标准口语，bringed 不符合标准变化。"
+      },
+      {
+        "id": "u05-q05",
+        "lessonIndex": 8,
+        "prompt": "The tired hikers ___ up the steep trail slowly. 选择最准确的动词。",
+        "options": [
+          "did",
+          "climbed",
+          "made"
+        ],
+        "answer": 1,
+        "explanation": "climbed 直接表达沿着陡峭小路向上攀行，比 did 或 made 更具体。"
       }
     ],
     "nouns-pronouns-modifiers": [
@@ -227,6 +275,18 @@ window.LG_ASSESSMENTS = {
         ],
         "answer": 1,
         "explanation": "quickly 是 adverb，修饰动词 ran。"
+      },
+      {
+        "id": "u06-q04",
+        "lessonIndex": 8,
+        "prompt": "Everyone ___ a pencil. 应填什么？",
+        "options": [
+          "have",
+          "has",
+          "are"
+        ],
+        "answer": 1,
+        "explanation": "everyone 通常按单数不定代词处理，因此使用 has。"
       }
     ],
     "prepositions-conjunctions": [
@@ -265,6 +325,18 @@ window.LG_ASSESSMENTS = {
         ],
         "answer": 0,
         "explanation": "and 连接两个地位平等的 Independent Clauses，是并列连词。"
+      },
+      {
+        "id": "u07-q04",
+        "lessonIndex": 6,
+        "prompt": "在 under the old wooden table 中，table 承担什么角色？",
+        "options": [
+          "Direct Object",
+          "Object of Preposition",
+          "Main Subject"
+        ],
+        "answer": 1,
+        "explanation": "under 是介词，table 是它的宾语；整个介词短语再作为一个整体修饰句子中的其他成分。"
       }
     ],
     "mechanics": [
@@ -455,6 +527,30 @@ window.LG_ASSESSMENTS = {
         ],
         "answer": 1,
         "explanation": "分享午餐是直接体现慷慨的行为证据；外貌和住址不能证明这一性格特点。"
+      },
+      {
+        "id": "u12-q04",
+        "lessonIndex": 8,
+        "prompt": "五段式研究论文的 Conclusion 通常应该做什么？",
+        "options": [
+          "提出一个全新的核心论点",
+          "综合主要发现并回应研究问题",
+          "重复每个主体段落的全部句子"
+        ],
+        "answer": 1,
+        "explanation": "结论综合前文主要发现并回应研究问题，不应突然引入未经论证的新核心论点。"
+      },
+      {
+        "id": "u12-q05",
+        "lessonIndex": 9,
+        "prompt": "哪一项最能支持人物“勇敢”这一特征？",
+        "options": [
+          "She wore a red coat.",
+          "She returned to help her friend during the storm.",
+          "She lives near the library."
+        ],
+        "answer": 1,
+        "explanation": "在危险中返回帮助朋友，是能够直接支持 courageous 的行为证据。"
       }
     ]
   }
