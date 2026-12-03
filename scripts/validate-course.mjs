@@ -7,7 +7,9 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const read = (name) => fs.readFileSync(path.join(root, name), "utf8");
 const context = { window: {} };
 vm.runInNewContext(read("curriculum.js"), context, { filename: "curriculum.js" });
+vm.runInNewContext(read("assessments.js"), context, { filename: "assessments.js" });
 const course = context.window.LG_COURSE;
+const assessments = context.window.LG_ASSESSMENTS;
 const errors = [];
 const check = (condition, message) => { if (!condition) errors.push(message); };
 
@@ -17,6 +19,32 @@ check(Array.isArray(course.scope) && course.scope.length > 0, "Course scope audi
 const ids = course.units.map((unit) => unit.id);
 check(new Set(ids).size === ids.length, "Unit IDs must be unique");
 check(course.units.length >= 12, "Expected the complete course path map (at least 12 paths)");
+
+
+check(assessments && assessments.version === 1 && assessments.checkpoints, "Assessment bank must expose version 1 checkpoints");
+const assessmentIds = new Set();
+let assessmentQuestionCount = 0;
+for (const unit of course.units.filter((item) => item.status === "active")) {
+  const questions = assessments?.checkpoints?.[unit.id];
+  check(Array.isArray(questions) && questions.length >= 3, "Active path " + unit.id + " needs at least three checkpoint questions");
+  for (const [index, question] of (questions || []).entries()) {
+    assessmentQuestionCount++;
+    check(Boolean(question.id && question.prompt && question.explanation), unit.id + " checkpoint " + (index + 1) + " is missing required content");
+    check(!assessmentIds.has(question.id), "Duplicate assessment question ID: " + question.id);
+    assessmentIds.add(question.id);
+    check(Array.isArray(question.options) && question.options.length >= 2, question.id + " needs at least two options");
+    check(Number.isInteger(question.answer) && question.answer >= 0 && question.answer < (question.options || []).length, question.id + " has an invalid answer index");
+    check(Number.isInteger(question.lessonIndex) && question.lessonIndex >= 0 && question.lessonIndex < (unit.lessons || []).length, question.id + " points to an invalid lesson index");
+  }
+}
+for (const unitId of Object.keys(assessments?.checkpoints || {})) {
+  check(course.units.some((unit) => unit.id === unitId && unit.status === "active"), "Assessment bank references unknown or inactive path: " + unitId);
+}
+try {
+  new vm.Script(read("app.js"), { filename: "app.js" });
+} catch (error) {
+  errors.push("app.js syntax error: " + error.message);
+}
 
 for (const unit of course.units) {
   check(Boolean(unit.id && unit.number && unit.title && unit.question && unit.reason), "Unit " + (unit.id || "(unknown)") + " is missing required metadata");
@@ -56,7 +84,7 @@ for (const unit of course.units) {
 }
 
 const html = read("index.html");
-for (const asset of ["curriculum.js", "app.js", "styles.css"]) {
+for (const asset of ["curriculum.js", "assessments.js", "app.js", "styles.css"]) {
   check(html.includes("./" + asset), "index.html does not load " + asset);
   check(fs.existsSync(path.join(root, asset)), "Missing referenced asset " + asset);
 }
@@ -70,4 +98,4 @@ if (errors.length) {
 const authored = course.units.filter((unit) => Array.isArray(unit.lessons));
 const lessons = authored.reduce((sum, unit) => sum + unit.lessons.length, 0);
 const toys = authored.reduce((sum, unit) => sum + unit.lessons.filter((lesson) => lesson.toy).length, 0);
-console.log("Course validation passed: " + course.units.length + " paths, " + authored.length + " authored paths, " + lessons + " lessons, " + toys + " interactive mini-labs.");
+console.log("Course validation passed: " + course.units.length + " paths, " + authored.length + " authored paths, " + lessons + " lessons, " + toys + " interactive mini-labs, " + assessmentQuestionCount + " checkpoint questions.");
