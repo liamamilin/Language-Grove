@@ -46,15 +46,15 @@ window.LG_FORMAL_ASSESSMENTS = {
       },
       {
         id: "w01-q07", unitId: "sentence-foundation", lessonIndex: 0, format: "editing",
-        prompt: "Repair this fragment by adding a main clause. Keep the opening words and use a comma: “After the long trip, ...”",
-        acceptedAnswers: ["After the long trip, the family rested.", "After the long trip, we rested."],
+        prompt: "Use exactly the words “the family rested” to complete the fragment. Keep the opening words and comma: “After the long trip, ...”",
+        acceptedAnswers: ["After the long trip, the family rested."],
         placeholder: "Write the complete sentence",
         explanation: "The opening phrase gives a time relationship but does not say what happened. Adding an independent clause completes the thought. Other grammatically sound answers may also work."
       },
       {
         id: "w01-q08", unitId: "sentence-foundation", lessonIndex: 0, format: "editing",
-        prompt: "Complete the dependent clause with a main clause. Keep the opening words and punctuation: “Because the lights went out, ...”",
-        acceptedAnswers: ["Because the lights went out, we lit candles.", "Because the lights went out, the room became dark."],
+        prompt: "Complete the sentence using exactly the words “we lit candles”: “Because the lights went out, ...”",
+        acceptedAnswers: ["Because the lights went out, we lit candles."],
         placeholder: "Write the complete sentence",
         explanation: "Because the lights went out is not the whole message. The added main clause tells what happened as a result. Other grammatically sound answers may also work."
       }
@@ -91,7 +91,7 @@ window.LG_FORMAL_ASSESSMENTS = {
       {
         id: "w02-q05", unitId: "sentence-foundation", lessonIndex: 2, format: "short_answer",
         prompt: "Write the Simple Subject in this sentence: “The bright red kite near the fence belongs to Anna.”",
-        acceptedAnswers: ["kite", "the kite"],
+        acceptedAnswers: ["kite"],
         placeholder: "Write the simple subject",
         explanation: "Kite is the noun at the center of the complete subject. Bright, red, and near the fence add information about it."
       },
@@ -156,14 +156,14 @@ window.LG_FORMAL_ASSESSMENTS = {
       {
         id: "w03-q06", unitId: "sentence-foundation", lessonIndex: 4, format: "short_answer",
         prompt: "In “There were two letters in the mailbox.”, write the true Subject. Do not write the introductory word There.",
-        acceptedAnswers: ["two letters", "the two letters"],
+        acceptedAnswers: ["two letters"],
         placeholder: "Write the subject",
         explanation: "There introduces the sentence structure. Two letters is the subject that agrees with were."
       },
       {
         id: "w03-q07", unitId: "sentence-foundation", lessonIndex: 4, format: "short_answer",
         prompt: "In “Where are the keys?”, write the Subject. Do not write the question word or the verb.",
-        acceptedAnswers: ["the keys", "keys"],
+        acceptedAnswers: ["the keys"],
         placeholder: "Write the subject",
         explanation: "The subject is the keys. In this question, are appears before the subject, so word order alone cannot identify it."
       },
@@ -177,7 +177,7 @@ window.LG_FORMAL_ASSESSMENTS = {
       {
         id: "w03-q09", unitId: "sentence-foundation", lessonIndex: 5, format: "editing",
         prompt: "Combine these two sentences into one sentence with a Compound Predicate: “Mia packed lunch. Mia filled the bottles.”",
-        acceptedAnswers: ["Mia packed lunch and filled the bottles.", "Mia packed lunch, and filled the bottles."],
+        acceptedAnswers: ["Mia packed lunch and filled the bottles."],
         placeholder: "Write one sentence with a Compound Predicate",
         explanation: "Keep one subject, Mia, and connect the two actions with and. Do not create two independent clauses."
       }
