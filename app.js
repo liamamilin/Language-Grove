@@ -305,25 +305,40 @@ function reviewSession() {
   const id=view.reviewQueue[view.reviewIndex];
   const item=learning.reviewItems[id];
   if(!item){view.page="assessment-center";assessmentCenter();return;}
+  const isChoice=item.format==="multiple_choice" || Array.isArray(item.options)&&item.options.length>0;
+  const response=isChoice?view.reviewSelected:view.reviewAnswer;
+  const correct=view.reviewSubmitted?formalAnswerCorrect(item,response):false;
+  const reference=isChoice?(item.options||[])[item.answer]:(item.acceptedAnswers||[])[0]||item.answer;
+  let control="";
+  if(isChoice){
+    control='<div class="quiz-options">'+(item.options||[]).map((option,index)=>{
+      let cls=view.reviewSelected===index?"selected":"";
+      if(view.reviewSubmitted&&index===item.answer)cls="is-correct";
+      else if(view.reviewSubmitted&&view.reviewSelected===index&&view.reviewSelected!==item.answer)cls="is-wrong";
+      return '<button class="quiz-option '+cls+'" data-review-option="'+index+'" '+(view.reviewSubmitted?"disabled":"")+'>'+esc(option)+'</button>';
+    }).join("")+'</div>';
+  }else if(item.format==="editing"){
+    control='<textarea class="formal-answer-input" rows="3" data-review-answer placeholder="Rewrite or repair the sentence" '+(view.reviewSubmitted?"disabled":"")+'>'+esc(view.reviewAnswer||"")+'</textarea>';
+  }else{
+    control='<input class="formal-answer-input" type="text" data-review-answer value="'+esc(view.reviewAnswer||"")+'" placeholder="Type your answer" '+(view.reviewSubmitted?"disabled":"")+'/>';
+  }
   app.innerHTML = '<div class="back-row">'+button("← 复习中心","assessment-center","button secondary")+'<span class="muted">复习 '+(view.reviewIndex+1)+' / '+view.reviewQueue.length+'</span></div>'+
     '<section class="chapter fade-in"><div class="step-kicker">SPACED RETRIEVAL</div><h2>把知识从记忆里取出来</h2><p class="chapter-intro">'+esc(item.unitTitle)+' · 这道题之前答错 '+item.wrongCount+' 次。先独立作答，再查看解释。</p>'+
-    '<article class="quiz-question review-question"><div class="eyebrow">REVIEW QUESTION</div><h3>'+esc(item.prompt)+'</h3><div class="quiz-options">'+item.options.map((option,i)=>{
-      let cls=view.reviewSelected===i?"selected":"";
-      if(view.reviewSubmitted&&i===item.answer)cls="is-correct";
-      else if(view.reviewSubmitted&&view.reviewSelected===i&&view.reviewSelected!==item.answer)cls="is-wrong";
-      return '<button class="quiz-option '+cls+'" data-review-option="'+i+'" '+(view.reviewSubmitted?"disabled":"")+'>'+esc(option)+'</button>';
-    }).join("")+'</div>'+
-    (view.reviewSubmitted?'<div class="assessment-explanation"><strong>'+(view.reviewSelected===item.answer?"回答正确":"这次仍未答对")+'</strong><p>'+esc(item.explanation)+'</p><small>下一次复习：'+formatDate(item.dueAt)+' · 间隔 '+item.intervalDays+' 天</small></div>':"")+'</article>'+
-    (view.reviewSubmitted?button(view.reviewIndex===view.reviewQueue.length-1?"完成本轮复习":"下一道复习题 →","next-review"):'<div class="quiz-submit-row"><span class="muted">正确后延长复习间隔；答错则回到 1 天。</span><button class="button" data-action="submit-review" '+(Number.isInteger(view.reviewSelected)?"":"disabled")+'>提交答案</button></div>')+
+    '<article class="quiz-question review-question"><div class="eyebrow">REVIEW QUESTION · '+esc(item.format||"multiple_choice")+'</div><h3>'+esc(item.prompt)+'</h3>'+control+
+    (view.reviewSubmitted?'<div class="assessment-explanation"><strong>'+(correct?"回答正确":"这次仍未答对")+'</strong><p>'+esc(item.explanation)+'</p>'+(correct?"":'<small>参考答案：'+esc(reference||"请结合解析检查答案")+'</small>')+'<small>下一次复习：'+formatDate(item.dueAt)+' · 间隔 '+item.intervalDays+' 天</small></div>':"")+'</article>'+
+    (view.reviewSubmitted?button(view.reviewIndex===view.reviewQueue.length-1?"完成本轮复习":"下一道复习题 →","next-review"):'<div class="quiz-submit-row"><span class="muted">正确后延长复习间隔；答错则回到 1 天。</span><button class="button" data-action="submit-review" '+(formalAnswerComplete(item,response)?"":"disabled")+'>提交答案</button></div>')+
     '</section>';
 }
 
 function submitReview() {
-  if(view.reviewSubmitted||!Number.isInteger(view.reviewSelected))return;
+  if(view.reviewSubmitted)return;
   const item=learning.reviewItems[view.reviewQueue[view.reviewIndex]];
   if(!item)return;
+  const isChoice=item.format==="multiple_choice" || Array.isArray(item.options)&&item.options.length>0;
+  const response=isChoice?view.reviewSelected:view.reviewAnswer;
+  if(!formalAnswerComplete(item,response))return;
   const now=Date.now();
-  const correct=view.reviewSelected===item.answer;
+  const correct=formalAnswerCorrect(item,response);
   if(correct){
     item.correctCount=(item.correctCount||0)+1;
     const intervals=[1,3,7,14];
@@ -336,7 +351,7 @@ function submitReview() {
     item.intervalDays=1;
     item.lastResult="wrong";
   }
-  item.lastSelected=view.reviewSelected;
+  item.lastSelected=response;
   item.lastReviewedAt=now;
   item.dueAt=now+item.intervalDays*DAY_MS;
   assessmentEngine.recordAnswer(learning.skillStats,item.id,correct,"spaced_review",now);
