@@ -365,6 +365,34 @@ window.LG_FORMAL_ASSESSMENTS = {
       {id:"w07-q06",unitId:"clauses-sentences",lessonIndex:3,format:"editing",prompt:"Complete the fragment using exactly the words “waited by the gate”: “The girl in the blue jacket ...”",acceptedAnswers:["The girl in the blue jacket waited by the gate."],placeholder:"Write the complete sentence",explanation:"The original group only names a person. Adding waited by the gate supplies the Predicate."},
       {id:"w07-q07",unitId:"clauses-sentences",lessonIndex:4,format:"editing",prompt:"Repair the run-on by making two sentences. Begin the second sentence with Then and use the comma: “The rain stopped we went outside.”",acceptedAnswers:["The rain stopped. Then, we went outside."],placeholder:"Write the corrected two sentences",explanation:"The period ends the first Independent Clause. Then introduces the next sentence and is followed by a comma."},
       {id:"w07-q08",unitId:"clauses-sentences",lessonIndex:4,format:"editing",prompt:"Repair this Comma Splice using comma + and: “The bell rang, the students lined up.”",acceptedAnswers:["The bell rang, and the students lined up."],placeholder:"Write the corrected sentence",explanation:"And is a coordinating conjunction. The comma before it correctly joins the two Independent Clauses."}
+    ],
+    "weekly-08": [
+      {id:"w08-q01",unitId:"clauses-sentences",lessonIndex:5,format:"multiple_choice",prompt:"Which sentence contains two Independent Clauses joined into a Compound Sentence?",options:["Maya packed lunch and filled the bottles.","Maya packed lunch, and Leo filled the bottles.","Maya packed lunch because the trip was long."],answer:1,explanation:"Maya packed lunch and Leo filled the bottles can each stand alone. They are two Independent Clauses."},
+      {id:"w08-q02",unitId:"clauses-sentences",lessonIndex:5,format:"multiple_choice",prompt:"In “Maya packed her lunch, and Leo filled the bottles.”, what does and connect?",options:["Two verbs with one Subject","Two Independent Clauses","A Subject and a Direct Object"],answer:1,explanation:"Each side of and has its own Subject and Predicate, so the conjunction connects two Independent Clauses."},
+      {id:"w08-q03",unitId:"clauses-sentences",lessonIndex:5,format:"multiple_choice",prompt:"In “The wind blew, but the flag stayed still.”, what is the Subject of the second Independent Clause?",options:["The wind","but","the flag"],answer:2,explanation:"The flag is the Subject of the second clause; stayed still is its Predicate."},
+      {id:"w08-q04",unitId:"clauses-sentences",lessonIndex:5,format:"multiple_choice",prompt:"Why is a comma normally placed before and in “The bell rang, and the students left.”?",options:["Because and always needs a comma","Because and joins two Independent Clauses","Because the sentence has more than five words"],answer:1,explanation:"The comma marks the boundary before the coordinating conjunction that joins two Independent Clauses."},
+      {id:"w08-q05",unitId:"clauses-sentences",lessonIndex:5,format:"multiple_choice",prompt:"In a compound-sentence diagram, what should appear on each side of the coordinating conjunction?",options:["A complete Subject–Predicate structure","Only a verb","Only a noun phrase"],answer:0,explanation:"A Compound Sentence joins Independent Clauses. Each clause has its own Subject and Predicate."},
+      {
+        id:"w08-q06",unitId:"clauses-sentences",lessonIndex:5,format:"diagramming",
+        prompt:"Complete the diagram for this Compound Sentence. Place each Subject, Predicate, and connecting word in its correct slot.",
+        diagram:{sentence:"Maya packed her lunch, and Leo filled the bottles.",slots:[{key:"leftSubject",label:"Clause 1 · Subject"},{key:"leftPredicate",label:"Clause 1 · Predicate"},{key:"connector",label:"Coordinating conjunction"},{key:"rightSubject",label:"Clause 2 · Subject"},{key:"rightPredicate",label:"Clause 2 · Predicate"}]},
+        diagramAnswer:{leftSubject:"Maya",leftPredicate:"packed her lunch",connector:"and",rightSubject:"Leo",rightPredicate:"filled the bottles"},
+        explanation:"The first Independent Clause is Maya / packed her lunch. And connects it to the second Independent Clause, Leo / filled the bottles."
+      },
+      {
+        id:"w08-q07",unitId:"clauses-sentences",lessonIndex:5,format:"diagramming",
+        prompt:"Complete the diagram for this Compound Sentence. Separate the two complete clause structures.",
+        diagram:{sentence:"The wind blew, but the flag stayed still.",slots:[{key:"leftSubject",label:"Clause 1 · Subject"},{key:"leftPredicate",label:"Clause 1 · Predicate"},{key:"connector",label:"Coordinating conjunction"},{key:"rightSubject",label:"Clause 2 · Subject"},{key:"rightPredicate",label:"Clause 2 · Predicate"}]},
+        diagramAnswer:{leftSubject:"The wind",leftPredicate:"blew",connector:"but",rightSubject:"the flag",rightPredicate:"stayed still"},
+        explanation:"The wind / blew is the first Independent Clause. But connects it to the flag / stayed still."
+      },
+      {
+        id:"w08-q08",unitId:"clauses-sentences",lessonIndex:5,format:"diagramming",
+        prompt:"Complete the diagram for this Compound Sentence. Identify both Subjects, both Predicates, and the conjunction.",
+        diagram:{sentence:"The bell rang, and the students left the classroom.",slots:[{key:"leftSubject",label:"Clause 1 · Subject"},{key:"leftPredicate",label:"Clause 1 · Predicate"},{key:"connector",label:"Coordinating conjunction"},{key:"rightSubject",label:"Clause 2 · Subject"},{key:"rightPredicate",label:"Clause 2 · Predicate"}]},
+        diagramAnswer:{leftSubject:"The bell",leftPredicate:"rang",connector:"and",rightSubject:"the students",rightPredicate:"left the classroom"},
+        explanation:"The bell / rang is the first Independent Clause. And connects it to the students / left the classroom."
+      }
     ]
   },
   biweeklyTests: {
