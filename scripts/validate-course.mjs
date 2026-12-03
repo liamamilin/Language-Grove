@@ -44,6 +44,10 @@ for (const unit of course.units) {
     if (lesson.diagram) {
       check(Boolean(lesson.diagram.left?.subject && lesson.diagram.left?.predicate && lesson.diagram.connector && lesson.diagram.right?.subject && lesson.diagram.right?.predicate), prefix + " diagram is incomplete");
     }
+    if (lesson.roleMap) {
+      check(Array.isArray(lesson.roleMap) && lesson.roleMap.length >= 3, prefix + " role map needs at least three components");
+      for (const item of lesson.roleMap) check(Boolean(item.role && item.value), prefix + " role map item is incomplete");
+    }
   }
 }
 
