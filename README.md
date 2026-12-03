@@ -36,8 +36,6 @@ Learning paths grow from this question. The curriculum map is the coverage audit
 5. Run-on Sentences, Fused Sentences, and Comma Splices
 6. Compound sentence structure diagramming
 
-Includes three mini-labs: Clause Scanner, Sentence Sorting Station, and Sentence Emergency Room.
-
 **Path 03 — Complements and Prepositional Objects (6 lessons)**
 1. Direct Objects
 2. Indirect Objects
@@ -45,8 +43,6 @@ Includes three mini-labs: Clause Scanner, Sentence Sorting Station, and Sentence
 4. Predicate Adjectives
 5. Objects of Prepositions
 6. Identifying sentence roles together
-
-Includes three mini-labs: Object Catcher, Prepositional Phrase Baggage Check, and Sentence Role Sorting Station, plus a sentence-role map.
 
 **Path 04 — Eight Parts of Speech (9 lessons)**
 1. Parts of Speech as contextual word functions
@@ -59,9 +55,18 @@ Includes three mini-labs: Object Catcher, Prepositional Phrase Baggage Check, an
 8. Conjunctions
 9. Interjections
 
-Includes three mini-labs: Word Costume Room, Modifier Control Panel, and Sentence Bridge Builder. This is the introductory map of the eight traditional categories; noun forms, pronoun cases, verb forms, comparison, prepositional phrase functions, and conjunction subtypes are developed further in later paths.
+**Path 05 — Verbs and Subject-Verb Agreement (7 lessons)**
+1. Action, Linking, and Helping Verbs
+2. Helping Verb Groups and Verb Phrases
+3. Four Principal Parts
+4. Present, Past, and Future
+5. Verb-ending Spelling Rules
+6. Irregular Verb Forms
+7. Subject-Verb Agreement
 
-The current implementation contains 26 authored lessons and 9 interactive mini-labs across 4 learning paths. These are authored drafts, not yet marked as fully complete. Other paths are mapped but remain planned.
+Paths 02–05 each include three interactive mini-labs. Path 02 includes a compound-sentence structure map; Path 03 includes a sentence-role map.
+
+The current implementation contains 33 authored lessons and 12 interactive mini-labs across 5 learning paths. These are authored drafts, not yet marked as fully complete. Other paths are mapped but remain planned. The eight-parts-of-speech path is an introductory map; noun forms, pronoun cases, verb forms, comparison, prepositional phrase functions, and conjunction subtypes are developed further in later paths.
 
 The next-lesson action requires the learner to answer the lesson check correctly and complete any associated mini-lab.
 
