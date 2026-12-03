@@ -114,12 +114,14 @@
     return (questionScopes[questionId] || []).slice();
   }
 
-  function buildQuestionPool(scopeIds, checkpoints, formalBank = null) {
+  function buildQuestionPool(scopeIds, checkpoints, formalBank = null, sourceIds = null) {
     const selectedScopes = new Set(scopeIds || []);
+    const allowedSources = sourceIds ? new Set(sourceIds) : null;
     const pool = [];
     const sources = [
       ...Object.entries(checkpoints || {}).map(([unitId, questions]) => ({unitId, questions})),
-      ...Object.entries(formalBank?.weeklyQuizzes || {}).map(([quizId, questions]) => ({unitId: quizId, questions}))
+      ...Object.entries(formalBank?.weeklyQuizzes || {}).filter(([quizId]) => !allowedSources || allowedSources.has(quizId)).map(([quizId, questions]) => ({unitId: quizId, questions})),
+      ...Object.entries(formalBank?.biweeklyTests || {}).filter(([testId]) => !allowedSources || allowedSources.has(testId)).map(([testId, questions]) => ({unitId: testId, questions}))
     ];
     for (const source of sources) {
       for (const question of source.questions || []) {
@@ -140,8 +142,8 @@
     return hash >>> 0;
   }
 
-  function assembleAssessment(scopeIds, checkpoints, targetCount, seed = "language-grove", requiredFormats = [], formalBank = null) {
-    const pool = buildQuestionPool(scopeIds, checkpoints, formalBank);
+  function assembleAssessment(scopeIds, checkpoints, targetCount, seed = "language-grove", requiredFormats = [], formalBank = null, sourceIds = null) {
+    const pool = buildQuestionPool(scopeIds, checkpoints, formalBank, sourceIds);
     const buckets = (scopeIds || []).map(scopeId => pool
       .filter(question => question.matchedScopeIds.includes(scopeId))
       .sort((a,b) => stableHash(seed + a.id) - stableHash(seed + b.id)));
@@ -185,7 +187,7 @@
 
   function getProgramReadiness(program, checkpoints, formalBank = null) {
     const weekly = (program?.weeklyQuizzes || []).map(item => {
-      const assembly = assembleAssessment(item.scopeIds, checkpoints, item.questionTarget, item.id, item.requiredFormats, formalBank);
+      const assembly = assembleAssessment(item.scopeIds, checkpoints, item.questionTarget, item.id, item.requiredFormats, formalBank, [item.id]);
       return {...item, poolSize: assembly.poolSize, assembledCount: assembly.selectedCount, ready: assembly.ready, missingCount: assembly.missingCount, missingFormats: assembly.missingFormats};
     });
     const tests = (program?.biweeklyTests || []).map(item => {
