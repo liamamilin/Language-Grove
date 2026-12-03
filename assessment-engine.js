@@ -191,7 +191,7 @@
       return {...item, poolSize: assembly.poolSize, assembledCount: assembly.selectedCount, ready: assembly.ready, missingCount: assembly.missingCount, missingFormats: assembly.missingFormats};
     });
     const tests = (program?.biweeklyTests || []).map(item => {
-      const assembly = assembleAssessment(item.scopeIds, checkpoints, item.questionTarget, item.id, item.requiredFormats, formalBank);
+      const assembly = assembleAssessment(item.scopeIds, checkpoints, item.questionTarget, item.id, item.requiredFormats, formalBank, [item.id]);
       return {...item, poolSize: assembly.poolSize, assembledCount: assembly.selectedCount, ready: assembly.ready, missingCount: assembly.missingCount, missingFormats: assembly.missingFormats};
     });
     return {
