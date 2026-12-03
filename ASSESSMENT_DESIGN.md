@@ -58,7 +58,7 @@ Learning state is stored in the learner's browser using `localStorage`.
 
 ## 5. Assessment program blueprint
 
-See **ASSESSMENT_PROGRAM.md** for the proposed 37-week sequence and 14-test cumulative plan.
+See **ASSESSMENT_PROGRAM.md** for the proposed 37-week sequence and 14-test cumulative plan. The same plan is now represented in **assessment-program.js**, with each week and test linked to exact scope-item IDs.
 
 Important boundary: the public Scope & Sequence establishes the required counts (37 Weekly Quizzes and 14 Biweekly Tests), but it does not establish the exact week-by-week distribution in this project. The schedule in that file is a proposed Language Grove teaching plan, not a claim about Abeka's original pacing.
 
@@ -68,7 +68,7 @@ The blueprint defines:
 - Cumulative coverage, varied response formats, skill-level feedback, and traceable item metadata.
 - Proposed mastery bands for instructional use only, not official Abeka grading thresholds.
 
-The weekly quizzes and biweekly tests are **not yet implemented or populated**. Do not present the blueprint as a completed question bank.
+The deterministic scope-based assembly function and readiness dashboard are implemented. They count distinct mapped questions and refuse to mark a form ready until the target pool size is met. The weekly quizzes and biweekly tests are **not yet populated to their required sizes or available as learner test sessions**. Do not present the blueprint or readiness dashboard as a completed assessment bank.
 
 ## 6. Data integrity rules
 
