@@ -2,39 +2,41 @@
 
 **An Interactive, Concept-First Language Learning Experience.**
 
-Language Grove is an independent, lightweight learning experience inspired by the idea that learners should reconstruct why language concepts exist before memorizing their labels.
+Language Grove is an independent Chinese-language learning system rebuilding the full scope of Abeka Grade 5 Language through concept-first explanations, original examples, interactive practice, feedback, and transfer tasks.
 
-## Learning principle
+## The one seed
 
-**Seed → Tension → Growth**
+**How can I communicate what I mean accurately, clearly, and effectively?**
 
-Each stage starts from one concrete question. A new concept appears only when the previous understanding reaches a real limit. Learners observe, manipulate examples, make predictions, and test transfer before moving on.
+Learning paths grow from this question. The curriculum map is the coverage audit; it is not the teaching order. Each learning path has its own question and introduces concepts only when they help explain something the learner could not yet explain.
 
-## Current learning trail: from a complete thought to sentence boundaries
+## Current implementation
 
-The trail grows through six discoveries. Each new idea appears only after the previous one creates a question that it cannot yet answer:
+- CURRICULUM_MAP.md: scope coverage blueprint and acceptance criteria.
+- curriculum.js: structured curriculum data, learning-path dependencies, official scope dimensions, and the first five fully written lessons.
+- app.js: course portal, path navigation, lesson renderer, answer feedback, transfer prompts, and local progress.
+- styles.css: responsive course and lesson interface.
+- index.html: site shell and script loading.
 
-1. **A complete thought** — distinguish a complete statement from a phrase or a dependent opening.
-2. **Subject and Predicate** — find what the sentence is about and what it says about it.
-3. **Simple and Complete Subject** — distinguish the subject's central word from its full phrase.
-4. **Verb Phrase and Complete Predicate** — distinguish helping + main verbs from the entire predicate, including objects and modifiers.
-5. **Compound Predicate and Compound Sentence** — distinguish multiple actions sharing one subject from two independent subject–predicate structures.
-6. **Independent and Dependent Clauses** — repair a comma splice and test which clause can stand alone.
+The first learning path, Sentence Foundations, currently has five authored lessons:
+1. Complete thought and sentence boundaries
+2. Subject and Predicate
+3. Simple vs. Complete Subject / Verb / Predicate
+4. Four sentence purposes
+5. Inverted questions and sentences beginning with There
 
-The interface avoids the abstract label “tension”. Each stage explains in ordinary language: **what we have discovered, what that still cannot explain, and why the next step is needed**.
-
-Interactive activities include sentence-completeness judgment, clickable sentence parsing, subject zoom, verb-phrase selection, a humorous predicate case file, compound-structure comparison, sentence repair, and transfer testing.
+Other paths are represented in the scope map and clearly marked as planned. They are not presented as completed lessons.
 
 ## Run locally
 
-Open \`index.html\` in a browser. No build step or dependencies are required.
+Open index.html in a browser. No build step is required.
 
 ## Deploy
 
-The GitHub Actions workflow in \`.github/workflows/pages.yml\` publishes the repository root to GitHub Pages on every push to \`main\`.
+GitHub Actions publishes the repository root to GitHub Pages on each push to main. In repository settings, set Pages → Build and deployment → Source → GitHub Actions.
 
-In repository settings, set **Pages → Build and deployment → Source → GitHub Actions**.
+## Content and source boundary
 
-## Content note
+The course coverage is checked against Abeka's publicly available Grade 5 Scope & Sequence. Teaching explanations, examples, and interactive exercises are independently authored. This project is not affiliated with or endorsed by Abeka or Pensacola Christian College.
 
-This is an independent learning project. It is not affiliated with or endorsed by Abeka or Pensacola Christian College. Examples and interactive activities are original.
+Related courses such as Reading, Penmanship, and Spelling / Vocabulary / Poetry are not silently merged into the Language course. Skills that the Language scope itself explicitly includes remain in scope.
