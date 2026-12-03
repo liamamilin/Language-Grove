@@ -14,15 +14,19 @@ Learning paths grow from this question. The curriculum map is the coverage audit
 
 - CURRICULUM_MAP.md: full scope coverage blueprint and acceptance criteria.
 - ASSESSMENT_PROGRAM.md: proposed 37-week quiz sequence and 14-test cumulative assessment blueprint.
-- ASSESSMENT_DESIGN.md: implemented checkpoint/review behavior, data rules, limitations, and next build sequence.
-- ASSESSMENT_DESIGN.md: checkpoint assessment, local persistence, and spaced-review rules.
+- ASSESSMENT_DESIGN.md: checkpoint/review behavior, data rules, limitations, and next build sequence.
+- assessment-engine.js: maps checkpoint responses to official scope items and calculates evidence-based skill status.
 - SCOPE_COVERAGE_AUDIT.md: verified content additions, remaining gaps, and completion rules.
 - scope-coverage.js: machine-readable mapping from grouped official scope items to lessons and checkpoint questions.
 - curriculum.js: 12 learning paths, official scope audit dimensions, and authored lesson content.
-- app.js: course portal, path navigation, lesson renderer, answer feedback, transfer prompts, mini-labs, structural maps, and local progress.
+- app.js: course portal, path navigation, lesson renderer, answer feedback, transfer prompts, mini-labs, structural maps, local progress, and skill-level learning diagnostics.
 - styles.css: responsive course, lesson, mini-lab, and structural diagram interface.
-- scripts/validate-course.mjs: validates curriculum structure and lesson data before deployment.
+- scripts/validate-course.mjs: validates curriculum structure, lesson data, assessment mappings, skill diagnosis, and runtime behavior before deployment.
 - .github/workflows/pages.yml: runs the content validator before publishing to GitHub Pages.
+
+### Assessment diagnostics
+
+The assessment center now tracks evidence at the scope-item level, not only total path scores. Checkpoint and spaced-review answers update each linked skill record. A skill is marked **secure** only after at least three attempts, at least 80% accuracy, and two consecutive correct responses. A recent incorrect answer marks it for review. Skills with no linked checkpoint question remain explicitly unassessed; the system does not infer mastery from lesson completion. This is a first diagnostic layer, not the full 37-quiz / 14-test assessment program.
 
 ### Authored lessons
 
