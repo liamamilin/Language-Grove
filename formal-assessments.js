@@ -181,7 +181,7 @@ window.LG_FORMAL_ASSESSMENTS = {
         placeholder: "Write one sentence with a Compound Predicate",
         explanation: "Keep one subject, Mia, and connect the two actions with and. Do not create two independent clauses."
       }
-,
+    ],
     "weekly-04": [
       {
         id: "w04-q01", unitId: "sentence-foundation", lessonIndex: 4, format: "multiple_choice",
@@ -355,7 +355,7 @@ window.LG_FORMAL_ASSESSMENTS = {
         placeholder: "Write one Complex Sentence",
         explanation: "The team stayed indoors is the Independent Clause. Because the rain was heavy is the Dependent Clause."
       }
-    ]    ]
+    ]
   },
   biweeklyTests: {}
 };
