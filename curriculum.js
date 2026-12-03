@@ -1371,8 +1371,11 @@ window.LG_COURSE = {
             { label: "Contraction", text: "it's = it is / it has", note: "撇号代替被省略的字母。" },
             { label: "Possessive", text: "the dog's collar · the dogs' collars · the children's books", note: "所有格形式取决于名词的单复数形式。" },
             { label: "Colon", text: "The meeting begins at 3:30. / John 3:16", note: "时间与圣经章节/节编号使用冒号。" },
+            { label: "Business-letter greeting", text: "Dear Ms. Green:", note: "商务信件称呼之后使用冒号。" },
             { label: "Semicolon", text: "The road was icy; therefore, we drove slowly.", note: "therefore 前用分号，后面用逗号。" },
-            { label: "Long work title", text: "Charlotte's Web", note: "手写时可按教材要求加下划线；排版时通常用斜体。" }
+            { label: "Two independent clauses", text: "The lights went out; the room became dark.", note: "两个关系紧密、没有并列连词连接的独立分句可以用分号连接。" },
+            { label: "Long work title", text: "Charlotte's Web", note: "手写时可按教材要求加下划线；排版时通常用斜体。" },
+            { label: "Named works and vehicles", text: "Titanic · The Lion King · The Star-Spangled Banner", note: "船舶、电影、戏剧、艺术作品等较长作品标题，手写时按教材约定下划线，排版时通常用斜体。" }
           ],
           misconception: "撇号不是复数标记：apple's 通常表示一个苹果的所属关系，不是 apples 的复数。it's 和 its 的区别也不能靠发音判断。",
           toy: {
