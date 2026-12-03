@@ -215,7 +215,7 @@ function quizPage(unitId) {
 function formalQuizPage(quizId) {
   const plan=(assessmentProgram?.weeklyQuizzes || []).find(item=>item.id===quizId);
   if(!plan){assessmentCenter();return;}
-  const assembly=assessmentEngine.assembleAssessment(plan.scopeIds,{},plan.questionTarget,plan.id,plan.requiredFormats,formalAssessments);
+  const assembly=assessmentEngine.assembleAssessment(plan.scopeIds,{},plan.questionTarget,plan.id,plan.requiredFormats,formalAssessments,[plan.id]);
   const questions=assembly.questions;
   view.formalQuizQuestions=questions;
   const formatLabel={multiple_choice:"选择题",short_answer:"简答题",editing:"编辑修订"};
