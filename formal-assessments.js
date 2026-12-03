@@ -393,6 +393,16 @@ window.LG_FORMAL_ASSESSMENTS = {
         diagramAnswer:{leftSubject:"The bell",leftPredicate:"rang",connector:"and",rightSubject:"the students",rightPredicate:"left the classroom"},
         explanation:"The bell / rang is the first Independent Clause. And connects it to the students / left the classroom."
       }
+    ],
+    "weekly-09": [
+      {id:"w09-q01",unitId:"complements-diagramming",lessonIndex:0,format:"multiple_choice",prompt:"In “The girl opened the window.”, what is the Direct Object?",options:["The girl","opened","the window"],answer:2,explanation:"Opened what? The window receives the action and is the Direct Object."},
+      {id:"w09-q02",unitId:"complements-diagramming",lessonIndex:1,format:"multiple_choice",prompt:"In “Mia gave her brother a note.”, what is the Indirect Object?",options:["Mia","her brother","a note"],answer:1,explanation:"Her brother is the receiver of the note, so it is the Indirect Object. A note is the Direct Object."},
+      {id:"w09-q03",unitId:"complements-diagramming",lessonIndex:1,format:"multiple_choice",prompt:"In “Dad bought us tickets.”, what is the Direct Object?",options:["Dad","us","tickets"],answer:2,explanation:"Bought what? Tickets is the Direct Object. Us is the receiver, so it is the Indirect Object."},
+      {id:"w09-q04",unitId:"complements-diagramming",lessonIndex:0,format:"multiple_choice",prompt:"In “The artist painted a portrait for the school.”, which words are the Direct Object?",options:["The artist","a portrait","the school"],answer:1,explanation:"Painted what? A portrait is the Direct Object. The school is the Object of the Preposition for."},
+      {id:"w09-q05",unitId:"complements-diagramming",lessonIndex:1,format:"short_answer",prompt:"In “The teacher read the class a story.”, write the Indirect Object.",acceptedAnswers:["the class"],placeholder:"Write the Indirect Object",explanation:"The story was read to whom? The class is the Indirect Object."},
+      {id:"w09-q06",unitId:"complements-diagramming",lessonIndex:0,format:"short_answer",prompt:"In “The coach praised them.”, write the Direct Object.",acceptedAnswers:["them"],placeholder:"Write the Direct Object",explanation:"Praised whom? Them is the Direct Object."},
+      {id:"w09-q07",unitId:"complements-diagramming",lessonIndex:1,format:"editing",prompt:"Rewrite the sentence using a to-phrase: “Mia gave her brother a note.”",acceptedAnswers:["Mia gave a note to her brother."],placeholder:"Rewrite the sentence",explanation:"The Indirect Object her brother becomes the Object of the Preposition to in the rewritten sentence."},
+      {id:"w09-q08",unitId:"complements-diagramming",lessonIndex:0,format:"editing",prompt:"Put square brackets around the Direct Object in this sentence. Keep all other words and punctuation: “The farmer repaired the fence before sunset.”",acceptedAnswers:["The farmer repaired [the fence] before sunset."],placeholder:"The farmer repaired [the fence] before sunset.",explanation:"Repaired what? The fence is the Direct Object. Before sunset is a prepositional phrase, not the Direct Object."}
     ]
   },
   biweeklyTests: {
