@@ -547,9 +547,14 @@ window.LG_COURSE = {
               "label": "转场词",
               "text": "The rain stopped. Then, we went outside.",
               "note": "Then 放在新句句首并用逗号；不能只靠 Then 把两个独立分句用逗号粘在一起。"
+            },
+            {
+              "label": "用句首引导词拆分 Run-together",
+              "text": "The bell rang. Then, the students left.",
+              "note": "句号结束第一个独立分句；Then 引出下一句，后面用逗号。"
             }
           ],
-          "misconception": "不要认为在两个句子之间加一个逗号就能解决所有连接问题。也不要把 however、therefore 当成 and、but 这样的并列连词。 句首 First、Next、Then、However 等引导词后常用逗号，但它们本身不能替代句号、分号或并列连词。",
+          "misconception": "不要认为在两个句子之间加一个逗号就能解决所有连接问题。也不要把 however、therefore 当成 and、but 这样的并列连词。 句首 First、Next、Then、However 等引导词后常用逗号，但它们本身不能替代句号、分号或并列连词。 如果用 Then、Next 等句首引导词拆开两个动作，必须先正确结束前一句；不能只在两个独立分句之间插入一个逗号。",
           "practice": {
             "prompt": "哪一个正确修复了 The bell rang, the students left.？",
             "options": [
@@ -1956,9 +1961,19 @@ window.LG_COURSE = {
               "label": "Possessive used alone",
               "text": "The notebook is mine.",
               "note": "mine 独立表示所属，不再跟名词。"
+            },
+            {
+              "label": "Compound Subject",
+              "text": "Mia and I cleaned the room.",
+              "note": "I 是主语的一部分；可以拆开检查：I cleaned the room。"
+            },
+            {
+              "label": "Compound Object",
+              "text": "The teacher thanked Mia and me.",
+              "note": "me 是动词 thanked 的宾语；可以拆开检查：The teacher thanked me。"
             }
           ],
-          "misconception": "不要只根据中文“我/我的”来选择英文形式。先判断代词在句子中作主语、宾语，还是表示所属。",
+          "misconception": "不要只根据中文“我/我的”来选择英文形式。先判断代词在句子中作主语、宾语，还是表示所属。 在并列结构中，不要因为另一个名词或代词出现在旁边就改变代词的格；可以暂时去掉另一个并列成分，单独检查代词在句中的位置。",
           "toy": {
             "title": "代词格选择器",
             "instruction": "动词 called 后需要宾语形式。为句子选择正确的代词。",
@@ -1985,8 +2000,8 @@ window.LG_COURSE = {
               "正确。her 是 Objective Case，作介词 for 的宾语。",
               "herself's 不是这里需要的标准形式。"
             ],
-            "transfer": "改正：Between you and I, this is difficult.",
-            "transferAnswer": "Between you and me, this is difficult. between 是介词，后面需要 Objective Case。"
+            "transfer": "改正：The teacher gave the books to Sarah and I.",
+            "transferAnswer": "The teacher gave the books to Sarah and me. 去掉 Sarah 后，句子是 The teacher gave the books to me；me 是介词 to 的宾语。"
           }
         },
         {
@@ -2804,6 +2819,16 @@ window.LG_COURSE = {
               "label": "Abeka 的宗教书写约定",
               "text": "We read the Bible and thanked God. He is merciful.",
               "note": "在 Abeka 的风格中，Bible、God 以及指代 God 的 He 大写；其他风格指南可能不同。"
+            },
+            {
+              "label": "季节名称",
+              "text": "We travel in summer and return in September.",
+              "note": "summer 是季节名称，通常小写；September 是月份名称，需要大写。"
+            },
+            {
+              "label": "节日名称",
+              "text": "We celebrate Thanksgiving in November.",
+              "note": "Thanksgiving 是特定节日名称，需要大写。"
             }
           ],
           "misconception": "专有名词不是“看起来重要的名词”，而是特定名称。普通的 month、river、teacher 不因为重要就大写。",
