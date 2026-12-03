@@ -14,6 +14,8 @@ Source: https://static.abeka.com/ABeka/InteractivePDF/ScopeSequence/HomeschoolSS
 
 These counts describe authored software and content. They do not mean that every official scope item has passed final subject-matter review.
 
+The machine-readable mapping is stored in **scope-coverage.js**. It currently contains 49 grouped scope entries, with lesson and checkpoint references where available. The validator checks that every reference resolves to an existing lesson or question. Entries remain pending review until item-level content and assessment acceptance is complete.
+
 ## 2. Where the first teaching pass lives
 
 | Official scope area | Language Grove paths | Current status |
