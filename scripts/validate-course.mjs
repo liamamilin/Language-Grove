@@ -10,12 +10,14 @@ vm.runInNewContext(read("curriculum.js"), context, { filename: "curriculum.js" }
 vm.runInNewContext(read("assessments.js"), context, { filename: "assessments.js" });
 vm.runInNewContext(read("scope-coverage.js"), context, { filename: "scope-coverage.js" });
 vm.runInNewContext(read("assessment-program.js"), context, { filename: "assessment-program.js" });
+vm.runInNewContext(read("formal-assessments.js"), context, { filename: "formal-assessments.js" });
 vm.runInNewContext(read("assessment-engine.js"), context, { filename: "assessment-engine.js" });
 const course = context.window.LG_COURSE;
 const assessments = context.window.LG_ASSESSMENTS;
 const scopeCoverage = context.window.LG_SCOPE_COVERAGE;
 const assessmentEngine = context.window.LG_ASSESSMENT_ENGINE;
 const assessmentProgram = context.window.LG_ASSESSMENT_PROGRAM;
+const formalAssessments = context.window.LG_FORMAL_ASSESSMENTS;
 const errors = [];
 const check = (condition, message) => { if (!condition) errors.push(message); };
 
@@ -61,20 +63,48 @@ for (const item of [...assessmentProgram.weeklyQuizzes, ...assessmentProgram.biw
   programIds.add(item.id);
   for (const scopeId of item.scopeIds) check(scopeCoverage.items.some(scope => scope.id === scopeId), item.id + " references unknown scope item " + scopeId);
 }
-const programReadiness = assessmentEngine.getProgramReadiness(assessmentProgram, assessments.checkpoints);
+check(formalAssessments && formalAssessments.version === 1 && formalAssessments.weeklyQuizzes && formalAssessments.biweeklyTests, "Formal assessment bank must expose weekly and cumulative item banks");
+const formalQuestionIds = new Set();
+let formalQuestionCount = 0;
+for (const [quizId, questions] of Object.entries(formalAssessments.weeklyQuizzes || {})) {
+  const planItem = assessmentProgram.weeklyQuizzes.find(item => item.id === quizId);
+  check(Boolean(planItem), "Formal bank references an unknown weekly quiz: " + quizId);
+  check(Array.isArray(questions) && questions.length >= (planItem?.questionTarget || 1), quizId + " needs enough independently authored items");
+  for (const [index, question] of (questions || []).entries()) {
+    formalQuestionCount++;
+    check(Boolean(question.id && question.prompt && question.explanation && question.unitId), quizId + " question " + (index + 1) + " is missing required content");
+    check(!assessmentIds.has(question.id), "Duplicate question ID across checkpoint and formal banks: " + question.id);
+    assessmentIds.add(question.id);
+    formalQuestionIds.add(question.id);
+    check(["multiple_choice","short_answer","editing"].includes(question.format), question.id + " uses an unsupported formal response format");
+    const unit = course.units.find(item => item.id === question.unitId && item.status === "active");
+    check(Boolean(unit), question.id + " references an unknown or inactive learning path");
+    if (unit) check(Number.isInteger(question.lessonIndex) && question.lessonIndex >= 0 && question.lessonIndex < unit.lessons.length, question.id + " points to an invalid lesson index");
+    if (question.format === "multiple_choice") {
+      check(Array.isArray(question.options) && question.options.length >= 2, question.id + " needs at least two options");
+      check(Number.isInteger(question.answer) && question.answer >= 0 && question.answer < (question.options || []).length, question.id + " has an invalid answer index");
+    } else {
+      check(Array.isArray(question.acceptedAnswers) && question.acceptedAnswers.length > 0, question.id + " needs at least one accepted response");
+    }
+  }
+}
+check(Object.keys(formalAssessments.weeklyQuizzes).length === 3, "The first build must contain exactly three authored weekly quiz banks");
+check(Object.keys(formalAssessments.biweeklyTests).length === 0, "Cumulative tests must not reuse weekly quiz items as if they were independent test items");
+const programReadiness = assessmentEngine.getProgramReadiness(assessmentProgram, {}, formalAssessments);
 for (const planItem of [...assessmentProgram.weeklyQuizzes, ...assessmentProgram.biweeklyTests]) {
-  const assembled = assessmentEngine.assembleAssessment(planItem.scopeIds, assessments.checkpoints, planItem.questionTarget, planItem.id, planItem.requiredFormats);
+  const assembled = assessmentEngine.assembleAssessment(planItem.scopeIds, {}, planItem.questionTarget, planItem.id, planItem.requiredFormats, formalAssessments, [planItem.id]);
   check(new Set(assembled.questions.map(question => question.id)).size === assembled.questions.length, planItem.id + " assembly must not repeat question IDs");
   check(assembled.ready === (assembled.questions.length >= planItem.questionTarget && assembled.missingFormats.length === 0), planItem.id + " readiness must require both enough questions and every required response format");
   for (const question of assembled.questions) check(question.matchedScopeIds.some(scopeId => planItem.scopeIds.includes(scopeId)), planItem.id + " contains a question outside its scope blueprint");
 }
 check(programReadiness.weekly.length === 37 && programReadiness.tests.length === 14, "Assessment readiness must cover all planned assessments");
+check(programReadiness.weeklyReadyCount === 3, "Exactly the first three weekly quizzes should be ready after this build");
+check(programReadiness.testReadyCount === 0, "No cumulative test should be ready until its separate item bank exists");
 const sampleWeek = assessmentProgram.weeklyQuizzes[0];
-const sampleAssemblyA = assessmentEngine.assembleAssessment(sampleWeek.scopeIds, assessments.checkpoints, sampleWeek.questionTarget, sampleWeek.id, sampleWeek.requiredFormats);
-const sampleAssemblyB = assessmentEngine.assembleAssessment(sampleWeek.scopeIds, assessments.checkpoints, sampleWeek.questionTarget, sampleWeek.id);
-check(sampleAssemblyA.poolSize > 0, "First weekly plan should resolve to mapped checkpoint questions");
+const sampleAssemblyA = assessmentEngine.assembleAssessment(sampleWeek.scopeIds, {}, sampleWeek.questionTarget, sampleWeek.id, sampleWeek.requiredFormats, formalAssessments, [sampleWeek.id]);
+const sampleAssemblyB = assessmentEngine.assembleAssessment(sampleWeek.scopeIds, {}, sampleWeek.questionTarget, sampleWeek.id, sampleWeek.requiredFormats, formalAssessments, [sampleWeek.id]);
+check(sampleAssemblyA.poolSize === sampleWeek.questionTarget && sampleAssemblyA.ready, "First weekly quiz must assemble its complete authored item set");
 check(sampleAssemblyA.questions.map(q => q.id).join(",") === sampleAssemblyB.questions.map(q => q.id).join(","), "Assessment assembly must be deterministic for a fixed seed");
-check(!sampleAssemblyA.ready && sampleAssemblyA.missingCount > 0, "A weekly assessment with an undersized pool must not be marked ready");
 
 const engineProbe = {};
 assessmentEngine.recordAnswer(engineProbe, "u01-q01", true, "validator_probe", 1000);
