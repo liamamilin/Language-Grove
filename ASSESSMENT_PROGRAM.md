@@ -22,7 +22,7 @@ The weekly quiz is a short retrieval check (target: 8–10 items, 10–15 minute
 |---:|---|---|---|
 | 01 | Complete thoughts; sentence boundaries | Complete sentence vs. fragment | — |
 | 02 | Subject and predicate | Find complete subject and predicate | Sentence boundary |
-| 03 | Simple subject / verb; complete parts; sentence purposes | Identify sentence core and purpose | Subject / predicate |
+| 03 | Four sentence purposes; inverted order; There at the beginning; compound predicates | Identify sentence purpose and locate subjects in non-standard order | Subject / predicate |
 | 04 | Inverted order; introductory there; imperative subject | Locate subject when order changes | Sentence core |
 | 05 | Clauses; independent and dependent clauses | Clause boundaries and independence | Sentence completeness |
 | 06 | Simple, compound, complex sentences | Classify sentence structure | Clause independence |
