@@ -1,6 +1,8 @@
 # Language Grove — 37 Weekly Quizzes & 14 Biweekly Tests
 
-> Status: assessment blueprint, not yet an implemented quiz bank. The 37-week sequence below is a proposed teaching and assessment arrangement for Language Grove. It is **not** claimed to reproduce Abeka's unpublished week-by-week pacing.
+> Status: machine-readable assessment blueprint with deterministic question-pool readiness checks; full quiz/test sessions and required question-bank sizes are not yet implemented. The 37-week sequence below is a proposed teaching and assessment arrangement for Language Grove. It is **not** claimed to reproduce Abeka's unpublished week-by-week pacing.
+
+The canonical machine-readable week and test definitions live in `assessment-program.js`. The dashboard reads these definitions and shows how many distinct linked questions are available for each assessment. A form is not marked ready until its pool reaches the target size.
 
 ## Design rules
 
