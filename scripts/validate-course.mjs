@@ -259,7 +259,7 @@ try {
     check(latest.quizId === planItem.id && latest.score === latest.total, planItem.id + " did not complete and score all response formats");
   }
   click({ action: "assessment-center" });
-  check(appNode.innerHTML.includes("CUMULATIVE TESTS") && appNode.innerHTML.includes("開始階段測試"), "Ready cumulative test launch card did not render");
+  check(appNode.innerHTML.includes("CUMULATIVE TESTS") && appNode.innerHTML.includes('data-action="formal-test:test-01"'), "Ready cumulative test launch card did not render");
   click({ action: "formal-test:test-01" });
   check(appNode.innerHTML.includes("BIWEEKLY TEST") && appNode.innerHTML.includes("提交阶段测试"), "Cumulative test session did not render");
   const firstTest = assessmentEngine.assembleAssessment(assessmentProgram.biweeklyTests[0].scopeIds, {}, assessmentProgram.biweeklyTests[0].questionTarget, "test-01", assessmentProgram.biweeklyTests[0].requiredFormats, formalAssessments, ["test-01"]);
