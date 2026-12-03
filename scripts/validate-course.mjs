@@ -88,8 +88,32 @@ for (const [quizId, questions] of Object.entries(formalAssessments.weeklyQuizzes
     }
   }
 }
+for (const [testId, questions] of Object.entries(formalAssessments.biweeklyTests || {})) {
+  const planItem = assessmentProgram.biweeklyTests.find(item => item.id === testId);
+  check(Boolean(planItem), "Formal bank references an unknown cumulative test: " + testId);
+  check(Array.isArray(questions) && questions.length >= (planItem?.questionTarget || 1), testId + " needs enough independently authored test items");
+  for (const [index, question] of (questions || []).entries()) {
+    formalQuestionCount++;
+    check(Boolean(question.id && question.prompt && question.explanation && question.unitId), testId + " question " + (index + 1) + " is missing required content");
+    check(!assessmentIds.has(question.id), "Duplicate question ID across checkpoint, weekly, and cumulative banks: " + question.id);
+    assessmentIds.add(question.id);
+    formalQuestionIds.add(question.id);
+    check(["multiple_choice","short_answer","editing"].includes(question.format), question.id + " uses an unsupported cumulative response format");
+    const unit = course.units.find(item => item.id === question.unitId && item.status === "active");
+    check(Boolean(unit), question.id + " references an unknown or inactive learning path");
+    if (unit) check(Number.isInteger(question.lessonIndex) && question.lessonIndex >= 0 && question.lessonIndex < unit.lessons.length, question.id + " points to an invalid lesson index");
+    if (question.format === "multiple_choice") {
+      check(Array.isArray(question.options) && question.options.length >= 2, question.id + " needs at least two options");
+      check(Number.isInteger(question.answer) && question.answer >= 0 && question.answer < (question.options || []).length, question.id + " has an invalid answer index");
+    } else {
+      check(Array.isArray(question.acceptedAnswers) && question.acceptedAnswers.length > 0, question.id + " needs at least one accepted response");
+    }
+  }
+}
 check(Object.keys(formalAssessments.weeklyQuizzes).length === 6, "The first two build blocks must contain exactly six authored weekly quiz banks");
-check(Object.keys(formalAssessments.biweeklyTests).length === 0, "Cumulative tests must not reuse weekly quiz items as if they were independent test items");
+check(Object.keys(formalAssessments.biweeklyTests).length === 1, "The first cumulative test bank must be independently authored");
+const weeklyQuestionIds = new Set(Object.values(formalAssessments.weeklyQuizzes).flat().map(question => question.id));
+for (const question of Object.values(formalAssessments.biweeklyTests).flat()) check(!weeklyQuestionIds.has(question.id), question.id + " must not reuse a weekly quiz item");
 const programReadiness = assessmentEngine.getProgramReadiness(assessmentProgram, {}, formalAssessments);
 for (const planItem of [...assessmentProgram.weeklyQuizzes, ...assessmentProgram.biweeklyTests]) {
   const assembled = assessmentEngine.assembleAssessment(planItem.scopeIds, {}, planItem.questionTarget, planItem.id, planItem.requiredFormats, formalAssessments, [planItem.id]);
@@ -99,7 +123,7 @@ for (const planItem of [...assessmentProgram.weeklyQuizzes, ...assessmentProgram
 }
 check(programReadiness.weekly.length === 37 && programReadiness.tests.length === 14, "Assessment readiness must cover all planned assessments");
 check(programReadiness.weeklyReadyCount === 6, "Exactly the first six weekly quizzes should be ready after this build");
-check(programReadiness.testReadyCount === 0, "No cumulative test should be ready until its separate item bank exists");
+check(programReadiness.testReadyCount === 1, "Exactly the first cumulative test should be ready after this build");
 const sampleWeek = assessmentProgram.weeklyQuizzes[0];
 const sampleAssemblyA = assessmentEngine.assembleAssessment(sampleWeek.scopeIds, {}, sampleWeek.questionTarget, sampleWeek.id, sampleWeek.requiredFormats, formalAssessments, [sampleWeek.id]);
 const sampleAssemblyB = assessmentEngine.assembleAssessment(sampleWeek.scopeIds, {}, sampleWeek.questionTarget, sampleWeek.id, sampleWeek.requiredFormats, formalAssessments, [sampleWeek.id]);
@@ -234,6 +258,19 @@ try {
     const latest = JSON.parse(memory["language-grove-learning-v2"]).formalQuizResults[0];
     check(latest.quizId === planItem.id && latest.score === latest.total, planItem.id + " did not complete and score all response formats");
   }
+  click({ action: "assessment-center" });
+  check(appNode.innerHTML.includes("CUMULATIVE TESTS") && appNode.innerHTML.includes("開始階段測試"), "Ready cumulative test launch card did not render");
+  click({ action: "formal-test:test-01" });
+  check(appNode.innerHTML.includes("BIWEEKLY TEST") && appNode.innerHTML.includes("提交阶段测试"), "Cumulative test session did not render");
+  const firstTest = assessmentEngine.assembleAssessment(assessmentProgram.biweeklyTests[0].scopeIds, {}, assessmentProgram.biweeklyTests[0].questionTarget, "test-01", assessmentProgram.biweeklyTests[0].requiredFormats, formalAssessments, ["test-01"]);
+  check(firstTest.questions.length === 15 && firstTest.ready, "First cumulative test did not assemble 15 independent items");
+  for (const question of firstTest.questions) {
+    if (question.format === "multiple_choice") click({ formalQuestion: question.id, formalOption: String(question.answer) });
+    else input({ formalAnswer: question.id }, question.acceptedAnswers[0]);
+  }
+  click({ action: "submit-formal-quiz" });
+  const testResult = JSON.parse(memory["language-grove-learning-v2"]).formalQuizResults[0];
+  check(testResult.assessmentType === "biweekly" && testResult.quizId === "test-01" && testResult.score === 15 && testResult.total === 15, "Cumulative test did not score and persist all 15 responses");
   const writtenMemory = { "language-grove-progress-v1": "{}" };
   const writtenAppNode = {
     innerHTML: "",
