@@ -82,9 +82,19 @@ Learning paths grow from this question. The curriculum map is the coverage audit
 5. Subordinating and Correlative Conjunctions
 6. Interjection Punctuation and Structure
 
-Paths 02–07 each include three interactive mini-labs. Path 02 includes a compound-sentence structure map; Path 03 includes a sentence-role map; Path 07 includes a role map showing how an interjection sits outside the main clause.
+**Path 08 — Mechanics: Capitalization and Punctuation (8 lessons)**
+1. Sentence beginnings and the pronoun I
+2. Proper nouns, names, titles, dates, places, and Abeka's capitalization style
+3. Title capitalization and titles
+4. Periods, question marks, exclamation points, and abbreviations
+5. Quotation marks and direct quotations
+6. Comma rules
+7. Apostrophes, colons, semicolons, and underlining
+8. Proofreader's marks
 
-The current implementation contains 47 authored lessons and 18 interactive mini-labs across 7 learning paths. These are authored drafts, not yet marked as fully complete. Other paths are mapped but remain planned. The eight-parts-of-speech path is an introductory map; detailed noun forms, pronoun cases, verb forms, comparison, prepositional phrase functions, and conjunction subtypes are developed further in later paths.
+Paths 02–08 each include three interactive mini-labs. Path 02 includes a compound-sentence structure map; Path 03 includes a sentence-role map; Path 07 includes a role map showing how an interjection sits outside the main clause.
+
+The current implementation contains 55 authored lessons and 21 interactive mini-labs across 8 learning paths. These are authored drafts, not yet marked as fully complete. Other paths are mapped but remain planned. The eight-parts-of-speech path is an introductory map; detailed noun forms, pronoun cases, verb forms, comparison, prepositional phrase functions, and conjunction subtypes are developed further in later paths.
 
 The next-lesson action requires the learner to answer the lesson check correctly and complete any associated mini-lab.
 
