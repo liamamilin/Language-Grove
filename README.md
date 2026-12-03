@@ -27,7 +27,7 @@ Learning paths grow from this question. The curriculum map is the coverage audit
 
 ### Assessment diagnostics
 
-The assessment center now tracks evidence at the scope-item level, not only total path scores, and shows readiness gaps for all 37 weekly quizzes and 14 cumulative tests. Checkpoint and spaced-review answers update each linked skill record. A skill is marked **secure** only after at least three attempts, at least 80% accuracy, and two consecutive correct responses. A recent incorrect answer marks it for review. Skills with no linked checkpoint question remain explicitly unassessed; the system does not infer mastery from lesson completion. This is a first diagnostic layer, not the full 37-quiz / 14-test assessment program.
+The assessment center now tracks evidence at the scope-item level, not only total path scores, and shows readiness gaps for all 37 weekly quizzes and 14 cumulative tests. Checkpoint and spaced-review answers update each linked skill record. A skill is marked **secure** only after at least three distinct question IDs, at least 80% accuracy across those distinct items, and two consecutive correct responses to different questions. Repeating one review question improves retrieval practice but does not count as independent mastery evidence. A recent incorrect answer marks it for review. Skills with no linked checkpoint question remain explicitly unassessed; the system does not infer mastery from lesson completion. This is a first diagnostic layer, not the full 37-quiz / 14-test assessment program.
 
 ### Authored lessons
 
