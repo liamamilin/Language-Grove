@@ -17,7 +17,7 @@ A checkpoint is a diagnostic, not a grade and not proof of full mastery.
 
 The file **assessments.js** contains **47 independently authored checkpoint questions** across all 12 active learning paths (3–5 questions per path). These remain short diagnostic checks attached to the learning paths.
 
-The separate **formal-assessments.js** bank currently contains **25 independently authored questions** for the first three weekly quizzes: 8 for Week 1, 8 for Week 2, and 9 for Week 3. The formal sessions support:
+The separate **formal-assessments.js** bank currently contains **49 independently authored questions** for the first six weekly quizzes: 8 for Week 1, 8 for Week 2, 9 for Week 3, and 8 each for Weeks 4–6. The formal sessions support:
 
 - **Multiple choice:** one keyed option.
 - **Short answer:** constrained term or phrase with normalized case / whitespace matching.
@@ -70,7 +70,7 @@ The blueprint defines:
 
 The deterministic scope-based assembly function and readiness dashboard are implemented. Each weekly quiz reads only its own item bank; cumulative tests read their separate test bank. Readiness requires both the target number of distinct questions and every required response format.
 
-Current status: **3 of 37 weekly quizzes are ready and available as learner sessions; 0 of 14 cumulative tests are ready.** The first three weekly banks contain 25 questions total and use multiple choice, short answer, and constrained editing. The remaining 34 weekly banks and all 14 cumulative test banks still need authored items. Do not present the blueprint or readiness dashboard as a completed assessment program.
+Current status: **6 of 37 weekly quizzes are ready and available as learner sessions; 0 of 14 cumulative tests are ready.** The first three weekly banks contain 25 questions total and use multiple choice, short answer, and constrained editing. The remaining 31 weekly banks and all 14 cumulative test banks still need authored items. Do not present the blueprint or readiness dashboard as a completed assessment program.
 
 ## 6. Data integrity rules
 
