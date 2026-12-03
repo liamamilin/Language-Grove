@@ -500,9 +500,7 @@ window.LG_SCOPE_COVERAGE = {
           3
         ]
       ],
-      "questions": [
-        "u06-q04"
-      ],
+      "questions": [],
       "status": "mapped_pending_review"
     },
     {
