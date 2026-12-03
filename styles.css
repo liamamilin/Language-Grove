@@ -291,3 +291,7 @@
 .diagram-connector .diagram-part{text-align:center}
 .diagram-connector .formal-answer-input{text-align:center}
 @media(max-width:620px){.sentence-diagram-builder{grid-template-columns:1fr;gap:8px}.diagram-connector{max-width:none;min-width:0}.diagram-connector .diagram-part{text-align:left}}
+
+
+.diagram-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin-top:14px;padding:14px;background:#f8f7f1;border:1px solid var(--line);border-radius:12px}
+.diagram-grid .diagram-part{min-width:0}
