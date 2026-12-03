@@ -1141,7 +1141,9 @@ window.LG_COURSE = {
             { label: "连接名词", text: "Mia and Leo", note: "and 连接两个同等地位的名词。" },
             { label: "连接形容词", text: "small but sturdy", note: "but 连接两个形容词，表达转折。" },
             { label: "连接独立分句", text: "Mia waited, but Leo left.", note: "but 连接两个 Independent Clauses，前面使用逗号。" },
-            { label: "表示选择", text: "Would you like tea or water?", note: "or 连接两个可选项。" }
+            { label: "表示选择", text: "Would you like tea or water?", note: "or 连接两个可选项。" },
+            { label: "表示原因", text: "I took a coat, for the air was cold.", note: "for 在这里是并列连词，说明前一件事的原因。" },
+            { label: "表示否定并列", text: "She did not complain, nor did she leave.", note: "nor 连接两个否定相关的独立分句。" }
           ],
           misconception: "不是每个 and 或 but 都会制造 Compound Sentence。先检查连词两侧是不是各有完整的 Subject + Predicate。",
           practice: {
@@ -1184,6 +1186,12 @@ window.LG_COURSE = {
         },
         {
           title: "感叹词与标点：把情绪放在句子结构之外",
+          roleMap: [
+            { role: "Interjection", value: "Wow! (outside the clause)" },
+            { role: "Subject", value: "The show" },
+            { role: "Linking Verb", value: "was" },
+            { role: "Predicate Adjective", value: "wonderful" }
+          ],
           question: "Wow! The show was wonderful. 为什么 Wow 不属于主语或谓语？",
           explanation: "Interjection（感叹词）表达说话者突然的情绪或反应，通常不参与句子的主谓骨架。强烈反应可以单独成句并使用感叹号；语气较轻时，可以在感叹词后使用逗号。分析句子时先找 Subject 和 Predicate，再把 Interjection 作为附加的语气成分识别出来。它不应被误画进主谓结构里。",
           examples: [
