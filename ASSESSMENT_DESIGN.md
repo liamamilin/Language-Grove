@@ -68,7 +68,7 @@ The blueprint defines:
 - Cumulative coverage, varied response formats, skill-level feedback, and traceable item metadata.
 - Proposed mastery bands for instructional use only, not official Abeka grading thresholds.
 
-The deterministic scope-based assembly function and readiness dashboard are implemented. They count distinct mapped questions and refuse to mark a form ready until the target pool size is met. The weekly quizzes and biweekly tests are **not yet populated to their required sizes or available as learner test sessions**. Do not present the blueprint or readiness dashboard as a completed assessment bank.
+The deterministic scope-based assembly function and readiness dashboard are implemented. They count distinct mapped questions and refuse to mark a form ready until the target pool size is met. They also enforce the required response formats (for example, a diagramming or writing task); having eight multiple-choice questions alone is not enough. The current 47-question checkpoint bank is multiple-choice only, so no weekly quiz or biweekly test is yet formally ready. The weekly quizzes and biweekly tests are **not yet populated to their required sizes or available as learner test sessions**. Do not present the blueprint or readiness dashboard as a completed assessment bank.
 
 ## 6. Data integrity rules
 
