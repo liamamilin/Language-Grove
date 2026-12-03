@@ -73,6 +73,8 @@ function recordWrongAnswer(question, unit) {
     format: question.format || (Array.isArray(question.options) ? "multiple_choice" : "short_answer"),
     answer: question.answer ?? (question.acceptedAnswers || [])[0] ?? null,
     acceptedAnswers: Array.isArray(question.acceptedAnswers) ? question.acceptedAnswers.slice() : [],
+    diagram: question.diagram ? {...question.diagram, slots: Array.isArray(question.diagram.slots) ? question.diagram.slots.map(slot=>({...slot})) : []} : null,
+    diagramAnswer: question.diagramAnswer ? {...question.diagramAnswer} : null,
     explanation: question.explanation,
     wrongCount: old.wrongCount + 1,
     correctCount: 0,
@@ -98,6 +100,10 @@ function formalAnswerCorrect(question, response) {
   if (question.format === "multiple_choice" || Array.isArray(question.options) && question.options.length) {
     return Number(response) === question.answer;
   }
+  if (question.format === "diagramming") {
+    const expected=question.diagramAnswer||{};
+    return Object.keys(expected).length>0 && Object.entries(expected).every(([key,value])=>normalizeShortAnswer(response?.[key])===normalizeShortAnswer(value));
+  }
   const accepted = Array.isArray(question.acceptedAnswers) && question.acceptedAnswers.length
     ? question.acceptedAnswers
     : question.answer != null ? [question.answer] : [];
@@ -106,6 +112,10 @@ function formalAnswerCorrect(question, response) {
 }
 function formalAnswerComplete(question, response) {
   if (question.format === "multiple_choice" || Array.isArray(question.options) && question.options.length) return Number.isInteger(response);
+  if (question.format === "diagramming") {
+    const keys=Object.keys(question.diagramAnswer||{});
+    return keys.length>0 && keys.every(key=>typeof response?.[key]==="string"&&response[key].trim().length>0);
+  }
   return typeof response === "string" && response.trim().length > 0;
 }
 function home() {
