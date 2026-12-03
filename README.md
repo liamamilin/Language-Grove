@@ -15,6 +15,7 @@ Learning paths grow from this question. The curriculum map is the coverage audit
 - CURRICULUM_MAP.md: full scope coverage blueprint and acceptance criteria.
 - ASSESSMENT_DESIGN.md: checkpoint assessment, local persistence, and spaced-review rules.
 - SCOPE_COVERAGE_AUDIT.md: verified content additions, remaining gaps, and completion rules.
+- scope-coverage.js: machine-readable mapping from grouped official scope items to lessons and checkpoint questions.
 - curriculum.js: 12 learning paths, official scope audit dimensions, and authored lesson content.
 - app.js: course portal, path navigation, lesson renderer, answer feedback, transfer prompts, mini-labs, structural maps, and local progress.
 - styles.css: responsive course, lesson, mini-lab, and structural diagram interface.
