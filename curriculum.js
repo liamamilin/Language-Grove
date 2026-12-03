@@ -1659,10 +1659,156 @@ window.LG_COURSE = {
       number: "11",
       title: "怎样把多个句子组织成一个段落？",
       question: "一个段落如何围绕一个中心展开，而不是把句子简单堆在一起？",
-      reason: "单句能表达一个完整意思，但较长的信息需要中心句、支持细节、衔接和结尾来建立整体。",
-      status: "planned",
+      reason: "句子可以各自完整，但读者还需要知道这些句子为什么放在一起、哪个意思最重要、细节怎样支持中心，以及它们之间是什么关系。",
+      status: "active",
       lessonCount: 6,
-      topics: ["Topic Sentence", "Concluding Sentence", "Paragraph Unity", "Supporting Details", "Transitional Words", "Topic / Sentence Outlines", "Alliteration", "Fact vs. Opinion", "Persuasive Paragraph"]
+      topics: ["Topic Sentence", "Paragraph Unity", "Supporting Details", "Concluding Sentence", "Transitional Words", "Topic Outline", "Sentence Outline", "Alliteration", "Fact vs. Opinion", "Persuasive Paragraph"],
+      lessons: [
+        {
+          title: "段落为什么需要一个中心？",
+          question: "一段文字里每句话都正确，为什么仍然可能读起来很散？",
+          explanation: "Paragraph（段落）把围绕同一个中心意思的句子组织在一起。Topic Sentence（主题句）通常告诉读者这一段主要谈什么；其他句子应当围绕它展开。Paragraph Unity（段落统一性）要求段落中的细节都服务于同一个中心，不相关的句子应该删除或移到合适的位置。",
+          examples: [
+            { label: "Topic Sentence", text: "Our school garden helps students learn science.", note: "主题句提出段落中心：校园花园帮助学生学习科学。" },
+            { label: "Relevant Detail", text: "Students observe how sunlight affects plant growth.", note: "这个细节支持科学学习这一中心。" },
+            { label: "Unrelated Detail", text: "My favorite movie is a comedy.", note: "这句话与校园花园和科学学习无关，会破坏段落统一性。" }
+          ],
+          misconception: "段落不是“凑够五句话”。关键是所有句子是否围绕一个中心，并按读者能理解的方式组织。",
+          toy: {
+            title: "段落清理工",
+            instruction: "找出不属于校园花园主题的句子，把它从段落中移走。",
+            sentence: "Our school garden helps students learn science. Students observe plant growth. My favorite movie is a comedy.",
+            options: ["Our school garden helps students learn science.", "Students observe plant growth.", "My favorite movie is a comedy."],
+            answer: 2,
+            success: "清理正确。这句话没有支持段落中心，应移出这一段。",
+            failure: "检查每句话是否支持“校园花园帮助学生学习科学”这个中心。"
+          },
+          practice: {
+            prompt: "哪一句最适合作为“阅读的好处”这一段的 Topic Sentence？",
+            options: ["Books have pages.", "Reading every day can build knowledge and imagination.", "Yesterday I ate an apple."],
+            answer: 1,
+            feedback: ["这只是一个局部事实，不能清楚概括段落中心。", "正确。它提出一个可以用多个细节展开的中心观点。", "这句话与阅读的好处无关。"],
+            transfer: "为“保护海洋很重要”写一个 Topic Sentence。",
+            transferAnswer: "例如：Protecting the ocean helps keep marine life and coastal communities healthy. 它提出了清晰中心，后面可以用原因和例子展开。"
+          }
+        },
+        {
+          title: "支持细节和结尾句：怎样把中心讲充分？",
+          question: "提出一个中心观点后，读者还需要什么才能相信或理解它？",
+          explanation: "Supporting Details（支持细节）为主题句提供解释、事实、例子或理由。Concluding Sentence（结尾句）收束段落，回扣中心，但不应只是机械重复主题句。写作时可以先问：读者为什么要相信这个观点？需要知道哪些事实？结尾句怎样让这一段自然结束？",
+          examples: [
+            { label: "Topic Sentence", text: "Walking is a simple way to improve health.", note: "提出中心观点。" },
+            { label: "Supporting Detail", text: "A daily walk strengthens the heart and muscles.", note: "提供支持理由。" },
+            { label: "Supporting Example", text: "Students can walk with friends after school.", note: "提供具体可执行的例子。" },
+            { label: "Concluding Sentence", text: "For these reasons, walking is an easy habit worth keeping.", note: "回扣中心并收束段落。" }
+          ],
+          misconception: "支持细节不能只是重复主题句。它要增加解释、证据或例子；结尾句也不应突然引入一个新主题。",
+          practice: {
+            prompt: "主题句是“Plants need sunlight to grow.” 哪个细节最能支持它？",
+            options: ["Sunlight helps plants make food.", "Some plants have green leaves.", "My garden is near the fence."],
+            answer: 0,
+            feedback: ["正确。它解释了阳光怎样帮助植物生长。", "这句话可能相关，但没有解释 sunlight 与 growth 的关系。", "这是位置描述，与主题句的因果关系无关。"],
+            transfer: "为“每天阅读有益”补充一个具体 Supporting Detail。",
+            transferAnswer: "例如：Reading for twenty minutes each day introduces new vocabulary and ideas. 它提供了可验证、可展开的支持细节。"
+          }
+        },
+        {
+          title: "过渡词：怎样告诉读者句子之间的关系？",
+          question: "为什么 first、however、because、therefore 会改变读者理解句子的方式？",
+          explanation: "Transitional Words（过渡词）帮助读者理解句子之间的逻辑关系。它们可以表示顺序（first、next、finally）、补充（also、in addition）、转折（however、although）、原因和结果（because、therefore、as a result）或例证（for example）。过渡词不是装饰；选择它之前，要先判断两句话之间真实存在什么关系。",
+          examples: [
+            { label: "顺序", text: "First, wash the vegetables. Next, cut them.", note: "first 和 next 标记步骤顺序。" },
+            { label: "转折", text: "The trail was difficult. However, we reached the top.", note: "however 表示前后存在转折。" },
+            { label: "原因与结果", text: "It rained; therefore, the game was canceled.", note: "therefore 引出结果。" },
+            { label: "举例", text: "Many fruits contain vitamins. For example, oranges contain vitamin C.", note: "for example 引出具体例子。" }
+          ],
+          misconception: "不能为了让文章显得高级而随意插入 however 或 therefore。过渡词必须准确表达两句话之间的关系。",
+          toy: {
+            title: "逻辑连接词配对",
+            instruction: "两句话表达原因和结果，选择最合适的过渡词。",
+            sentence: "The roads were icy. ___, school opened late.",
+            options: ["However", "Therefore", "For example"],
+            answer: 1,
+            success: "连接正确。therefore 表示结果：道路结冰，所以学校晚开门。",
+            failure: "先判断第二句是转折、结果，还是举例。"
+          },
+          practice: {
+            prompt: "选择表示转折的过渡词：The task was difficult. ___, the team did not give up.",
+            options: ["However", "For example", "First"],
+            answer: 0,
+            feedback: ["正确。however 表示转折。", "for example 用于引出例子。", "first 用于表示顺序。"],
+            transfer: "用一个过渡词连接：I studied carefully. I passed the test.",
+            transferAnswer: "例如：I studied carefully; therefore, I passed the test. therefore 表示结果。"
+          }
+        },
+        {
+          title: "提纲：怎样在写段落前安排思路？",
+          question: "为什么先写提纲，往往比一开始就写完整段落更容易保持结构？",
+          explanation: "Outline（提纲）先安排主要观点和支持内容，再进入完整写作。Topic Outline（主题词提纲）使用短语或关键词概括要点；Sentence Outline（句子提纲）用完整句子表达每个要点。提纲中的层级应当清楚，同一层级的项目应当保持平行，避免一个项目写主题、另一个项目突然写细节。",
+          examples: [
+            { label: "Topic Outline", text: "I. Benefits of exercise / A. Stronger heart / B. Better sleep", note: "使用短语和关键词概括结构。" },
+            { label: "Sentence Outline", text: "I. Exercise supports good health. / A. Exercise strengthens the heart. / B. Exercise can improve sleep.", note: "每一层都用完整句子表达。" },
+            { label: "层级关系", text: "Main Idea → Supporting Point → Example", note: "细节应该从属于它支持的上一级观点。" }
+          ],
+          misconception: "提纲不是把所有想法随便列出来。它要显示主次关系，帮助作者发现缺口、重复和顺序问题。",
+          toy: {
+            title: "提纲搭建台",
+            instruction: "把最具体的例子放在支持点下面，而不是放在最高层级。",
+            sentence: "主题：Exercise supports good health.",
+            options: ["A. Stronger muscles → Example: climbing stairs becomes easier", "I. Climbing stairs becomes easier → A. Exercise", "Example → Main Idea → Supporting Point"],
+            answer: 0,
+            success: "结构正确。主要观点下面先列支持点，再用具体例子展开。",
+            failure: "提纲要从大到小组织：中心观点、支持点、例子。"
+          },
+          practice: {
+            prompt: "Topic Outline 通常使用什么形式？",
+            options: ["完整段落", "短语或关键词", "只写标点符号"],
+            answer: 1,
+            feedback: ["完整段落已经是正文，不是主题词提纲。", "正确。Topic Outline 使用短语或关键词组织层级。", "标点不能代替提纲内容。"],
+            transfer: "把“阅读带来知识、词汇和想象力”整理成一个两层 Topic Outline。",
+            transferAnswer: "I. Benefits of reading / A. Builds knowledge / B. Expands vocabulary / C. Develops imagination。"
+          }
+        },
+        {
+          title: "Alliteration：重复声音怎样形成语言效果？",
+          question: "为什么 Peter Piper picked a peck of pickled peppers 听起来有节奏、容易记？",
+          explanation: "Alliteration（头韵/首音重复）是相邻或相近词语重复相同或相似的开头辅音声音，常用于诗歌、广告、标题和有节奏的表达。它关注的是声音，不只是字母。它可以增强节奏、突出关键词或让句子更容易记住，但不应为了押头韵而牺牲意思清楚。",
+          examples: [
+            { label: "重复 /p/ 声音", text: "Peter Piper picked peppers.", note: "多个词以相同的 /p/ 辅音开头。" },
+            { label: "重复 /b/ 声音", text: "Busy bees buzzed by.", note: "重复 /b/ 声音，形成节奏。" },
+            { label: "不是头韵", text: "big apple", note: "两个词开头字母不同，开头辅音声音也不同。" }
+          ],
+          misconception: "Alliteration 看的是开头声音，不是只看拼写字母是否相同；也不要求每个词都必须使用同一个开头字母。",
+          practice: {
+            prompt: "哪一组最明显地使用了 Alliteration？",
+            options: ["Silent stars shine.", "A bird flew away.", "The red car stopped."],
+            answer: 0,
+            feedback: ["正确。Silent、stars、shine 重复了 /s/ 开头声音。", "没有明显重复相同的开头辅音声音。", "这组词没有形成明显头韵。"],
+            transfer: "用重复 /m/ 开头声音写一个简短英文短语。",
+            transferAnswer: "例如：Merry monkeys munch mangoes. 多个词重复 /m/ 开头声音。"
+          }
+        },
+        {
+          title: "事实、观点与说服性段落",
+          question: "为什么“我认为这项规则很好”与“这项规则每天节省十分钟”需要不同的支持方式？",
+          explanation: "Fact（事实）可以通过证据核查；Opinion（观点）表达个人判断、偏好或评价。Persuasive Paragraph（说服性段落）试图让读者接受一个观点，需要明确的 Topic Sentence / Claim，再用理由、事实、例子或可靠证据支持，最后用 Concluding Sentence 收束。说服不是只把观点重复很多次，而是让读者看见理由和证据。",
+          examples: [
+            { label: "Fact", text: "The library opens at 8:00 a.m.", note: "可以通过图书馆公布的时间表核查。" },
+            { label: "Opinion", text: "The library is the best place to study.", note: "best 是评价，需要说明判断标准和理由。" },
+            { label: "Claim + Reason", text: "Students should have reading time because it builds vocabulary.", note: "提出观点，并给出原因。" },
+            { label: "Evidence", text: "A class reading log shows that students met more unfamiliar words.", note: "具体证据可以支持理由；实际写作时应确保资料真实。" }
+          ],
+          misconception: "观点不是错误，但不能把观点伪装成事实。说服性写作需要让读者区分作者主张、理由和可核查证据。",
+          practice: {
+            prompt: "哪一句是可以直接核查的 Fact？",
+            options: ["Summer is the best season.", "Water freezes at 0°C under standard atmospheric pressure.", "Everyone loves this book."],
+            answer: 1,
+            feedback: ["这是个人评价。", "正确。这是可以通过科学测量核查的陈述，并注明了条件。", "Everyone 是绝对化判断，文本没有提供证据。"],
+            transfer: "为“学校应该增加户外阅读时间”写一个理由和一个可核查的支持细节。",
+            transferAnswer: "例如：Outdoor reading gives students a quiet change of setting. A school survey could record whether students report better concentration outdoors. 理由提出机制，调查结果提供可核查证据。"
+          }
+        }
+      ]
     },
     {
       id: "writing-projects",
