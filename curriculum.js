@@ -1257,7 +1257,8 @@ window.LG_COURSE = {
             { label: "人名与头衔", text: "Dr. Green teaches Emma.", note: "Dr. 位于姓名前；Green 和 Emma 是专有姓名。" },
             { label: "星期、月份、节日", text: "We will meet on Friday in July.", note: "Friday、July 大写；seasons 通常小写。" },
             { label: "地理名称", text: "the Pacific Ocean · Seattle · Washington", note: "特定海洋、城市、州名称大写。" },
-            { label: "家庭称谓", text: "I asked Mother. / I asked my mother.", note: "作为称呼代替姓名时大写；由 my 限定时通常小写。" }
+            { label: "家庭称谓", text: "I asked Mother. / I asked my mother.", note: "作为称呼代替姓名时大写；由 my 限定时通常小写。" },
+            { label: "Abeka 的宗教书写约定", text: "We read the Bible and thanked God. He is merciful.", note: "在 Abeka 的风格中，Bible、God 以及指代 God 的 He 大写；其他风格指南可能不同。" }
           ],
           misconception: "专有名词不是“看起来重要的名词”，而是特定名称。普通的 month、river、teacher 不因为重要就大写。",
           practice: {
@@ -1296,7 +1297,8 @@ window.LG_COURSE = {
             { label: "Period", text: "The library closes at six.", note: "陈述一个信息，以句号结束。" },
             { label: "Question Mark", text: "When does the library close?", note: "直接提出问题，以问号结束。" },
             { label: "Exclamation Point", text: "What a wonderful surprise!", note: "表达强烈惊喜。" },
-            { label: "Indirect Question", text: "I wonder when the library closes.", note: "整句是在陈述“我想知道”，不是直接提问。" }
+            { label: "Indirect Question", text: "I wonder when the library closes.", note: "整句是在陈述“我想知道”，不是直接提问。" },
+            { label: "Abbreviations", text: "Dr. Lee arrived at 8:00 a.m.", note: "Dr. 和 a.m. 使用缩写句点；时间中的冒号另有规则。" }
           ],
           misconception: "间接疑问句里即使出现 when、where、why，也不一定使用问号。看整句是在问别人，还是在陈述一个想法。",
           practice: {
