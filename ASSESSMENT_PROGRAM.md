@@ -1,0 +1,126 @@
+# Language Grove — 37 Weekly Quizzes & 14 Biweekly Tests
+
+> Status: assessment blueprint, not yet an implemented quiz bank. The 37-week sequence below is a proposed teaching and assessment arrangement for Language Grove. It is **not** claimed to reproduce Abeka's unpublished week-by-week pacing.
+
+## Design rules
+
+1. Assess taught content only. A scope item cannot be tested as mastered until its lesson, examples, practice, and feedback exist.
+2. Every weekly quiz checks the current learning block and retrieves at least one earlier concept.
+3. Every biweekly test is cumulative: roughly 60% recent material, 30% earlier material, and 10% transfer or mixed analysis.
+4. Use varied response forms: multiple choice for discrimination, sentence editing, classification, short constructed response, sentence diagramming, and writing.
+5. Avoid testing the same fact with superficial wording changes. Equivalent forms must test the same underlying distinction with different contexts.
+6. Report both score and diagnosed skill. A total score alone cannot tell the learner what to review.
+7. Do not equate recognition with mastery. At least one transfer or production task belongs in each substantial assessment.
+
+## Proposed 37-week sequence
+
+The weekly quiz is a short retrieval check (target: 8–10 items, 10–15 minutes). "Earlier retrieval" means at least one previously taught skill, not a random unrelated question.
+
+| Week | Main learning focus | Weekly quiz emphasis | Earlier retrieval |
+|---:|---|---|---|
+| 01 | Complete thoughts; sentence boundaries | Complete sentence vs. fragment | — |
+| 02 | Subject and predicate | Find complete subject and predicate | Sentence boundary |
+| 03 | Simple subject / verb; complete parts; sentence purposes | Identify sentence core and purpose | Subject / predicate |
+| 04 | Inverted order; introductory there; imperative subject | Locate subject when order changes | Sentence core |
+| 05 | Clauses; independent and dependent clauses | Clause boundaries and independence | Sentence completeness |
+| 06 | Simple, compound, complex sentences | Classify sentence structure | Clause independence |
+| 07 | Fragments, run-ons, fused sentences, comma splices | Diagnose and repair faulty sentences | Sentence structures |
+| 08 | Compound sentence diagramming | Represent two independent clauses | Subject / predicate |
+| 09 | Direct and indirect objects | Distinguish object roles | Verb and subject |
+| 10 | Predicate nominatives and predicate adjectives | Linking verb complements | Direct object |
+| 11 | Objects of prepositions; phrase boundaries | Identify prepositional objects | Sentence roles |
+| 12 | Combining sentence roles | Mixed sentence analysis and diagramming | Clause structure |
+| 13 | Parts of speech as contextual functions | Classify a word in context | Sentence roles |
+| 14 | Nouns and pronouns | Identify noun/pronoun functions | Parts of speech |
+| 15 | Verbs, adjectives, adverbs | Distinguish word functions in context | Nouns / pronouns |
+| 16 | Prepositions, conjunctions, interjections | Identify relationships and connectors | Sentence structure |
+| 17 | Parts-of-speech integration | Mixed classification in unfamiliar sentences | All prior word classes |
+| 18 | Action, linking, helping verbs; verb phrases | Identify complete verb groups | Subject / predicate |
+| 19 | Four principal parts; regular and irregular forms | Select correct verb forms | Helping verbs |
+| 20 | Past, present, future; verb spelling | Tense and form selection | Principal parts |
+| 21 | Subject–verb agreement | Resolve agreement with intervening phrases | Sentence core |
+| 22 | Troublesome verbs and agreement in context | Edit verb errors in connected text | Tense and agreement |
+| 23 | Singular/plural nouns; spelling and irregular plurals | Form and identify noun number | Noun functions |
+| 24 | Common/proper/compound/abstract nouns; appositives | Noun types and appositive role | Noun number |
+| 25 | Pronoun cases, antecedents, agreement | Choose case and resolve reference | Subject / object roles |
+| 26 | Articles; possessive/proper adjectives; comparison | Modifier selection | Noun and pronoun roles |
+| 27 | Adjective vs. adverb; good/well; negatives | Correct modifier use | Parts of speech |
+| 28 | Adverb comparison; modifier integration | Edit modifier errors | Agreement and pronouns |
+| 29 | Prepositional phrases; adjective/adverb phrase functions | Determine phrase function | Objects and modifiers |
+| 30 | Preposition vs. adverb; conjunction subtypes | Distinguish relation words by function | Clause structure |
+| 31 | Capitalization: sentence starts, names, titles, dates, places | Apply capitalization conventions | Proper nouns |
+| 32 | End marks, quotations, commas | Punctuate sentences and quotations | Sentence types |
+| 33 | Apostrophes, colons, semicolons, titles, proofreader's marks | Edit mechanics in context | Commas and sentence boundaries |
+| 34 | Diction: specific words, synonyms, homonyms, dictionary/thesaurus | Choose words by meaning and context | Parts of speech |
+| 35 | Between/among, can/may, less/fewer, amount/number | Correct usage and explain choice | Noun countability |
+| 36 | Inference, evidence, cause/effect, summary | Separate text evidence from unsupported claims | Paragraph main idea |
+| 37 | Paragraph unity, support, transitions, outlines, persuasive writing, composition portfolio | Integrated writing and revision task | Mechanics, diction, evidence |
+
+## Proposed 14 biweekly tests
+
+The source specifies a count of 14 tests, but the public scope sequence does not provide enough detail to claim an exact weekly placement or official test blueprint. The following distribution is a proposal. It intentionally uses cumulative blocks rather than pretending every test covers only the immediately preceding two weeks.
+
+| Test | Suggested checkpoint | Primary coverage | Cumulative component |
+|---:|---|---|---|
+| 01 | After Week 03 | Sentence completeness, subject, predicate | Explain why a fragment is incomplete |
+| 02 | After Week 06 | Clauses and sentence structures | Classify and repair a mixed sentence set |
+| 03 | After Week 09 | Sentence roles and direct/indirect objects | Parse a new sentence |
+| 04 | After Week 12 | Complements, prepositional objects, diagramming | Integrated sentence analysis |
+| 05 | After Week 15 | Parts of speech | Contextual word classification |
+| 06 | After Week 18 | Verb groups and parts of speech | Analyze verb phrase in a sentence |
+| 07 | After Week 21 | Principal parts, tense, agreement | Edit a short paragraph for verb errors |
+| 08 | After Week 24 | Nouns, noun forms, appositives | Explain form and function |
+| 09 | After Week 27 | Pronouns and modifiers | Edit ambiguous pronouns and modifiers |
+| 10 | After Week 30 | Prepositional phrases and conjunctions | Analyze phrase and clause relationships |
+| 11 | After Week 32 | Capitalization and punctuation | Proofread an integrated passage |
+| 12 | After Week 34 | Mechanics and diction | Explain context-sensitive word choices |
+| 13 | After Week 36 | Usage, inference, evidence, summary | Support an inference and write a concise summary |
+| 14 | After Week 37 | Whole-course integration and composition | Revise a paragraph and complete a short writing task |
+
+## Assessment construction specification
+
+### Weekly quiz
+
+- 8–10 scored items; target completion 10–15 minutes.
+- At least 5 items on the current block, 2 retrieval items from earlier blocks, and 1 application or transfer item.
+- At least two item formats across the quiz.
+- Immediate feedback after submission, not before.
+- Every item has a stable ID, scope tag, lesson reference, answer rationale, and misconception tag.
+
+### Biweekly test
+
+- 15–20 scored items plus one constructed-response task.
+- Target 60% recent block, 30% cumulative retrieval, 10% unfamiliar transfer.
+- At least one editing or sentence-analysis task.
+- Tests covering writing must score the quality of the work, not only multiple-choice knowledge about writing.
+
+### Mastery interpretation
+
+Use skill-level evidence rather than a single pass/fail number:
+
+- 90–100%: secure on this form; still verify transfer.
+- 75–89%: developing; review missed skills and retest with a different form.
+- Below 75%: reteach the prerequisite concept before another equivalent test.
+
+These are proposed instructional thresholds, not Abeka's official grading policy. Do not compare scores across forms unless their difficulty has been calibrated.
+
+## Data contract for every future question
+
+Each item should carry:
+
+- `id`: stable unique identifier.
+- `assessmentId`: weekly quiz or biweekly test identifier.
+- `scopeIds`: one or more exact coverage-matrix IDs.
+- `unitId` and `lessonIndex`: source lesson.
+- `skill`: the observable skill being assessed.
+- `format`: `multiple_choice`, `editing`, `short_answer`, `diagramming`, or `writing`.
+- `difficulty`: `foundation`, `application`, or `transfer`.
+- `prompt`, `stimulus`, and `options` where relevant.
+- `answer` or rubric, plus an explanation / scoring guide.
+- `misconceptionTags`: errors the item is designed to reveal.
+
+An item without a traceable scope ID and source lesson must not enter a scored assessment.
+
+## Current implementation boundary
+
+The repository currently has 47 path-checkpoint questions, local result history, an incorrect-answer queue, and a deterministic 1 / 3 / 7 / 14 day review schedule. Those are diagnostic and review features. The 37 weekly quizzes and 14 biweekly tests above are planned assessments; they are not yet interactive, populated tests. Do not present the blueprint as a finished assessment bank.
