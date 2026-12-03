@@ -183,7 +183,12 @@ window.LG_SCOPE_COVERAGE = {
         "w07-q04",
         "w07-q05",
         "w07-q06",
-        "w07-q08"
+        "w07-q08",
+        "t03-q01",
+        "t03-q02",
+        "t03-q03",
+        "t03-q06",
+        "t03-q07"
       ],
       "status": "mapped_pending_review"
     },
@@ -223,7 +228,13 @@ window.LG_SCOPE_COVERAGE = {
         "w08-q05",
         "w08-q06",
         "w08-q07",
-        "w08-q08"
+        "w08-q08",
+        "t03-q10",
+        "t03-q11",
+        "t03-q12",
+        "t03-q13",
+        "t03-q14",
+        "t03-q15"
       ],
       "status": "mapped_pending_review"
     },
@@ -290,7 +301,11 @@ window.LG_SCOPE_COVERAGE = {
         "w09-q05",
         "w09-q06",
         "w09-q07",
-        "w09-q08"
+        "w09-q08",
+        "t03-q04",
+        "t03-q05",
+        "t03-q08",
+        "t03-q09"
       ],
       "status": "mapped_pending_review"
     },
