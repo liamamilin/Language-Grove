@@ -11,10 +11,12 @@ Source: https://static.abeka.com/ABeka/InteractivePDF/ScopeSequence/HomeschoolSS
 - 37 interactive mini-labs.
 - 47 independent path-checkpoint questions.
 - Browser-local quiz history and incorrect-answer review with 1 / 3 / 7 / 14-day intervals.
+- Scope-level skill diagnosis from checkpoint and spaced-review responses.
+- Machine-readable 37-week quiz and 14-test blueprint, deterministic scope-based question assembly, and readiness checks for item count plus response formats.
 
 These counts describe authored software and content. They do not mean that every official scope item has passed final subject-matter review.
 
-The machine-readable mapping is stored in **scope-coverage.js**. It currently contains 49 grouped scope entries, with lesson and checkpoint references where available. The validator checks that every reference resolves to an existing lesson or question. Entries remain pending review until item-level content and assessment acceptance is complete.
+The machine-readable mapping is stored in **scope-coverage.js**. It currently contains 50 grouped scope entries, with lesson and checkpoint references where available. All 47 checkpoint questions now map to at least one scope item. Of the 50 entries, 37 have linked questions and 13 do not; the 13 include 10 instructional scope gaps and 3 formal-assessment / portfolio requirements. The validator checks that every reference resolves to an existing lesson or question. Entries remain pending review until item-level content and assessment acceptance is complete.
 
 ## 2. Where the first teaching pass lives
 
@@ -74,9 +76,9 @@ The official Scope & Sequence lists:
 - 5 Book Reports.
 - 1 Library Research Essay counted as a test grade.
 
-Language Grove currently has 47 path-checkpoint questions. These are diagnostic checks attached to learning paths. They are **not** the 37 weekly quizzes or 14 biweekly tests.
+Language Grove now has a machine-readable proposed 37-week schedule and 14 cumulative test windows in **assessment-program.js**, documented in **ASSESSMENT_PROGRAM.md**. This is our proposed teaching plan, not a claim to reproduce Abeka's unpublished week-by-week pacing.
 
-The public Scope & Sequence states the assessment counts but does not publish a quiz-by-quiz question bank or a detailed 37-week quiz schedule. Language Grove must design its own pacing and assessment blueprint from the official topic scope; it must not claim to reproduce Abeka's unpublished quiz sequence.
+The 47 current checkpoint questions are still diagnostic checks attached to learning paths. They are not the full weekly / biweekly assessment bank. The assessment engine can assemble deterministic scope-based forms and the dashboard reports readiness, but a form is only ready when it meets both its target question count and required response formats. Current checkpoint items are multiple-choice only, so **0 of 37 weekly quizzes and 0 of 14 tests are formally ready**.
 
 ### Writing portfolio
 
@@ -88,10 +90,11 @@ The research essay lessons teach the stages and a five-paragraph structure, but 
 
 Not yet implemented:
 
-- Full 37-week quiz plan and 14 cumulative biweekly tests.
+- Full interactive sessions and complete item banks for the 37 weekly quizzes and 14 cumulative biweekly tests.
+- Required short-answer, editing, diagramming, and writing items for each scheduled assessment.
 - Multiple equivalent question forms for each concept.
-- Cumulative retrieval across earlier paths.
-- Short-answer and sentence-diagramming assessment.
+- Fully populated cumulative retrieval across earlier paths.
+- Short-answer and sentence-diagramming assessment sessions.
 - Scored writing responses with analytic rubrics.
 - Teacher / parent review and progress exports.
 - Cross-device learner accounts or server synchronization.
@@ -99,10 +102,10 @@ Not yet implemented:
 
 ## 6. Next acceptance sequence
 
-1. Create an item-level scope-to-lesson-to-question matrix for every checkbox in CURRICULUM_MAP.md.
+1. Close the 10 instructional scope entries that still have no linked checkpoint questions.
 2. Review technical accuracy and answer keys for every authored lesson and checkpoint question.
-3. Build the independent 37-week assessment blueprint and 14 cumulative test blueprints.
-4. Expand question pools from checkpoint items into scheduled assessments.
+3. Expand tagged item pools with short-answer, editing, diagramming, and writing formats until each weekly / biweekly readiness check passes.
+4. Implement the learner-facing weekly quiz and cumulative test sessions from the machine-readable blueprint.
 5. Implement five Book Report portfolio slots and the research essay workspace.
 6. Only then begin marking individual scope requirements complete.
 
