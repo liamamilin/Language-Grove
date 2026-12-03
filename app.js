@@ -259,13 +259,22 @@ function formalQuizPage(quizId) {
           else if(view.formalQuizSubmitted&&Number(response)===optionIndex&&Number(response)!==question.answer)cls="is-wrong";
           return '<button class="quiz-option '+cls+'" data-formal-question="'+esc(question.id)+'" data-formal-option="'+optionIndex+'" '+(view.formalQuizSubmitted?"disabled":"")+'>'+esc(option)+'</button>';
         }).join("")+'</div>';
+      }else if(question.format==="diagramming"){
+        const diagram=question.diagram||{};
+        const partInput=(key,label)=>{
+          return '<label class="diagram-part"><span>'+label+'</span><input class="formal-answer-input" type="text" data-formal-answer="'+esc(question.id)+'" data-formal-part="'+key+'" value="'+esc(response?.[key]||"")+'" placeholder="'+label+'" '+(view.formalQuizSubmitted?"disabled":"")+'/></label>';
+        };
+        control='<div class="diagram-source">'+esc(diagram.sentence||"")+'</div><div class="sentence-diagram-builder">'+
+          '<div class="diagram-clause"><div class="diagram-caption">Independent Clause 1</div>'+partInput("leftSubject","Subject")+'<div class="diagram-rule"></div>'+partInput("leftPredicate","Predicate")+'</div>'+
+          '<div class="diagram-connector">'+partInput("connector","Connector")+'</div>'+
+          '<div class="diagram-clause"><div class="diagram-caption">Independent Clause 2</div>'+partInput("rightSubject","Subject")+'<div class="diagram-rule"></div>'+partInput("rightPredicate","Predicate")+'</div></div>';
       }else if(question.format==="editing"){
         control='<textarea class="formal-answer-input" rows="2" data-formal-answer="'+esc(question.id)+'" placeholder="'+esc(question.placeholder||"Write your answer")+'" '+(view.formalQuizSubmitted?"disabled":"")+'>'+esc(response||"")+'</textarea>';
       }else{
         control='<input class="formal-answer-input" type="text" data-formal-answer="'+esc(question.id)+'" value="'+esc(response||"")+'" placeholder="'+esc(question.placeholder||"Type your answer")+'" '+(view.formalQuizSubmitted?"disabled":"")+'/>';
       }
       const correct=formalAnswerCorrect(question,response);
-      const reference=question.format==="multiple_choice"?question.options[question.answer]:(question.acceptedAnswers||[])[0];
+      const reference=question.format==="multiple_choice"?question.options[question.answer]:(question.format==="diagramming"?Object.entries(question.diagramAnswer||{}).map(([key,value])=>key+": "+value).join(" · "):(question.acceptedAnswers||[])[0]);
       return '<article class="quiz-question formal-question"><div class="formal-question-top"><span class="eyebrow">QUESTION '+String(index+1).padStart(2,"0")+'</span><span class="formal-format">'+formatLabel[question.format]+'</span></div><h3>'+esc(question.prompt)+'</h3>'+control+
         (view.formalQuizSubmitted?'<div class="assessment-explanation"><strong>'+(correct?"回答正确":"需要复习")+'</strong><p>'+esc(question.explanation)+'</p>'+(correct?"":'<small>参考答案：'+esc(reference||"请结合解析检查答案")+'</small>')+'</div>':"")+'</article>';
     }).join("")+'</div>'+
