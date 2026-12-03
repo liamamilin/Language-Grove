@@ -853,10 +853,199 @@ window.LG_COURSE = {
       number: "06",
       title: "怎样让名词、代词和修饰语准确配合？",
       question: "如何避免数量、指代、比较和修饰关系造成的歧义？",
-      reason: "句子骨架与动词形式建立后，还需要让名词数量、代词格与先行词、形容词和副词的修饰关系准确。",
-      status: "planned",
-      lessonCount: 7,
-      topics: ["Singular / Plural Nouns", "Common / Proper / Compound / Abstract Nouns", "Pronoun Cases", "Antecedents", "Adjectives and Articles", "Predicate Adjectives", "Adverbs and Negatives", "Good / Well"]
+      reason: "已经认识名词、代词、形容词和副词的基本工作后，还要处理它们在数量、格、指代、比较和修饰上的细节，才能让表达更精确。",
+      status: "active",
+      lessonCount: 8,
+      topics: ["Singular / Plural Nouns", "Plural Spelling Rules", "Irregular Plural Nouns", "Common / Proper / Compound / Abstract Nouns", "Appositives", "Pronoun Cases", "Compound / Interrogative / Demonstrative Pronouns", "Antecedents and Agreement", "Proper / Possessive Adjectives and Articles", "Degrees of Comparison", "Adjective vs. Adverb", "Good / Well", "Adverb Comparison", "Negatives"],
+      lessons: [
+        {
+          title: "一个还是多个？名词怎样表示数量？",
+          question: "为什么 one child 变成 two children，而不是 two childs？",
+          explanation: "Noun Number（名词数）区分 Singular（单数）与 Plural（复数）。许多可数名词在复数形式后加 -s 或 -es；以辅音字母 + y 结尾的名词通常把 y 变为 i 再加 -es；部分以 f / fe 结尾的名词会变化；还有一些名词属于 Irregular Plurals（不规则复数），需要单独记忆。拼写规则是模式，不是保证没有例外的公式。",
+          examples: [
+            { label: "通常加 -s", text: "book → books", note: "最常见的复数变化。" },
+            { label: "加 -es", text: "box → boxes", note: "以 x 结尾，通常加 -es。" },
+            { label: "辅音 + y", text: "city → cities", note: "y 变 i，再加 -es。" },
+            { label: "不规则复数", text: "child → children · mouse → mice", note: "不能简单加 -s，需要记忆标准形式。" }
+          ],
+          misconception: "不要把所有名词都套用 -s 规则。先看词尾，再识别常见不规则形式；不可数名词也不能随意加复数词尾。",
+          toy: {
+            title: "名词数量变形机",
+            instruction: "把 child 放进复数转换器，选择标准形式。",
+            sentence: "one child → two ___",
+            options: ["childs", "children", "childes"],
+            answer: 1,
+            success: "转换正确。child 的复数是 children，属于不规则变化。",
+            failure: "这个词不是规则地加 -s 或 -es；记住 child → children。"
+          },
+          practice: {
+            prompt: "选择正确的复数形式：one leaf, two ___.",
+            options: ["leafs", "leaves", "leafes"],
+            answer: 1,
+            feedback: ["leaf 的常见标准复数形式不是 leafs。", "正确。leaf → leaves。", "这个词不通过简单添加 -es 构成复数。"],
+            transfer: "写出 woman 的复数形式。",
+            transferAnswer: "women。woman → women，属于不规则复数。"
+          }
+        },
+        {
+          title: "名词可以是哪一种名字？",
+          question: "teacher、Mrs. Green、toothbrush、honesty 为什么都属于名词，却不是同一种名词？",
+          explanation: "名词可以按命名方式进一步区分。Common Noun（普通名词）泛指一类人或事物；Proper Noun（专有名词）指特定的人、地点或事物，通常首字母大写；Compound Noun（复合名词）由两个或多个词素组合成一个名称；Abstract Noun（抽象名词）为品质、状态、情感或想法命名。Appositive（同位语）则是紧挨着另一个名词、进一步说明或重新命名它的名词或名词短语。",
+          examples: [
+            { label: "Common / Proper", text: "teacher / Mrs. Green", note: "teacher 泛指职业；Mrs. Green 指特定的人。" },
+            { label: "Compound Noun", text: "toothbrush · swimming pool", note: "多个部分组合成一个名称。" },
+            { label: "Abstract Noun", text: "honesty · courage", note: "为品质或观念命名。" },
+            { label: "Appositive", text: "My brother, a talented artist, painted the mural.", note: "a talented artist 紧挨着 brother，进一步说明他是谁。" }
+          ],
+          misconception: "同位语不是任意放在名词后面的形容词。它通常用名词或名词短语重新说明前面的名词。",
+          practice: {
+            prompt: "在 My dog, a golden retriever, loves water. 中，a golden retriever 是什么？",
+            options: ["Proper Noun", "Appositive", "Verb"],
+            answer: 1,
+            feedback: ["它不是专有名称。", "正确。a golden retriever 重新说明 My dog，是 Appositive。", "它不是动词。"],
+            transfer: "在 My teacher, Mr. Hall, reads every morning. 中，Mr. Hall 与 My teacher 是什么关系？",
+            transferAnswer: "Mr. Hall 是 My teacher 的 Appositive，进一步指出老师的具体姓名。"
+          }
+        },
+        {
+          title: "代词的格：同一个人，为什么有 I、me、my、mine？",
+          question: "为什么可以说 She called me.，却不能在这个位置说 She called I.？",
+          explanation: "Pronoun Case（代词格）表示代词在句子中的语法位置。Subjective Case 通常作主语，例如 I、he、she、we、they；Objective Case 作动词宾语或介词宾语，例如 me、him、her、us、them；Possessive Case 表示所属关系，例如 my/mine、his、her/hers、our/ours、their/theirs。注意 my、your、her、our、their 通常放在名词前作限定语；mine、yours、hers、ours、theirs 可以独立使用。",
+          examples: [
+            { label: "Subjective", text: "She called me.", note: "She 是主语；me 是动词 called 的宾语。" },
+            { label: "Objective", text: "The teacher spoke to us.", note: "us 位于介词 to 后，作 Object of Preposition。" },
+            { label: "Possessive before a noun", text: "This is my notebook.", note: "my 表示所属，放在 notebook 前。" },
+            { label: "Possessive used alone", text: "The notebook is mine.", note: "mine 独立表示所属，不再跟名词。" }
+          ],
+          misconception: "不要只根据中文“我/我的”来选择英文形式。先判断代词在句子中作主语、宾语，还是表示所属。",
+          toy: {
+            title: "代词格选择器",
+            instruction: "动词 called 后需要宾语形式。为句子选择正确的代词。",
+            sentence: "The coach called ___ after practice.",
+            options: ["I", "me", "my"],
+            answer: 1,
+            success: "选择正确。called 后面需要 Objective Case：me。",
+            failure: "先判断空格是主语、宾语还是所属关系。called 后面是动作的对象。"
+          },
+          practice: {
+            prompt: "选择正确的代词：The gift is for ___.",
+            options: ["she", "her", "herself's"],
+            answer: 1,
+            feedback: ["she 是 Subjective Case，不能放在介词 for 后作宾语。", "正确。her 是 Objective Case，作介词 for 的宾语。", "herself's 不是这里需要的标准形式。"],
+            transfer: "改正：Between you and I, this is difficult.",
+            transferAnswer: "Between you and me, this is difficult. between 是介词，后面需要 Objective Case。"
+          }
+        },
+        {
+          title: "代词要指向谁？先行词必须清楚",
+          question: "When Anna spoke to Maria, she smiled. 这里的 she 可能指谁？",
+          explanation: "Antecedent（先行词）是代词所指向的名词或名词短语。代词应当在数、人称和意义上与先行词保持一致，而且指向要清楚。如果一句话中有两个可能的先行词，读者就可能不知道代词指谁。Interrogative Pronouns（疑问代词）用来提出问题，如 who、whom、whose、which、what；Demonstrative Pronouns（指示代词）用 this、that、these、those 指示人或事物。",
+          examples: [
+            { label: "清楚的先行词", text: "Anna found her keys. She put them in her bag.", note: "She → Anna；them → keys。" },
+            { label: "指代不清", text: "When Anna spoke to Maria, she smiled.", note: "she 可能指 Anna，也可能指 Maria。" },
+            { label: "Interrogative Pronoun", text: "Who left the door open?", note: "Who 用来询问某个人。" },
+            { label: "Demonstrative Pronoun", text: "Those are my shoes.", note: "Those 指向特定的鞋子。" }
+          ],
+          misconception: "代词与先行词一致，不等于读者一定能知道它指谁。除了数和人称，还要检查句子是否存在多个可能的先行词。",
+          practice: {
+            prompt: "The players packed their bags. 代词 their 指向什么？",
+            options: ["The bags", "The players", "The game"],
+            answer: 1,
+            feedback: ["bags 是被拥有的物品，不是 their 指向的人。", "正确。their 指向 The players。", "句子没有提到 the game。"],
+            transfer: "改写：Lily told Emma that she had won. 让读者明确是 Lily 获胜。",
+            transferAnswer: "Lily told Emma, “I have won.” 或 Lily told Emma that Lily had won. 直接重复名字或改用直接引语，消除 she 的歧义。"
+          }
+        },
+        {
+          title: "形容词还有哪些形式？冠词、所有格和专有形容词",
+          question: "a book、my book、an American book 中，a、my、American 分别提供什么信息？",
+          explanation: "形容词除了描述性质，还可以限定数量、所属或类别。Articles（冠词）a、an、the 用来限定名词；Possessive Nouns 和 Possessive Pronouns 可以放在名词前作修饰语；Proper Adjectives（专有形容词）由专有名词派生，通常首字母大写，例如 America → American。某些 -ing 或 -ed 形式也可以像形容词一样修饰名词，例如 a barking dog、a broken window。要根据它在句子里的功能判断，不要只凭词尾判断。",
+          examples: [
+            { label: "Articles", text: "a book · an apple · the moon", note: "a、an、the 限定名词。" },
+            { label: "Possessive used as an adjective", text: "Maya's notebook · my notebook", note: "Maya's 和 my 都表示所属，并修饰 notebook。" },
+            { label: "Proper Adjective", text: "American history", note: "American 来自专有名词 America，描述 history 的类别。" },
+            { label: "Verb-like adjective", text: "a broken window", note: "broken 是过去分词形式，在这里修饰 window。" }
+          ],
+          misconception: "不要把所有 -ing / -ed 形式都当成动词。它们可能是动词的一部分，也可能在句子里修饰名词。",
+          practice: {
+            prompt: "在 We visited a Canadian museum. 中，Canadian 是哪一种形容词？",
+            options: ["Proper Adjective", "Adverb", "Verb"],
+            answer: 0,
+            feedback: ["正确。Canadian 来自专有名词 Canada，是 Proper Adjective。", "它修饰名词 museum，不是修饰动词。", "它不是句子的动词。"],
+            transfer: "在 The sleeping baby smiled. 中，sleeping 在这里承担什么工作？",
+            transferAnswer: "sleeping 修饰名词 baby，作形容词性修饰语；它来自动词 sleep 的 -ing 形式。"
+          }
+        },
+        {
+          title: "比较级和最高级：怎样比较两个或多个对象？",
+          question: "为什么 tall、taller、tallest 表达的比较范围不同？",
+          explanation: "Degrees of Comparison（比较等级）通常分为 Positive（原级）、Comparative（比较级）和 Superlative（最高级）。原级描述性质本身；比较级用于比较两个对象；最高级通常用于三个或更多对象中的极端程度。短形容词常加 -er / -est；较长形容词常用 more / most。部分常用词是不规则变化，需要记忆。",
+          examples: [
+            { label: "Positive", text: "Mia is tall.", note: "描述 Mia 的身高，不进行比较。" },
+            { label: "Comparative", text: "Mia is taller than Ben.", note: "比较 Mia 与 Ben 两个人。" },
+            { label: "Superlative", text: "Mia is the tallest in the class.", note: "在班级范围内比较多人，指出最高者。" },
+            { label: "Irregular", text: "good → better → best", note: "不能写成 gooder / goodest。" }
+          ],
+          misconception: "不要把比较级和最高级混用。比较对象数量与句子里的 than、the 等线索可以帮助判断。",
+          practice: {
+            prompt: "选择 good 的最高级。",
+            options: ["gooder", "better", "best"],
+            answer: 2,
+            feedback: ["good 的比较级不是 gooder。", "better 是比较级。", "正确。good → better → best。"],
+            transfer: "用比较级改写：This road is wide. That road is wider.",
+            transferAnswer: "That road is wider than this road. wider 是比较级，than 引出比较对象。"
+          }
+        },
+        {
+          title: "形容词与副词：一个描述名词，一个修饰动作或程度",
+          question: "为什么要说 She sings beautifully，而不是 She sings beautiful？",
+          explanation: "Adjective 修饰名词或代词；Adverb 可以修饰动词、形容词或另一个副词。判断时要看被修饰对象：beautiful 描述一个人或事物；beautifully 说明唱歌这个动作怎样发生。Good 通常是形容词；well 通常作副词表示做得好，但 well 也可以在某些语境中作形容词表示健康。",
+          examples: [
+            { label: "Adjective", text: "She is a careful driver.", note: "careful 描述名词 driver。" },
+            { label: "Adverb", text: "She drives carefully.", note: "carefully 修饰动词 drives。" },
+            { label: "Good / Well", text: "She is a good singer. / She sings well.", note: "good 描述 singer；well 修饰 sings。" },
+            { label: "Well as an adjective", text: "I am well today.", note: "well 在这里表示健康，作形容词。" }
+          ],
+          misconception: "不要认为所有副词都以 -ly 结尾，也不要把 good 和 well 在所有语境中机械互换。",
+          toy: {
+            title: "修饰对象显微镜",
+            instruction: "观察空格修饰的是名词还是动作，选择正确形式。",
+            sentence: "The dancer moved ___.",
+            options: ["graceful", "gracefully"],
+            answer: 1,
+            success: "判断正确。空格修饰动词 moved，需要 Adverb：gracefully。",
+            failure: "先找被修饰对象。这里说的是 moved 怎样发生，不是在描述 dancer 是什么样。"
+          },
+          practice: {
+            prompt: "选择正确的词：The soup tastes ___.",
+            options: ["well", "good", "goodly"],
+            answer: 1,
+            feedback: ["well 通常作副词；这里 tastes 是 Linking Verb，需要描述 soup 的形容词。", "正确。good 描述主语 soup。", "goodly 不是这里需要的常用标准形式。"],
+            transfer: "判断：The athlete performed well. 与 The athlete is well. 中，well 分别是什么词类？",
+            transferAnswer: "第一句 well 修饰 performed，是 Adverb；第二句 well 表示健康，描述 athlete，是 Adjective。"
+          }
+        },
+        {
+          title: "副词的比较与否定：怎样避免程度和逻辑错误？",
+          question: "为什么 She runs more quickly than I do. 比 She runs quicklier. 更自然？",
+          explanation: "Adverbs 也有比较等级。部分短副词可以加 -er / -est；以 -ly 结尾的副词通常用 more / most 构成比较级和最高级，例如 carefully → more carefully → most carefully。还要注意否定表达：在标准书面英语中，避免在同一分句里叠加两个否定词来表达一个否定意思，例如 I don't have no time；通常改为 I don't have any time 或 I have no time。",
+          examples: [
+            { label: "副词比较", text: "quickly → more quickly → most quickly", note: "常见 -ly 副词使用 more / most。" },
+            { label: "不规则比较", text: "well → better → best", note: "well 的比较级和最高级是不规则形式。" },
+            { label: "避免双重否定", text: "I don't have any time. / I have no time.", note: "两种表达都清楚地表示没有时间。" },
+            { label: "不推荐的标准书面表达", text: "I don't have no time.", note: "两个否定词在这里叠加，容易造成标准书面语中的逻辑和用法问题。" }
+          ],
+          misconception: "双重否定在某些方言、文学或强调语境中可能有特定作用；本课针对的是标准学校书面英语，不把所有语言变体一概判为错误。",
+          practice: {
+            prompt: "选择标准书面英语中更合适的表达。",
+            options: ["I don't know nothing.", "I don't know anything.", "I don't know no one."],
+            answer: 1,
+            feedback: ["在标准书面英语中，这里出现了双重否定。", "正确。don't 与 anything 组成清楚的否定表达。", "这里同样出现了双重否定。"],
+            transfer: "把 He didn't see nobody. 改成标准书面英语。",
+            transferAnswer: "He didn't see anybody. 或 He saw nobody. 保留一个否定结构即可。"
+          }
+        }
+      ]
     },
     {
       id: "prepositions-conjunctions",
