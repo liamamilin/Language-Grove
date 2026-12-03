@@ -66,7 +66,7 @@ function recordWrongAnswer(question, unit) {
     answer: question.answer,
     explanation: question.explanation,
     wrongCount: old.wrongCount + 1,
-    correctCount: old.correctCount || 0,
+    correctCount: 0,
     intervalDays: 1,
     dueAt: now + DAY_MS,
     lastResult: "wrong",
@@ -112,11 +112,11 @@ function assessmentCenter() {
   const due = dueReviewItems();
   const all = allReviewItems();
   const recent = learning.quizResults[0];
-  const nextDue = all.length ? Math.min(...all.map(item=>item.dueAt)) : null;
+  const nextDue = all.find(item=>item.dueAt>Date.now())?.dueAt || null;
   app.innerHTML = '<div class="back-row">'+button("← 返回课程","home","button secondary")+'<span class="muted">ASSESSMENT & REVIEW</span></div>'+
     '<section class="chapter fade-in"><div class="step-kicker">RETRIEVAL PRACTICE</div><h2>测验与复习中心</h2><p class="chapter-intro">先独立提取知识，再根据错误安排复习。这里的路径检查是第一轮诊断，不等同于完整的周测和阶段考试。</p>'+
     '<div class="assessment-metrics"><div><strong>'+due.length+'</strong><span>现在到期</span></div><div><strong>'+all.length+'</strong><span>复习队列</span></div><div><strong>'+(recent?recent.score+"/"+recent.total:"—")+'</strong><span>最近一次路径检查</span></div></div>'+
-    '<section class="review-panel"><div><div class="eyebrow">SPACED REVIEW</div><h3>错题复习</h3><p>'+(due.length?"有 "+due.length+" 道题已经到复习时间。":"目前没有到期题目。")+(all.length?" 下次计划复习："+formatDate(nextDue)+"。":" 完成路径检查后，答错的题会自动进入队列。")+'</p></div>'+
+    '<section class="review-panel"><div><div class="eyebrow">SPACED REVIEW</div><h3>错题复习</h3><p>'+(due.length?"有 "+due.length+" 道题已经到复习时间。":"目前没有到期题目。")+(nextDue?" 下次计划复习："+formatDate(nextDue)+"。":all.length?" 其余题目目前均已到期。":" 完成路径检查后，答错的题会自动进入队列。")+'</p></div>'+
     (all.length?button(due.length?"开始到期复习 →":"提前复习待巩固题目 →","start-review"):'<span class="muted">暂无复习题目</span>')+'</section>'+
     '<div class="section-heading"><div><div class="eyebrow">12 PATH CHECKPOINTS</div><h2>路径知识检查</h2><p>每条路径 3 道独立检查题。提交后显示解析，答错题自动加入复习队列。</p></div></div>'+
     '<div class="checkpoint-grid">'+course.units.filter(u=>u.status==="active").map(u=>{
@@ -204,6 +204,7 @@ function submitReview() {
     item.lastResult="correct";
   }else{
     item.wrongCount=(item.wrongCount||0)+1;
+    item.correctCount=0;
     item.intervalDays=1;
     item.lastResult="wrong";
   }
