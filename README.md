@@ -15,19 +15,22 @@ Learning paths grow from this question. The curriculum map is the coverage audit
 - CURRICULUM_MAP.md: full scope coverage blueprint and acceptance criteria.
 - ASSESSMENT_PROGRAM.md: proposed 37-week quiz sequence and 14-test cumulative assessment blueprint.
 - assessment-program.js: machine-readable week-by-week scope mapping and 14 cumulative test windows.
+- formal-assessments.js: independently authored multi-format question banks for the first three weekly quizzes.
 - ASSESSMENT_DESIGN.md: checkpoint/review behavior, data rules, limitations, and next build sequence.
-- assessment-engine.js: maps checkpoint responses to official scope items, calculates evidence-based skill status, and assembles deterministic scope-based question forms.
+- assessment-engine.js: maps checkpoint and formal responses to official scope items, calculates evidence-based skill status, and assembles deterministic assessment forms.
 - SCOPE_COVERAGE_AUDIT.md: verified content additions, remaining gaps, and completion rules.
 - scope-coverage.js: machine-readable mapping from grouped official scope items to lessons and checkpoint questions.
 - curriculum.js: 12 learning paths, official scope audit dimensions, and authored lesson content.
-- app.js: course portal, path navigation, lesson renderer, answer feedback, transfer prompts, mini-labs, structural maps, local progress, and skill-level learning diagnostics.
+- app.js: course portal, path navigation, lesson renderer, answer feedback, transfer prompts, mini-labs, structural maps, local progress, skill diagnostics, formal weekly quiz sessions, and written-response review.
 - styles.css: responsive course, lesson, mini-lab, and structural diagram interface.
 - scripts/validate-course.mjs: validates curriculum structure, lesson data, assessment mappings, skill diagnosis, and runtime behavior before deployment.
 - .github/workflows/pages.yml: runs the content validator before publishing to GitHub Pages.
 
 ### Assessment diagnostics
 
-The assessment center now tracks evidence at the scope-item level, not only total path scores, and shows readiness gaps for all 37 weekly quizzes and 14 cumulative tests. Checkpoint and spaced-review answers update each linked skill record. A skill is marked **secure** only after at least three distinct question IDs, at least 80% accuracy across those distinct items, and two consecutive correct responses to different questions. Repeating one review question improves retrieval practice but does not count as independent mastery evidence. A recent incorrect answer marks it for review. Skills with no linked checkpoint question remain explicitly unassessed; the system does not infer mastery from lesson completion. This is a first diagnostic layer, not the full 37-quiz / 14-test assessment program.
+The assessment center tracks evidence at the scope-item level and reports readiness for all 37 weekly quizzes and 14 cumulative tests. Checkpoint, formal quiz, and spaced-review answers update linked skill records. A skill is marked **secure** only after at least three distinct question IDs, at least 80% accuracy across those distinct items, and two consecutive correct responses to different questions. Repeating one review question improves retrieval practice but does not count as independent mastery evidence.
+
+The first three formal weekly quizzes are now learner-facing and contain 25 independently authored questions (8, 8, and 9). They mix multiple choice, short answer, and constrained editing tasks. Attempts are saved locally; wrong answers enter the same spaced-review queue, including written-response items. Current readiness is **3 / 37 weekly quizzes** and **0 / 14 cumulative tests**. The cumulative tests have a separate item bank and do not borrow weekly questions to falsely claim readiness.
 
 ### Authored lessons
 
