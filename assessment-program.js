@@ -11,7 +11,7 @@
     {week:9,title:"Direct 与 Indirect Objects",focus:"区分动作直接指向的对象与动作接收者",scopeIds:["complements.objects"],questionTarget:8},
     {week:10,title:"Predicate Nominatives 与 Adjectives",focus:"理解 Linking Verb 后的主语补足关系",scopeIds:["complements.predicate"],questionTarget:8},
     {week:11,title:"Objects of Prepositions",focus:"区分介词宾语与动词补足成分",scopeIds:["complements.prepositional-object","prepositions"],questionTarget:8},
-    {week:12,title:"句子成分综合分析",focus:"组合主谓、补足成分、介词短语与句子图解",scopeIds:["sentences.core","sentences.compound","complements.objects","complements.predicate","complements.prepositional-object","sentences.diagramming"],questionTarget:8},
+    {week:12,title:"句子成分综合分析",focus:"组合主谓、补足成分、介词短语与句子图解",scopeIds:["sentences.core","sentences.compound","complements.objects","complements.predicate","complements.prepositional-object","complements.diagramming"],questionTarget:8},
     {week:13,title:"八大词类：从语境识别功能",focus:"在真实句子中判断词语承担的语法工作",scopeIds:["parts-of-speech.all-eight"],questionTarget:8},
     {week:14,title:"Nouns 与 Pronouns",focus:"名词类别、数与代词基本形式",scopeIds:["nouns.number","nouns.types","pronouns.case-compound"],questionTarget:8},
     {week:15,title:"Verbs、Adjectives 与 Adverbs",focus:"区分动词、形容词和副词在句中的作用",scopeIds:["verbs.types-phrases","adjectives","adverbs"],questionTarget:8},
