@@ -10,6 +10,7 @@ const state = {
   roleFeedback: "",
   coreChoice: null,
   completeSubjectSelection: new Set(),
+  completePredicateSelection: new Set(),
   coreSolved: false,
   completeSubjectSolved: false,
   predicateSelection: new Set(),
@@ -187,7 +188,7 @@ function stage3() {
     (state.verbPhraseSolved ? "正确：has packed。has 是助动词，packed 是主要动词；它们共同构成动词短语。" :
       state.predicateFeedback || "提示：has 帮助 packed 表达时态和结构，不要只盯着 packed。") + '</div></div>' +
     (state.verbPhraseSolved ? '<div class="task-block"><div class="task-label">TASK B · 找完整谓语</div><div class="task-prompt">现在把关于 Mia 说的全部内容圈出来。</div>' +
-    '<div class="sentence-builder">' + tokenButtons(words.predicate.slice(1), state.predicateSelection, "complete-predicate-word") + '</div>' +
+    '<div class="sentence-builder">' + tokenButtons(words.predicate.slice(1), state.completePredicateSelection, "complete-predicate-word") + '</div>' +
     button("检查完整谓语", "check-complete-predicate", "button secondary") +
     '<div class="feedback">' + (complete ? "正确：has carefully packed her bag before dinner。" : "从 has 开始，一直到句末。carefully、her bag 和 before dinner 都补充了关于 Mia 的信息。") + '</div></div>' : "") +
     (complete ? '<div class="reveal-note"><strong>把发现命名：Simple Predicate / Complete Predicate</strong><p>在这里，Simple Predicate 是动词短语 has packed；Complete Predicate 是 has carefully packed her bag before dinner。动词短语是核心，完整谓语还包括宾语和修饰信息。</p></div>' : "") +
@@ -276,7 +277,7 @@ function reset() {
   Object.assign(state, {
     stage: -1, completed: false, seedChoice: null, role: "subject",
     roleSelection: new Set(), roleSolved: { subject: false, predicate: false },
-    roleFeedback: "", coreChoice: null, completeSubjectSelection: new Set(),
+    roleFeedback: "", coreChoice: null, completeSubjectSelection: new Set(), completePredicateSelection: new Set(),
     coreSolved: false, completeSubjectSolved: false, predicateSelection: new Set(),
     predicateMode: "verb", verbPhraseSolved: false, completePredicateSolved: false,
     predicateFeedback: "", compoundFirst: null, compoundSecond: null,
@@ -340,11 +341,11 @@ app.addEventListener("click", event => {
   }
   if (target.dataset.completePredicateWord !== undefined) {
     const i = Number(target.dataset.completePredicateWord) + 1;
-    state.predicateSelection.has(i) ? state.predicateSelection.delete(i) : state.predicateSelection.add(i);
+    state.completePredicateSelection.has(i) ? state.completePredicateSelection.delete(i) : state.completePredicateSelection.add(i);
     render(); return;
   }
   if (action === "check-complete-predicate") {
-    state.completePredicateSolved = exactSet(state.predicateSelection, [1,2,3,4,5,6,7]);
+    state.completePredicateSolved = exactSet(state.completePredicateSelection, [1,2,3,4,5,6,7]);
     state.predicateFeedback = state.completePredicateSolved ? "完整谓语范围正确：从 has 一直到 dinner。" : "再检查一次：完整谓语包含动词短语，以及关于 Mia 的其他信息。";
     render(); return;
   }
