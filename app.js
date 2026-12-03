@@ -213,21 +213,27 @@ function quizPage(unitId) {
 }
 
 function formalQuizPage(quizId) {
-  const plan=(assessmentProgram?.weeklyQuizzes || []).find(item=>item.id===quizId);
+  const assessmentType=view.formalQuizType==="biweekly"?"biweekly":"weekly";
+  const isTest=assessmentType==="biweekly";
+  const plans=isTest?(assessmentProgram?.biweeklyTests||[]):(assessmentProgram?.weeklyQuizzes||[]);
+  const plan=plans.find(item=>item.id===quizId);
   if(!plan){assessmentCenter();return;}
   const assembly=assessmentEngine.assembleAssessment(plan.scopeIds,{},plan.questionTarget,plan.id,plan.requiredFormats,formalAssessments,[plan.id]);
   const questions=assembly.questions;
   view.formalQuizQuestions=questions;
-  const formatLabel={multiple_choice:"选择题",short_answer:"简答题",editing:"编辑修订"};
+  const formatLabel={multiple_choice:"选择题",short_answer:"简答题",editing:"编辑修订",diagramming:"句子图解",writing:"写作"};
+  const sessionLabel=isTest?"BIWEEKLY TEST":"WEEKLY QUIZ";
+  const sessionNumber=isTest?String(plan.number).padStart(2,"0"):String(plan.week).padStart(2,"0");
   if(!assembly.ready){
-    app.innerHTML='<div class="back-row">'+button("← 测验与复习中心","assessment-center","button secondary")+'</div><section class="chapter"><h2>'+esc(plan.title)+'</h2><p class="chapter-intro">这套测验还没有达到正式发布标准。当前有 '+assembly.selectedCount+' / '+plan.questionTarget+' 道题，缺少题型：'+esc(assembly.missingFormats.join("、"))+'。</p></section>';
+    app.innerHTML='<div class="back-row">'+button("← 测验与复习中心","assessment-center","button secondary")+'</div><section class="chapter"><h2>'+esc(plan.title)+'</h2><p class="chapter-intro">这套测评还没有达到正式发布标准。当前有 '+assembly.selectedCount+' / '+plan.questionTarget+' 道题，缺少题型：'+esc(assembly.missingFormats.join("、"))+'。</p></section>';
     return;
   }
   const answered=questions.filter(question=>formalAnswerComplete(question,view.formalQuizAnswers[question.id])).length;
   const score=questions.filter(question=>formalAnswerCorrect(question,view.formalQuizAnswers[question.id])).length;
-  app.innerHTML='<div class="back-row">'+button("← 测验与复习中心","assessment-center","button secondary")+'<span class="muted">WEEK '+String(plan.week).padStart(2,"0")+' · FORMAL QUIZ</span></div>'+
-    '<section class="chapter fade-in"><div class="step-kicker">WEEKLY QUIZ · '+String(plan.week).padStart(2,"0")+'</div><h2>'+esc(plan.title)+'</h2><p class="chapter-intro">'+esc(plan.focus)+'。独立完成全部 '+questions.length+' 道题。选择题、简答题与编辑修订混合出现；提交前不显示答案。</p>'+
-    '<div class="quiz-progress"><span>'+questions.length+' 道正式测验题</span><span>'+(view.formalQuizSubmitted?"已提交":answered+" / "+questions.length+" 已作答")+'</span></div>'+
+  const focus=plan.focus||plan.title;
+  app.innerHTML='<div class="back-row">'+button("← 测验与复习中心","assessment-center","button secondary")+'<span class="muted">'+sessionLabel+' · '+sessionNumber+'</span></div>'+
+    '<section class="chapter fade-in"><div class="step-kicker">'+sessionLabel+' · '+sessionNumber+'</div><h2>'+esc(plan.title)+'</h2><p class="chapter-intro">'+esc(focus)+'。独立完成全部 '+questions.length+' 道题。选择题、简答题与编辑修订混合出现；提交前不显示答案。</p>'+
+    '<div class="quiz-progress"><span>'+questions.length+' 道正式测评题</span><span>'+(view.formalQuizSubmitted?"已提交":answered+" / "+questions.length+" 已作答")+'</span></div>'+
     '<div class="quiz-question-list">'+questions.map((question,index)=>{
       const response=view.formalQuizAnswers[question.id];
       let control="";
@@ -248,14 +254,17 @@ function formalQuizPage(quizId) {
       return '<article class="quiz-question formal-question"><div class="formal-question-top"><span class="eyebrow">QUESTION '+String(index+1).padStart(2,"0")+'</span><span class="formal-format">'+formatLabel[question.format]+'</span></div><h3>'+esc(question.prompt)+'</h3>'+control+
         (view.formalQuizSubmitted?'<div class="assessment-explanation"><strong>'+(correct?"回答正确":"需要复习")+'</strong><p>'+esc(question.explanation)+'</p>'+(correct?"":'<small>参考答案：'+esc(reference||"请结合解析检查答案")+'</small>')+'</div>':"")+'</article>';
     }).join("")+'</div>'+
-    (view.formalQuizSubmitted?'<section class="quiz-result"><div class="eyebrow">WEEKLY QUIZ RESULT</div><strong>'+score+' / '+questions.length+'</strong><p>'+(score===questions.length?"本次全部答对。之后仍需通过不同题目验证迁移能力。":"答错的 "+(questions.length-score)+" 道题已加入复习队列，并更新对应知识点诊断。")+'</p>'+button("返回测验与复习中心","assessment-center")+'</section>':
-      '<div class="quiz-submit-row"><span class="muted">所有题目完成后才能提交。错题将在 1 天后进入复习。</span><button class="button" data-action="submit-formal-quiz" '+(answered===questions.length?"":"disabled")+'>提交正式周测</button></div>')+
+    (view.formalQuizSubmitted?'<section class="quiz-result"><div class="eyebrow">'+(isTest?"BIWEEKLY TEST RESULT":"WEEKLY QUIZ RESULT")+'</div><strong>'+score+' / '+questions.length+'</strong><p>'+(score===questions.length?"本次全部答对。之后仍需通过不同题目验证迁移能力。":"答错的 "+(questions.length-score)+" 道题已加入复习队列，并更新对应知识点诊断。")+'</p>'+button("返回测验与复习中心","assessment-center")+'</section>':
+      '<div class="quiz-submit-row"><span class="muted">所有题目完成后才能提交。错题将在 1 天后进入复习。</span><button class="button" data-action="submit-formal-quiz" '+(answered===questions.length?"":"disabled")+'>'+(isTest?"提交阶段测试":"提交正式周测")+'</button></div>')+
     '</section>';
 }
 
 function submitFormalQuiz() {
   if(view.formalQuizSubmitted)return;
-  const plan=(assessmentProgram?.weeklyQuizzes || []).find(item=>item.id===view.formalQuizId);
+  const assessmentType=view.formalQuizType==="biweekly"?"biweekly":"weekly";
+  const isTest=assessmentType==="biweekly";
+  const plans=isTest?(assessmentProgram?.biweeklyTests||[]):(assessmentProgram?.weeklyQuizzes||[]);
+  const plan=plans.find(item=>item.id===view.formalQuizId);
   const questions=view.formalQuizQuestions||[];
   if(!plan||!questions.length||!questions.every(question=>formalAnswerComplete(question,view.formalQuizAnswers[question.id])))return;
   const now=Date.now();
@@ -266,10 +275,10 @@ function submitFormalQuiz() {
     const correct=formalAnswerCorrect(question,response);
     if(correct)score++;
     else if(unit)recordWrongAnswer({...question,lastSelected:response},unit);
-    assessmentEngine.recordAnswer(learning.skillStats,question.id,correct,"weekly_quiz",now);
+    assessmentEngine.recordAnswer(learning.skillStats,question.id,correct,isTest?"biweekly_test":"weekly_quiz",now);
     return {questionId:question.id,response,correct};
   });
-  learning.formalQuizResults.unshift({quizId:plan.id,week:plan.week,title:plan.title,score,total:questions.length,at:now,answers});
+  learning.formalQuizResults.unshift({assessmentType,quizId:plan.id,week:plan.week??null,testNumber:plan.number??null,title:plan.title,score,total:questions.length,at:now,answers});
   learning.formalQuizResults=learning.formalQuizResults.slice(0,100);
   save();
   view.formalQuizSubmitted=true;
