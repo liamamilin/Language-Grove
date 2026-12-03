@@ -181,7 +181,181 @@ window.LG_FORMAL_ASSESSMENTS = {
         placeholder: "Write one sentence with a Compound Predicate",
         explanation: "Keep one subject, Mia, and connect the two actions with and. Do not create two independent clauses."
       }
-    ]
+,
+    "weekly-04": [
+      {
+        id: "w04-q01", unitId: "sentence-foundation", lessonIndex: 4, format: "multiple_choice",
+        prompt: "In “Where are the keys?”, which words are the Subject?",
+        options: ["Where", "are", "the keys"],
+        answer: 2,
+        explanation: "The keys is the Subject. In this question, the verb are comes before the Subject, so the first word is not automatically the Subject."
+      },
+      {
+        id: "w04-q02", unitId: "sentence-foundation", lessonIndex: 4, format: "multiple_choice",
+        prompt: "In “Why did the baby cry?”, which words are the Subject?",
+        options: ["Why", "did", "the baby"],
+        answer: 2,
+        explanation: "The baby is the Subject. Did is a helping verb placed before the Subject in this question; cry is the main verb."
+      },
+      {
+        id: "w04-q03", unitId: "sentence-foundation", lessonIndex: 4, format: "multiple_choice",
+        prompt: "In “There are three books on the table.”, what is the true Subject?",
+        options: ["There", "are", "three books"],
+        answer: 2,
+        explanation: "There introduces the sentence pattern. Three books is the Subject and determines the plural verb are."
+      },
+      {
+        id: "w04-q04", unitId: "sentence-foundation", lessonIndex: 4, format: "multiple_choice",
+        prompt: "In “Here comes the bus.”, which words are the Subject?",
+        options: ["Here", "comes", "the bus"],
+        answer: 2,
+        explanation: "The bus is the Subject. Here comes is an inverted pattern; the Subject follows the verb."
+      },
+      {
+        id: "w04-q05", unitId: "sentence-foundation", lessonIndex: 4, format: "short_answer",
+        prompt: "In “Where are the keys?”, write the verb that appears before the Subject.",
+        acceptedAnswers: ["are"],
+        placeholder: "Write the verb",
+        explanation: "Are is the verb. The Subject, the keys, follows it in this question."
+      },
+      {
+        id: "w04-q06", unitId: "sentence-foundation", lessonIndex: 4, format: "short_answer",
+        prompt: "In “There were two letters in the mailbox.”, write the true Subject. Do not write There.",
+        acceptedAnswers: ["two letters"],
+        placeholder: "Write the Subject",
+        explanation: "Two letters is the true Subject. There is an introductory word in this pattern."
+      },
+      {
+        id: "w04-q07", unitId: "sentence-foundation", lessonIndex: 4, format: "editing",
+        prompt: "Rewrite this statement as a yes-or-no question: “The keys are under the table.”",
+        acceptedAnswers: ["Are the keys under the table?"],
+        placeholder: "Rewrite the sentence as a question",
+        explanation: "Move are before the Subject the keys and add a question mark."
+      },
+      {
+        id: "w04-q08", unitId: "sentence-foundation", lessonIndex: 4, format: "editing",
+        prompt: "Rewrite this statement as a yes-or-no question, keeping the introductory word There: “There are two letters in the mailbox.”",
+        acceptedAnswers: ["Are there two letters in the mailbox?"],
+        placeholder: "Rewrite the sentence as a question",
+        explanation: "Move are before there to form the question. Two letters remains the true Subject."
+      }
+    ],
+    "weekly-05": [
+      {
+        id: "w05-q01", unitId: "clauses-sentences", lessonIndex: 0, format: "multiple_choice",
+        prompt: "In “The dog barked when the door opened.”, which part can stand alone as a complete sentence?",
+        options: ["The dog barked", "when the door opened", "when the door"],
+        answer: 0,
+        explanation: "The dog barked is an Independent Clause. When the door opened has its own Subject and Predicate, but when makes it dependent."
+      },
+      {
+        id: "w05-q02", unitId: "clauses-sentences", lessonIndex: 1, format: "multiple_choice",
+        prompt: "Which group of words is a Dependent Clause?",
+        options: ["the team practiced indoors", "While the rain fell", "my sister baked cookies"],
+        answer: 1,
+        explanation: "While introduces a time relationship and makes the clause dependent on a main clause."
+      },
+      {
+        id: "w05-q03", unitId: "clauses-sentences", lessonIndex: 1, format: "multiple_choice",
+        prompt: "“Because the lights went out.” is which kind of clause?",
+        options: ["Independent Clause", "Dependent Clause", "It is not a clause because it has no verb"],
+        answer: 1,
+        explanation: "The lights is the Subject and went out is the Predicate. Because makes the clause dependent."
+      },
+      {
+        id: "w05-q04", unitId: "clauses-sentences", lessonIndex: 1, format: "multiple_choice",
+        prompt: "Which word commonly introduces a Dependent Clause?",
+        options: ["because", "and", "therefore"],
+        answer: 0,
+        explanation: "Because is a subordinating conjunction. And is coordinating; therefore is a conjunctive adverb."
+      },
+      {
+        id: "w05-q05", unitId: "clauses-sentences", lessonIndex: 1, format: "short_answer",
+        prompt: "In “We stayed inside because the wind was strong.”, write the Independent Clause.",
+        acceptedAnswers: ["we stayed inside"],
+        placeholder: "Write the Independent Clause",
+        explanation: "We stayed inside can stand alone as a complete thought."
+      },
+      {
+        id: "w05-q06", unitId: "clauses-sentences", lessonIndex: 1, format: "short_answer",
+        prompt: "In “We stayed inside because the wind was strong.”, write the Dependent Clause.",
+        acceptedAnswers: ["because the wind was strong"],
+        placeholder: "Write the Dependent Clause",
+        explanation: "Because the wind was strong contains a Subject and Predicate, but because makes it dependent."
+      },
+      {
+        id: "w05-q07", unitId: "clauses-sentences", lessonIndex: 1, format: "editing",
+        prompt: "Complete the sentence using exactly the words “the driver slowed down”: “Although the road was wet, ...”",
+        acceptedAnswers: ["Although the road was wet, the driver slowed down."],
+        placeholder: "Write the complete sentence",
+        explanation: "Although the road was wet is dependent. The driver slowed down supplies the Independent Clause."
+      },
+      {
+        id: "w05-q08", unitId: "clauses-sentences", lessonIndex: 1, format: "editing",
+        prompt: "Complete the sentence using exactly the words “everyone stood up”: “When the movie ended, ...”",
+        acceptedAnswers: ["When the movie ended, everyone stood up."],
+        placeholder: "Write the complete sentence",
+        explanation: "When the movie ended is dependent. Everyone stood up completes the thought with an Independent Clause."
+      }
+    ],
+    "weekly-06": [
+      {
+        id: "w06-q01", unitId: "clauses-sentences", lessonIndex: 2, format: "multiple_choice",
+        prompt: "What kind of sentence is “Mia and Leo packed lunch.”?",
+        options: ["Simple", "Compound", "Complex"],
+        answer: 0,
+        explanation: "It has one Independent Clause. A Compound Subject does not automatically make a Compound Sentence."
+      },
+      {
+        id: "w06-q02", unitId: "clauses-sentences", lessonIndex: 2, format: "multiple_choice",
+        prompt: "What kind of sentence is “Mia packed lunch, and Leo filled the bottles.”?",
+        options: ["Simple", "Compound", "Complex"],
+        answer: 1,
+        explanation: "It contains two Independent Clauses joined by the coordinating conjunction and."
+      },
+      {
+        id: "w06-q03", unitId: "clauses-sentences", lessonIndex: 2, format: "multiple_choice",
+        prompt: "What kind of sentence is “Mia packed lunch because the trip was long.”?",
+        options: ["Simple", "Compound", "Complex"],
+        answer: 2,
+        explanation: "It contains one Independent Clause and one Dependent Clause introduced by because."
+      },
+      {
+        id: "w06-q04", unitId: "clauses-sentences", lessonIndex: 2, format: "multiple_choice",
+        prompt: "Why is “The puppy slept and dreamed.” still a Simple Sentence?",
+        options: ["It has one Independent Clause with a Compound Predicate.", "It has two Independent Clauses.", "It has one Dependent Clause."],
+        answer: 0,
+        explanation: "The same Subject, the puppy, performs two actions. Slept and dreamed form a Compound Predicate, not two clauses."
+      },
+      {
+        id: "w06-q05", unitId: "clauses-sentences", lessonIndex: 2, format: "short_answer",
+        prompt: "Classify this sentence: “The puppy slept while the children played.” Write Simple, Compound, or Complex.",
+        acceptedAnswers: ["complex", "complex sentence"],
+        placeholder: "Write the sentence type",
+        explanation: "The puppy slept is Independent. While the children played is Dependent. One Independent plus one Dependent Clause makes a Complex Sentence."
+      },
+      {
+        id: "w06-q06", unitId: "clauses-sentences", lessonIndex: 2, format: "short_answer",
+        prompt: "How many Independent Clauses are in “The rain stopped, so we went outside.”? Write the number as a word.",
+        acceptedAnswers: ["two"],
+        placeholder: "Write the number",
+        explanation: "The rain stopped and we went outside can each stand alone. They are two Independent Clauses."
+      },
+      {
+        id: "w06-q07", unitId: "clauses-sentences", lessonIndex: 2, format: "editing",
+        prompt: "Repair this run-on by joining the two Independent Clauses with comma + and: “The sun set the stars appeared.”",
+        acceptedAnswers: ["The sun set, and the stars appeared."],
+        placeholder: "Write the corrected sentence",
+        explanation: "The sun set and the stars appeared are two Independent Clauses. Use a comma before the coordinating conjunction and."
+      },
+      {
+        id: "w06-q08", unitId: "clauses-sentences", lessonIndex: 2, format: "editing",
+        prompt: "Combine these ideas into one Complex Sentence using because: “The team stayed indoors. The rain was heavy.”",
+        acceptedAnswers: ["The team stayed indoors because the rain was heavy."],
+        placeholder: "Write one Complex Sentence",
+        explanation: "The team stayed indoors is the Independent Clause. Because the rain was heavy is the Dependent Clause."
+      }
+    ]    ]
   },
   biweeklyTests: {}
 };
