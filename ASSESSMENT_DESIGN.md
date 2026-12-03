@@ -15,17 +15,17 @@ A checkpoint is a diagnostic, not a grade and not proof of full mastery.
 
 ## 2. Current implementation
 
-The file **assessments.js** contains **47 independently authored checkpoint questions** across all 12 active learning paths (3–5 questions per path).
+The file **assessments.js** contains **47 independently authored checkpoint questions** across all 12 active learning paths (3–5 questions per path). These remain short diagnostic checks attached to the learning paths.
 
-Each question has:
+The separate **formal-assessments.js** bank currently contains **25 independently authored questions** for the first three weekly quizzes: 8 for Week 1, 8 for Week 2, and 9 for Week 3. The formal sessions support:
 
-- `id`: stable question identifier.
-- `lessonIndex`: lesson whose concept the question checks.
-- `prompt`: question shown to the learner.
-- `options` and `answer`: multiple-choice options and zero-based correct answer index.
-- `explanation`: why the answer is correct.
+- **Multiple choice:** one keyed option.
+- **Short answer:** constrained term or phrase with normalized case / whitespace matching.
+- **Editing:** a specific sentence transformation with an explicit accepted answer.
 
-The learner submits a whole path checkpoint. Correct answers and explanations are revealed after submission. Incorrect answers are added to the review queue.
+Each item has a stable ID, source lesson, prompt, response format, answer key, explanation, and a scope mapping in **scope-coverage.js**. The learner-facing session saves attempts locally, scores responses, updates linked skill evidence, and adds incorrect items to the spaced-review queue. Written-response review is supported as well as multiple-choice review.
+
+Editing questions are deliberately constrained so that the automatic answer key does not claim to judge every possible free-form sentence. A grammatically valid alternative not listed in the accepted answer set may still be marked for review; the learner should compare it with the explanation rather than treating the automated mark as an absolute judgment.
 
 The **assessment-engine.js** module maps checkpoint question IDs to the exact scope items listed in **scope-coverage.js**. Every checkpoint answer and every spaced-review answer updates the linked skill evidence. The assessment center displays observed, developing, needs-review, secure, and not-yet-assessed states. A skill is marked secure only after at least three distinct question IDs, at least 80% accuracy across those distinct items, and two consecutive correct answers to different questions. Repeating the same item during spaced review counts as retrieval practice but cannot by itself establish independent mastery. One correct answer is treated as an initial observation, not mastery. Scope items without linked questions remain explicitly unassessed.
 
@@ -68,7 +68,9 @@ The blueprint defines:
 - Cumulative coverage, varied response formats, skill-level feedback, and traceable item metadata.
 - Proposed mastery bands for instructional use only, not official Abeka grading thresholds.
 
-The deterministic scope-based assembly function and readiness dashboard are implemented. They count distinct mapped questions and refuse to mark a form ready until the target pool size is met. They also enforce the required response formats (for example, a diagramming or writing task); having eight multiple-choice questions alone is not enough. The current 47-question checkpoint bank is multiple-choice only, so no weekly quiz or biweekly test is yet formally ready. The weekly quizzes and biweekly tests are **not yet populated to their required sizes or available as learner test sessions**. Do not present the blueprint or readiness dashboard as a completed assessment bank.
+The deterministic scope-based assembly function and readiness dashboard are implemented. Each weekly quiz reads only its own item bank; cumulative tests read their separate test bank. Readiness requires both the target number of distinct questions and every required response format.
+
+Current status: **3 of 37 weekly quizzes are ready and available as learner sessions; 0 of 14 cumulative tests are ready.** The first three weekly banks contain 25 questions total and use multiple choice, short answer, and constrained editing. The remaining 34 weekly banks and all 14 cumulative test banks still need authored items. Do not present the blueprint or readiness dashboard as a completed assessment program.
 
 ## 6. Data integrity rules
 
@@ -81,17 +83,20 @@ The automated validator checks:
 5. Every active path is represented in the scope coverage matrix.
 6. Every coverage reference points to a valid path, lesson, or question.
 7. The application JavaScript parses successfully.
-8. `index.html` loads the assessment bank before `app.js`.
+8. `index.html` loads the checkpoint bank, scope map, assessment plan, formal bank, and engine before `app.js`.
+9. Every formal question has a unique ID, valid source lesson, supported response format, answer key, and scope mapping.
+10. The first three weekly quizzes assemble to their exact target counts and support all required formats.
+11. Runtime tests cover formal quiz scoring, persistence, scope evidence, and written-response review.
 
 ## 7. Current limitations
 
 Not yet implemented:
 
-- The full bank of 37 weekly quizzes and 14 biweekly tests, with sufficient tagged items for every scheduled assessment.
+- The remaining 34 weekly quiz banks and all 14 biweekly test banks, with sufficient tagged items for every scheduled assessment.
 - Larger question pools and calibrated equivalent forms.
 - Randomized but reproducible assessment forms.
 - Comprehensive cross-path tests and explicit coverage weighting.
-- Short-answer, sentence analysis, diagramming, and writing-response scoring.
+- Diagramming and writing-response scoring; the current short-answer and editing support is limited to constrained accepted-answer sets.
 - A complete Book Report portfolio workflow for five reports.
 - A complete Library Research Essay workflow and rubric.
 - Teacher / parent review, exports, learner accounts, and cross-device synchronization.
@@ -99,13 +104,12 @@ Not yet implemented:
 
 ## 8. Next build sequence
 
-1. Turn the proposed 37-week and 14-test blueprint into machine-readable assessment slots.
-2. Expand checkpoint concepts into tagged item pools with equivalent variants.
-3. Link every item to exact scope-coverage IDs and source lessons.
-4. Implement quiz and test sessions with saved attempts, scoring, and skill diagnosis.
-5. Add written-response tasks, sentence diagramming, and analytic rubrics.
-6. Build the five-report portfolio and the research essay workflow.
-7. Add learner-facing history, progress trends, and export / backup.
+1. Complete Weeks 4–6 with independent multi-format item banks and learner sessions.
+2. Build the first separate cumulative test bank; do not count reused weekly questions as independent test items.
+3. Continue in three-week blocks, adding item variants and exact scope mappings.
+4. Add sentence diagramming and rubric-scored writing responses where the curriculum requires constructed work.
+5. Build the five-report portfolio and the research essay workflow.
+6. Add learner-facing history, progress trends, and export / backup.
 
 The current skill diagnostic only covers scope items that already have linked checkpoint questions. It does not claim that all official scope requirements have been assessed. The weekly and biweekly blueprint remains a plan until its tagged item pools and sessions are implemented.
 
