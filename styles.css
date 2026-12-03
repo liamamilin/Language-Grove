@@ -106,3 +106,16 @@
 .toy-result.good{background:#dfead7;color:#466344}
 .toy-hint{display:block;color:#798275;font-size:10px;margin-top:10px}
 @media(max-width:600px){.toy-options{grid-template-columns:1fr}.toy-card{padding:16px}}
+
+
+.diagram-card{margin:24px 0;padding:20px;border:1px solid var(--line);border-radius:14px;background:#fbfaf4}
+.diagram-flow{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:12px;align-items:center;margin:16px 0}
+.diagram-clause{padding:13px;border:1px solid #d7dfcc;background:#eef1e6;border-radius:10px;min-width:0}
+.diagram-clause small{display:block;font:10px "DM Mono",monospace;color:var(--green);margin-bottom:10px}
+.diagram-clause div{display:flex;flex-direction:column;gap:3px;padding:7px 0;border-top:1px solid #d9dfd0}
+.diagram-clause span,.diagram-link span{font-size:9px;text-transform:uppercase;letter-spacing:.8px;color:#84907e}
+.diagram-clause strong{font-size:12px;line-height:1.5;overflow-wrap:anywhere}
+.diagram-link{display:flex;flex-direction:column;align-items:center;gap:5px}
+.diagram-link strong{font:700 17px "DM Sans",sans-serif;color:var(--coral)}
+.diagram-card>p{font-size:11px;line-height:1.7;color:var(--muted);margin:8px 0 0}
+@media(max-width:600px){.diagram-flow{grid-template-columns:1fr;gap:8px}.diagram-link{flex-direction:row;justify-content:center}.diagram-link span{font-size:9px}}
