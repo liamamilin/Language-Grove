@@ -131,7 +131,7 @@ check(assessmentEngine.buildReport(legacySkillProbe).items.find(item => item.id 
 
 const coverageIds = new Set();
 const referencedUnits = new Set();
-const knownQuestionIds = new Set(Object.values(assessments?.checkpoints || {}).flat().map((question) => question.id));
+const knownQuestionIds = new Set([...Object.values(assessments?.checkpoints || {}).flat().map((question) => question.id), ...formalQuestionIds]);
 const coverageStatuses = new Set(["mapped_pending_review", "formal_assessment_pending", "portfolio_pending"]);
 for (const item of scopeCoverage?.items || []) {
   check(Boolean(item.id && item.area && item.scope), "Scope coverage item is missing metadata");
@@ -146,14 +146,14 @@ for (const item of scopeCoverage?.items || []) {
     referencedUnits.add(unitId);
   }
   for (const questionId of item.questions || []) {
-    check(knownQuestionIds.has(questionId), item.id + " references an unknown checkpoint question: " + questionId);
+    check(knownQuestionIds.has(questionId), item.id + " references an unknown checkpoint or formal question: " + questionId);
   }
 }
 for (const unit of course.units.filter((candidate) => candidate.status === "active")) {
   check(referencedUnits.has(unit.id), "Active path is missing from the scope coverage matrix: " + unit.id);
 }
 for (const questionId of knownQuestionIds) {
-  check(scopeCoverage.items.some((item) => (item.questions || []).includes(questionId)), "Checkpoint question is not mapped to an official scope item: " + questionId);
+  check(scopeCoverage.items.some((item) => (item.questions || []).includes(questionId)), "Question is not mapped to an official scope item: " + questionId);
 }
 try {
   new vm.Script(read("app.js"), { filename: "app.js" });
@@ -165,8 +165,10 @@ try {
   const memory = { "language-grove-progress-v1": JSON.stringify({ "sentence-foundation": true }) };
   const appNode = {
     innerHTML: "",
-    clickHandler: null,
-    addEventListener(type, handler) { if (type === "click") this.clickHandler = handler; }
+    handlers: {},
+    submitButton: {disabled:true},
+    addEventListener(type, handler) { this.handlers[type] = handler; },
+    querySelector() { return this.submitButton; }
   };
   const runtimeContext = {
     window: { ...context.window, scrollTo() {} },
@@ -177,7 +179,8 @@ try {
     }
   };
   vm.runInNewContext(read("app.js"), runtimeContext, { filename: "app.js" });
-  const click = (dataset) => appNode.clickHandler({ target: { closest() { return { dataset }; } } });
+  const click = (dataset) => appNode.handlers.click({ target: { closest() { return { dataset }; } } });
+  const input = (dataset, value) => appNode.handlers.input({ target: { dataset, value } });
   check(appNode.innerHTML.includes("测验与复习"), "Assessment center entry point did not render");
   click({ action: "assessment-center" });
   check(appNode.innerHTML.includes("37 周测验与 14 次阶段测试"), "Assessment program readiness dashboard did not render");
@@ -206,6 +209,19 @@ try {
   const reviewedScopeId = assessmentEngine.scopeIdsForQuestion(firstWrong.questionId)[0];
   const afterReviewState = JSON.parse(memory["language-grove-learning-v2"]);
   check(afterReviewState.skillStats[reviewedScopeId].attempts >= 2, "Spaced review did not add new skill-level evidence");
+  click({ action: "assessment-center" });
+  check(appNode.innerHTML.includes("第一阶段正式周测") && appNode.innerHTML.includes("8 / 8 道题已备妥"), "Formal weekly quiz launch cards did not render");
+  click({ action: "formal-quiz:weekly-01" });
+  check(appNode.innerHTML.includes("WEEKLY QUIZ") && appNode.innerHTML.includes("提交正式周测"), "Formal weekly quiz session did not render");
+  const firstWeek = assessmentEngine.assembleAssessment(assessmentProgram.weeklyQuizzes[0].scopeIds, {}, assessmentProgram.weeklyQuizzes[0].questionTarget, "weekly-01", assessmentProgram.weeklyQuizzes[0].requiredFormats, formalAssessments, ["weekly-01"]);
+  for (const question of firstWeek.questions) {
+    if (question.format === "multiple_choice") click({ formalQuestion: question.id, formalOption: String(question.answer) });
+    else input({ formalAnswer: question.id }, question.acceptedAnswers[0]);
+  }
+  click({ action: "submit-formal-quiz" });
+  const afterFormalQuiz = JSON.parse(memory["language-grove-learning-v2"]);
+  check(afterFormalQuiz.formalQuizResults.length === 1 && afterFormalQuiz.formalQuizResults[0].score === 8 && afterFormalQuiz.formalQuizResults[0].total === 8, "Formal Week 1 quiz did not score and persist all response formats");
+  check(afterFormalQuiz.skillStats["sentences.core"].distinctQuestionCount >= 8, "Formal quiz responses did not update scope-level evidence");
 } catch (error) {
   errors.push("Assessment runtime smoke test failed: " + error.message);
 }
@@ -254,8 +270,8 @@ for (const unit of course.units) {
 }
 
 const html = read("index.html");
-check(html.indexOf("./scope-coverage.js") < html.indexOf("./assessment-program.js") && html.indexOf("./assessment-program.js") < html.indexOf("./assessment-engine.js") && html.indexOf("./assessment-engine.js") < html.indexOf("./app.js"), "index.html must load scope coverage, assessment plan, and engine before app.js");
-for (const asset of ["curriculum.js", "assessments.js", "scope-coverage.js", "assessment-program.js", "assessment-engine.js", "app.js", "styles.css"]) {
+check(html.indexOf("./scope-coverage.js") < html.indexOf("./assessment-program.js") && html.indexOf("./assessment-program.js") < html.indexOf("./formal-assessments.js") && html.indexOf("./formal-assessments.js") < html.indexOf("./assessment-engine.js") && html.indexOf("./assessment-engine.js") < html.indexOf("./app.js"), "index.html must load scope coverage, assessment plan, formal bank, and engine before app.js");
+for (const asset of ["curriculum.js", "assessments.js", "scope-coverage.js", "assessment-program.js", "formal-assessments.js", "assessment-engine.js", "app.js", "styles.css"]) {
   check(html.includes("./" + asset), "index.html does not load " + asset);
   check(fs.existsSync(path.join(root, asset)), "Missing referenced asset " + asset);
 }
