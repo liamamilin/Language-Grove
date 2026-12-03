@@ -129,6 +129,15 @@ window.LG_COURSE = {
       lessons: [
         {
           title: "一句话里，可能藏着几组主谓关系",
+          toy: {
+            title: "分句扫描仪",
+            instruction: "扫描这句话，点出能够独立表达一个完整判断的那一段。",
+            sentence: "The dog barked when the door opened.",
+            options: ["The dog barked", "when the door opened", "when the door"],
+            answer: 0,
+            success: "扫描成功。The dog barked 有自己的主语和谓语，也能独立表达完整意思。",
+            failure: "这部分虽然包含主语和谓语，但 when 让它依附于另一部分。再检查哪一段可以独立站立。"
+          },
           question: "The dog barked when the door opened. 这句话里，为什么能找到两组“谁 + 做什么”？",
           explanation: "我们已经知道，一个句子可以先找 Subject 和 Predicate。但更长的句子可能包含不止一组主谓关系。包含主语和谓语的一组词叫 Clause（分句）。注意：Clause 只是结构单位，不代表它一定能独立成为完整句子。先把句子拆成几组主谓关系，再判断每一组与其他部分的关系。",
           examples: [
@@ -175,6 +184,15 @@ window.LG_COURSE = {
         },
         {
           title: "简单句、并列句、复合句，差别在哪里？",
+          toy: {
+            title: "句子分类投递站",
+            instruction: "把这句话投递到正确的结构箱。不要数单词，要看 Clause 的组合。",
+            sentence: "The puppy slept while the children played.",
+            options: ["Simple Sentence", "Compound Sentence", "Complex Sentence"],
+            answer: 2,
+            success: "投递正确。一个 Independent Clause 加一个 Dependent Clause，组成 Complex Sentence。",
+            failure: "先找主谓关系，再判断哪一组能独立成句。while 引出的部分是从属分句。"
+          },
           question: "句子长短能决定它属于哪一种结构吗？",
           explanation: "分类时不要数单词，而要数 Clause 的种类和组合方式。Simple Sentence 只有一个 Independent Clause；Compound Sentence 至少包含两个 Independent Clauses；Complex Sentence 包含一个 Independent Clause 和至少一个 Dependent Clause。一个简单句即使有并列主语或并列谓语，也仍然可能只有一个 Independent Clause。",
           examples: [
@@ -222,6 +240,15 @@ window.LG_COURSE = {
         },
         {
           title: "Run-on：两个完整句子不能随便挤在一起",
+          toy: {
+            title: "句子急诊室",
+            instruction: "病人送来一句话：两个完整句子发生了追尾。请选择正确的急救方案。",
+            sentence: "The bell rang, the students ran.",
+            options: ["The bell rang the students ran.", "The bell rang, and the students ran.", "The bell rang, the students ran."],
+            answer: 1,
+            success: "抢救成功。逗号 + and 正确连接了两个 Independent Clauses。句子恢复通畅。",
+            failure: "这仍然是句子追尾：要么缺少连接标记，要么只用逗号连接了两个完整句子。"
+          },
           question: "The rain stopped, we went outside. 为什么这句话仍然有问题？",
           explanation: "Run-on Sentence 是两个或多个 Independent Clauses 没有用正确方式连接。常见两种：Fused Sentence（两个独立分句直接挨在一起，中间没有合适标点或连接词）；Comma Splice（只用逗号连接两个独立分句）。修复方法包括：拆成两个句子；用分号连接；或在逗号后加合适的并列连词。若使用 however、therefore 等连接副词，通常用分号结束前一分句，并在连接副词后加逗号。",
           examples: [
