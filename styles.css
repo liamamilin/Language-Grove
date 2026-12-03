@@ -90,3 +90,19 @@
 .planned-topics{columns:2;column-gap:30px;padding-left:20px}
 .planned-topics li{font-size:13px;line-height:1.8;padding:3px 0;break-inside:avoid}
 @media(max-width:760px){.portal-hero{grid-template-columns:1fr;gap:22px}.unit-grid{grid-template-columns:1fr}.scope-item ul{columns:1}.section-heading{align-items:start}.unit-card{min-height:unset}.seed-banner{padding:23px}.unit-footer{flex-wrap:wrap}.planned-topics{columns:1}}
+
+
+/* Small interactive learning toys */
+.toy-card{margin:24px 0;padding:20px;border:1px solid #d8dfcc;background:#eef1e6;border-radius:15px}
+.toy-card h3{font-size:18px;margin:9px 0}
+.toy-card>p{font-size:12px;line-height:1.8;color:#697567;margin:0 0 13px}
+.toy-sentence{font:600 15px/1.7 "DM Sans","Noto Sans SC",sans-serif;background:#fffdf7;border:1px solid #dfe3d8;border-radius:10px;padding:13px 15px;margin:12px 0}
+.toy-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.toy-option{border:1px solid #d6ddca;background:#fbfbf6;color:#354538;border-radius:9px;padding:11px 12px;text-align:left;font:500 12px/1.6 "DM Sans","Noto Sans SC",sans-serif;cursor:pointer;transition:background .15s,border-color .15s}
+.toy-option:hover{border-color:#819878;background:#f5f8ee}
+.toy-option.is-correct{border-color:#6c966b;background:#dfead7}
+.toy-option.is-wrong{border-color:#d98d73;background:#fff0e9}
+.toy-result{font-size:12px;line-height:1.8;padding:12px 14px;margin-top:12px;border-radius:9px;background:#fff0e9;color:#895b4d}
+.toy-result.good{background:#dfead7;color:#466344}
+.toy-hint{display:block;color:#798275;font-size:10px;margin-top:10px}
+@media(max-width:600px){.toy-options{grid-template-columns:1fr}.toy-card{padding:16px}}
