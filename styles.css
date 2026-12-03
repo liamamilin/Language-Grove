@@ -237,3 +237,21 @@
 .skill-footnote{font-size:10px;line-height:1.8;color:var(--muted);margin:15px 0 0}
 @media(max-width:760px){.skill-summary{grid-template-columns:repeat(2,minmax(0,1fr))}.skill-report{padding:19px}}
 @media(max-width:480px){.skill-row{align-items:flex-start;flex-direction:column;gap:7px}}
+
+
+/* Weekly and cumulative assessment readiness */
+.program-readiness{margin:38px 0 46px;padding:25px;background:#f7f6ef;border:1px solid var(--line);border-radius:16px}
+.program-readiness>.section-heading{margin-bottom:18px}
+.program-readiness>.section-heading h2{font-size:22px;margin:8px 0}
+.program-readiness>.section-heading p{font-size:12px;line-height:1.8;color:var(--muted);max-width:720px;margin:0}
+.plan-details{margin-top:13px;padding:14px 0;border-top:1px solid var(--line)}
+.plan-details summary{cursor:pointer;font-size:11px;font-weight:600;color:var(--green-dark)}
+.plan-list{display:grid;gap:0;margin-top:10px}
+.plan-row{display:flex;justify-content:space-between;align-items:center;gap:15px;padding:12px 3px;border-top:1px solid var(--line)}
+.plan-row>div{min-width:0;display:grid;gap:4px}
+.plan-row strong{font-size:11px;line-height:1.5}
+.plan-row small{font-size:10px;color:var(--muted);line-height:1.5}
+.plan-status{flex:none;font-size:10px;padding:5px 9px;border-radius:20px;background:#f4efdc;color:#816d32}
+.plan-status.ready{background:#dfeadd;color:#355c3b}
+@media(max-width:760px){.program-readiness{padding:19px}}
+@media(max-width:480px){.plan-row{align-items:flex-start;flex-direction:column;gap:7px}}
