@@ -467,10 +467,210 @@ window.LG_COURSE = {
       number: "04",
       title: "词语在句子里分别承担什么工作？",
       question: "为什么同一个词换一个句子，就可能承担不同的语法角色？",
-      reason: "理解句子成分后，需要把词语自身的类别与它在句子中承担的功能联系起来，才能识别和组织更复杂的表达。",
-      status: "planned",
-      lessonCount: 8,
-      topics: ["Noun", "Pronoun", "Verb", "Adjective", "Adverb", "Preposition", "Conjunction", "Interjection", "Parts of Speech Diagramming"]
+      reason: "理解句子成分后，需要把词语自身的类别与它在句子中承担的功能联系起来，才能识别和组织更复杂的表达。先建立八大词类的识别地图，后续再深入每一类的变化规则和句子功能。",
+      status: "active",
+      lessonCount: 9,
+      topics: ["Parts of Speech", "Noun", "Pronoun", "Verb", "Adjective", "Adverb", "Preposition", "Conjunction", "Interjection"],
+      lessons: [
+        {
+          title: "词类是词语的固定身份，还是它在句子里的工作？",
+          question: "light 为什么既可以是名词，也可以是形容词，还可以是动词？",
+          explanation: "我们已经看到，一个词在句子里会承担不同的成分工作。现在再向下看：词语本身也有类别。Parts of Speech（词类）是根据词语在具体句子中的意义和语法功能来判断的。不要只背一张词表，也不要认为一个拼写永远只属于一种词类。先看它在当前句子里做什么，再判断类别。",
+          examples: [
+            { label: "Noun", text: "The light is bright.", note: "light 是被谈论的事物，作名词。" },
+            { label: "Adjective", text: "She carried a light bag.", note: "light 描述 bag 的重量，作形容词。" },
+            { label: "Verb", text: "Please light the candle.", note: "light 表示点燃这个动作，作动词。" }
+          ],
+          misconception: "词类不是单纯按单词拼写决定的。light 在三个句子里拼写相同，但承担的工作不同。",
+          toy: {
+            title: "词类变装间",
+            instruction: "同一个词换了句子，就换了工作。判断 light 在每句话里的身份。",
+            sentence: "The light is bright. / She carried a light bag. / Please light the candle.",
+            options: ["名词 → 形容词 → 动词", "动词 → 名词 → 形容词", "形容词 → 动词 → 名词"],
+            answer: 0,
+            success: "变装识别成功。词类看它在句子里的工作，不看拼写是否变化。",
+            failure: "逐句看：第一句 light 是事物，第二句描述 bag，第三句表示点燃。"
+          },
+          practice: {
+            prompt: "在 We watched the play. 和 The children play outside. 中，play 的词类分别是什么？",
+            options: ["动词、名词", "名词、动词", "形容词、动词"],
+            answer: 1,
+            feedback: ["顺序反了。第一句 the play 是被观看的事物；第二句 play 表示动作。", "正确。第一句 play 是名词；第二句 play 是动词。", "play 在这两个句子里都不是形容词。"],
+            transfer: "分析 clean 在 Keep your room clean. 与 Please clean your room. 中的词类。",
+            transferAnswer: "第一句 clean 描述 room，是形容词；第二句 clean 表示动作，是动词。"
+          }
+        },
+        {
+          title: "名词：我们给人、地点、事物和想法命名",
+          question: "为什么 scientist、Paris、honesty 都可以是 Noun？",
+          explanation: "Noun（名词）为人、地点、事物或观念命名。它不一定是能摸到的东西：honesty、hope、freedom 这样的抽象概念也可以是名词。名词在句子中可以承担不同成分，例如作 Subject、Direct Object、Indirect Object 或 Object of Preposition；词类和句子成分是两个不同层次。",
+          examples: [
+            { label: "Person", text: "The scientist smiled.", note: "scientist 是名词，作 Subject。" },
+            { label: "Place", text: "We visited Paris.", note: "Paris 是专有名词，作 Direct Object。" },
+            { label: "Abstract idea", text: "Honesty matters.", note: "honesty 是抽象名词，作 Subject。" }
+          ],
+          misconception: "名词不等于“看得见、摸得着的物品”。想法、品质、情绪和状态也可以被当作概念命名。",
+          practice: {
+            prompt: "Which word is an abstract noun in the sentence? Her kindness encouraged the team.",
+            options: ["Her", "kindness", "encouraged"],
+            answer: 1,
+            feedback: ["Her 在这里限定 kindness，不是抽象名词。", "正确。kindness 为一种品质命名，是抽象名词。", "encouraged 是动词，表示动作。"],
+            transfer: "在 Freedom matters to everyone. 中，哪个词是抽象名词？",
+            transferAnswer: "Freedom。它为一种抽象概念命名。"
+          }
+        },
+        {
+          title: "代词：怎样避免反复说同一个名字？",
+          question: "Maya found Maya's notebook. Maya put the notebook in Maya's bag. 怎样让表达更自然？",
+          explanation: "Pronoun（代词）可以代替名词，或指向语境中已经出现的人和事物。被代词指向的名词叫 Antecedent（先行词）。例如 She 指向 Maya，it 指向 notebook。代词能减少重复，但必须让读者清楚知道它指向谁或什么。后续课程还会学习代词的主格、宾格和所有格。",
+          examples: [
+            { label: "重复表达", text: "Maya found Maya's notebook.", note: "同一个名字重复出现，表达显得笨重。" },
+            { label: "使用代词", text: "Maya found her notebook.", note: "her 是代词形式，指向 Maya。" },
+            { label: "先行词关系", text: "Maya found her notebook. She put it in her bag.", note: "She → Maya；it → notebook；her → Maya。" }
+          ],
+          misconception: "代词不是随便替换一个名词就结束了。读者必须能判断它指向哪个先行词；指代不清会产生歧义。",
+          practice: {
+            prompt: "Maya dropped the glass, and it broke. 代词 it 指向什么？",
+            options: ["Maya", "the glass", "the floor"],
+            answer: 1,
+            feedback: ["Maya 是人，不是被打碎的东西。", "正确。it 指向前面提到的 the glass。", "句子没有提到 the floor。"],
+            transfer: "把 The boys found the ball. The boys carried the ball home. 改得更自然，并确保代词指向清楚。",
+            transferAnswer: "The boys found the ball. They carried it home. They 指向 the boys；it 指向 the ball。"
+          }
+        },
+        {
+          title: "动词：句子怎样表达动作、状态和时间？",
+          question: "为什么 is、runs、has finished 都可能是 Verb？",
+          explanation: "Verb（动词）是句子谓语的核心。它可以表达动作，也可以表达存在或状态；有时还需要 Helping Verb（助动词）与主要动词一起构成 Verb Phrase。Action Verb 表示动作，State-of-being / Linking Verb 表示存在、状态或连接关系。动词的时态和形式会在后续路径中系统学习。",
+          examples: [
+            { label: "Action Verb", text: "The horse runs.", note: "runs 表示动作。" },
+            { label: "State-of-being / Linking Verb", text: "The horse is calm.", note: "is 连接主语与描述状态的形容词。" },
+            { label: "Helping + Main Verb", text: "The horse has finished.", note: "has 帮助主要动词 finished 构成动词短语。" }
+          ],
+          misconception: "动词不只表示可见动作。is、are、was 等也可以承担谓语核心；has、will、can 等还可能作为助动词。",
+          practice: {
+            prompt: "在 The birds have returned. 中，哪个词组共同构成 Verb Phrase？",
+            options: ["The birds", "have returned", "returned"],
+            answer: 1,
+            feedback: ["这是 Subject。", "正确。have 是 Helping Verb，returned 是 Main Verb。", "returned 是主要动词，但没有包含助动词 have。"],
+            transfer: "在 The children will sing tomorrow. 中，Verb Phrase 是什么？",
+            transferAnswer: "will sing。will 是 Helping Verb，sing 是 Main Verb。"
+          }
+        },
+        {
+          title: "形容词：怎样让名词更具体？",
+          question: "在 three red balloons 中，three 和 red 分别给读者增加了什么信息？",
+          explanation: "Adjective（形容词）修饰名词或代词，帮助读者知道是哪一个、多少个、什么样的。它可以表示性质、颜色、数量、顺序或所属关系。形容词也可能出现在 Linking Verb 后面，直接描述主语；这种 Predicate Adjective 会在句子成分路径中深入学习。",
+          examples: [
+            { label: "性质与颜色", text: "three red balloons", note: "red 描述颜色；three 表示数量；都修饰 balloons。" },
+            { label: "限定是哪一个", text: "that book", note: "that 指明是哪一本书。" },
+            { label: "形容词描述主语", text: "The balloons are red.", note: "red 位于 Linking Verb 后，描述主语 balloons。" }
+          ],
+          misconception: "不要只凭词语位置判断形容词。通常它出现在名词前，但也可能通过 Linking Verb 出现在主语之后。",
+          practice: {
+            prompt: "在 The careful driver stopped. 中，哪个词是 Adjective？",
+            options: ["The", "careful", "stopped"],
+            answer: 1,
+            feedback: ["The 是冠词/限定词，在这套分类中不是描述性质的核心形容词。", "正确。careful 描述名词 driver。", "stopped 是动词。"],
+            transfer: "在 We saw several birds. 中，哪个词表示数量并修饰 birds？",
+            transferAnswer: "several。它限定 birds 的数量，承担形容词性修饰功能。"
+          }
+        },
+        {
+          title: "副词：怎样补充动作和修饰程度？",
+          question: "quickly、very、quite 为什么都可以是 Adverb，却修饰不同对象？",
+          explanation: "Adverb（副词）可以修饰动词、形容词或另一个副词。它常补充动作怎样、何时、何地发生，或说明程度。不要把副词简单理解为“以 -ly 结尾的词”：fast、often、very 等也可以是副词；有些 -ly 词又可能是形容词，例如 friendly。",
+          examples: [
+            { label: "修饰动词", text: "The rabbit ran quickly.", note: "quickly 说明 ran 怎样发生。" },
+            { label: "修饰形容词", text: "The water is very cold.", note: "very 修饰形容词 cold，说明程度。" },
+            { label: "修饰另一个副词", text: "She spoke quite softly.", note: "quite 修饰副词 softly，说明程度。" }
+          ],
+          misconception: "不要把“以 -ly 结尾”当作副词的充分条件，也不要认为副词只能修饰动词。",
+          toy: {
+            title: "修饰关系控制台",
+            instruction: "找出句子里修饰形容词 cold、说明程度的副词。",
+            sentence: "The water is very cold.",
+            options: ["water", "very", "cold"],
+            answer: 1,
+            success: "识别正确。very 是 Adverb，修饰 Adjective cold。",
+            failure: "cold 描述 water；very 说明 cold 的程度。"
+          },
+          practice: {
+            prompt: "在 The musician played beautifully. 中，beautifully 修饰什么？",
+            options: ["The musician", "played", "beautifully"],
+            answer: 1,
+            feedback: ["这是动作执行者。", "正确。beautifully 修饰动词 played，说明演奏得怎样。", "beautifully 本身是副词，不是它修饰的对象。"],
+            transfer: "在 The extremely small puppy slept. 中，extremely 修饰哪个词？",
+            transferAnswer: "small。extremely 是副词，修饰形容词 small，表示程度。"
+          }
+        },
+        {
+          title: "介词：怎样表达地点、时间和其他关系？",
+          question: "under the table、after lunch、toward the station 有什么共同结构？",
+          explanation: "Preposition（介词）表达一个名词或代词与其他内容之间的关系，例如地点、时间、方向或来源。介词通常与它的 Object of Preposition 一起组成 Prepositional Phrase。under the table 中，under 表示位置关系，the table 是介词宾语。介词短语可以进一步修饰名词或动词，后续课程会区分 Adjective Phrase 和 Adverb Phrase。",
+          examples: [
+            { label: "地点关系", text: "under the table", note: "under + the table；表示在桌子下面。" },
+            { label: "时间关系", text: "after lunch", note: "after + lunch；表示午餐之后。" },
+            { label: "方向关系", text: "toward the station", note: "toward + the station；表示朝车站方向。" }
+          ],
+          misconception: "介词不是它后面的名词。介词表达关系；介词宾语是它后面的名词或代词。",
+          practice: {
+            prompt: "在 The plane flew above the clouds. 中，哪个词是 Preposition？",
+            options: ["flew", "above", "clouds"],
+            answer: 1,
+            feedback: ["flew 是 Verb。", "正确。above 表示飞机与云层之间的位置关系。", "clouds 是 Object of Preposition。"],
+            transfer: "在 We arrived before sunrise. 中，介词短语是什么？",
+            transferAnswer: "before sunrise。before 是 Preposition，sunrise 是它的 Object。"
+          }
+        },
+        {
+          title: "连词：怎样把词语和想法连接起来？",
+          question: "Mia and Leo smiled. 与 Mia smiled, but Leo frowned. 中，and 和 but 做了什么？",
+          explanation: "Conjunction（连词）连接词、短语或分句。并列连词 and、but、or 等可以连接同等地位的单位；当连接两个 Independent Clauses 时，通常需要在连词前加逗号。连词的价值不只是把词放在一起，它还帮助读者理解并列、转折、选择等关系。后续课程会进一步学习从属连词和关联连词。",
+          examples: [
+            { label: "连接两个名词", text: "Mia and Leo smiled.", note: "and 连接两个并列名词。" },
+            { label: "连接两个形容词", text: "The path was narrow but safe.", note: "but 连接两个形成转折关系的形容词。" },
+            { label: "连接两个独立分句", text: "Mia smiled, but Leo frowned.", note: "but 连接两个 Independent Clauses，前面使用逗号。" }
+          ],
+          misconception: "看到 and 或 but，不代表一定构成 Compound Sentence。要检查它连接的是两个词、两个短语，还是两个独立分句。",
+          toy: {
+            title: "句子桥梁搭建器",
+            instruction: "选择最能表达两件事之间转折关系的连词。",
+            sentence: "The path was steep, ___ we kept walking.",
+            options: ["and", "but", "or"],
+            answer: 1,
+            success: "桥梁搭对了。but 表示转折：路很陡，但我们继续走。",
+            failure: "这里需要表达前后意思的转折关系，而不是简单并列或选择。"
+          },
+          practice: {
+            prompt: "Which word is the conjunction? We can read or draw after dinner.",
+            options: ["read", "after", "or"],
+            answer: 2,
+            feedback: ["read 是 Verb。", "after 在这里是 Preposition，引出 after dinner。", "正确。or 连接两个可选动作 read 和 draw。"],
+            transfer: "在 I wanted to go, but it started raining. 中，but 连接什么？",
+            transferAnswer: "but 连接两个 Independent Clauses：I wanted to go；it started raining。"
+          }
+        },
+        {
+          title: "感叹词：怎样表达突然的情绪或反应？",
+          question: "Wow!、Oh no!、Well, 为什么可以单独出现在句子旁边？",
+          explanation: "Interjection（感叹词）表达突然的情绪、反应或说话者态度。它通常不承担句子主干中的 Subject、Verb 或 Object 工作，可以独立出现，也可以放在句首。强烈情绪常用感叹号；较弱的停顿或语气可以用逗号。标点取决于表达的语气。",
+          examples: [
+            { label: "强烈反应", text: "Wow! That was amazing.", note: "Wow 表达强烈惊讶，后面用感叹号。" },
+            { label: "较轻语气", text: "Well, I think we should leave.", note: "Well 表示说话者的语气或思考停顿，后面用逗号。" },
+            { label: "担忧", text: "Oh no! We missed the bus.", note: "Oh no 表达突然的担忧。" }
+          ],
+          misconception: "Interjection 通常不属于句子的主谓骨架。不要把它误认为主语或谓语的一部分。",
+          practice: {
+            prompt: "在 Alas! The team lost the final game. 中，哪个词是 Interjection？",
+            options: ["Alas", "team", "lost"],
+            answer: 0,
+            feedback: ["正确。Alas 表达遗憾，是 Interjection。", "team 是 Noun，作 Subject。", "lost 是 Verb。"],
+            transfer: "用一个 Interjection 改写：I forgot my homework. 让句子表达突然意识到错误。",
+            transferAnswer: "例如：Oops! I forgot my homework. Oops 表达突然发现错误的反应。"
+          }
+        }
+      ]
     },
     {
       id: "verbs-agreement",
