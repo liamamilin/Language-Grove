@@ -2687,6 +2687,18 @@ window.LG_COURSE = {
             ],
             "transfer": "分析 The picture on the wall fell. 中的 on the wall：介词是什么、宾语是什么、短语修饰什么？",
             "transferAnswer": "on 是介词；wall 是介词宾语；on the wall 整体修饰 picture，说明是哪一幅画。"
+          },
+          "phraseDiagram": {
+            "sentence": "The cat slept under the old wooden table.",
+            "mainSubject": "The cat",
+            "mainVerb": "slept",
+            "preposition": "under",
+            "object": "the old wooden table",
+            "objectModifiers": [
+              "old",
+              "wooden"
+            ],
+            "phraseFunction": "Adverb Phrase — modifies slept; answers where?"
           }
         }
       ]
