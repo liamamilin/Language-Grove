@@ -111,7 +111,7 @@ Not yet implemented:
 5. Build the five-report portfolio and the research essay workflow.
 6. Add learner-facing history, progress trends, and export / backup.
 
-The current skill diagnostic only covers scope items that already have linked checkpoint questions. It does not claim that all official scope requirements have been assessed. The weekly and biweekly blueprint remains a plan until its tagged item pools and sessions are implemented.
+The current skill diagnostic only covers scope items that already have linked checkpoint or formal assessment questions. It does not claim that all official scope requirements have been assessed. The weekly and biweekly blueprint remains a plan until its tagged item pools and sessions are implemented.
 
 The progression is:
 
