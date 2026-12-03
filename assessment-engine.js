@@ -94,11 +94,85 @@
     return (questionScopes[questionId] || []).slice();
   }
 
+  function buildQuestionPool(scopeIds, checkpoints) {
+    const selectedScopes = new Set(scopeIds || []);
+    const pool = [];
+    for (const [unitId, questions] of Object.entries(checkpoints || {})) {
+      for (const question of questions || []) {
+        const linked = questionScopes[question.id] || [];
+        const matched = linked.filter(id => selectedScopes.has(id));
+        if (matched.length) pool.push({...question, unitId, scopeIds: linked.slice(), matchedScopeIds: matched});
+      }
+    }
+    return [...new Map(pool.map(question => [question.id, question])).values()];
+  }
+
+  function stableHash(value) {
+    let hash = 2166136261;
+    for (let i = 0; i < value.length; i++) {
+      hash ^= value.charCodeAt(i);
+      hash = Math.imul(hash, 16777619);
+    }
+    return hash >>> 0;
+  }
+
+  function assembleAssessment(scopeIds, checkpoints, targetCount, seed = "language-grove") {
+    const pool = buildQuestionPool(scopeIds, checkpoints);
+    const buckets = (scopeIds || []).map(scopeId => pool
+      .filter(question => question.matchedScopeIds.includes(scopeId))
+      .sort((a,b) => stableHash(seed + a.id) - stableHash(seed + b.id)));
+    const chosen = [];
+    const seen = new Set();
+    let cursor = 0;
+    while (chosen.length < targetCount) {
+      let added = false;
+      for (const bucket of buckets) {
+        const candidate = bucket[cursor];
+        if (candidate && !seen.has(candidate.id)) {
+          chosen.push(candidate);
+          seen.add(candidate.id);
+          added = true;
+          if (chosen.length >= targetCount) break;
+        }
+      }
+      if (!added) break;
+      cursor += 1;
+    }
+    return {
+      questions: chosen,
+      poolSize: pool.length,
+      requestedCount: targetCount,
+      ready: pool.length >= targetCount,
+      missingCount: Math.max(0, targetCount - pool.length),
+      scopeIds: (scopeIds || []).slice()
+    };
+  }
+
+  function getProgramReadiness(program, checkpoints) {
+    const weekly = (program?.weeklyQuizzes || []).map(item => {
+      const poolSize = buildQuestionPool(item.scopeIds, checkpoints).length;
+      return {...item, poolSize, ready: poolSize >= item.questionTarget, missingCount: Math.max(0, item.questionTarget - poolSize)};
+    });
+    const tests = (program?.biweeklyTests || []).map(item => {
+      const poolSize = buildQuestionPool(item.scopeIds, checkpoints).length;
+      return {...item, poolSize, ready: poolSize >= item.questionTarget, missingCount: Math.max(0, item.questionTarget - poolSize)};
+    });
+    return {
+      weekly,
+      tests,
+      weeklyReadyCount: weekly.filter(item => item.ready).length,
+      testReadyCount: tests.filter(item => item.ready).length
+    };
+  }
+
   window.LG_ASSESSMENT_ENGINE = {
     version: 1,
     scopeIdsForQuestion,
     recordAnswer,
     buildReport,
-    summarizeAttempt
+    summarizeAttempt,
+    buildQuestionPool,
+    assembleAssessment,
+    getProgramReadiness
   };
 })();
