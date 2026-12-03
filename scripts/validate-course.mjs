@@ -246,7 +246,7 @@ try {
   const afterReviewState = JSON.parse(memory["language-grove-learning-v2"]);
   check(afterReviewState.skillStats[reviewedScopeId].attempts >= 2, "Spaced review did not add new skill-level evidence");
   click({ action: "assessment-center" });
-  check(appNode.innerHTML.includes("已开放正式周测 · Week 1–9") && appNode.innerHTML.includes("8 / 8 道题已备妥") && appNode.innerHTML.includes('data-action="formal-quiz:weekly-09"') && appNode.innerHTML.includes('data-action="formal-quiz:weekly-12"'), "Formal weekly quiz launch cards did not render all twelve weeks");
+  check(appNode.innerHTML.includes("已开放正式周测 · Week 1–12") && appNode.innerHTML.includes("8 / 8 道题已备妥") && appNode.innerHTML.includes('data-action="formal-quiz:weekly-09"') && appNode.innerHTML.includes('data-action="formal-quiz:weekly-12"'), "Formal weekly quiz launch cards did not render all twelve weeks");
   click({ action: "formal-quiz:weekly-01" });
   check(appNode.innerHTML.includes("WEEKLY QUIZ") && appNode.innerHTML.includes("提交正式周测"), "Formal weekly quiz session did not render");
   const firstWeek = assessmentEngine.assembleAssessment(assessmentProgram.weeklyQuizzes[0].scopeIds, {}, assessmentProgram.weeklyQuizzes[0].questionTarget, "weekly-01", assessmentProgram.weeklyQuizzes[0].requiredFormats, formalAssessments, ["weekly-01"]);
