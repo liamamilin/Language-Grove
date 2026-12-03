@@ -27,7 +27,7 @@ Each question has:
 
 The learner submits a whole path checkpoint. Correct answers and explanations are revealed after submission. Incorrect answers are added to the review queue.
 
-The **assessment-engine.js** module maps checkpoint question IDs to the exact scope items listed in **scope-coverage.js**. Every checkpoint answer and every spaced-review answer updates the linked skill evidence. The assessment center displays observed, developing, needs-review, secure, and not-yet-assessed states. A skill is marked secure only after at least three attempts, at least 80% accuracy, and two consecutive correct answers. One correct answer is treated as an initial observation, not mastery. Scope items without linked questions remain explicitly unassessed.
+The **assessment-engine.js** module maps checkpoint question IDs to the exact scope items listed in **scope-coverage.js**. Every checkpoint answer and every spaced-review answer updates the linked skill evidence. The assessment center displays observed, developing, needs-review, secure, and not-yet-assessed states. A skill is marked secure only after at least three distinct question IDs, at least 80% accuracy across those distinct items, and two consecutive correct answers to different questions. Repeating the same item during spaced review counts as retrieval practice but cannot by itself establish independent mastery. One correct answer is treated as an initial observation, not mastery. Scope items without linked questions remain explicitly unassessed.
 
 The course currently has 85 authored lessons and 37 interactive mini-labs. These are lesson-level learning materials, not a substitute for formal assessment forms.
 
