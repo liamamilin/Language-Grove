@@ -2,7 +2,7 @@
   const weeklyQuizzes = [
     {week:1,title:"完整意思与句子边界",focus:"区分完整句子、片段与依附性表达",scopeIds:["sentences.core"],questionTarget:8},
     {week:2,title:"Subject 与 Predicate",focus:"识别完整主语和完整谓语",scopeIds:["sentences.core"],questionTarget:8},
-    {week:3,title:"句子核心与表达目的",focus:"Simple / Complete Subject、动词核心、四种句型、倒装与并列谓语",scopeIds:["sentences.core","sentences.purpose","sentences.inverted-there","sentences.compound"],questionTarget:9},
+    {week:3,title:"句子表达目的与特殊结构",focus:"四种句型、倒装语序、There 开头的句子与并列谓语",scopeIds:["sentences.purpose","sentences.inverted-there","sentences.compound"],questionTarget:9},
     {week:4,title:"倒装与 There 开头的句子",focus:"在非典型语序中定位主语和动词",scopeIds:["sentences.inverted-there","sentences.purpose"],questionTarget:8},
     {week:5,title:"Independent 与 Dependent Clauses",focus:"判断分句能否独立表达",scopeIds:["clauses.independent-dependent"],questionTarget:8},
     {week:6,title:"Simple / Compound / Complex",focus:"按分句关系识别句子结构",scopeIds:["sentences.simple-compound-complex"],questionTarget:8},
