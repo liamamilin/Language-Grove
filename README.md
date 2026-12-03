@@ -21,7 +21,7 @@ Learning paths grow from this question. The curriculum map is the coverage audit
 - SCOPE_COVERAGE_AUDIT.md: verified content additions, remaining gaps, and completion rules.
 - scope-coverage.js: machine-readable mapping from grouped official scope items to lessons and checkpoint questions.
 - curriculum.js: 12 learning paths, official scope audit dimensions, and authored lesson content.
-- app.js: course portal, path navigation, lesson renderer, answer feedback, transfer prompts, mini-labs, structural maps, local progress, skill diagnostics, formal weekly quiz sessions, and written-response review.
+- app.js: course portal, path navigation, lesson renderer, answer feedback, transfer prompts, mini-labs, structural maps, local progress, skill diagnostics, formal weekly quiz sessions, structured diagramming, and written-response review.
 - styles.css: responsive course, lesson, mini-lab, and structural diagram interface.
 - scripts/validate-course.mjs: validates curriculum structure, lesson data, assessment mappings, skill diagnosis, and runtime behavior before deployment.
 - .github/workflows/pages.yml: runs the content validator before publishing to GitHub Pages.
@@ -149,7 +149,7 @@ The current implementation contains 85 authored lessons and 37 interactive mini-
 
 Implemented in this phase: 47 path-checkpoint questions (3–5 per active path), a checkpoint assessment center, local quiz history, an incorrect-answer queue, and a first-pass spaced-review schedule (1 / 3 / 7 / 14 days). See ASSESSMENT_DESIGN.md. This is diagnostic infrastructure, not the complete assessment program.
 
-Still outstanding: the full bank of 37 weekly quizzes and 14 biweekly tests, expanded question pools, comprehensive cross-path tests, written-response scoring, and complete portfolio workflows and rubrics for five book reports and one library research essay. The current review queue is browser-local and does not send external reminders.
+Still outstanding: independent banks for the remaining 25 weekly quizzes and 10 biweekly tests, expanded equivalent question pools, comprehensive cross-path tests, rubric-scored writing responses, and complete portfolio workflows and rubrics for five book reports and one library research essay. The current review queue is browser-local and does not send external reminders.
 
 The next-lesson action requires the learner to answer the lesson check correctly and complete any associated mini-lab.
 
