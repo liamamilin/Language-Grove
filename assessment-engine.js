@@ -143,12 +143,11 @@
       .sort((a,b) => stableHash(seed + a.id) - stableHash(seed + b.id)));
     const chosen = [];
     const seen = new Set();
-    let cursor = 0;
     while (chosen.length < targetCount) {
       let added = false;
       for (const bucket of buckets) {
-        const candidate = bucket[cursor];
-        if (candidate && !seen.has(candidate.id)) {
+        const candidate = bucket.find(question => !seen.has(question.id));
+        if (candidate) {
           chosen.push(candidate);
           seen.add(candidate.id);
           added = true;
@@ -156,26 +155,26 @@
         }
       }
       if (!added) break;
-      cursor += 1;
     }
     return {
       questions: chosen,
       poolSize: pool.length,
+      selectedCount: chosen.length,
       requestedCount: targetCount,
-      ready: pool.length >= targetCount,
-      missingCount: Math.max(0, targetCount - pool.length),
+      ready: chosen.length >= targetCount,
+      missingCount: Math.max(0, targetCount - chosen.length),
       scopeIds: (scopeIds || []).slice()
     };
   }
 
   function getProgramReadiness(program, checkpoints) {
     const weekly = (program?.weeklyQuizzes || []).map(item => {
-      const poolSize = buildQuestionPool(item.scopeIds, checkpoints).length;
-      return {...item, poolSize, ready: poolSize >= item.questionTarget, missingCount: Math.max(0, item.questionTarget - poolSize)};
+      const assembly = assembleAssessment(item.scopeIds, checkpoints, item.questionTarget, item.id);
+      return {...item, poolSize: assembly.poolSize, assembledCount: assembly.selectedCount, ready: assembly.ready, missingCount: assembly.missingCount};
     });
     const tests = (program?.biweeklyTests || []).map(item => {
-      const poolSize = buildQuestionPool(item.scopeIds, checkpoints).length;
-      return {...item, poolSize, ready: poolSize >= item.questionTarget, missingCount: Math.max(0, item.questionTarget - poolSize)};
+      const assembly = assembleAssessment(item.scopeIds, checkpoints, item.questionTarget, item.id);
+      return {...item, poolSize: assembly.poolSize, assembledCount: assembly.selectedCount, ready: assembly.ready, missingCount: assembly.missingCount};
     });
     return {
       weekly,
