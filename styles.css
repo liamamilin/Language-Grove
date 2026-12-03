@@ -255,3 +255,25 @@
 .plan-status.ready{background:#dfeadd;color:#355c3b}
 @media(max-width:760px){.program-readiness{padding:19px}}
 @media(max-width:480px){.plan-row{align-items:flex-start;flex-direction:column;gap:7px}}
+
+
+/* Formal weekly assessment sessions */
+.formal-quiz-launch{margin:38px 0 46px;padding:25px;background:#f7f6ef;border:1px solid var(--line);border-radius:16px}
+.formal-quiz-launch .section-heading{margin-bottom:18px}
+.formal-quiz-launch .section-heading h2{font-size:22px;margin:8px 0}
+.formal-quiz-launch .section-heading p{font-size:12px;line-height:1.8;color:var(--muted);max-width:720px;margin:0}
+.formal-quiz-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.formal-quiz-card{display:flex;flex-direction:column;align-items:flex-start;gap:10px;padding:17px;background:#fff;border:1px solid var(--line);border-radius:13px;min-width:0}
+.formal-quiz-card h3{font-size:15px;line-height:1.5;margin:0}
+.formal-quiz-card p{font-size:11px;line-height:1.7;color:var(--muted);margin:0;min-height:38px}
+.formal-quiz-meta{display:grid;gap:4px;font-size:10px;color:var(--green-dark)}
+.formal-quiz-card>small{font-size:10px;color:var(--muted)}
+.formal-quiz-card .button{margin-top:auto}
+.formal-quiz-card .button:disabled{opacity:.45;cursor:not-allowed}
+.formal-question-top{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.formal-format{font-size:10px;padding:4px 8px;border-radius:20px;background:#e9eddf;color:var(--green-dark)}
+.formal-answer-input{display:block;width:100%;box-sizing:border-box;margin-top:12px;padding:13px 14px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);font:inherit;font-size:13px;line-height:1.7;resize:vertical}
+.formal-answer-input:focus{outline:2px solid #a8b69b;outline-offset:1px}
+.formal-answer-input:disabled{background:#f2f2ed;color:var(--muted)}
+.formal-question .assessment-explanation small{display:block;margin-top:8px;line-height:1.7}
+@media(max-width:760px){.formal-quiz-launch{padding:19px}.formal-quiz-grid{grid-template-columns:1fr}}
