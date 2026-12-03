@@ -154,18 +154,18 @@ window.LG_FORMAL_ASSESSMENTS = {
         explanation: "Mia is one subject performing two actions: packed and filled. The third choice has two independent clauses and is a compound sentence."
       },
       {
-        id: "w03-q06", unitId: "sentence-foundation", lessonIndex: 4, format: "short_answer",
-        prompt: "In “There were two letters in the mailbox.”, write the true Subject. Do not write the introductory word There.",
-        acceptedAnswers: ["two letters"],
-        placeholder: "Write the subject",
-        explanation: "There introduces the sentence structure. Two letters is the subject that agrees with were."
+        id: "w03-q06", unitId: "sentence-foundation", lessonIndex: 2, format: "short_answer",
+        prompt: "In “The bright red kite near the fence belongs to Anna.”, write the Simple Subject.",
+        acceptedAnswers: ["kite"],
+        placeholder: "Write the simple subject",
+        explanation: "Kite is the central noun of the subject. The other words describe or locate it."
       },
       {
-        id: "w03-q07", unitId: "sentence-foundation", lessonIndex: 4, format: "short_answer",
-        prompt: "In “Where are the keys?”, write the Subject. Do not write the question word or the verb.",
-        acceptedAnswers: ["the keys"],
-        placeholder: "Write the subject",
-        explanation: "The subject is the keys. In this question, are appears before the subject, so word order alone cannot identify it."
+        id: "w03-q07", unitId: "sentence-foundation", lessonIndex: 2, format: "short_answer",
+        prompt: "In “The bright red kite near the fence belongs to Anna.”, write the Simple Verb.",
+        acceptedAnswers: ["belongs"],
+        placeholder: "Write the simple verb",
+        explanation: "Belongs is the verb core. To Anna completes the predicate but is not part of the verb itself."
       },
       {
         id: "w03-q08", unitId: "sentence-foundation", lessonIndex: 3, format: "editing",
