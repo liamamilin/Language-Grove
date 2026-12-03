@@ -365,18 +365,35 @@ app.addEventListener("click",e=>{
  const a=b.dataset.action;
  if(a==="assessment-center"){view.page="assessment-center";render();window.scrollTo({top:0,behavior:"smooth"});return;}
  if(a?.startsWith("path-quiz:")){view.page="quiz";view.quizUnitId=a.slice(10);view.quizAnswers={};view.quizSubmitted=false;render();window.scrollTo({top:0,behavior:"smooth"});return;}
+ if(a?.startsWith("formal-quiz:")){view.page="formal-quiz";view.formalQuizId=a.slice(12);view.formalQuizAnswers={};view.formalQuizSubmitted=false;view.formalQuizQuestions=[];render();window.scrollTo({top:0,behavior:"smooth"});return;}
+ if(a==="submit-formal-quiz"){submitFormalQuiz();return;}
  if(a==="submit-quiz"){submitQuiz();return;}
- if(a==="start-review"){const due=dueReviewItems();const queue=due.length?due:allReviewItems();if(!queue.length)return;view.page="review-session";view.reviewQueue=queue.map(item=>item.id);view.reviewIndex=0;view.reviewSelected=null;view.reviewSubmitted=false;render();return;}
+ if(a==="start-review"){const due=dueReviewItems();const queue=due.length?due:allReviewItems();if(!queue.length)return;view.page="review-session";view.reviewQueue=queue.map(item=>item.id);view.reviewIndex=0;view.reviewSelected=null;view.reviewAnswer="";view.reviewSubmitted=false;render();return;}
  if(a==="submit-review"){submitReview();return;}
- if(a==="next-review"){if(view.reviewIndex<view.reviewQueue.length-1){view.reviewIndex++;view.reviewSelected=null;view.reviewSubmitted=false;render();}else{view.page="assessment-center";render();}return;}
+ if(a==="next-review"){if(view.reviewIndex<view.reviewQueue.length-1){view.reviewIndex++;view.reviewSelected=null;view.reviewAnswer="";view.reviewSubmitted=false;render();}else{view.page="assessment-center";render();}return;}
  if(a==="home"){view={page:"home",unitId:null,lessonIndex:0,answer:null,transferOpen:false};render();window.scrollTo({top:0,behavior:"smooth"});return;}
  if(a==="continue"){const u=course.units.find(x=>x.status==="active"&&!unitDone(x.id)) || course.units.find(x=>x.status==="active");if(!u)return;view={page:"unit",unitId:u.id,lessonIndex:firstIncompleteLessonIndex(u),answer:null,toyAnswer:null,transferOpen:false};render();return;}
  if(a?.startsWith("unit:")){const id=a.slice(5);const u=course.units.find(x=>x.id===id);view={page:"unit",unitId:id,lessonIndex:u?.lessons?.length?firstIncompleteLessonIndex(u):0,answer:null,toyAnswer:null,transferOpen:false};render();return;}
  if(a==="next-lesson"){const u=course.units.find(x=>x.id===view.unitId);if(!u)return;learning.completedLessons[lessonKey(u.id,view.lessonIndex)]=Date.now();if(view.lessonIndex<u.lessons.length-1){view.lessonIndex++;view.answer=null;view.toyAnswer=null;view.transferOpen=false;}else{learning.completedUnits[u.id]=true;view.page="home";}save();render();window.scrollTo({top:0,behavior:"smooth"});return;}
  if(a==="show-transfer"){view.transferOpen=!view.transferOpen;render();return;}
  if(b.dataset.quizQuestion!==undefined){view.quizAnswers[Number(b.dataset.quizQuestion)]=Number(b.dataset.quizOption);render();return;}
+ if(b.dataset.formalQuestion!==undefined){view.formalQuizAnswers[b.dataset.formalQuestion]=Number(b.dataset.formalOption);render();return;}
  if(b.dataset.reviewOption!==undefined){view.reviewSelected=Number(b.dataset.reviewOption);render();return;}
  if(b.dataset.toyAnswer!==undefined){view.toyAnswer=Number(b.dataset.toyAnswer);render();return;}
  if(b.dataset.answer!==undefined){view.answer=Number(b.dataset.answer);render();return;}
+});
+app.addEventListener("input",e=>{
+ const target=e.target;
+ if(target?.dataset?.formalAnswer!==undefined){
+   view.formalQuizAnswers[target.dataset.formalAnswer]=target.value;
+   const submit=app.querySelector('[data-action="submit-formal-quiz"]');
+   if(submit)submit.disabled=!(view.formalQuizQuestions||[]).every(question=>formalAnswerComplete(question,view.formalQuizAnswers[question.id]));
+ }
+ if(target?.dataset?.reviewAnswer!==undefined){
+   view.reviewAnswer=target.value;
+   const submit=app.querySelector('[data-action="submit-review"]');
+   const item=learning.reviewItems[view.reviewQueue[view.reviewIndex]];
+   if(submit)submit.disabled=!item||!formalAnswerComplete(item,view.reviewAnswer);
+ }
 });
 render();
