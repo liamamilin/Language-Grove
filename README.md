@@ -13,6 +13,7 @@ Learning paths grow from this question. The curriculum map is the coverage audit
 ## Current implementation
 
 - CURRICULUM_MAP.md: full scope coverage blueprint and acceptance criteria.
+- ASSESSMENT_DESIGN.md: checkpoint assessment, local persistence, and spaced-review rules.
 - curriculum.js: 12 learning paths, official scope audit dimensions, and authored lesson content.
 - app.js: course portal, path navigation, lesson renderer, answer feedback, transfer prompts, mini-labs, structural maps, and local progress.
 - styles.css: responsive course, lesson, mini-lab, and structural diagram interface.
@@ -21,12 +22,13 @@ Learning paths grow from this question. The curriculum map is the coverage audit
 
 ### Authored lessons
 
-**Path 01 — Sentence Foundations (5 lessons)**
+**Path 01 — Sentence Foundations (6 lessons)**
 1. Complete thought and sentence boundaries
 2. Subject and Predicate
 3. Simple vs. Complete Subject / Verb / Predicate
 4. Four sentence purposes
 5. Inverted questions and sentences beginning with There
+6. Compound Subjects and Compound Predicates
 
 **Path 02 — Clauses and Sentence Structures (6 lessons)**
 1. Clause: finding multiple subject–predicate structures
@@ -55,7 +57,7 @@ Learning paths grow from this question. The curriculum map is the coverage audit
 8. Conjunctions
 9. Interjections
 
-**Path 05 — Verbs and Subject-Verb Agreement (7 lessons)**
+**Path 05 — Verbs and Subject-Verb Agreement (9 lessons)**
 1. Action, Linking, and Helping Verbs
 2. Helping Verb Groups and Verb Phrases
 3. Four Principal Parts
@@ -63,8 +65,10 @@ Learning paths grow from this question. The curriculum map is the coverage audit
 5. Verb-ending Spelling Rules
 6. Irregular Verb Forms
 7. Subject-Verb Agreement
+8. Troublesome Verb Forms
+9. Correct and Effective Verbs
 
-**Path 06 — Nouns, Pronouns, and Modifiers (8 lessons)**
+**Path 06 — Nouns, Pronouns, and Modifiers (9 lessons)**
 1. Singular and Plural Nouns
 2. Common, Proper, Compound, and Abstract Nouns; Appositives
 3. Pronoun Cases
@@ -73,14 +77,16 @@ Learning paths grow from this question. The curriculum map is the coverage audit
 6. Degrees of Adjective Comparison
 7. Adjective vs. Adverb; Good / Well
 8. Adverb Comparison and Negatives
+9. Pronoun-Verb Agreement
 
-**Path 07 — Prepositions, Conjunctions, and Interjections (6 lessons)**
+**Path 07 — Prepositions, Conjunctions, and Interjections (7 lessons)**
 1. Prepositions and Prepositional Phrases
 2. Preposition vs. Adverb
 3. Adjective Phrases vs. Adverb Phrases
 4. Coordinating Conjunctions
 5. Subordinating and Correlative Conjunctions
 6. Interjection Punctuation and Structure
+7. Prepositional Phrase Diagramming
 
 **Path 08 — Mechanics: Capitalization and Punctuation (8 lessons)**
 1. Sentence beginnings and the pronoun I
@@ -113,7 +119,7 @@ Learning paths grow from this question. The curriculum map is the coverage audit
 5. Alliteration
 6. Fact vs. Opinion and Persuasive Paragraphs
 
-**Path 12 — Real Writing Projects (8 lessons)**
+**Path 12 — Real Writing Projects (10 lessons)**
 1. Writing Process
 2. Friendly Letters, Postcards, and Thank-you Notes
 3. Business Letters and Email
@@ -122,10 +128,12 @@ Learning paths grow from this question. The curriculum map is the coverage audit
 6. Note Cards and Bibliography Cards
 7. Preliminary / Final Outlines and Drafting
 8. Research Essay Final Review and Delivery
+9. Five-Paragraph Research Essay Structure
+10. Book Report Checklist and Portfolio Planning
 
-Paths 02–09 and 11 each include three interactive mini-labs; Path 10 includes four; Path 12 includes five. Path 02 includes a compound-sentence structure map; Path 03 includes a sentence-role map; Path 07 includes a role map showing how an interjection sits outside the main clause.
+Path 01 includes one interactive mini-lab; Paths 02–09 and 11 each include three; Path 10 includes four; Path 12 includes five. Path 02 includes a compound-sentence structure map; Path 03 includes a sentence-role map; Path 07 includes an interjection role map and a prepositional phrase diagram.
 
-The current implementation contains 78 authored lessons and 36 interactive mini-labs across all 12 learning paths. This means the first authored teaching pass now exists for every path; it does **not** mean the course has passed final completeness review. The curriculum coverage checkboxes remain open until each requirement is verified against the source, taught with examples, practiced, assessed, and connected to review.
+The current implementation contains 85 authored lessons and 37 interactive mini-labs across all 12 learning paths. This means the first authored teaching pass now exists for every path; it does **not** mean the course has passed final completeness review. The curriculum coverage checkboxes remain open until each requirement is verified against the source, taught with examples, practiced, assessed, and connected to review.
 
 Implemented in this phase: 36 path-checkpoint questions (three per active path), a checkpoint assessment center, local quiz history, an incorrect-answer queue, and a first-pass spaced-review schedule (1 / 3 / 7 / 14 days). See ASSESSMENT_DESIGN.md. This is diagnostic infrastructure, not the complete assessment program.
 
