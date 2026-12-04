@@ -4146,7 +4146,7 @@ window.LG_FORMAL_ASSESSMENTS = {
         "lessonIndex": 5,
         "format": "writing",
         "prompt": "Write one persuasive paragraph in English (at least 60 words; aim for 80–120) answering: Should our school add a weekly class-garden period? State a clear claim, give at least two reasons, use the supplied evidence accurately, explain how it supports one reason, use a suitable transition, and finish with a concluding sentence.",
-        "sourceMaterial": "Fictional classroom observation supplied for this task: After four weeks of caring for a class garden, 16 of 22 students said they understood plant needs better. This is scenario data created for the assessment, not a real-world study.",
+        "sourceMaterial": "Fictional classroom record supplied for this task: After four weeks of caring for a class garden, 16 of 22 students said they understood plant needs better. This is scenario data created for the assessment, not a real-world study.",
         "minWords": 60,
         "targetWords": "80–120",
         "rubric": {
@@ -4203,7 +4203,7 @@ window.LG_FORMAL_ASSESSMENTS = {
           ]
         },
         "placeholder": "Write your persuasive paragraph in English",
-        "explanation": "A persuasive paragraph needs a clear claim, relevant reasons, specific evidence, a logical link between the evidence and the claim, and a conclusion. Keep the survey result limited to the 22 students in the fictional scenario."
+        "explanation": "A persuasive paragraph needs a clear claim, relevant reasons, specific evidence, a logical link between the evidence and the claim, and a conclusion. Keep the reported result limited to the 22 students in the fictional scenario. It records the students’ own reports of understanding, not an objective test of learning or a result for all students."
       }
     ]
   },
