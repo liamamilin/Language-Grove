@@ -15,7 +15,7 @@ Learning paths grow from this question. The curriculum map is the coverage audit
 - CURRICULUM_MAP.md: full scope coverage blueprint and acceptance criteria.
 - ASSESSMENT_PROGRAM.md: proposed 37-week quiz sequence and 14-test cumulative assessment blueprint.
 - assessment-program.js: machine-readable week-by-week scope mapping and 14 cumulative test windows.
-- formal-assessments.js: independently authored multi-format banks for the first twenty-one weekly quizzes and first seven cumulative tests.
+- formal-assessments.js: independently authored multi-format banks for the first twenty-four weekly quizzes and first eight cumulative tests.
 - ASSESSMENT_DESIGN.md: checkpoint/review behavior, data rules, limitations, and next build sequence.
 - assessment-engine.js: maps checkpoint and formal responses to official scope items, calculates evidence-based skill status, and assembles deterministic assessment forms.
 - SCOPE_COVERAGE_AUDIT.md: verified content additions, remaining gaps, and completion rules.
@@ -30,7 +30,7 @@ Learning paths grow from this question. The curriculum map is the coverage audit
 
 The assessment center tracks evidence at the scope-item level and reports readiness for all 37 weekly quizzes and 14 cumulative tests. Checkpoint, formal quiz, and spaced-review answers update linked skill records. A skill is marked **secure** only after at least three distinct question IDs, at least 80% accuracy across those distinct items, and two consecutive correct responses to different questions. Repeating one review question improves retrieval practice but does not count as independent mastery evidence.
 
-The first twenty-one formal weekly quizzes are learner-facing and contain 169 independently authored questions (8, 8, 9, followed by eighteen banks of 8). The first seven cumulative tests have a separate bank of 105 new questions (15 each). Together, the banks contain 274 independent formal questions across 28 learner-facing sessions. Assessment formats include multiple choice, short answer, constrained editing, and structured diagramming. Week 8 diagrams use five clause-structure fields; Week 12 and Test 4 use flexible diagrams with three to six role fields. Attempts are saved locally; wrong answers enter the same spaced-review queue, including written-response items. Current readiness is **21 / 37 weekly quizzes** and **7 / 14 cumulative tests**. The cumulative tests have a separate item bank and do not borrow weekly questions to falsely claim readiness.
+The first twenty-four formal weekly quizzes are learner-facing and contain 193 independently authored questions (8, 8, 9, followed by twenty-one banks of 8). The first eight cumulative tests have a separate bank of 120 new questions (15 each). Together, the banks contain 313 independent formal questions across 32 learner-facing sessions. Assessment formats include multiple choice, short answer, constrained editing, and structured diagramming. Week 8 diagrams use five clause-structure fields; Week 12 and Test 4 use flexible diagrams with three to six role fields. Attempts are saved locally; wrong answers enter the same spaced-review queue, including written-response items. Current readiness is **24 / 37 weekly quizzes** and **8 / 14 cumulative tests**. The cumulative tests have a separate item bank and do not borrow weekly questions to falsely claim readiness. Week 22–24 add independent practice for irregular/effective verbs, plural nouns, noun types, and appositives.
 
 ### Authored lessons
 
@@ -149,7 +149,7 @@ The current implementation contains 85 authored lessons and 37 interactive mini-
 
 Implemented in this phase: 47 path-checkpoint questions (3–5 per active path), a checkpoint assessment center, local quiz history, an incorrect-answer queue, and a first-pass spaced-review schedule (1 / 3 / 7 / 14 days). See ASSESSMENT_DESIGN.md. This is diagnostic infrastructure, not the complete assessment program.
 
-Still outstanding: independent banks for the remaining 16 weekly quizzes and 7 biweekly tests, expanded equivalent question pools, comprehensive cross-path tests, rubric-scored writing responses, and complete portfolio workflows and rubrics for five book reports and one library research essay. The current review queue is browser-local and does not send external reminders.
+Still outstanding: independent banks for the remaining 13 weekly quizzes and 6 biweekly tests, expanded equivalent question pools, comprehensive cross-path tests, rubric-scored writing responses, and complete portfolio workflows and rubrics for five book reports and one library research essay. The current review queue is browser-local and does not send external reminders.
 
 The next-lesson action requires the learner to answer the lesson check correctly and complete any associated mini-lab.
 
