@@ -17,7 +17,7 @@ A checkpoint is a diagnostic, not a grade and not proof of full mastery.
 
 The file **assessments.js** contains **47 independently authored checkpoint questions** across all 12 active learning paths (3–5 questions per path). These remain short diagnostic checks attached to the learning paths.
 
-The separate **formal-assessments.js** bank currently contains **265 independently authored questions** for the first thirty-three weekly quizzes (8, 8, 9, followed by thirty banks of 8 items) and **165 new questions** across the first eleven cumulative tests (15 each). The cumulative test bank is separate from the weekly bank; no weekly question is reused as a supposedly independent test item. Formal sessions assemble only from their own dedicated banks; diagnostic checkpoint questions are not silently substituted to fill a formal assessment. Week 28–30 added items for adverb comparison and negatives, prepositional phrase functions, and preposition/adverb/conjunction distinctions. The latest block adds Week 31–33 items for capitalization, end marks, quotation marks, commas, apostrophes, colons, semicolons, and proofreading. Test 11 contains 15 new questions covering Weeks 31–32; Test 12's planned window covers Weeks 33–34. The formal sessions support:
+The separate **formal-assessments.js** bank currently contains **289 independently authored questions** for the first thirty-six weekly quizzes (8, 8, 9, followed by thirty-three banks of 8 items) and **195 new questions** across the first thirteen cumulative tests (15 each). The cumulative test bank is separate from the weekly bank; no weekly question is reused as a supposedly independent test item. Formal sessions assemble only from their own dedicated banks; diagnostic checkpoint questions are not silently substituted to fill a formal assessment. Week 31–33 added items for capitalization, end marks, quotation marks, commas, apostrophes, colons, semicolons, and proofreading. Week 34–36 add precise diction, word relationships, dictionary and thesaurus use, usage distinctions, evidence-based inference, cause and effect, and concise summaries. Test 11 covers Weeks 31–32, Test 12 covers Weeks 33–34, and Test 13 covers Weeks 35–36. The formal sessions support:
 
 - **Multiple choice:** one keyed option.
 - **Short answer:** constrained term or phrase with normalized case / whitespace matching.
@@ -71,7 +71,7 @@ The blueprint defines:
 
 The deterministic scope-based assembly function and readiness dashboard are implemented. Each weekly quiz reads only its own item bank; cumulative tests read their separate test bank. Readiness requires both the target number of distinct questions and every required response format.
 
-Current status: **33 of 37 weekly quizzes and 11 of 14 cumulative tests are ready and available as learner sessions.** The thirty-three weekly banks contain 265 questions total; the eleven cumulative test banks contain 165 additional independent questions. Weekly and cumulative sessions support multiple choice, short answer, constrained editing, and structured diagramming where required. The remaining 4 weekly banks and 3 cumulative test banks still need authored items. Do not present the blueprint or readiness dashboard as a completed assessment program.
+Current status: **36 of 37 weekly quizzes and 13 of 14 cumulative tests are ready and available as learner sessions.** The thirty-six weekly banks contain 289 questions total; the thirteen cumulative test banks contain 195 additional independent questions. Weekly and cumulative sessions support multiple choice, short answer, constrained editing, and structured diagramming where required. The final Week 37 bank and Test 14 remain. Test 14 also requires a learner-facing writing-response format and analytic scoring; the current application does not yet implement that format. Do not present the blueprint or readiness dashboard as a completed assessment program.
 
 ## 6. Data integrity rules
 
@@ -86,14 +86,14 @@ The automated validator checks:
 7. The application JavaScript parses successfully.
 8. `index.html` loads the checkpoint bank, scope map, assessment plan, formal bank, and engine before `app.js`.
 9. Every formal question has a unique ID, valid source lesson, supported response format, answer key, and scope mapping.
-10. The first thirty-three weekly quizzes and first eleven cumulative tests assemble to their exact target counts and support all required formats.
+10. The first thirty-six weekly quizzes and first thirteen cumulative tests assemble to their exact target counts and support all required formats.
 11. Runtime tests cover formal quiz scoring, persistence, scope evidence, and written-response review.
 
 ## 7. Current limitations
 
 Not yet implemented:
 
-- The remaining 4 weekly quiz banks and 3 biweekly test banks, with sufficient tagged items for every scheduled assessment.
+- The final Week 37 quiz bank and Test 14 bank, with sufficient tagged items for every scheduled assessment.
 - Larger question pools and calibrated equivalent forms.
 - Randomized but reproducible assessment forms.
 - Comprehensive cross-path tests and explicit coverage weighting.
@@ -105,11 +105,11 @@ Not yet implemented:
 
 ## 8. Next build sequence
 
-1. Complete Weeks 34–36 with independent multi-format item banks and learner sessions.
-2. Build Test 12 after Week 34 (Weeks 33–34) and Test 13 after Week 36 (Weeks 35–36), each with its own independent question bank. Test 11 follows the canonical plan after Week 32 (Weeks 31–32).
-3. Complete Week 37 and Test 14, then continue adding item variants and exact scope mappings.
-4. Add rubric-scored writing responses and richer diagramming interactions where the curriculum requires constructed work.
-5. Build the five-report portfolio and the research essay workflow.
+1. Review the new diction, usage, inference, evidence, and summary items alongside the earlier assessment banks for subject-matter accuracy.
+2. Complete Week 37 and Test 14 with independent questions for paragraph structure, outlines, alliteration, fact versus opinion, and persuasive writing.
+3. Before Test 14 is marked ready, implement the writing-response format, draft persistence, and analytic rubric scoring required by its canonical blueprint.
+4. Complete the five Book Report workspaces and the Library Research Essay workspace, including saved drafts, source records, and rubrics.
+5. Only then begin marking individual scope requirements complete.
 6. Add learner-facing history, progress trends, and export / backup.
 
 The current skill diagnostic only covers scope items that already have linked checkpoint or formal assessment questions. It does not claim that all official scope requirements have been assessed. The weekly and biweekly blueprint remains a plan until its tagged item pools and sessions are implemented.
