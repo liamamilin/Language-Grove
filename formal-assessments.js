@@ -10,11 +10,11 @@ window.LG_FORMAL_ASSESSMENTS = {
         "prompt": "Which group of words is a complete sentence?",
         "options": [
           "The little brown dog.",
-          "The little brown dog chased the ball.",
-          "Because the little brown dog chased the ball."
+          "Because the little brown dog chased the ball.",
+          "The little brown dog chased the ball."
         ],
-        "answer": 1,
-        "explanation": "The second group expresses a complete thought. The first only names an object; the third begins with Because and leaves the reader waiting for the main clause."
+        "answer": 2,
+        "explanation": "The little brown dog chased the ball expresses a complete thought and can stand independently. The little brown dog only names an object; Because the little brown dog chased the ball is a dependent clause that leaves the reader waiting for a main clause."
       },
       {
         "id": "w01-q02",
@@ -146,11 +146,11 @@ window.LG_FORMAL_ASSESSMENTS = {
         "format": "multiple_choice",
         "prompt": "In “The bright red kite near the fence belongs to Anna.”, what is the Simple Subject?",
         "options": [
-          "The bright red kite near the fence",
           "kite",
+          "The bright red kite near the fence",
           "belongs"
         ],
-        "answer": 1,
+        "answer": 0,
         "explanation": "Kite is the central noun in the subject. The other words in the Complete Subject describe or locate it."
       },
       {
@@ -364,11 +364,11 @@ window.LG_FORMAL_ASSESSMENTS = {
         "format": "multiple_choice",
         "prompt": "In “Why did the baby cry?”, which words are the Subject?",
         "options": [
+          "the baby",
           "Why",
-          "did",
-          "the baby"
+          "did"
         ],
-        "answer": 2,
+        "answer": 0,
         "explanation": "The baby is the Subject. Did is a helping verb placed before the Subject in this question; cry is the main verb."
       },
       {
@@ -379,10 +379,10 @@ window.LG_FORMAL_ASSESSMENTS = {
         "prompt": "In “There are three books on the table.”, what is the true Subject?",
         "options": [
           "There",
-          "are",
-          "three books"
+          "three books",
+          "are"
         ],
-        "answer": 2,
+        "answer": 1,
         "explanation": "There introduces the sentence pattern. Three books is the Subject and determines the plural verb are."
       },
       {
@@ -485,10 +485,10 @@ window.LG_FORMAL_ASSESSMENTS = {
         "prompt": "“Because the lights went out.” is which kind of clause?",
         "options": [
           "Independent Clause",
-          "Dependent Clause",
-          "It is not a clause because it has no verb"
+          "It is not a clause because it has no verb",
+          "Dependent Clause"
         ],
-        "answer": 1,
+        "answer": 2,
         "explanation": "The lights is the Subject and went out is the Predicate. Because makes the clause dependent."
       },
       {
@@ -670,10 +670,10 @@ window.LG_FORMAL_ASSESSMENTS = {
         "prompt": "What is missing from “The tall building near the river.” when it is used as a complete sentence?",
         "options": [
           "A Subject",
-          "A Predicate",
-          "A coordinating conjunction"
+          "A coordinating conjunction",
+          "A Predicate"
         ],
-        "answer": 1,
+        "answer": 2,
         "explanation": "The phrase names a building but does not say what it does or what is true about it. It is missing a Predicate."
       },
       {
@@ -788,10 +788,10 @@ window.LG_FORMAL_ASSESSMENTS = {
         "prompt": "In “Maya packed her lunch, and Leo filled the bottles.”, what does and connect?",
         "options": [
           "Two verbs with one Subject",
-          "Two Independent Clauses",
-          "A Subject and a Direct Object"
+          "A Subject and a Direct Object",
+          "Two Independent Clauses"
         ],
-        "answer": 1,
+        "answer": 2,
         "explanation": "Each side of and has its own Subject and Predicate, so the conjunction connects two Independent Clauses."
       },
       {
@@ -979,11 +979,11 @@ window.LG_FORMAL_ASSESSMENTS = {
         "format": "multiple_choice",
         "prompt": "In “Mia gave her brother a note.”, what is the Indirect Object?",
         "options": [
-          "Mia",
           "her brother",
+          "Mia",
           "a note"
         ],
-        "answer": 1,
+        "answer": 0,
         "explanation": "Her brother is the receiver of the note, so it is the Indirect Object. A note is the Direct Object."
       },
       {
@@ -1285,11 +1285,11 @@ window.LG_FORMAL_ASSESSMENTS = {
         "format": "multiple_choice",
         "prompt": "In “The little brown dog chased the ball.”, which words form the complete Subject?",
         "options": [
-          "The little brown dog",
           "chased the ball",
+          "The little brown dog",
           "the ball"
         ],
-        "answer": 0,
+        "answer": 1,
         "explanation": "The complete Subject is the whole part that names who the sentence is about: The little brown dog."
       },
       {
@@ -1327,11 +1327,11 @@ window.LG_FORMAL_ASSESSMENTS = {
         "format": "multiple_choice",
         "prompt": "In “Mia placed the book on the desk.”, which pair correctly identifies the book and the desk?",
         "options": [
-          "Direct Object; Object of Preposition",
           "Indirect Object; Direct Object",
-          "Predicate Nominative; Predicate Adjective"
+          "Predicate Nominative; Predicate Adjective",
+          "Direct Object; Object of Preposition"
         ],
-        "answer": 0,
+        "answer": 2,
         "explanation": "The book receives the action of placed and is the Direct Object. The desk is the Object of the Preposition on."
       },
       {
@@ -1585,11 +1585,11 @@ window.LG_FORMAL_ASSESSMENTS = {
         "format": "multiple_choice",
         "prompt": "Choose the correct plural form: “one child, two ___.”",
         "options": [
-          "childs",
           "children",
+          "childs",
           "childes"
         ],
-        "answer": 1,
+        "answer": 0,
         "explanation": "Children is the standard irregular plural of child. It does not follow the usual -s rule."
       },
       {
@@ -1628,10 +1628,10 @@ window.LG_FORMAL_ASSESSMENTS = {
         "prompt": "In “My sister, a skilled swimmer, won the race.”, what is “a skilled swimmer”?",
         "options": [
           "A Verb Phrase",
-          "An Appositive",
-          "A Proper Noun"
+          "A Proper Noun",
+          "An Appositive"
         ],
-        "answer": 1,
+        "answer": 2,
         "explanation": "A skilled swimmer sits beside My sister and renames or further identifies her. It is an Appositive."
       },
       {
@@ -1841,10 +1841,10 @@ window.LG_FORMAL_ASSESSMENTS = {
         "prompt": "Choose the correct verb: “Everyone on the two teams ___ ready.”",
         "options": [
           "are",
-          "is",
-          "were"
+          "were",
+          "is"
         ],
-        "answer": 1,
+        "answer": 2,
         "explanation": "Everyone is an indefinite pronoun that is usually treated as singular in standard school English, so it takes is."
       },
       {
@@ -1949,10 +1949,10 @@ window.LG_FORMAL_ASSESSMENTS = {
         "prompt": "Choose the correct verb: “Each of the runners ___ a water bottle.”",
         "options": [
           "have",
-          "has",
-          "are"
+          "are",
+          "has"
         ],
-        "answer": 1,
+        "answer": 2,
         "explanation": "Each is a singular indefinite pronoun in this sentence, so it takes has."
       },
       {
@@ -2019,10 +2019,10 @@ window.LG_FORMAL_ASSESSMENTS = {
         "prompt": "Choose the correct -ing form of “hope”.",
         "options": [
           "hopeing",
-          "hoping",
-          "hoped"
+          "hoped",
+          "hoping"
         ],
-        "answer": 1,
+        "answer": 2,
         "explanation": "When a verb ends in a silent e, the e is usually dropped before adding -ing: hope → hoping."
       },
       {
@@ -2261,11 +2261,11 @@ window.LG_FORMAL_ASSESSMENTS = {
         "format": "multiple_choice",
         "prompt": "Choose the correct Past form: “Yesterday, Maya ___ the final page.”",
         "options": [
-          "copyed",
           "copied",
+          "copyed",
           "copying"
         ],
-        "answer": 1,
+        "answer": 0,
         "explanation": "When a verb ends in a consonant + y, change y to i before adding -ed: copy → copied."
       },
       {
@@ -2276,10 +2276,10 @@ window.LG_FORMAL_ASSESSMENTS = {
         "prompt": "Choose the correctly spelled Past form of “admit”.",
         "options": [
           "admited",
-          "admitted",
-          "admittied"
+          "admittied",
+          "admitted"
         ],
-        "answer": 1,
+        "answer": 2,
         "explanation": "Admit has a short vowel followed by a consonant, with the stress on the final syllable. Double the final t before adding -ed: admitted."
       },
       {
@@ -2339,11 +2339,11 @@ window.LG_FORMAL_ASSESSMENTS = {
         "format": "multiple_choice",
         "prompt": "Choose the correct verb: “The pages in the notebook ___ blank.”",
         "options": [
-          "is",
           "are",
+          "is",
           "was"
         ],
-        "answer": 1,
+        "answer": 0,
         "explanation": "The simple subject is pages, which is plural. The verb must be plural: are."
       },
       {
@@ -2382,10 +2382,10 @@ window.LG_FORMAL_ASSESSMENTS = {
         "prompt": "Choose the correct verb: “The stack of papers ___ on the desk.”",
         "options": [
           "are",
-          "is",
-          "were"
+          "were",
+          "is"
         ],
-        "answer": 1,
+        "answer": 2,
         "explanation": "The simple subject is stack, which is singular. The plural noun papers is inside a prepositional phrase and does not control the verb."
       },
       {
@@ -2460,10 +2460,10 @@ window.LG_FORMAL_ASSESSMENTS = {
         "prompt": "Choose the standard Past form: “Yesterday, our class ___ the blue trail.”",
         "options": [
           "choose",
-          "chose",
-          "chosen"
+          "chosen",
+          "chose"
         ],
-        "answer": 1,
+        "answer": 2,
         "explanation": "Chose is the simple Past form of choose. Chosen is the Past Participle."
       },
       {
@@ -2579,11 +2579,11 @@ window.LG_FORMAL_ASSESSMENTS = {
         "format": "multiple_choice",
         "prompt": "Choose the correct plural form of “bus”.",
         "options": [
-          "buses",
           "buss",
-          "buse"
+          "buse",
+          "buses"
         ],
-        "answer": 0,
+        "answer": 2,
         "explanation": "A noun ending in s usually adds -es to form the plural: bus → buses."
       },
       {
@@ -2685,11 +2685,11 @@ window.LG_FORMAL_ASSESSMENTS = {
         "format": "multiple_choice",
         "prompt": "Which of these is a compound noun?",
         "options": [
-          "toothbrush",
           "very bright",
-          "runs quickly"
+          "runs quickly",
+          "toothbrush"
         ],
-        "answer": 0,
+        "answer": 2,
         "explanation": "Toothbrush combines tooth and brush into one noun naming an object."
       },
       {
@@ -2764,10 +2764,10 @@ window.LG_FORMAL_ASSESSMENTS = {
         "prompt": "The librarian handed the map to Carlos and ___.",
         "options": [
           "I",
-          "me",
-          "mine"
+          "mine",
+          "me"
         ],
-        "answer": 1,
+        "answer": 2,
         "explanation": "Me is in the Objective Case because it is the object of the preposition to. Remove Carlos and check: The librarian handed the map to me."
       },
       {
@@ -3005,10 +3005,10 @@ window.LG_FORMAL_ASSESSMENTS = {
         "prompt": "Choose the correct word: “After a good night's rest, I felt ___.”",
         "options": [
           "good",
-          "well",
-          "wellness"
+          "wellness",
+          "well"
         ],
-        "answer": 1,
+        "answer": 2,
         "explanation": "Well can be an adjective meaning healthy. Felt is a linking verb here, so the sentence needs an adjective describing I."
       },
       {
@@ -3125,10 +3125,10 @@ window.LG_FORMAL_ASSESSMENTS = {
         "prompt": "Of all the students, Priya spoke ___ during the presentation.",
         "options": [
           "more clearly",
-          "most clearly",
-          "clearlier"
+          "clearlier",
+          "most clearly"
         ],
-        "answer": 1,
+        "answer": 2,
         "explanation": "The sentence compares Priya with all the students, so it needs the superlative adverb most clearly."
       },
       {
@@ -3339,10 +3339,10 @@ window.LG_FORMAL_ASSESSMENTS = {
         "prompt": "Which pair is a Correlative Conjunction?",
         "options": [
           "because / when",
-          "either / or",
-          "and / but"
+          "and / but",
+          "either / or"
         ],
-        "answer": 1,
+        "answer": 2,
         "explanation": "Either...or is a pair of Correlative Conjunctions. Because and when are subordinating conjunctions; and and but are coordinating conjunctions."
       },
       {
@@ -3432,10 +3432,10 @@ window.LG_FORMAL_ASSESSMENTS = {
         "prompt": "Which title follows the title-capitalization rule taught in this course?",
         "options": [
           "the Wind in the Willows",
-          "The Wind in the Willows",
-          "The wind In The Willows"
+          "The wind In The Willows",
+          "The Wind in the Willows"
         ],
-        "answer": 1,
+        "answer": 2,
         "explanation": "Capitalize the first word and important words. The short preposition in remains lowercase in this title."
       },
       {
@@ -3658,10 +3658,10 @@ window.LG_FORMAL_ASSESSMENTS = {
         "prompt": "In a handwritten assignment, how should the title of a complete book be marked under this course's convention?",
         "options": [
           "Put quotation marks around the title.",
-          "Underline the title.",
-          "Write every letter in capital letters."
+          "Write every letter in capital letters.",
+          "Underline the title."
         ],
-        "answer": 1,
+        "answer": 2,
         "explanation": "A complete book is a long work. In handwriting, underline its title; in typed text, use italics."
       },
       {
@@ -3721,11 +3721,11 @@ window.LG_FORMAL_ASSESSMENTS = {
         "format": "multiple_choice",
         "prompt": "Which revision gives the reader a more specific picture? “The machine made a noise.”",
         "options": [
-          "The old engine rattled loudly.",
           "The machine made a sound.",
-          "The thing was noisy."
+          "The thing was noisy.",
+          "The old engine rattled loudly."
         ],
-        "answer": 0,
+        "answer": 2,
         "explanation": "Old engine names the object, and rattled loudly describes the sound more precisely. The other choices remain vague."
       },
       {
@@ -3858,10 +3858,10 @@ window.LG_FORMAL_ASSESSMENTS = {
         "prompt": "A guest asks, “May I sit here?” What does may express?",
         "options": [
           "physical ability",
-          "permission",
-          "past time"
+          "past time",
+          "permission"
         ],
-        "answer": 1,
+        "answer": 2,
         "explanation": "May is used here to ask permission. Can often asks about ability, though everyday requests may use can too."
       },
       {
@@ -3977,12 +3977,12 @@ window.LG_FORMAL_ASSESSMENTS = {
         "format": "multiple_choice",
         "prompt": "A paragraph explains that recycling lets people reuse paper, glass, and metal instead of throwing them away. Which is the best summary?",
         "options": [
-          "Recycling helps reduce waste by reusing materials.",
           "Glass can break when it falls.",
-          "I like sorting bottles at home."
+          "I like sorting bottles at home.",
+          "Recycling helps reduce waste by reusing materials."
         ],
-        "answer": 0,
-        "explanation": "The first choice keeps the central idea and removes individual examples and personal opinion."
+        "answer": 2,
+        "explanation": "Recycling helps reduce waste by reusing materials captures the central idea. Glass can break when it falls is one detail, and I like sorting bottles at home is a personal opinion."
       },
       {
         "id": "w36-q05",
@@ -4081,11 +4081,11 @@ window.LG_FORMAL_ASSESSMENTS = {
         "format": "multiple_choice",
         "prompt": "Which entry is a Topic Outline rather than a Sentence Outline?",
         "options": [
-          "I. Benefits of reading / A. Builds vocabulary / B. Expands knowledge",
           "I. Reading builds vocabulary. / A. It introduces unfamiliar words. / B. It expands knowledge.",
+          "I. Benefits of reading / A. Builds vocabulary / B. Expands knowledge",
           "Reading is good because it helps people."
         ],
-        "answer": 0,
+        "answer": 1,
         "explanation": "A Topic Outline uses words or phrases to show the hierarchy. A Sentence Outline expresses each point as a complete sentence."
       },
       {
@@ -4095,11 +4095,11 @@ window.LG_FORMAL_ASSESSMENTS = {
         "format": "multiple_choice",
         "prompt": "Which statement correctly describes Alliteration?",
         "options": [
-          "It repeats the same or similar beginning consonant sounds in nearby words.",
           "It repeats only the final letters of words.",
-          "Every word must begin with the same written letter."
+          "Every word must begin with the same written letter.",
+          "It repeats the same or similar beginning consonant sounds in nearby words."
         ],
-        "answer": 0,
+        "answer": 2,
         "explanation": "Alliteration is based on repeated beginning consonant sounds, not merely matching letters or ending sounds."
       },
       {
@@ -4216,11 +4216,11 @@ window.LG_FORMAL_ASSESSMENTS = {
         "format": "multiple_choice",
         "prompt": "Which group of words is a complete sentence?",
         "options": [
-          "After the game.",
           "The players shook hands.",
+          "After the game.",
           "Because the game ended."
         ],
-        "answer": 1,
+        "answer": 0,
         "explanation": "The players shook hands expresses a complete thought and can stand independently. The other choices are fragments."
       },
       {
@@ -4231,10 +4231,10 @@ window.LG_FORMAL_ASSESSMENTS = {
         "prompt": "Why is “Although the rain stopped.” not a complete sentence?",
         "options": [
           "It has no Subject.",
-          "Although makes the clause dependent, so the reader expects a main clause.",
-          "It contains too many verbs."
+          "It contains too many verbs.",
+          "Although makes the clause dependent, so the reader expects a main clause."
         ],
-        "answer": 1,
+        "answer": 2,
         "explanation": "The rain is the Subject and stopped is the Predicate, but although introduces a dependent clause."
       },
       {
@@ -4416,11 +4416,11 @@ window.LG_FORMAL_ASSESSMENTS = {
         "format": "multiple_choice",
         "prompt": "In “Why did the baby cry?”, what is the Subject?",
         "options": [
+          "the baby",
           "Why",
-          "did",
-          "the baby"
+          "did"
         ],
-        "answer": 2,
+        "answer": 0,
         "explanation": "The baby is the Subject. Did appears before it because the sentence is a question."
       },
       {
@@ -4623,11 +4623,11 @@ window.LG_FORMAL_ASSESSMENTS = {
         "format": "multiple_choice",
         "prompt": "What error appears in “The lights came on, the audience applauded.”?",
         "options": [
-          "Fused Sentence",
           "Comma Splice",
+          "Fused Sentence",
           "Sentence Fragment"
         ],
-        "answer": 1,
+        "answer": 0,
         "explanation": "A comma alone cannot join two Independent Clauses. This is a Comma Splice."
       },
       {
@@ -4638,10 +4638,10 @@ window.LG_FORMAL_ASSESSMENTS = {
         "prompt": "Which is a correct repair of the Fused Sentence “The rain stopped we went outside.”?",
         "options": [
           "The rain stopped, we went outside.",
-          "The rain stopped, and we went outside.",
-          "The rain stopped we went outside."
+          "The rain stopped we went outside.",
+          "The rain stopped, and we went outside."
         ],
-        "answer": 1,
+        "answer": 2,
         "explanation": "Comma + and correctly joins the two Independent Clauses."
       },
       {
@@ -5265,11 +5265,11 @@ window.LG_FORMAL_ASSESSMENTS = {
         "format": "multiple_choice",
         "prompt": "In “Honesty matters.”, what kind of Noun is “honesty”?",
         "options": [
-          "Proper Noun",
           "Abstract Noun",
+          "Proper Noun",
           "Compound Noun"
         ],
-        "answer": 1,
+        "answer": 0,
         "explanation": "Honesty names a quality or idea. It is an Abstract Noun."
       },
       {
@@ -5464,10 +5464,10 @@ window.LG_FORMAL_ASSESSMENTS = {
         "prompt": "In “The players packed their bags. They placed them by the door.”, what is the antecedent of “They”?",
         "options": [
           "their bags",
-          "The players",
-          "the door"
+          "the door",
+          "The players"
         ],
-        "answer": 1,
+        "answer": 2,
         "explanation": "They refers to The players. The noun phrase The players is the antecedent."
       },
       {
@@ -5662,11 +5662,11 @@ window.LG_FORMAL_ASSESSMENTS = {
         "format": "multiple_choice",
         "prompt": "In “The package has been delivered.”, which word is the Past Participle of “deliver”?",
         "options": [
-          "delivery",
           "delivered",
+          "delivery",
           "delivering"
         ],
-        "answer": 1,
+        "answer": 0,
         "explanation": "Delivered is the Past Participle of deliver. It completes the verb phrase has been delivered."
       },
       {
@@ -5691,10 +5691,10 @@ window.LG_FORMAL_ASSESSMENTS = {
         "prompt": "Choose the correct verb: “The collection of maps ___ near the entrance.”",
         "options": [
           "are",
-          "is",
-          "were"
+          "were",
+          "is"
         ],
-        "answer": 1,
+        "answer": 2,
         "explanation": "The simple subject is collection, which is singular. The plural noun maps is inside a prepositional phrase and does not control the verb."
       },
       {
@@ -5898,11 +5898,11 @@ window.LG_FORMAL_ASSESSMENTS = {
         "format": "multiple_choice",
         "prompt": "Choose the correct plural form of “tomato”.",
         "options": [
-          "tomatos",
           "tomatoes",
+          "tomatos",
           "tomatoies"
         ],
-        "answer": 1,
+        "answer": 0,
         "explanation": "Tomato forms its standard plural by adding -es: tomatoes."
       },
       {
@@ -5913,10 +5913,10 @@ window.LG_FORMAL_ASSESSMENTS = {
         "prompt": "Which words are the appositive in this sentence? “The aquarium, a center for marine learning, opened early.”",
         "options": [
           "The aquarium",
-          "a center for marine learning",
-          "opened early"
+          "opened early",
+          "a center for marine learning"
         ],
-        "answer": 1,
+        "answer": 2,
         "explanation": "A center for marine learning renames and explains the aquarium. It is the appositive."
       },
       {
@@ -6067,11 +6067,11 @@ window.LG_FORMAL_ASSESSMENTS = {
         "format": "multiple_choice",
         "prompt": "The geese returned to the pond after they crossed the field. What is the antecedent of “they”?",
         "options": [
-          "the geese",
           "the pond",
+          "the geese",
           "the field"
         ],
-        "answer": 0,
+        "answer": 1,
         "explanation": "They refers to the geese. The noun phrase the geese is the antecedent."
       },
       {
@@ -6081,11 +6081,11 @@ window.LG_FORMAL_ASSESSMENTS = {
         "format": "multiple_choice",
         "prompt": "Which article correctly completes a first mention of the noun in “The class adopted ___ uniform rule for the new season”?",
         "options": [
-          "a",
           "an",
-          "the"
+          "the",
+          "a"
         ],
-        "answer": 0,
+        "answer": 2,
         "explanation": "Uniform begins with the consonant sound /y/, so a is used for this first mention. The choice depends on the opening sound, not simply the first written letter."
       },
       {
@@ -6307,10 +6307,10 @@ window.LG_FORMAL_ASSESSMENTS = {
         "prompt": "In “Because it rained, we stayed inside,” what kind of Conjunction is “because”?",
         "options": [
           "Coordinating Conjunction",
-          "Subordinating Conjunction",
-          "Correlative Conjunction"
+          "Correlative Conjunction",
+          "Subordinating Conjunction"
         ],
-        "answer": 1,
+        "answer": 2,
         "explanation": "Because introduces the dependent clause it rained and shows its relationship to the main clause. It is a Subordinating Conjunction."
       },
       {
@@ -6446,11 +6446,11 @@ window.LG_FORMAL_ASSESSMENTS = {
         "format": "multiple_choice",
         "prompt": "Which sentence follows the capitalization rules?",
         "options": [
-          "my cousin and I arrived in seattle on Monday.",
           "My cousin and I arrived in Seattle on Monday.",
+          "my cousin and I arrived in seattle on Monday.",
           "My cousin and i arrived in Seattle on monday."
         ],
-        "answer": 1,
+        "answer": 0,
         "explanation": "Capitalize the first word of the sentence, the proper name Seattle, and the pronoun I. Monday is also capitalized as a day of the week."
       },
       {
@@ -6503,10 +6503,10 @@ window.LG_FORMAL_ASSESSMENTS = {
         "prompt": "Which sentence correctly separates three items in a series?",
         "options": [
           "We packed apples bread, and water.",
-          "We packed apples, bread, and water.",
-          "We packed, apples, bread and water."
+          "We packed, apples, bread and water.",
+          "We packed apples, bread, and water."
         ],
-        "answer": 1,
+        "answer": 2,
         "explanation": "Use commas to separate items in a series. This course follows the serial-comma pattern shown in the lesson."
       },
       {
@@ -6655,11 +6655,11 @@ window.LG_FORMAL_ASSESSMENTS = {
         "format": "multiple_choice",
         "prompt": "Which sentence correctly uses a semicolon to connect two closely related independent clauses?",
         "options": [
-          "The room was dark; the lights were off.",
           "The room was dark,; the lights were off.",
+          "The room was dark; the lights were off.",
           "The room was dark; because the lights were off."
         ],
-        "answer": 0,
+        "answer": 1,
         "explanation": "Both parts of the first sentence can stand alone as independent clauses. A semicolon can connect closely related independent clauses without a coordinating conjunction."
       },
       {
@@ -6669,11 +6669,11 @@ window.LG_FORMAL_ASSESSMENTS = {
         "format": "multiple_choice",
         "prompt": "Which revision replaces the vague sentence “The performance was good” with a more specific description?",
         "options": [
-          "The violinist played a clear, steady melody.",
           "The performance was really very nice.",
-          "The thing was good to watch."
+          "The thing was good to watch.",
+          "The violinist played a clear, steady melody."
         ],
-        "answer": 0,
+        "answer": 2,
         "explanation": "The violinist and the clear, steady melody give the reader concrete information. The other choices remain vague or wordy."
       },
       {
@@ -6895,12 +6895,12 @@ window.LG_FORMAL_ASSESSMENTS = {
         "format": "multiple_choice",
         "prompt": "A paragraph explains that regular exercise strengthens muscles, supports heart health, and can improve energy. Which is the best summary?",
         "options": [
-          "Regular exercise supports health in several ways.",
           "Muscles are found throughout the body.",
-          "I enjoy running with my friends."
+          "I enjoy running with my friends.",
+          "Regular exercise supports health in several ways."
         ],
-        "answer": 0,
-        "explanation": "The first choice captures the paragraph's central idea without adding a personal opinion or reducing it to one detail."
+        "answer": 2,
+        "explanation": "Regular exercise supports health in several ways captures the central idea. The sentence about muscles is only one detail, and the statement about enjoying running is a personal opinion."
       },
       {
         "id": "t13-q06",
@@ -7078,11 +7078,11 @@ window.LG_FORMAL_ASSESSMENTS = {
         "format": "multiple_choice",
         "prompt": "Which phrase uses Alliteration through repeated beginning sounds?",
         "options": [
-          "Funny foxes found fresh figs.",
           "A fox ran past a tree.",
-          "The fox is very quick."
+          "The fox is very quick.",
+          "Funny foxes found fresh figs."
         ],
-        "answer": 0,
+        "answer": 2,
         "explanation": "Funny, foxes, found, and fresh repeat the beginning /f/ sound."
       },
       {
