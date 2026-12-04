@@ -4279,7 +4279,7 @@ window.LG_COURSE = {
           "examples": [
             {
               "label": "Friendly Letter · Heading + Greeting",
-              "text": "May 12, 2026\\nDear Anna,",
+              "text": "May 12, 2026\nDear Anna,",
               "note": "日期放在信件开头；称呼后用逗号。"
             },
             {
@@ -4289,22 +4289,22 @@ window.LG_COURSE = {
             },
             {
               "label": "Friendly Letter · Closing + Signature",
-              "text": "Your friend,\\nMia",
+              "text": "Your friend,\nMia",
               "note": "结束语和署名完成信件。"
             },
             {
               "label": "Postcard · Message",
-              "text": "Dear Ben,\\nWe arrived at the coast today. The waves are huge, and I found a smooth shell for you. I wish you were here!\\nMia",
+              "text": "Dear Ben,\nWe arrived at the coast today. The waves are huge, and I found a smooth shell for you. I wish you were here!\nMia",
               "note": "明信片空间有限，保留地点、一个具体细节和简短情感即可。"
             },
             {
               "label": "Postcard · Address Side",
-              "text": "邮票位置\\nBen Carter\\n[Street Address]\\n[City, State ZIP]",
+              "text": "邮票位置\nBen Carter\n[Street Address]\n[City, State ZIP]",
               "note": "收件人姓名和邮寄地址写在地址一侧；方括号内容是填写提示，不是真实地址。"
             },
             {
               "label": "Thank-you Note",
-              "text": "Dear Aunt Rosa,\\nThank you for the sketchbook you gave me. I used it to draw the trees in our garden, and the thick pages made it easy to use colored pencils. Your gift made me feel encouraged to keep drawing.\\nLove,\\nMia",
+              "text": "Dear Aunt Rosa,\nThank you for the sketchbook you gave me. I used it to draw the trees in our garden, and the thick pages made it easy to use colored pencils. Your gift made me feel encouraged to keep drawing.\nLove,\nMia",
               "note": "感谢便条说明感谢什么、具体怎样使用礼物，以及它带来的影响。"
             }
           ],
@@ -4346,27 +4346,27 @@ window.LG_COURSE = {
           "examples": [
             {
               "label": "Business Letter · Heading + Inside Address",
-              "text": "May 12, 2026\\nMs. Elena Carter\\nGreen Valley Library\\n[Street Address]\\n[City, State ZIP]",
+              "text": "May 12, 2026\nMs. Elena Carter\nGreen Valley Library\n[Street Address]\n[City, State ZIP]",
               "note": "先写寄信日期，再写收件人姓名、机构和邮寄地址。"
             },
             {
               "label": "Business Letter · Greeting + Body",
-              "text": "Dear Ms. Carter:\\n\\nI am writing to ask whether the library offers a summer reading program for fifth-grade students. If a program is available, could you please send me the schedule and registration information? Thank you for your time and help.",
+              "text": "Dear Ms. Carter:\n\nI am writing to ask whether the library offers a summer reading program for fifth-grade students. If a program is available, could you please send me the schedule and registration information? Thank you for your time and help.",
               "note": "称呼后用冒号；第一句说明写信目的，后面提出明确请求。"
             },
             {
               "label": "Business Letter · Closing + Signature",
-              "text": "Sincerely,\\nMia Chen",
+              "text": "Sincerely,\nMia Chen",
               "note": "正式结束语和署名完成信件。"
             },
             {
               "label": "Email · Header",
-              "text": "To: [recipient's email address]\\nSubject: Question About the Summer Reading Program",
+              "text": "To: [recipient's email address]\nSubject: Question About the Summer Reading Program",
               "note": "To 是实际邮件收件人字段；Subject 用一句话说明邮件目的。"
             },
             {
               "label": "Email · Complete Message",
-              "text": "Dear Ms. Carter,\\n\\nI am interested in the summer reading program for fifth-grade students. Could you please tell me when registration opens and whether students need to sign up in person?\\n\\nThank you for your help.\\n\\nBest regards,\\nMia Chen",
+              "text": "Dear Ms. Carter,\n\nI am interested in the summer reading program for fifth-grade students. Could you please tell me when registration opens and whether students need to sign up in person?\n\nThank you for your help.\n\nBest regards,\nMia Chen",
               "note": "邮件正文仍需要称呼、清楚的问题、礼貌结尾和署名；友好或正式语气取决于收件人。"
             }
           ],
@@ -4400,7 +4400,7 @@ window.LG_COURSE = {
             },
             {
               "label": "Book Information",
-              "text": "Title: The Lost Kite\\nAuthor: Fictional classroom example\\nType: Short story",
+              "text": "Title: The Lost Kite\nAuthor: Fictional classroom example\nType: Short story",
               "note": "作者栏明确标记为课堂虚构示范，避免把虚构作品当作真实出版书目。"
             },
             {
