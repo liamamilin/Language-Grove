@@ -4311,6 +4311,11 @@ window.LG_COURSE = {
               "label": "Thank-you Note",
               "text": "Dear Aunt Rosa,\nThank you for the sketchbook you gave me. I used it to draw the trees in our garden, and the thick pages made it easy to use colored pencils. Your gift made me feel encouraged to keep drawing.\nLove,\nMia",
               "note": "感谢便条说明感谢什么、具体怎样使用礼物，以及它带来的影响。"
+            },
+            {
+              "label": "Complete Friendly Letter · Read as One Piece",
+              "text": "Mia Chen\n[Street Address]\n[City, State ZIP]\nMay 12, 2026\n\nDear Anna,\n\nHow are you? Our class visited the science museum on Friday. I especially liked the space exhibit because I could see a model of how the planets move. I wish you could have come with us!\n\nYour friend,\nMia",
+              "note": "把 Heading、Greeting、Body、Closing 和 Signature 连起来读，观察每一部分怎样共同完成一封信。"
             }
           ],
           "misconception": "友好信件、明信片和感谢便条不是同一种格式。明信片的正文要短，并需要收件人邮寄地址；感谢便条不能只写 Thank you，还要说明感谢的具体原因；友好信件则可以展开分享经历。",
@@ -4373,6 +4378,16 @@ window.LG_COURSE = {
               "label": "Email · Complete Message",
               "text": "Dear Ms. Carter,\n\nI am interested in the summer reading program for fifth-grade students. Could you please tell me when registration opens and whether students need to sign up in person?\n\nThank you for your help.\n\nBest regards,\nMia Chen",
               "note": "邮件正文仍需要称呼、清楚的问题、礼貌结尾和署名；友好或正式语气取决于收件人。"
+            },
+            {
+              "label": "Complete Business Letter · Read as One Piece",
+              "text": "Mia Chen\n[Street Address]\n[City, State ZIP]\nMay 12, 2026\n\nMs. Elena Carter\nGreen Valley Library\n[Street Address]\n[City, State ZIP]\n\nDear Ms. Carter:\n\nI am writing to ask whether Green Valley Library offers a summer reading program for fifth-grade students. If it does, could you please send me the schedule and registration information? Thank you for your time and help.\n\nSincerely,\nMia Chen",
+              "note": "完整阅读寄信人信息、日期、收件人地址、称呼、正文、结束语和署名；方括号内容需要替换。"
+            },
+            {
+              "label": "Complete Email · Read as One Piece",
+              "text": "To: [recipient's email address]\nSubject: Question About the Summer Reading Program\n\nDear Ms. Carter,\n\nI am interested in the summer reading program for fifth-grade students. Could you please tell me when registration opens and whether students need to sign up in person?\n\nThank you for your help.\n\nBest regards,\nMia Chen",
+              "note": "邮件把收件人和主题放在电子邮件字段中；正文仍要有称呼、清楚的问题、礼貌结尾和署名。"
             }
           ],
           "misconception": "正式沟通不是堆砌复杂词语。写信人要让收件人迅速看懂写信目的、需要采取的行动和相关信息。商务信件与邮件的格式不同，但都需要明确主题、礼貌语气和完整信息。",
@@ -4432,6 +4447,11 @@ window.LG_COURSE = {
               "label": "Personal Response",
               "text": "I would recommend this story because Mia solves a small problem by noticing what Ben needs and choosing a safe way to help.",
               "note": "评价要给出理由，并与故事中的具体行为联系起来。"
+            },
+            {
+              "label": "Complete Book Report · Read as One Piece",
+              "text": "The Lost Kite\n(Fictional classroom example)\n\nSummary: Ben's kite gets caught in a tree. Mia notices that he is upset, asks the park caretaker to retrieve it safely, and returns it to him.\n\nCharacter Sketch: Mia is thoughtful and responsible. Instead of climbing the tree herself, she asks an adult to help. This action shows that she wants to help Ben while also thinking about safety.\n\nPersonal Response: I would recommend this story because it shows how a small, careful action can make a difference to another person.",
+              "note": "这是一份完整的短篇示范：摘要交代故事主线，人物素描按“特点 → 证据 → 解释”展开，个人回应给出推荐理由。故事为课堂虚构内容，不对应真实出版物。"
             }
           ],
           "misconception": "人物评价不能只写 brave、kind、selfish 等形容词。要用具体行动或对话证明，并解释为什么这些证据支持你的判断。摘要要压缩故事主线；Character Sketch 要解释人物；Personal Response 要表达有理由的评价。虚构教学示例不能被当作真实书籍或真实引文。",
