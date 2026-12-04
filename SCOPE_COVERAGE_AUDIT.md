@@ -106,7 +106,7 @@ Not yet implemented:
 
 ## 6. Next acceptance sequence
 
-1. Review technical accuracy and answer keys for the first twenty-one formal weekly quizzes and seven cumulative tests.
+1. Review technical accuracy and answer keys for the first twenty-four formal weekly quizzes and eight cumulative tests.
 2. Complete Weeks 25–27 with independent multi-format item banks and learner sessions.
 3. Build the eighth separate cumulative test bank after Week 24 with new items and transfer tasks.
 4. Close the 5 instructional scope entries that still have no linked assessment questions.
