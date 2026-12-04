@@ -1848,12 +1848,12 @@ window.LG_COURSE = {
         {
           "title": "常见动词形式：哪些写法不能只凭口语判断？",
           "question": "为什么 bringed、brung、growed 这样的形式听起来似乎合理，写在标准作业里却可能不合适？",
-          "explanation": "Troublesome Verb Forms（易混动词形式）需要结合标准动词变化和实际使用语境判断。有些动词的过去式或过去分词不按 -ed 规则变化；有些口语形式在部分地区常见，但正式书面作业通常要求教材或词典列出的标准形式。本课每组仍按四个主要形式排列：Base Form → Present Participle → Past → Past Participle。尤其要区分：burst 的 Past 和 Past Participle 都是 burst；bring 的标准过去式是 brought；eat 的过去式是 ate、过去分词是 eaten；grow 的过去式是 grew、过去分词是 grown。sneaked 与 snuck 在现代英语中都广泛使用，具体写作应遵循所用词典或课程要求。",
+          "explanation": "Troublesome Verb Forms（易混动词形式）需要结合标准动词变化和实际使用语境判断。有些动词的过去式或过去分词不按 -ed 规则变化；有些口语形式在部分地区常见，但正式书面作业通常要求教材或词典列出的标准形式。本课每组仍按四个主要形式排列：Base Form → Present Participle → Past → Past Participle。尤其要区分：burst 的 Past 和 Past Participle 都是 burst；busted 是另一个动词 bust 的过去式/过去分词，不是 burst 的过去式；bring 的标准过去式是 brought；eat 的过去式是 ate、过去分词是 eaten；grow 的过去式是 grew、过去分词是 grown。sneaked 与 snuck 在现代英语中都广泛使用；本课程按 Abeka 的目标形式练习时以 sneaked 为准，除非具体任务另有要求。",
           "examples": [
             {
               "label": "burst",
               "text": "burst · bursting · burst · burst",
-              "note": "Past 和 Past Participle 都是 burst；不要写成 bursted。Busted 通常属于另一个动词 bust。"
+              "note": "Past 和 Past Participle 都是 burst；不要写成 bursted。busted 是另一个动词 bust 的过去式/过去分词，不是 burst 的过去式。"
             },
             {
               "label": "bring",
@@ -1873,7 +1873,7 @@ window.LG_COURSE = {
             {
               "label": "Regular Forms That Are Often Misspelled",
               "text": "climb · climbing · climbed · climbed\n\ndrown · drowning · drowned · drowned\n\nattack · attacking · attacked · attacked",
-              "note": "这些是规则动词形式：climb → climbed、drown → drowned、attack → attacked；过去式与过去分词的拼写相同。clumb 和 drownded 不是标准书面形式。"
+              "note": "这些是规则动词形式：climb → climbed、drown → drowned、attack → attacked；过去式与过去分词的拼写相同。clumb、drownded 和 attackted 都不是标准书面形式。"
             },
             {
               "label": "steal",
@@ -1893,7 +1893,7 @@ window.LG_COURSE = {
             {
               "label": "语体差异",
               "text": "sneak · sneaking · sneaked / snuck · sneaked / snuck",
-              "note": "sneaked 和 snuck 在现代英语中都常见；如果课程练习指定 sneaked，考试时按课程要求作答。"
+              "note": "sneaked 和 snuck 在现代英语中都常见；本课程按 Abeka 的目标形式练习时使用 sneaked。snuck 是现代英语中广泛使用的变体，但不要在要求教材目标形式的练习中替换 sneaked。"
             }
           ],
           "misconception": "不能把所有听起来不正式的形式都简单归为“语法错误”。有些是地区或语体变体；学习时要区分标准变化形式、口语变体和不同词汇动词。无论哪一种，都要分清 Past 与 Past Participle；遇到四个主要形式的任务时，不要漏掉 Present Participle。",
