@@ -4043,6 +4043,168 @@ window.LG_FORMAL_ASSESSMENTS = {
         "placeholder": "Write both elements",
         "explanation": "Identify the main idea first. Then choose only the details that are important for understanding it."
       }
+    ],
+    "weekly-37":     [
+      {
+        "id": "w37-q01",
+        "unitId": "paragraphs",
+        "lessonIndex": 0,
+        "format": "multiple_choice",
+        "prompt": "A paragraph explains how a class garden helps students learn science. Which sentence should be removed to keep paragraph unity?",
+        "options": [
+          "Students measure plant growth each Friday.",
+          "They compare plants grown in sunlight and shade.",
+          "My favorite movie is a comedy.",
+          "They record changes in leaves and stems."
+        ],
+        "answer": 2,
+        "explanation": "The movie sentence does not support the paragraph's central idea about learning science through the garden."
+      },
+      {
+        "id": "w37-q02",
+        "unitId": "paragraphs",
+        "lessonIndex": 1,
+        "format": "multiple_choice",
+        "prompt": "The topic sentence is “A daily walk can improve health.” Which detail best supports it?",
+        "options": [
+          "Walking can strengthen the heart and muscles.",
+          "My shoes are blue.",
+          "The park closes at sunset."
+        ],
+        "answer": 0,
+        "explanation": "The first detail explains a specific way walking can improve health. The other choices do not support the topic sentence."
+      },
+      {
+        "id": "w37-q03",
+        "unitId": "paragraphs",
+        "lessonIndex": 3,
+        "format": "multiple_choice",
+        "prompt": "Which entry is a Topic Outline rather than a Sentence Outline?",
+        "options": [
+          "I. Benefits of reading / A. Builds vocabulary / B. Expands knowledge",
+          "I. Reading builds vocabulary. / A. It introduces unfamiliar words. / B. It expands knowledge.",
+          "Reading is good because it helps people."
+        ],
+        "answer": 0,
+        "explanation": "A Topic Outline uses words or phrases to show the hierarchy. A Sentence Outline expresses each point as a complete sentence."
+      },
+      {
+        "id": "w37-q04",
+        "unitId": "paragraphs",
+        "lessonIndex": 4,
+        "format": "multiple_choice",
+        "prompt": "Which statement correctly describes Alliteration?",
+        "options": [
+          "It repeats the same or similar beginning consonant sounds in nearby words.",
+          "It repeats only the final letters of words.",
+          "Every word must begin with the same written letter."
+        ],
+        "answer": 0,
+        "explanation": "Alliteration is based on repeated beginning consonant sounds, not merely matching letters or ending sounds."
+      },
+      {
+        "id": "w37-q05",
+        "unitId": "paragraphs",
+        "lessonIndex": 3,
+        "format": "short_answer",
+        "prompt": "A Topic Outline usually uses what kind of wording for its main points and supporting points?",
+        "acceptedAnswers": [
+          "short phrases or keywords",
+          "phrases or keywords",
+          "keywords and short phrases"
+        ],
+        "placeholder": "Write a short phrase",
+        "explanation": "A Topic Outline uses concise words or phrases. A Sentence Outline uses complete sentences."
+      },
+      {
+        "id": "w37-q06",
+        "unitId": "paragraphs",
+        "lessonIndex": 5,
+        "format": "short_answer",
+        "prompt": "Is this statement a Fact or an Opinion? “Our class should add a weekly garden period.”",
+        "acceptedAnswers": [
+          "opinion"
+        ],
+        "placeholder": "Write Fact or Opinion",
+        "explanation": "The statement recommends what the class should do. It expresses a position rather than a directly verifiable fact."
+      },
+      {
+        "id": "w37-q07",
+        "unitId": "paragraphs",
+        "lessonIndex": 0,
+        "format": "editing",
+        "prompt": "Remove the unrelated sentence and keep the paragraph focused: “A school garden teaches students about plants. Students measure each plant every Friday. My favorite sport is basketball. They compare the results each week.”",
+        "acceptedAnswers": [
+          "A school garden teaches students about plants. Students measure each plant every Friday. They compare the results each week."
+        ],
+        "placeholder": "Rewrite the focused paragraph",
+        "explanation": "The basketball sentence does not support the paragraph's central idea. Removing it restores paragraph unity."
+      },
+      {
+        "id": "w37-q08",
+        "unitId": "paragraphs",
+        "lessonIndex": 5,
+        "format": "writing",
+        "prompt": "Write one persuasive paragraph in English (80–120 words) answering: Should our school add a weekly class-garden period? State a clear claim, give at least two reasons, use the supplied evidence accurately, explain how it supports one reason, use a suitable transition, and finish with a concluding sentence.",
+        "sourceMaterial": "Fictional classroom observation supplied for this task: After four weeks of caring for a class garden, 16 of 22 students said they understood plant needs better. This is scenario data created for the assessment, not a real-world study.",
+        "minWords": 60,
+        "targetWords": "80–120",
+        "rubric": {
+          "title": "说服性段落分析量规",
+          "criteria": [
+            {
+              "id": "claim",
+              "title": "中心主张与目的",
+              "description": "检查段落是否回应题目，并让读者清楚知道作者希望他们接受什么。",
+              "levels": [
+                "没有明确主张，或内容偏离题目。",
+                "提到主题，但立场含糊，读者不清楚作者要说服什么。",
+                "有可辨认的主张，但范围较宽或表达不够具体。",
+                "主张清楚、聚焦，直接回应题目。",
+                "主张清楚且考虑读者，整段始终围绕同一目的展开。"
+              ]
+            },
+            {
+              "id": "reasons",
+              "title": "理由与证据",
+              "description": "检查理由是否相关、证据是否具体，以及作者有没有解释证据怎样支持主张。",
+              "levels": [
+                "没有理由或支持材料。",
+                "只有重复主张或没有支持的断言。",
+                "至少有一个相关理由或例子，但支持较弱，或没有解释其关联。",
+                "提供至少两个相关理由，并使用具体、准确的例子或证据。",
+                "理由充分，证据具体准确，并清楚解释证据与主张之间的联系。"
+              ]
+            },
+            {
+              "id": "organization",
+              "title": "段落组织与衔接",
+              "description": "检查主题句、支持细节、过渡关系和结尾句是否形成连贯段落。",
+              "levels": [
+                "内容没有可辨认的顺序，难以跟随。",
+                "有若干想法，但顺序混乱，缺少必要结构。",
+                "有基本顺序，但主题句、支持细节或结尾句不够完整。",
+                "主题句、支持细节和结尾句齐全，过渡词基本准确。",
+                "论述层层推进，过渡词准确表达真实关系，结尾自然收束中心。"
+              ]
+            },
+            {
+              "id": "clarity",
+              "title": "语言清晰与规范",
+              "description": "检查句子是否容易理解，词语、语法、拼写和标点是否准确。",
+              "levels": [
+                "多数句子难以理解。",
+                "错误频繁，明显妨碍读者理解。",
+                "主要意思可以理解，但存在多处不自然表达或规范错误。",
+                "表达清楚，词语基本准确，只有少量语法、拼写或标点问题。",
+                "表达清楚自然，词语准确，句式有变化，语言规范稳定。"
+              ]
+            }
+          ]
+        },
+        "placeholder": "Write your persuasive paragraph in English",
+        "explanation": "A persuasive paragraph needs a clear claim, relevant reasons, specific evidence, a logical link between the evidence and the claim, and a conclusion. Keep the survey result limited to the 22 students in the fictional scenario."
+      }
     ]
   },
   "biweeklyTests": {
@@ -6863,6 +7025,261 @@ window.LG_FORMAL_ASSESSMENTS = {
         ],
         "placeholder": "Rewrite the complete sentence or response",
         "explanation": "The summary combines the central benefits in one sentence and removes the note-by-note repetition."
+      }
+    ],
+    "test-14":     [
+      {
+        "id": "t14-q01",
+        "unitId": "paragraphs",
+        "lessonIndex": 0,
+        "format": "multiple_choice",
+        "prompt": "Which sentence does not belong in a paragraph explaining how a public library helps a neighborhood?",
+        "options": [
+          "It gives residents access to books and learning materials.",
+          "Children can attend reading activities there.",
+          "The building has a blue front door.",
+          "People can use quiet tables to study."
+        ],
+        "answer": 2,
+        "explanation": "The color of the front door does not support the paragraph's central idea about how the library helps the neighborhood."
+      },
+      {
+        "id": "t14-q02",
+        "unitId": "paragraphs",
+        "lessonIndex": 1,
+        "format": "multiple_choice",
+        "prompt": "The topic sentence is “Preparing for a class presentation takes planning.” Which detail best supports it?",
+        "options": [
+          "Writing a short outline helps the speaker organize the main points.",
+          "The classroom has twelve windows.",
+          "My friend likes the color green."
+        ],
+        "answer": 0,
+        "explanation": "An outline directly helps organize a presentation. The other details do not explain how to prepare."
+      },
+      {
+        "id": "t14-q03",
+        "unitId": "paragraphs",
+        "lessonIndex": 3,
+        "format": "multiple_choice",
+        "prompt": "Which example is a Sentence Outline?",
+        "options": [
+          "I. Benefits of exercise / A. Stronger muscles / B. Better sleep",
+          "I. Exercise supports good health. / A. It strengthens muscles. / B. It can improve sleep.",
+          "Exercise; muscles; sleep."
+        ],
+        "answer": 1,
+        "explanation": "A Sentence Outline expresses each main and supporting point as a complete sentence."
+      },
+      {
+        "id": "t14-q04",
+        "unitId": "paragraphs",
+        "lessonIndex": 4,
+        "format": "multiple_choice",
+        "prompt": "Which phrase uses Alliteration through repeated beginning sounds?",
+        "options": [
+          "Funny foxes found fresh figs.",
+          "A fox ran past a tree.",
+          "The fox is very quick."
+        ],
+        "answer": 0,
+        "explanation": "Funny, foxes, found, and fresh repeat the beginning /f/ sound."
+      },
+      {
+        "id": "t14-q05",
+        "unitId": "paragraphs",
+        "lessonIndex": 5,
+        "format": "multiple_choice",
+        "prompt": "Which statement is a fact that can be checked?",
+        "options": [
+          "Outdoor reading is the best way to learn.",
+          "The current school library catalog lists 420 books.",
+          "Everyone enjoys quiet reading."
+        ],
+        "answer": 1,
+        "explanation": "The catalog can be checked. “Best” and “everyone enjoys” express opinions or unsupported generalizations."
+      },
+      {
+        "id": "t14-q06",
+        "unitId": "paragraphs",
+        "lessonIndex": 0,
+        "format": "short_answer",
+        "prompt": "State the main job of a topic sentence in one short phrase.",
+        "acceptedAnswers": [
+          "states the paragraph's main idea",
+          "introduces the paragraph's main idea",
+          "tells the central idea of the paragraph"
+        ],
+        "placeholder": "Write one short phrase",
+        "explanation": "A topic sentence tells the reader the central idea that the paragraph will develop."
+      },
+      {
+        "id": "t14-q07",
+        "unitId": "paragraphs",
+        "lessonIndex": 2,
+        "format": "short_answer",
+        "prompt": "Which transition word is commonly used to signal a contrast between two ideas?",
+        "acceptedAnswers": [
+          "however"
+        ],
+        "placeholder": "Write one transition word",
+        "explanation": "However signals a contrast. A transition should match the actual relationship between the ideas."
+      },
+      {
+        "id": "t14-q08",
+        "unitId": "paragraphs",
+        "lessonIndex": 3,
+        "format": "short_answer",
+        "prompt": "In a Topic Outline, where should a specific example appear?",
+        "acceptedAnswers": [
+          "under the supporting point it explains",
+          "below the supporting point it supports",
+          "under its related supporting point"
+        ],
+        "placeholder": "Write a short phrase",
+        "explanation": "An example belongs under the supporting point it illustrates, preserving the outline's main-point-to-detail hierarchy."
+      },
+      {
+        "id": "t14-q09",
+        "unitId": "paragraphs",
+        "lessonIndex": 4,
+        "format": "short_answer",
+        "prompt": "Alliteration repeats the same or similar beginning what?",
+        "acceptedAnswers": [
+          "initial consonant sounds",
+          "beginning consonant sounds",
+          "consonant sounds"
+        ],
+        "placeholder": "Write a short phrase",
+        "explanation": "Alliteration is based on the repetition of beginning consonant sounds."
+      },
+      {
+        "id": "t14-q10",
+        "unitId": "paragraphs",
+        "lessonIndex": 5,
+        "format": "short_answer",
+        "prompt": "Name the two kinds of support a persuasive paragraph should give for its claim.",
+        "acceptedAnswers": [
+          "reasons and evidence",
+          "evidence and reasons"
+        ],
+        "placeholder": "Write two things",
+        "explanation": "A persuasive claim needs relevant reasons and supporting evidence, not repetition alone."
+      },
+      {
+        "id": "t14-q11",
+        "unitId": "paragraphs",
+        "lessonIndex": 0,
+        "format": "editing",
+        "prompt": "Remove the unrelated sentence from the paragraph: “The community garden gives neighbors a place to grow vegetables. People share tools and exchange gardening advice. My favorite game is chess. Children can observe how plants grow.”",
+        "acceptedAnswers": [
+          "The community garden gives neighbors a place to grow vegetables. People share tools and exchange gardening advice. Children can observe how plants grow."
+        ],
+        "placeholder": "Rewrite the focused paragraph",
+        "explanation": "The chess sentence is unrelated to the community garden and should be removed to preserve unity."
+      },
+      {
+        "id": "t14-q12",
+        "unitId": "paragraphs",
+        "lessonIndex": 2,
+        "format": "editing",
+        "prompt": "Choose a transition that correctly shows a result, then rewrite the sentence pair: “The path was covered with ice. ___, the school closed the playground.”",
+        "acceptedAnswers": [
+          "The path was covered with ice. Therefore, the school closed the playground.",
+          "The path was covered with ice. As a result, the school closed the playground."
+        ],
+        "placeholder": "Rewrite both sentences with a transition",
+        "explanation": "Therefore and as a result introduce the consequence of the icy path. The transition must express the real relationship."
+      },
+      {
+        "id": "t14-q13",
+        "unitId": "paragraphs",
+        "lessonIndex": 3,
+        "format": "editing",
+        "prompt": "Make the supporting points parallel: “I. Ways to save water / A. Turn off the tap / B. Using a shorter shower / C. Collect rainwater.”",
+        "acceptedAnswers": [
+          "I. Ways to save water / A. Turn off the tap / B. Take a shorter shower / C. Collect rainwater.",
+          "I. Ways to save water; A. Turn off the tap; B. Take a shorter shower; C. Collect rainwater."
+        ],
+        "placeholder": "Rewrite the outline with parallel wording",
+        "explanation": "The supporting points should use parallel grammatical forms. “Turn off,” “Take,” and “Collect” are all verb phrases."
+      },
+      {
+        "id": "t14-q14",
+        "unitId": "paragraphs",
+        "lessonIndex": 5,
+        "format": "editing",
+        "prompt": "Revise the unsupported opinion into a persuasive claim with one reason: “Our school should add an outdoor reading time. It would be nice.”",
+        "acceptedAnswers": [
+          "Our school should add an outdoor reading time because it gives students a quiet place to read."
+        ],
+        "placeholder": "Rewrite the two sentences as one supported claim",
+        "explanation": "The revision keeps the opinion but adds a relevant reason that explains why the proposal could help students."
+      },
+      {
+        "id": "t14-q15",
+        "unitId": "paragraphs",
+        "lessonIndex": 5,
+        "format": "writing",
+        "prompt": "Write one persuasive paragraph in English (80–120 words) answering: Should the school provide a weekly outdoor reading period? State a clear claim, give at least two reasons, use the supplied survey result accurately as evidence, explain how it supports one reason, use a suitable transition, and finish with a concluding sentence. Do not generalize this result to all students.",
+        "sourceMaterial": "Fictional class survey supplied for this task: 20 of 25 students said reading outdoors made them more interested in books. This is scenario data created for the assessment, not a real-world study.",
+        "minWords": 60,
+        "targetWords": "80–120",
+        "rubric": {
+          "title": "说服性段落分析量规",
+          "criteria": [
+            {
+              "id": "claim",
+              "title": "中心主张与目的",
+              "description": "检查段落是否回应题目，并让读者清楚知道作者希望他们接受什么。",
+              "levels": [
+                "没有明确主张，或内容偏离题目。",
+                "提到主题，但立场含糊，读者不清楚作者要说服什么。",
+                "有可辨认的主张，但范围较宽或表达不够具体。",
+                "主张清楚、聚焦，直接回应题目。",
+                "主张清楚且考虑读者，整段始终围绕同一目的展开。"
+              ]
+            },
+            {
+              "id": "reasons",
+              "title": "理由与证据",
+              "description": "检查理由是否相关、证据是否具体，以及作者有没有解释证据怎样支持主张。",
+              "levels": [
+                "没有理由或支持材料。",
+                "只有重复主张或没有支持的断言。",
+                "至少有一个相关理由或例子，但支持较弱，或没有解释其关联。",
+                "提供至少两个相关理由，并使用具体、准确的例子或证据。",
+                "理由充分，证据具体准确，并清楚解释证据与主张之间的联系。"
+              ]
+            },
+            {
+              "id": "organization",
+              "title": "段落组织与衔接",
+              "description": "检查主题句、支持细节、过渡关系和结尾句是否形成连贯段落。",
+              "levels": [
+                "内容没有可辨认的顺序，难以跟随。",
+                "有若干想法，但顺序混乱，缺少必要结构。",
+                "有基本顺序，但主题句、支持细节或结尾句不够完整。",
+                "主题句、支持细节和结尾句齐全，过渡词基本准确。",
+                "论述层层推进，过渡词准确表达真实关系，结尾自然收束中心。"
+              ]
+            },
+            {
+              "id": "clarity",
+              "title": "语言清晰与规范",
+              "description": "检查句子是否容易理解，词语、语法、拼写和标点是否准确。",
+              "levels": [
+                "多数句子难以理解。",
+                "错误频繁，明显妨碍读者理解。",
+                "主要意思可以理解，但存在多处不自然表达或规范错误。",
+                "表达清楚，词语基本准确，只有少量语法、拼写或标点问题。",
+                "表达清楚自然，词语准确，句式有变化，语言规范稳定。"
+              ]
+            }
+          ]
+        },
+        "placeholder": "Write your persuasive paragraph in English",
+        "explanation": "A persuasive paragraph needs a clear claim, at least two relevant reasons, accurate use of the supplied evidence, an explanation connecting evidence to the claim, and a conclusion. The survey supports a statement about these 25 students, not every student."
       }
     ]
   }

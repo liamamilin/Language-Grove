@@ -5,7 +5,7 @@ const STORE = "language-grove-learning-v2";
 const DAY_MS = 24 * 60 * 60 * 1000;
 
 function emptyLearning() {
-  return { completedUnits: {}, completedLessons: {}, reviewItems: {}, quizResults: [], formalQuizResults: [], skillStats: {} };
+  return { completedUnits: {}, completedLessons: {}, reviewItems: {}, quizResults: [], formalQuizResults: [], formalQuizDrafts: {}, skillStats: {} };
 }
 function loadLearning() {
   try {
@@ -19,6 +19,7 @@ function loadLearning() {
         reviewItems: saved.reviewItems || {},
         quizResults: Array.isArray(saved.quizResults) ? saved.quizResults : [],
         formalQuizResults: Array.isArray(saved.formalQuizResults) ? saved.formalQuizResults : [],
+        formalQuizDrafts: saved.formalQuizDrafts && typeof saved.formalQuizDrafts === "object" ? saved.formalQuizDrafts : {},
         skillStats: saved.skillStats && typeof saved.skillStats === "object" ? saved.skillStats : {}
       };
     }
@@ -97,16 +98,13 @@ function normalizeEditedAnswer(value) {
     .replace(/\s+/g, " ");
 }
 function formalAnswerCorrect(question, response) {
-  if (question.format === "multiple_choice" || Array.isArray(question.options) && question.options.length) {
-    return Number(response) === question.answer;
-  }
+  if (question.format === "writing") return null;
+  if (question.format === "multiple_choice" || Array.isArray(question.options) && question.options.length) return Number(response) === question.answer;
   if (question.format === "diagramming") {
     const expected=question.diagramAnswer||{};
     return Object.keys(expected).length>0 && Object.entries(expected).every(([key,value])=>normalizeShortAnswer(response?.[key])===normalizeShortAnswer(value));
   }
-  const accepted = Array.isArray(question.acceptedAnswers) && question.acceptedAnswers.length
-    ? question.acceptedAnswers
-    : question.answer != null ? [question.answer] : [];
+  const accepted = Array.isArray(question.acceptedAnswers) && question.acceptedAnswers.length ? question.acceptedAnswers : question.answer != null ? [question.answer] : [];
   const normalize = question.format === "editing" ? normalizeEditedAnswer : normalizeShortAnswer;
   return accepted.some(answer => normalize(answer) === normalize(response));
 }
@@ -116,7 +114,55 @@ function formalAnswerComplete(question, response) {
     const keys=Object.keys(question.diagramAnswer||{});
     return keys.length>0 && keys.every(key=>typeof response?.[key]==="string"&&response[key].trim().length>0);
   }
+  if (question.format === "writing") {
+    const text=typeof response?.text==="string"?response.text:"";
+    const minWords=Number.isInteger(question.minWords)?question.minWords:1;
+    return writingWordCount(text)>=minWords && writingRubricScore(question,response).complete;
+  }
   return typeof response === "string" && response.trim().length > 0;
+}
+function writingWordCount(value) { return String(value??"").trim().split(/\s+/).filter(Boolean).length; }
+function writingRubricScore(question,response) {
+  const criteria=Array.isArray(question.rubric?.criteria)?question.rubric.criteria:[];
+  const ratings=response?.rubric&&typeof response.rubric==="object"?response.rubric:{};
+  const complete=criteria.length>0&&criteria.every(item=>Number.isInteger(ratings[item.id])&&ratings[item.id]>=0&&ratings[item.id]<=4);
+  const score=criteria.reduce((sum,item)=>sum+(Number.isInteger(ratings[item.id])&&ratings[item.id]>=0&&ratings[item.id]<=4?ratings[item.id]:0),0);
+  return {score,maxScore:criteria.length*4,complete,ratings};
+}
+function writingRubricMarkup(question,response,disabled) {
+  const criteria=Array.isArray(question.rubric?.criteria)?question.rubric.criteria:[];
+  const ratings=response?.rubric&&typeof response.rubric==="object"?response.rubric:{};
+  const text=typeof response?.text==="string"?response.text:"";
+  const disabledAttr=disabled?"disabled":"";
+  const minWords=Number.isInteger(question.minWords)?question.minWords:1;
+  const levelsFor=criterion=>'<details class="writing-rubric-levels"><summary>查看 0–4 分评分描述</summary><ol>'+criterion.levels.map((level,index)=>'<li><strong>'+index+' 分：</strong>'+esc(level)+'</li>').join("")+'</ol></details>';
+  return '<div class="writing-task">'+
+    (question.sourceMaterial?'<div class="writing-source"><strong>写作材料</strong><p>'+esc(question.sourceMaterial)+'</p></div>':"")+
+    '<textarea class="formal-answer-input writing-response" rows="9" data-formal-answer="'+esc(question.id)+'" placeholder="'+esc(question.placeholder||"Write your response")+'" '+disabledAttr+'>'+esc(text)+'</textarea>'+
+    '<div class="writing-meta"><span>当前词数：<strong data-writing-word-count="'+esc(question.id)+'">'+writingWordCount(text)+'</strong> · 至少 '+minWords+' 词 · 建议 '+esc(question.targetWords||"80–120")+' 词</span><span>草稿自动保存在当前浏览器</span></div>'+
+    '<section class="writing-rubric"><div class="writing-rubric-intro"><h4>'+esc(question.rubric?.title||"写作分析量规")+'</h4><p>请对照每项描述为自己的作品选择 0–4 分。每项都要评分后才能提交。</p></div>'+
+    criteria.map(criterion=>'<article class="writing-rubric-criterion"><div class="writing-rubric-heading"><h5>'+esc(criterion.title)+'</h5><p>'+esc(criterion.description)+'</p>'+levelsFor(criterion)+'</div><label class="writing-rubric-rating"><span>自评分</span><select data-formal-rubric="'+esc(question.id)+'" data-formal-criterion="'+esc(criterion.id)+'" '+disabledAttr+'><option value="">选择 0–4 分</option>'+criterion.levels.map((level,index)=>'<option value="'+index+'" '+(Number(ratings[criterion.id])===index?"selected":"")+'>'+index+' 分</option>').join("")+'</select></label></article>').join("")+
+    '</section><p class="writing-rubric-note">说明：系统会保存正文、评分选择并计算自评总分；它不会自动判断文章的语义质量。写作自评分与客观题正确率分开记录。</p></div>';
+}
+function writingResultMarkup(question,response) {
+  const result=writingRubricScore(question,response);
+  const criteria=Array.isArray(question.rubric?.criteria)?question.rubric.criteria:[];
+  const detail=criteria.map(item=>esc(item.title)+" "+result.ratings[item.id]+"/4").join(" · ");
+  return '<div class="assessment-explanation writing-result-summary"><strong>写作自评：'+result.score+' / '+result.maxScore+'</strong><p>'+esc(question.explanation)+'</p><small>分项：'+detail+'</small><small>这是学习者按量规作出的自评，不计入客观题正确率，也不会自动增加知识掌握证据。</small></div>';
+}
+function saveFormalDraft() {
+  if(!view.formalQuizId||view.formalQuizSubmitted)return;
+  learning.formalQuizDrafts=learning.formalQuizDrafts||{};
+  learning.formalQuizDrafts[view.formalQuizId]={assessmentType:view.formalQuizType||"weekly",answers:JSON.parse(JSON.stringify(view.formalQuizAnswers||{})),updatedAt:Date.now()};
+  save();
+}
+function updateFormalSubmitState() {
+  const questions=view.formalQuizQuestions||[];
+  const answered=questions.filter(question=>formalAnswerComplete(question,view.formalQuizAnswers[question.id])).length;
+  const submit=app.querySelector('[data-action="submit-formal-quiz"]');
+  if(submit)submit.disabled=answered!==questions.length;
+  const count=app.querySelector("[data-formal-answered-count]");
+  if(count)count.textContent=String(answered);
 }
 function diagramControlMarkup(diagram, response, answerAttribute, partAttribute, disabled) {
   const slots=Array.isArray(diagram?.slots)?diagram.slots:[];
@@ -186,13 +232,17 @@ function assessmentCenter() {
   const allSkillRows = skillReport.items.filter(item=>item.questionCount>0).map(item=>'<div class="skill-row"><div><strong>'+esc(item.scope)+'</strong><small>'+(item.attempts?item.distinctQuestionCount+' 道不同题目 · '+item.attempts+' 次作答 · 独立题目正确率 '+Math.round((item.evidenceAccuracy||0)*100)+'%':"尚无作答记录") +'</small></div><span class="skill-status '+item.status+'">'+statusLabel[item.status]+'</span></div>').join("");
   const weeklyPlanRows = programReadiness.weekly.map(item=>'<div class="plan-row"><div><strong>第 '+String(item.week).padStart(2,"0")+' 周 · '+esc(item.title)+'</strong><small>'+esc(item.focus)+'</small></div><span class="plan-status '+(item.ready?"ready":"pending")+'">'+item.poolSize+' / '+item.questionTarget+' 题'+(item.ready?" · 可组卷":" · 还缺 "+item.missingCount+" 题"+(item.missingFormats?.length?"；缺少"+item.missingFormats.map(format=>formatLabel[format]||format).join("、"):""))+'</span></div>').join("");
   const testPlanRows = programReadiness.tests.map(item=>'<div class="plan-row"><div><strong>阶段测试 '+String(item.number).padStart(2,"0")+' · '+esc(item.title)+'</strong><small>第 '+item.weeks.join("、")+' 周范围</small></div><span class="plan-status '+(item.ready?"ready":"pending")+'">'+item.poolSize+' / '+item.questionTarget+' 题'+(item.ready?" · 可组卷":" · 还缺 "+item.missingCount+" 题"+(item.missingFormats?.length?"；缺少"+item.missingFormats.map(format=>formatLabel[format]||format).join("、"):""))+'</span></div>').join("");
-  const formalQuizCards = programReadiness.weekly.slice(0,36).map(item=>{
+  const formalQuizCards = programReadiness.weekly.slice(0,37).map(item=>{
     const latest=learning.formalQuizResults.find(result=>(!result.assessmentType||result.assessmentType==="weekly")&&result.quizId===item.id);
-    return '<article class="formal-quiz-card"><div class="eyebrow">WEEK '+String(item.week).padStart(2,"0")+'</div><h3>'+esc(item.title)+'</h3><p>'+esc(item.focus)+'</p><div class="formal-quiz-meta"><span>'+item.assembledCount+' / '+item.questionTarget+' 道题已备妥</span><span>'+item.requiredFormats.map(format=>formatLabel[format]||format).join(' · ')+'</span></div>'+(latest?'<small>最近成绩：'+latest.score+'/'+latest.total+' · '+formatDate(latest.at)+'</small>':'<small>尚未完成</small>')+(item.ready?'<button class="button" data-action="formal-quiz:'+item.id+'">开始正式周测 →</button>':'<button class="button" disabled>题库准备中</button>')+'</article>';
+    const draft=learning.formalQuizDrafts?.[item.id];
+    const resultText=latest?(latest.writingScore!=null?"客观题 "+latest.score+"/"+latest.total+" · 写作自评 "+latest.writingScore+"/"+latest.writingMaxScore:"最近成绩："+latest.score+"/"+latest.total)+" · "+formatDate(latest.at):"尚未完成";
+    return '<article class="formal-quiz-card"><div class="eyebrow">WEEK '+String(item.week).padStart(2,"0")+'</div><h3>'+esc(item.title)+'</h3><p>'+esc(item.focus)+'</p><div class="formal-quiz-meta"><span>'+item.assembledCount+' / '+item.questionTarget+' 道题已备妥</span><span>'+item.requiredFormats.map(format=>formatLabel[format]||format).join(' · ')+'</span></div><small>'+resultText+'</small>'+(draft?'<small>未完成草稿已自动保存</small>':'')+(item.ready?'<button class="button" data-action="formal-quiz:'+item.id+'">'+(draft?"继续未完成测评 →":"开始正式周测 →")+'</button>':'<button class="button" disabled>题库准备中</button>')+'</article>';
   }).join("");
-  const formalTestCards = programReadiness.tests.slice(0,13).map(item=>{
+  const formalTestCards = programReadiness.tests.slice(0,14).map(item=>{
     const latest=learning.formalQuizResults.find(result=>result.assessmentType==="biweekly"&&result.quizId===item.id);
-    return '<article class="formal-quiz-card"><div class="eyebrow">TEST '+String(item.number).padStart(2,"0")+'</div><h3>'+esc(item.title)+'</h3><p>覆盖第 '+item.weeks.join("、")+' 周的累计知识</p><div class="formal-quiz-meta"><span>'+item.assembledCount+' / '+item.questionTarget+' 道题已备妥</span><span>'+item.requiredFormats.map(format=>formatLabel[format]||format).join(' · ')+'</span></div>'+(latest?'<small>最近成绩：'+latest.score+'/'+latest.total+' · '+formatDate(latest.at)+'</small>':'<small>尚未完成</small>')+(item.ready?'<button class="button" data-action="formal-test:'+item.id+'">开始阶段测试 →</button>':'<button class="button" disabled>独立题库建设中</button>')+'</article>';
+    const draft=learning.formalQuizDrafts?.[item.id];
+    const resultText=latest?(latest.writingScore!=null?"客观题 "+latest.score+"/"+latest.total+" · 写作自评 "+latest.writingScore+"/"+latest.writingMaxScore:"最近成绩："+latest.score+"/"+latest.total)+" · "+formatDate(latest.at):"尚未完成";
+    return '<article class="formal-quiz-card"><div class="eyebrow">TEST '+String(item.number).padStart(2,"0")+'</div><h3>'+esc(item.title)+'</h3><p>覆盖第 '+item.weeks.join("、")+' 周的累计知识</p><div class="formal-quiz-meta"><span>'+item.assembledCount+' / '+item.questionTarget+' 道题已备妥</span><span>'+item.requiredFormats.map(format=>formatLabel[format]||format).join(' · ')+'</span></div><small>'+resultText+'</small>'+(draft?'<small>未完成草稿已自动保存</small>':'')+(item.ready?'<button class="button" data-action="formal-test:'+item.id+'">'+(draft?"继续未完成测评 →":"开始阶段测试 →")+'</button>':'<button class="button" disabled>独立题库建设中</button>')+'</article>';
   }).join("");
   app.innerHTML = '<div class="back-row">'+button("← 返回课程","home","button secondary")+'<span class="muted">ASSESSMENT & REVIEW</span></div>'+
     '<section class="chapter fade-in"><div class="step-kicker">RETRIEVAL PRACTICE</div><h2>测验与复习中心</h2><p class="chapter-intro">先独立提取知识，再根据错误安排复习。这里的路径检查是第一轮诊断，不等同于完整的周测和阶段考试。</p>'+
@@ -209,7 +259,7 @@ function assessmentCenter() {
     '<details class="plan-details"><summary>查看 37 周测验安排与题库缺口</summary><div class="plan-list">'+weeklyPlanRows+'</div></details>'+
     '<details class="plan-details"><summary>查看 14 次阶段测试安排与题库缺口</summary><div class="plan-list">'+testPlanRows+'</div></details>'+
     '<p class="skill-footnote">题库缺口不是学习者的缺课或未掌握，而是项目尚未编写足够的独立测评题。当前路径检查仍可正常使用。</p></section>'+
-    '<section class="formal-quiz-launch"><div class="section-heading"><div><div class="eyebrow">FORMAL WEEKLY QUIZZES · WEEKS 1–36</div><h2>已开放正式周测 · Week 1–36</h2><p>前三十六周测验覆盖句子结构、词类、名词、代词、动词、修饰语、介词、连词、大小写与标点、词语选择与用法，以及推断、证据和摘要。每道题都关联到具体课程知识点；提交后会更新诊断并安排错题复习。</p></div></div><div class="formal-quiz-grid">'+formalQuizCards+'</div></section>'+
+    '<section class="formal-quiz-launch"><div class="section-heading"><div><div class="eyebrow">FORMAL WEEKLY QUIZZES · WEEKS 1–37</div><h2>已开放正式周测 · Week 1–37</h2><p>前三十六周测验覆盖句子结构、词类、名词、代词、动词、修饰语、介词、连词、大小写与标点、词语选择与用法，以及推断、证据和摘要。每道题都关联到具体课程知识点；客观题提交后会更新诊断并安排错题复习；写作任务保留草稿并提供分项自评量规。</p></div></div><div class="formal-quiz-grid">'+formalQuizCards+'</div></section>'+
     '<section class="formal-quiz-launch"><div class="section-heading"><div><div class="eyebrow">CUMULATIVE TESTS</div><h2>阶段测试</h2><p>阶段测试使用独立题库，考查跨周整合与迁移。不会把周测原题重复计入新题数量。</p></div></div><div class="formal-quiz-grid">'+formalTestCards+'</div></section>'+
     '<div class="section-heading"><div><div class="eyebrow">12 PATH CHECKPOINTS</div><h2>路径知识检查</h2><p>每条路径 3–5 道独立检查题。提交后显示解析，答错题自动加入复习队列。</p></div></div>'+
     '<div class="checkpoint-grid">'+course.units.filter(u=>u.status==="active").map(u=>{
@@ -257,16 +307,24 @@ function formalQuizPage(quizId) {
   const formatLabel={multiple_choice:"选择题",short_answer:"简答题",editing:"编辑修订",diagramming:"句子图解",writing:"写作"};
   const sessionLabel=isTest?"BIWEEKLY TEST":"WEEKLY QUIZ";
   const sessionNumber=isTest?String(plan.number).padStart(2,"0"):String(plan.week).padStart(2,"0");
+  const draft=learning.formalQuizDrafts?.[plan.id];
   if(!assembly.ready){
     app.innerHTML='<div class="back-row">'+button("← 测验与复习中心","assessment-center","button secondary")+'</div><section class="chapter"><h2>'+esc(plan.title)+'</h2><p class="chapter-intro">这套测评还没有达到正式发布标准。当前有 '+assembly.selectedCount+' / '+plan.questionTarget+' 道题，缺少题型：'+esc(assembly.missingFormats.join("、"))+'。</p></section>';
     return;
   }
   const answered=questions.filter(question=>formalAnswerComplete(question,view.formalQuizAnswers[question.id])).length;
-  const score=questions.filter(question=>formalAnswerCorrect(question,view.formalQuizAnswers[question.id])).length;
+  const objectiveQuestions=questions.filter(question=>question.format!=="writing");
+  const score=objectiveQuestions.filter(question=>formalAnswerCorrect(question,view.formalQuizAnswers[question.id])).length;
+  const writingQuestions=questions.filter(question=>question.format==="writing");
+  const writingSummary=writingQuestions.map(question=>{
+    const result=writingRubricScore(question,view.formalQuizAnswers[question.id]);
+    return '<p class="writing-score-line">写作自评：'+result.score+' / '+result.maxScore+' 分（单独记录，不计入客观题正确率）</p>';
+  }).join("");
   const focus=plan.focus||plan.title;
   app.innerHTML='<div class="back-row">'+button("← 测验与复习中心","assessment-center","button secondary")+'<span class="muted">'+sessionLabel+' · '+sessionNumber+'</span></div>'+
-    '<section class="chapter fade-in"><div class="step-kicker">'+sessionLabel+' · '+sessionNumber+'</div><h2>'+esc(plan.title)+'</h2><p class="chapter-intro">'+esc(focus)+'。独立完成全部 '+questions.length+' 道题。根据题型完成选择、简答、编辑修订或结构图解；提交前不显示答案。</p>'+
-    '<div class="quiz-progress"><span>'+questions.length+' 道正式测评题</span><span>'+(view.formalQuizSubmitted?"已提交":answered+" / "+questions.length+" 已作答")+'</span></div>'+
+    '<section class="chapter fade-in"><div class="step-kicker">'+sessionLabel+' · '+sessionNumber+'</div><h2>'+esc(plan.title)+'</h2><p class="chapter-intro">'+esc(focus)+'。独立完成全部 '+questions.length+' 道题。根据题型完成选择、简答、编辑修订、结构图解或写作；写作任务需按量规自评。提交前不显示答案。</p>'+
+    (draft?'<p class="draft-status">已恢复未完成草稿。答案会自动保存在当前浏览器，可离开后继续。</p>':'<p class="draft-status">答题过程中会自动保存未完成答案到当前浏览器。</p>')+
+    '<div class="quiz-progress"><span>'+questions.length+' 道正式测评题</span><span><b data-formal-answered-count>'+answered+'</b> / '+questions.length+' 已作答</span></div>'+
     '<div class="quiz-question-list">'+questions.map((question,index)=>{
       const response=view.formalQuizAnswers[question.id];
       let control="";
@@ -281,16 +339,21 @@ function formalQuizPage(quizId) {
         control=diagramControlMarkup(question.diagram,response,'data-formal-answer="'+esc(question.id)+'"',"data-formal-part",view.formalQuizSubmitted);
       }else if(question.format==="editing"){
         control='<textarea class="formal-answer-input" rows="2" data-formal-answer="'+esc(question.id)+'" placeholder="'+esc(question.placeholder||"Write your answer")+'" '+(view.formalQuizSubmitted?"disabled":"")+'>'+esc(response||"")+'</textarea>';
+      }else if(question.format==="writing"){
+        control=writingRubricMarkup(question,response,view.formalQuizSubmitted);
       }else{
         control='<input class="formal-answer-input" type="text" data-formal-answer="'+esc(question.id)+'" value="'+esc(response||"")+'" placeholder="'+esc(question.placeholder||"Type your answer")+'" '+(view.formalQuizSubmitted?"disabled":"")+'/>';
       }
-      const correct=formalAnswerCorrect(question,response);
+      const correct=question.format==="writing"?null:formalAnswerCorrect(question,response);
       const reference=question.format==="multiple_choice"?question.options[question.answer]:(question.format==="diagramming"?Object.entries(question.diagramAnswer||{}).map(([key,value])=>key+": "+value).join(" · "):(question.acceptedAnswers||[])[0]);
-      return '<article class="quiz-question formal-question"><div class="formal-question-top"><span class="eyebrow">QUESTION '+String(index+1).padStart(2,"0")+'</span><span class="formal-format">'+formatLabel[question.format]+'</span></div><h3>'+esc(question.prompt)+'</h3>'+control+
-        (view.formalQuizSubmitted?'<div class="assessment-explanation"><strong>'+(correct?"回答正确":"需要复习")+'</strong><p>'+esc(question.explanation)+'</p>'+(correct?"":'<small>参考答案：'+esc(reference||"请结合解析检查答案")+'</small>')+'</div>':"")+'</article>';
+      let resultMarkup="";
+      if(view.formalQuizSubmitted){
+        resultMarkup=question.format==="writing"?writingResultMarkup(question,response):'<div class="assessment-explanation"><strong>'+(correct?"回答正确":"需要复习")+'</strong><p>'+esc(question.explanation)+'</p>'+(correct?"":'<small>参考答案：'+esc(reference||"请结合解析检查答案")+'</small>')+'</div>';
+      }
+      return '<article class="quiz-question formal-question"><div class="formal-question-top"><span class="eyebrow">QUESTION '+String(index+1).padStart(2,"0")+'</span><span class="formal-format">'+formatLabel[question.format]+'</span></div><h3>'+esc(question.prompt)+'</h3>'+control+resultMarkup+'</article>';
     }).join("")+'</div>'+
-    (view.formalQuizSubmitted?'<section class="quiz-result"><div class="eyebrow">'+(isTest?"BIWEEKLY TEST RESULT":"WEEKLY QUIZ RESULT")+'</div><strong>'+score+' / '+questions.length+'</strong><p>'+(score===questions.length?"本次全部答对。之后仍需通过不同题目验证迁移能力。":"答错的 "+(questions.length-score)+" 道题已加入复习队列，并更新对应知识点诊断。")+'</p>'+button("返回测验与复习中心","assessment-center")+'</section>':
-      '<div class="quiz-submit-row"><span class="muted">所有题目完成后才能提交。错题将在 1 天后进入复习。</span><button class="button" data-action="submit-formal-quiz" '+(answered===questions.length?"":"disabled")+'>'+(isTest?"提交阶段测试":"提交正式周测")+'</button></div>')+
+    (view.formalQuizSubmitted?'<section class="quiz-result"><div class="eyebrow">'+(isTest?"BIWEEKLY TEST RESULT":"WEEKLY QUIZ RESULT")+'</div><strong>客观题 '+score+' / '+objectiveQuestions.length+'</strong><p>客观题与可校验回答按答案规则评分。写作任务保留独立的量规自评分，不混入客观题分数。</p>'+writingSummary+button("返回测验与复习中心","assessment-center")+'</section>':
+      '<div class="quiz-submit-row"><span class="muted">所有题目完成后才能提交。客观题错题会进入复习队列；写作部分按量规自评。</span><button class="button" data-action="submit-formal-quiz" '+(answered===questions.length?"":"disabled")+'>'+(isTest?"提交阶段测试":"提交正式周测")+'</button></div>')+
     '</section>';
 }
 
@@ -303,9 +366,14 @@ function submitFormalQuiz() {
   const questions=view.formalQuizQuestions||[];
   if(!plan||!questions.length||!questions.every(question=>formalAnswerComplete(question,view.formalQuizAnswers[question.id])))return;
   const now=Date.now();
+  const objectiveQuestions=questions.filter(question=>question.format!=="writing");
   let score=0;
   const answers=questions.map(question=>{
     const response=view.formalQuizAnswers[question.id];
+    if(question.format==="writing"){
+      const rubric=writingRubricScore(question,response);
+      return {questionId:question.id,response,correct:null,rubricScore:rubric.score,rubricMaxScore:rubric.maxScore,rubricRatings:{...rubric.ratings}};
+    }
     const correct=formalAnswerCorrect(question,response);
     const unit=course.units.find(item=>item.id===question.unitId);
     if(correct)score++;
@@ -313,8 +381,12 @@ function submitFormalQuiz() {
     assessmentEngine.recordAnswer(learning.skillStats,question.id,correct,isTest?"biweekly_test":"weekly_quiz",now);
     return {questionId:question.id,response,correct};
   });
-  learning.formalQuizResults.unshift({assessmentType,quizId:plan.id,week:plan.week??null,testNumber:plan.number??null,title:plan.title,score,total:questions.length,at:now,answers});
+  const writingAnswers=answers.filter(answer=>answer.rubricMaxScore!=null);
+  const writingScore=writingAnswers.length?writingAnswers.reduce((sum,answer)=>sum+answer.rubricScore,0):null;
+  const writingMaxScore=writingAnswers.length?writingAnswers.reduce((sum,answer)=>sum+answer.rubricMaxScore,0):null;
+  learning.formalQuizResults.unshift({assessmentType,quizId:plan.id,week:plan.week??null,testNumber:plan.number??null,title:plan.title,score,total:objectiveQuestions.length,questionCount:questions.length,writingScore,writingMaxScore,at:now,answers});
   learning.formalQuizResults=learning.formalQuizResults.slice(0,100);
+  delete learning.formalQuizDrafts[plan.id];
   save();
   view.formalQuizSubmitted=true;
   render();
@@ -411,8 +483,8 @@ app.addEventListener("click",e=>{
  const a=b.dataset.action;
  if(a==="assessment-center"){view.page="assessment-center";render();window.scrollTo({top:0,behavior:"smooth"});return;}
  if(a?.startsWith("path-quiz:")){view.page="quiz";view.quizUnitId=a.slice(10);view.quizAnswers={};view.quizSubmitted=false;render();window.scrollTo({top:0,behavior:"smooth"});return;}
- if(a?.startsWith("formal-quiz:")){view.page="formal-quiz";view.formalQuizType="weekly";view.formalQuizId=a.slice(12);view.formalQuizAnswers={};view.formalQuizSubmitted=false;view.formalQuizQuestions=[];render();window.scrollTo({top:0,behavior:"smooth"});return;}
- if(a?.startsWith("formal-test:")){view.page="formal-quiz";view.formalQuizType="biweekly";view.formalQuizId=a.slice(12);view.formalQuizAnswers={};view.formalQuizSubmitted=false;view.formalQuizQuestions=[];render();window.scrollTo({top:0,behavior:"smooth"});return;}
+ if(a?.startsWith("formal-quiz:")){view.page="formal-quiz";view.formalQuizType="weekly";view.formalQuizId=a.slice(12);view.formalQuizAnswers=JSON.parse(JSON.stringify(learning.formalQuizDrafts?.[view.formalQuizId]?.answers||{}));view.formalQuizSubmitted=false;view.formalQuizQuestions=[];render();window.scrollTo({top:0,behavior:"smooth"});return;}
+ if(a?.startsWith("formal-test:")){view.page="formal-quiz";view.formalQuizType="biweekly";view.formalQuizId=a.slice(12);view.formalQuizAnswers=JSON.parse(JSON.stringify(learning.formalQuizDrafts?.[view.formalQuizId]?.answers||{}));view.formalQuizSubmitted=false;view.formalQuizQuestions=[];render();window.scrollTo({top:0,behavior:"smooth"});return;}
  if(a==="submit-formal-quiz"){submitFormalQuiz();return;}
  if(a==="submit-quiz"){submitQuiz();return;}
  if(a==="start-review"){const due=dueReviewItems();const queue=due.length?due:allReviewItems();if(!queue.length)return;view.page="review-session";view.reviewQueue=queue.map(item=>item.id);view.reviewIndex=0;view.reviewSelected=null;view.reviewAnswer="";view.reviewSubmitted=false;render();return;}
@@ -424,7 +496,7 @@ app.addEventListener("click",e=>{
  if(a==="next-lesson"){const u=course.units.find(x=>x.id===view.unitId);if(!u)return;learning.completedLessons[lessonKey(u.id,view.lessonIndex)]=Date.now();if(view.lessonIndex<u.lessons.length-1){view.lessonIndex++;view.answer=null;view.toyAnswer=null;view.transferOpen=false;}else{learning.completedUnits[u.id]=true;view.page="home";}save();render();window.scrollTo({top:0,behavior:"smooth"});return;}
  if(a==="show-transfer"){view.transferOpen=!view.transferOpen;render();return;}
  if(b.dataset.quizQuestion!==undefined){view.quizAnswers[Number(b.dataset.quizQuestion)]=Number(b.dataset.quizOption);render();return;}
- if(b.dataset.formalQuestion!==undefined){view.formalQuizAnswers[b.dataset.formalQuestion]=Number(b.dataset.formalOption);render();return;}
+ if(b.dataset.formalQuestion!==undefined){view.formalQuizAnswers[b.dataset.formalQuestion]=Number(b.dataset.formalOption);saveFormalDraft();render();return;}
  if(b.dataset.reviewOption!==undefined){view.reviewSelected=Number(b.dataset.reviewOption);render();return;}
  if(b.dataset.toyAnswer!==undefined){view.toyAnswer=Number(b.dataset.toyAnswer);render();return;}
  if(b.dataset.answer!==undefined){view.answer=Number(b.dataset.answer);render();return;}
@@ -432,14 +504,19 @@ app.addEventListener("click",e=>{
 app.addEventListener("input",e=>{
  const target=e.target;
  if(target?.dataset?.formalAnswer!==undefined){
-   const question=(view.formalQuizQuestions||[]).find(item=>item.id===target.dataset.formalAnswer);
+   const id=target.dataset.formalAnswer;
+   const question=(view.formalQuizQuestions||[]).find(item=>item.id===id);
    if(question?.format==="diagramming"){
-     view.formalQuizAnswers[target.dataset.formalAnswer]={...(view.formalQuizAnswers[target.dataset.formalAnswer]||{}),[target.dataset.formalPart]:target.value};
+     view.formalQuizAnswers[id]={...(view.formalQuizAnswers[id]||{}),[target.dataset.formalPart]:target.value};
+   }else if(question?.format==="writing"){
+     view.formalQuizAnswers[id]={...(view.formalQuizAnswers[id]||{}),text:target.value};
+     const wordCount=app.querySelector('[data-writing-word-count="'+id+'"]');
+     if(wordCount)wordCount.textContent=String(writingWordCount(target.value));
    }else{
-     view.formalQuizAnswers[target.dataset.formalAnswer]=target.value;
+     view.formalQuizAnswers[id]=target.value;
    }
-   const submit=app.querySelector('[data-action="submit-formal-quiz"]');
-   if(submit)submit.disabled=!(view.formalQuizQuestions||[]).every(question=>formalAnswerComplete(question,view.formalQuizAnswers[question.id]));
+   saveFormalDraft();
+   updateFormalSubmitState();
  }
  if(target?.dataset?.reviewAnswer!==undefined){
    const item=learning.reviewItems[view.reviewQueue[view.reviewIndex]];
@@ -450,6 +527,20 @@ app.addEventListener("input",e=>{
    }
    const submit=app.querySelector('[data-action="submit-review"]');
    if(submit)submit.disabled=!item||!formalAnswerComplete(item,view.reviewAnswer);
+ }
+});
+app.addEventListener("change",e=>{
+ const target=e.target;
+ if(target?.dataset?.formalRubric!==undefined){
+   const id=target.dataset.formalRubric;
+   const criterion=target.dataset.formalCriterion;
+   const current=view.formalQuizAnswers[id]&&typeof view.formalQuizAnswers[id]==="object"?view.formalQuizAnswers[id]:{text:"",rubric:{}};
+   const rubric={...(current.rubric||{})};
+   if(target.value==="")delete rubric[criterion];
+   else rubric[criterion]=Number(target.value);
+   view.formalQuizAnswers[id]={...current,rubric};
+   saveFormalDraft();
+   updateFormalSubmitState();
  }
 });
 render();
