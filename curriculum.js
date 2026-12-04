@@ -4279,8 +4279,8 @@ window.LG_COURSE = {
           "examples": [
             {
               "label": "Friendly Letter · Heading + Greeting",
-              "text": "May 12, 2026\nDear Anna,",
-              "note": "日期放在信件开头；称呼后用逗号。"
+              "text": "Mia Chen\n[Street Address]\n[City, State ZIP]\nMay 12, 2026\nDear Anna,",
+              "note": "Heading 可以包含寄信人地址和日期；称呼后用逗号。方括号内容是填写提示，不是真实地址。"
             },
             {
               "label": "Friendly Letter · Body",
@@ -4346,8 +4346,8 @@ window.LG_COURSE = {
           "examples": [
             {
               "label": "Business Letter · Heading + Inside Address",
-              "text": "May 12, 2026\nMs. Elena Carter\nGreen Valley Library\n[Street Address]\n[City, State ZIP]",
-              "note": "先写寄信日期，再写收件人姓名、机构和邮寄地址。"
+              "text": "Mia Chen\n[Street Address]\n[City, State ZIP]\nMay 12, 2026\n\nMs. Elena Carter\nGreen Valley Library\n[Street Address]\n[City, State ZIP]",
+              "note": "完整格式先列寄信人信息和日期，再列收件人姓名、机构和邮寄地址。方括号内容是填写提示。"
             },
             {
               "label": "Business Letter · Greeting + Body",
