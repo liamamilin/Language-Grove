@@ -125,6 +125,6 @@ An item without a traceable scope ID and source lesson must not enter a scored a
 
 ## Current implementation boundary
 
-The repository has 47 path-checkpoint questions and a separate formal bank with 169 questions across the first twenty-one weekly quizzes (8, 8, 9, followed by eighteen banks of 8 items) plus 105 independent questions across the first seven cumulative tests (15 each). These sessions are learner-facing and support multiple choice, short answer, constrained editing, and structured diagramming. Attempts are saved locally; incorrect written responses can be reviewed through the spaced-review queue.
+The repository has 47 path-checkpoint questions and a separate formal bank with 193 questions across the first twenty-four weekly quizzes (8, 8, 9, followed by twenty-one banks of 8 items) plus 120 independent questions across the first eight cumulative tests (15 each). These sessions are learner-facing and support multiple choice, short answer, constrained editing, and structured diagramming. Attempts are saved locally; incorrect written responses can be reviewed through the spaced-review queue.
 
 Current readiness is **24 / 37 weekly quizzes** and **8 / 14 biweekly tests**. Cumulative tests have a separate item bank and are not allowed to borrow weekly quiz questions to appear ready. The remaining 13 weekly banks and 6 cumulative test banks still need authored items, scoring, and learner sessions. Do not present the blueprint as a finished assessment program.
