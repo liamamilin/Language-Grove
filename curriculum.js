@@ -4378,17 +4378,22 @@ window.LG_COURSE = {
         {
           "title": "研究论文：怎样提出问题并寻找可靠资料？",
           "question": "为什么研究论文不能只把搜索到的句子复制到一起？",
-          "explanation": "Library Research Essay（图书馆研究论文）从一个可研究的问题开始。研究者需要搜集与问题相关的资料，判断来源是否可信，记录有用信息，并用自己的结构组织答案。初步判断来源时，可以问：作者或机构是谁，是否具备相关知识；出版者是否明确；资料有没有日期；重要事实是否有证据或出处；其他可靠来源是否能核对同一信息。资料中的事实、作者观点和自己的解释要区分开；直接引用、转述和自己的分析也要区分。课程要求完成一篇 Library Research Essay，具体题目、篇幅、来源数量和引用格式需要根据当期教材与教师要求核对。",
+          "explanation": "Library Research Essay（图书馆研究论文）要从一个范围合适、能够用资料回答的问题开始。先把宽泛主题缩小成 Research Question（研究问题），再阅读可靠资料，形成 Working Thesis（暂定中心论点）：它是你目前对研究问题的回答，后续可能根据证据修改。搜集资料时，要判断来源是否可信：作者或机构是谁，是否具备相关知识；出版者是否明确；资料有没有日期；重要事实是否有证据或出处；其他可靠来源能否核对同一信息。资料中的事实、作者观点和自己的解释要区分开；直接引用、转述和自己的分析也要区分。课程要求完成一篇 Library Research Essay，具体题目、篇幅、来源数量和引用格式需要根据当期教材与教师要求核对。",
           "examples": [
             {
               "label": "Broad Topic",
-              "text": "Ocean animals",
-              "note": "主题范围太大，暂时无法确定研究方向。"
+              "text": "Bees",
+              "note": "这是研究主题，不是可以直接回答的问题。"
             },
             {
               "label": "Research Question",
-              "text": "How do sea turtles find their way back to nesting beaches?",
-              "note": "问题更具体，可以指导资料搜集。"
+              "text": "How do bees help flowering plants reproduce?",
+              "note": "问题聚焦在一个可以通过资料解释的过程。"
+            },
+            {
+              "label": "Working Thesis",
+              "text": "Bees help flowering plants reproduce by carrying pollen from one flower to another.",
+              "note": "这是对研究问题的暂定回答；读完资料后，要检查证据是否支持它，并在必要时修改。"
             },
             {
               "label": "Useful Source Note",
@@ -4411,7 +4416,7 @@ window.LG_COURSE = {
               "note": "关键事实不要只依赖一个来源；不同来源一致时，判断会更有依据。"
             }
           ],
-          "misconception": "搜索结果排在前面，不等于来源一定可靠；网页写得漂亮，也不等于事实正确。要核对作者/机构、日期、证据和其他来源，不能把广告、个人意见或未经证实的说法当作事实。",
+          "misconception": "研究问题不是一个宽泛主题，也不是已经证明的结论。先提出可以回答的问题，再用可靠资料形成和修正中心论点。搜索结果排在前面不等于来源可靠；要核对作者/机构、日期、证据和其他来源。",
           "practice": {
             "prompt": "Which is the best research question for a short library essay?",
             "options": [
@@ -4432,7 +4437,7 @@ window.LG_COURSE = {
         {
           "title": "笔记卡与书目卡：怎样保存资料而不丢失出处？",
           "question": "为什么研究笔记和资料来源信息应该分开记录？",
-          "explanation": "Bibliography Card（书目卡）记录资料来源信息，帮助作者之后准确找到并识别来源；Note Card（笔记卡）记录从来源中得到的一个事实、观点、例子或引用，并标明它来自哪一张书目卡。每条笔记还要保留页码、章节或网页标题等定位线索。直接引用必须用引号标明原话；Paraphrase（转述）要用自己的句子重新表达，不能只替换几个单词；自己的想法要另行标注，不能伪装成来源内容。",
+          "explanation": "Bibliography Card（书目卡）记录资料来源信息，帮助作者之后准确找到并识别来源；Note Card（笔记卡）记录从来源中得到的一个事实、观点、例子或引用，并标明它来自哪一张书目卡。每条笔记还要保留页码、章节或网页标题等定位线索。直接引用必须用引号标明原话；Paraphrase（转述）要先理解原意，再用自己的句子和结构重新表达，不能只替换几个单词；自己的想法要另行标注，不能伪装成来源内容。下面的蜜蜂例句是教学示范，不是真实出版物的引文；正式报告必须换成你实际查到的来源内容。",
           "examples": [
             {
               "label": "Bibliography Card",
@@ -4441,31 +4446,26 @@ window.LG_COURSE = {
             },
             {
               "label": "Note Card",
-              "text": "One useful fact about sea turtles + source card ID",
-              "note": "一张笔记卡集中记录一个主要信息，并注明来源。"
+              "text": "One useful fact about bees + source card ID + page number",
+              "note": "一张笔记卡集中记录一个主要信息，并注明来源编号和定位线索。"
+            },
+            {
+              "label": "Direct Quote · 教学示范",
+              "text": "“Bees carry pollen from one flower to another.” (Source B1, p. 12)",
+              "note": "示范如何保留原话、使用引号并记录页码；这不是实际来源引文。"
+            },
+            {
+              "label": "Paraphrase · 教学示范",
+              "text": "As bees move between flowers, they can transfer pollen from one bloom to another. (Source B1, p. 12)",
+              "note": "用不同句式表达同一信息；即使转述，也必须标注来源。"
             },
             {
               "label": "Own Thinking",
-              "text": "This fact supports my second main point.",
-              "note": "自己的分析要与来源信息区分开。"
-            },
-            {
-              "label": "Direct Quote",
-              "text": "“Sea turtles return to beaches to lay eggs.” (Source B1, p. 12)",
-              "note": "保留来源原话时使用引号，并记录来源编号和页码。"
-            },
-            {
-              "label": "Paraphrase",
-              "text": "When it is time to nest, a female sea turtle comes onto land to lay her eggs. (Source B1, p. 12)",
-              "note": "用自己的句子表达同一信息；即使改写了，也仍要标注来源。"
-            },
-            {
-              "label": "Own Thinking",
-              "text": "This information may help explain how sea turtles reproduce.",
-              "note": "这是作者自己的分析，应与来源原话和转述分开记录。"
+              "text": "This transfer helps explain how bees support plant reproduction.",
+              "note": "这是作者根据资料作出的解释；要与来源原话和转述分开记录。"
             }
           ],
-          "misconception": "转述不是把原文换几个近义词；必须真正理解后重新组织表达。直接引用要保留原话并加引号；转述不加引号但仍要注明来源；自己的想法要明确标记。",
+          "misconception": "转述不是把原文换几个近义词；必须先理解，再用自己的句子和结构重新表达。直接引用要保留原话并加引号；转述不加引号但仍要注明来源；自己的想法要明确标记。教学示范中的 Source B1 只是占位符，不能冒充真实书目来源。",
           "toy": {
             "title": "卡片分类器",
             "instruction": "把“作者、书名、出版日期”放进正确的卡片。",
@@ -4499,30 +4499,30 @@ window.LG_COURSE = {
         {
           "title": "从初步提纲到最终稿：研究论文怎样逐步成形？",
           "question": "为什么研究论文要经过 preliminary outline、final outline、rough draft 和 revision？",
-          "explanation": "研究论文通常先形成 Preliminary Outline（初步提纲），在资料搜集后根据证据调整为 Final Outline（最终提纲），再写 Rough Draft（初稿）。Second Rough Draft（第二稿）吸收修改意见，调整结构、论证和表达；Final Draft（终稿）完成语言校对、格式和来源检查。实际写作中可能反复修改，不是每一步都只发生一次。",
+          "explanation": "研究论文通常先形成 Preliminary Outline（初步提纲），在资料搜集后根据证据调整为 Final Outline（最终提纲），再写 Rough Draft（初稿）。Second Rough Draft（第二稿）吸收修改意见，调整结构、论证和表达；Final Draft（终稿）完成语言校对、格式和来源检查。提纲不是把关键词随便排成列表：每个主体点都要支持中心论点，并按读者容易理解的顺序排列。实际写作中可能反复修改，不是每一步都只做一次。",
           "examples": [
             {
               "label": "Preliminary Outline",
-              "text": "先安排研究问题和初步观点。",
-              "note": "资料尚未完全搜集时的初始结构。"
+              "text": "I. Bees / II. Flowers / III. Seeds",
+              "note": "这是初步想法，只有主题词，还看不出论证顺序。"
             },
             {
               "label": "Final Outline",
-              "text": "根据资料证据重新排列主要观点。",
-              "note": "让最终论证结构与证据相匹配。"
+              "text": "I. Bees visit flowers to collect nectar and pollen. / II. Pollen can stick to a bee and move to another flower. / III. Pollen transfer can help flowering plants produce seeds and fruit.",
+              "note": "三个主体点按“蜜蜂做什么 → 花粉怎样移动 → 植物得到什么结果”推进，形成一条可解释的因果链。"
             },
             {
               "label": "Rough Draft → Second Draft",
-              "text": "先写完整内容，再修改组织、证据和表达。",
-              "note": "第二稿不只是把错别字改掉。"
+              "text": "初稿：Bees are helpful. They visit flowers. They move pollen. Plants grow. / 修改后：Bees visit flowers to collect nectar and pollen. Pollen can stick to their bodies. When they visit another flower, they may carry pollen there.",
+              "note": "第二稿不只是改错别字；它把零散句子组织成清楚的过程，并为下一步补充来源证据留出位置。"
             },
             {
               "label": "Final Draft",
-              "text": "完成校对、格式和书目核查。",
-              "note": "确认作品可以交给读者。"
+              "text": "完成内容修改、语言校对、文内引用和 Bibliography。",
+              "note": "确认每个引用或转述都能追溯到来源记录，书目也与正文实际使用的来源一致。"
             }
           ],
-          "misconception": "初稿不是终稿。若证据改变了原来的观点，提纲和段落也要跟着调整，不能为了保留原文而忽略新证据。",
+          "misconception": "初步提纲可以粗略，但最终提纲必须反映资料和论证关系。初稿完成后若发现证据改变了原来的观点，就要修改提纲和段落；第二稿不能只做表面润色。",
           "toy": {
             "title": "论文流程排序",
             "instruction": "选择最合理的研究论文写作顺序。",
@@ -4556,7 +4556,7 @@ window.LG_COURSE = {
         {
           "title": "研究论文交付：怎样检查作品是否真正完成？",
           "question": "一篇文章写完了，怎样判断它已经可以交给读者？",
-          "explanation": "最终检查要同时看内容、结构、语言和资料来源。研究论文应回答研究问题；每个主要观点都要有支持材料；段落之间有清晰过渡；引用和转述能追溯到来源；书目与正文中的资料对应；拼写、标点和格式符合要求。五份 Book Reports 和一篇 Library Research Essay 是课程作品集的重要组成部分。具体评分细则、题目和格式必须以实际课程版本为准。",
+          "explanation": "最终检查要同时看内容、结构、语言和资料来源。研究论文应回答研究问题；中心论点应由主要观点逐步支持；每个主体段落都要有证据和解释；段落之间有清晰过渡；直接引用有引号，引用和转述都能追溯到来源；书目与正文中的资料对应；拼写、标点和格式符合要求。五份 Book Reports 和一篇 Library Research Essay 是课程作品集的重要组成部分。具体评分细则、题目和格式必须以实际课程版本为准。",
           "examples": [
             {
               "label": "Content",
@@ -4577,6 +4577,16 @@ window.LG_COURSE = {
               "label": "Sources and Mechanics",
               "text": "Are citations, bibliography, spelling, and punctuation correct?",
               "note": "完成资料与书写规范检查。"
+            },
+            {
+              "label": "Quote / Paraphrase Check",
+              "text": "Can every quotation and paraphrase be traced to a source card?",
+              "note": "直接引用要核对原文和引号；转述也要有来源标记。"
+            },
+            {
+              "label": "Thesis / Paragraph Check",
+              "text": "Does each body paragraph support the working thesis?",
+              "note": "如果某段不能帮助回答研究问题，就要调整、删除或重新安排。"
             }
           ],
           "misconception": "格式漂亮不等于研究完成。若论文没有回答问题、没有证据或无法追溯来源，就还没有达到交付标准。",
@@ -4604,31 +4614,31 @@ window.LG_COURSE = {
           "examples": [
             {
               "label": "Paragraph 1 — Introduction",
-              "text": "Introduce the topic and state the research question or thesis.",
-              "note": "让读者知道研究什么、文章准备回答什么。"
+              "text": "Bees do more than collect nectar. They also help flowering plants reproduce. This essay explains how they do it.",
+              "note": "介绍主题并提出中心论点；正式写作时可根据资料补充背景和研究问题。"
             },
             {
               "label": "Paragraph 2 — Main Point 1",
-              "text": "First reason + evidence + explanation.",
-              "note": "一个主要观点配合资料证据和自己的解释。"
+              "text": "Bees visit flowers to collect nectar and pollen.",
+              "note": "解释蜜蜂与花朵接触的起点；需要引用可靠资料，并说明这一步为何重要。"
             },
             {
               "label": "Paragraph 3 — Main Point 2",
-              "text": "Second reason + evidence + explanation.",
-              "note": "推进第二个不同但相关的主要观点。"
+              "text": "Pollen can stick to a bee's body and move to another flower.",
+              "note": "解释花粉如何从一朵花移动到另一朵花；用来源证据支持过程描述。"
             },
             {
               "label": "Paragraph 4 — Main Point 3",
-              "text": "Third reason + evidence + explanation.",
-              "note": "补充第三个主要观点，避免重复前两段。"
+              "text": "When pollen reaches the right part of a compatible flower, it can help that plant form seeds.",
+              "note": "解释花粉转移带来的结果；并非每次花朵接触都会形成种子，花粉还要到达合适的花朵部位。"
             },
             {
               "label": "Paragraph 5 — Conclusion",
-              "text": "Synthesize the findings and answer the research question.",
-              "note": "综合回答研究问题，不添加未经论证的新主张。"
+              "text": "By carrying pollen between flowers, bees help many flowering plants reproduce.",
+              "note": "综合三个主体段落，回应研究问题；不添加前文没有论证的新主张。"
             }
           ],
-          "misconception": "五段式不是把同一个理由拆成三段凑篇幅。三个主体段落应分别承担不同的论证任务，并且每个重要事实都能追溯到来源。",
+          "misconception": "五段式不是把同一个理由拆成三段凑篇幅。三个主体段落应分别解释一个过程中的不同环节；每段都需要来源证据和作者自己的解释。上面的蜜蜂句子是段落中心示范，不是已经完成的研究论文，也不能代替真实资料和引用。",
           "practice": {
             "prompt": "在五段式研究论文中，哪一段通常负责综合发现并回应研究问题？",
             "options": [
