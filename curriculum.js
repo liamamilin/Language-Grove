@@ -738,7 +738,7 @@ window.LG_COURSE = {
         {
           "title": "动词把主语和另一个名字连接起来",
           "question": "My aunt is a pilot. 为什么 a pilot 不是 aunt 做的动作对象？",
-          "explanation": "Linking Verb（连系动词）不表示主语对某个对象做动作，而是把主语与一个说明主语身份或状态的成分连接起来。Predicate Nominative（表语名词）是跟在 Linking Verb 后、重新命名或识别主语的名词或代词。My aunt 和 a pilot 指向同一个人：a pilot 不是被 aunt “is” 的对象，而是说明 aunt 是谁。",
+          "explanation": "Linking Verb（连系动词）不表示主语对某个对象做动作，而是把主语与一个说明主语身份或状态的成分连接起来。Predicate Nominative（表语名词）是跟在 Linking Verb 后、重新命名或识别主语的名词或代词。My aunt 和 a pilot 指向同一个人：a pilot 不是被 aunt “is” 的对象，而是说明 aunt 是谁。可以先问：后面的名词是在重新识别主语，还是在承受一个动作？",
           "examples": [
             {
               "label": "Predicate Nominative",
@@ -770,8 +770,8 @@ window.LG_COURSE = {
               "is 是 Linking Verb。",
               "正确。a dentist 说明 Her brother 的身份，是 Predicate Nominative。"
             ],
-            "transfer": "判断 The soup became dinner. 中的 dinner 是什么成分。",
-            "transferAnswer": "the team captain 是 Predicate Nominative：它重新说明 Her sister 的身份。"
+            "transfer": "判断 Her sister became the team captain. 中的 the team captain 是什么成分。",
+            "transferAnswer": "the team captain 是 Predicate Nominative。became 是 Linking Verb；the team captain 重新说明主语 Her sister 的身份。"
           }
         },
         {
@@ -1417,7 +1417,7 @@ window.LG_COURSE = {
         {
           "title": "助动词怎样和主要动词组队？",
           "question": "has finished、will go、is reading 为什么都不只由一个动词构成？",
-          "explanation": "Helping Verb（助动词）与 Main Verb（主要动词）一起构成 Verb Phrase。常见助动词可以按组记忆：be 组 am/is/are/was/were/be/being/been；have 组 have/has/had；do 组 do/does/did；情态助动词 shall/will/should/would/may/might/must/can/could。助动词会帮助表达时态、进行状态、完成关系、可能性、能力或必要性。不同助动词后面的动词形式也有约束：can 后接动词原形；have/has/had 常与过去分词搭配；be 可与 -ing 形式构成进行结构。",
+          "explanation": "Helping Verb（助动词）与 Main Verb（主要动词）一起构成 Verb Phrase。常见助动词可以按组记忆：be 组 am/is/are/was/were/be/being/been；have 组 have/has/had；do 组 do/does/did；情态助动词 shall/will/should/would/may/might/must/can/could。助动词帮助表达时态、进行状态、完成关系、可能性、能力或必要性。要注意：同一个词不一定永远是助动词。She has a map. 中 has 表示“拥有”，是 Main Verb；She has finished. 中 has 帮助 finished 构成 Verb Phrase。Do your homework. 中 do 表示动作；Do you agree? 中 do 帮助构成疑问句。",
           "examples": [
             {
               "label": "be + -ing",
@@ -1438,9 +1438,19 @@ window.LG_COURSE = {
               "label": "常见助动词组",
               "text": "be · have · do · shall / will / should / would / may / might / must / can / could",
               "note": "这些形式需要熟悉；具体句子中再判断它们是助动词还是其他用法。"
+            },
+            {
+              "label": "同一个词作 Main Verb",
+              "text": "She has a map. / They do their homework.",
+              "note": "has 表示拥有；do 表示完成作业的动作。它们在这里不是助动词。"
+            },
+            {
+              "label": "同一个词作 Helping Verb",
+              "text": "She has finished. / Do you agree?",
+              "note": "has 帮助 finished 构成完成结构；do 帮助构成疑问句。"
             }
           ],
-          "misconception": "助动词不是句子的全部谓语。has finished 中，has 帮助 finished；两者共同构成 Verb Phrase。",
+          "misconception": "不要只凭单词表给一个词贴上固定标签。has、do、be 等形式既可能作 Main Verb，也可能作 Helping Verb；要检查它在当前句子里是否帮助另一个主要动词，或独立表达动作、状态、拥有等意思。",
           "toy": {
             "title": "助动词拼装台",
             "instruction": "给 She ___ reading. 装上能和 reading 正确搭配的助动词。",
@@ -1565,7 +1575,7 @@ window.LG_COURSE = {
         {
           "title": "动词加词尾时，拼写为什么会变化？",
           "question": "为什么 try 变成 tries，hope 变成 hoping，而 stop 变成 stopped？",
-          "explanation": "动词变化不只是把词尾机械地加上去。常见拼写规则包括：一般情况下加 -s 或 -ed；以 s、sh、ch、x、z 等结尾时，第三人称单数常加 -es；辅音字母 + y 结尾，变 y 为 i 再加 -es 或 -ed；元音字母 + y 通常保留 y；不发音的词尾 e 遇到 -ing 时通常去掉 e；短元音后单辅音结尾的重读音节，常需要双写末尾辅音再加 -ed 或 -ing。具体单词仍要留意例外。",
+          "explanation": "动词变化不只是把词尾机械地加上去。先看词尾，再决定怎样加：辅音字母 + y 结尾，第三人称单数和过去式通常把 y 变 i 再加 -es / -ed，但 -ing 形式保留 y；词尾是不发音的 e 时，加 -ing 通常去掉 e；短元音 + 单辅音结尾的单音节词通常双写末尾辅音再加 -ed / -ing。多音节词只有在最后一个音节重读、且符合相应拼写条件时，通常才双写末尾辅音。w、x、y 通常不双写。规则是判断路径，不是把所有词都套进同一个公式。",
           "examples": [
             {
               "label": "辅音 + y",
@@ -1586,9 +1596,24 @@ window.LG_COURSE = {
               "label": "特殊结尾",
               "text": "watch → watches",
               "note": "ch 结尾通常加 -es。"
+            },
+            {
+              "label": "最后音节重读时双写",
+              "text": "begin → beginning",
+              "note": "begin 的最后一个音节重读，末尾 n 双写后再加 -ing。"
+            },
+            {
+              "label": "最后音节不重读时不双写",
+              "text": "visit → visited / visiting",
+              "note": "重音在第一个音节，末尾 t 不双写。"
+            },
+            {
+              "label": "通常不双写 w / x / y",
+              "text": "fix → fixed / fixing",
+              "note": "x 不双写；不能只看到短元音就自动双写。"
             }
           ],
-          "misconception": "不要把某一条拼写规则套到所有动词。先检查词尾字母、前面的元音和重读情况，再选择规则。",
+          "misconception": "双写规则不等于“短元音后面有辅音就双写”。要检查词尾结构和重音位置；多音节词通常看最后一个音节是否重读，并记住 w、x、y 通常不双写。",
           "practice": {
             "prompt": "选择 study 的正确 Past 形式。",
             "options": [
@@ -1891,7 +1916,7 @@ window.LG_COURSE = {
         {
           "title": "名词可以是哪一种名字？",
           "question": "teacher、Mrs. Green、toothbrush、honesty 为什么都属于名词，却不是同一种名词？",
-          "explanation": "名词可以按命名方式进一步区分。Common Noun（普通名词）泛指一类人或事物；Proper Noun（专有名词）指特定的人、地点或事物，通常首字母大写；Compound Noun（复合名词）由两个或多个词素组合成一个名称；Abstract Noun（抽象名词）为品质、状态、情感或想法命名。Appositive（同位语）则是紧挨着另一个名词、进一步说明或重新命名它的名词或名词短语。",
+          "explanation": "名词可以按命名方式进一步区分。Common Noun（普通名词）泛指一类人或事物；Proper Noun（专有名词）指特定的人、地点或事物，通常首字母大写；Compound Noun（复合名词）由两个或多个词组合成一个名称；Abstract Noun（抽象名词）为品质、状态、情感或想法命名。Appositive（同位语）需要单独理解：它不是与普通名词、专有名词并列的另一种“名词类别”，而是名词或名词短语在句子中承担的一种说明工作——紧挨着另一个名词，进一步指出它是谁或是什么。",
           "examples": [
             {
               "label": "Common / Proper",
@@ -1919,7 +1944,7 @@ window.LG_COURSE = {
               "note": "a black bird 可以泛指一只黑色的鸟；a blackbird 通常是一个复合名词，指特定鸟类。是否为一个词汇单位，要看词义和词典用法，不能只靠空格判断。"
             }
           ],
-          "misconception": "同位语不是任意放在名词后面的形容词。它通常用名词或名词短语重新说明前面的名词。",
+          "misconception": "不要把 Appositive 当成一种新的名词类别。它描述的是名词短语在句子里的作用：重新命名前面的名词；单纯放在名词旁边、只说明颜色或大小的形容词，并不是同位语。",
           "practice": {
             "prompt": "在 My dog, a golden retriever, loves water. 中，a golden retriever 是什么？",
             "options": [
@@ -1940,7 +1965,7 @@ window.LG_COURSE = {
         {
           "title": "代词的格：同一个人，为什么有 I、me、my、mine？",
           "question": "为什么可以说 She called me.，却不能在这个位置说 She called I.？",
-          "explanation": "Pronoun Case（代词格）表示代词在句子中的语法位置。Subjective Case 通常作主语，例如 I、he、she、we、they；Objective Case 作动词宾语或介词宾语，例如 me、him、her、us、them；Possessive Case 表示所属关系，例如 my/mine、his、her/hers、our/ours、their/theirs。注意 my、your、her、our、their 通常放在名词前作限定语；mine、yours、hers、ours、theirs 可以独立使用。",
+          "explanation": "Pronoun Case（代词格）表示代词在句子中的语法位置。Subjective Case 通常作主语：I、you、he、she、it、we、they；Objective Case 作动词宾语或介词宾语：me、you、him、her、it、us、them。表示所属时，要区分放在名词前的形式和独立使用的形式：my/your/his/her/its/our/their + 名词；mine/yours/his/hers/ours/theirs 可以独立使用。先判断代词在句子里承担主语、宾语还是所属关系，再选择形式；不要只根据中文“我、我的”来翻译。",
           "examples": [
             {
               "label": "Subjective",
@@ -1971,9 +1996,19 @@ window.LG_COURSE = {
               "label": "Compound Object",
               "text": "The teacher thanked Mia and me.",
               "note": "me 是动词 thanked 的宾语；可以拆开检查：The teacher thanked me。"
+            },
+            {
+              "label": "Your / Yours",
+              "text": "Is this your pencil? / The pencil is yours.",
+              "note": "your 后面跟名词；yours 可以独立表示所属。"
+            },
+            {
+              "label": "Its",
+              "text": "The dog wagged its tail.",
+              "note": "its 放在名词 tail 前表示所属；标准英语通常不使用一个独立的 *its 来对应 mine 或 yours。"
             }
           ],
-          "misconception": "不要只根据中文“我/我的”来选择英文形式。先判断代词在句子中作主语、宾语，还是表示所属。 在并列结构中，不要因为另一个名词或代词出现在旁边就改变代词的格；可以暂时去掉另一个并列成分，单独检查代词在句中的位置。",
+          "misconception": "不要把 my 和 mine、your 和 yours 混用。my/your/her 等形式通常要放在名词前；mine/yours/hers 等可以独立使用。its 通常只作名词前的所属限定形式，没有常用的独立对应形式。并列结构中可暂时去掉另一个成分，单独检查代词的格。",
           "toy": {
             "title": "代词格选择器",
             "instruction": "动词 called 后需要宾语形式。为句子选择正确的代词。",
@@ -2051,7 +2086,7 @@ window.LG_COURSE = {
         {
           "title": "形容词还有哪些形式？冠词、所有格和专有形容词",
           "question": "a book、my book、an American book 中，a、my、American 分别提供什么信息？",
-          "explanation": "形容词除了描述性质，还可以限定数量、所属或类别。Articles（冠词）a、an、the 用来限定名词；Possessive Nouns 和 Possessive Pronouns 可以放在名词前作修饰语；Proper Adjectives（专有形容词）由专有名词派生，通常首字母大写，例如 America → American。某些 -ing 或 -ed 形式也可以像形容词一样修饰名词，例如 a barking dog、a broken window。要根据它在句子里的功能判断，不要只凭词尾判断。",
+          "explanation": "形容词除了描述性质，还可以限定数量、所属或类别。Articles（冠词）a、an、the 用来限定名词；Proper Adjectives（专有形容词）由专有名词派生，通常首字母大写，例如 America → American。表示所属的形式要分清：Maya's、my、your、his、her、its、our、their 可以放在名词前修饰它；传统学校语法常把 my、your 等称为 Possessive Adjectives，现代语法也常称它们为 Possessive Determiners。mine、yours、hers、ours、theirs 则可以独立使用，不直接放在名词前。某些 -ing 或 -ed 形式也可以像形容词一样修饰名词，例如 a barking dog、a broken window。",
           "examples": [
             {
               "label": "Articles",
@@ -2072,9 +2107,19 @@ window.LG_COURSE = {
               "label": "Verb-like adjective",
               "text": "a broken window",
               "note": "broken 是过去分词形式，在这里修饰 window。"
+            },
+            {
+              "label": "Possessive before a noun",
+              "text": "This is my notebook. / That is Maya's notebook.",
+              "note": "my 和 Maya's 都放在名词 notebook 前，说明所属。"
+            },
+            {
+              "label": "Possessive used alone",
+              "text": "This notebook is mine. / That notebook is hers.",
+              "note": "mine 和 hers 独立表示所属，后面不再跟名词。"
             }
           ],
-          "misconception": "不要把所有 -ing / -ed 形式都当成动词。它们可能是动词的一部分，也可能在句子里修饰名词。",
+          "misconception": "不要把 my 与 mine 当成可以互换的形式。my、your、his、her、its、our、their 通常修饰后面的名词；mine、yours、his、hers、ours、theirs 独立使用。判断时先看后面是否紧跟一个名词。",
           "practice": {
             "prompt": "在 We visited a Canadian museum. 中，Canadian 是哪一种形容词？",
             "options": [
@@ -3069,8 +3114,8 @@ window.LG_COURSE = {
               "正确。Because it was late 是句首从属分句。",
               "逗号不应放在 Because 和它引出的从句之间。"
             ],
-            "transfer": "给直接称呼加逗号：Please listen, children.",
-            "transferAnswer": "例如：Please listen, children. children 是直接称呼，放在句末时前面用逗号隔开。句首也可以写成 Children, please listen。"
+            "transfer": "给句子补上直接称呼所需的逗号：Please listen children.",
+            "transferAnswer": "Please listen, children. children 是被直接称呼的人，放在句末时前面用逗号隔开。也可以写成 Children, please listen."
           }
         },
         {
@@ -3157,26 +3202,31 @@ window.LG_COURSE = {
           "examples": [
             {
               "label": "Delete",
-              "text": "删除符号",
-              "note": "表示去掉多余的字母、词或标点。"
+              "text": "原稿：I saw the the dog. → 修改：I saw the dog.",
+              "note": "删除多余的第二个 the；校对符号要标在需要删除的内容上。"
             },
             {
               "label": "Insert",
-              "text": "插入符号",
-              "note": "表示在指定位置补入遗漏的字母、词或标点。"
+              "text": "原稿：I saw dog. → 修改：I saw the dog.",
+              "note": "在 dog 前插入遗漏的冠词 the。"
             },
             {
               "label": "Transpose",
-              "text": "交换符号",
-              "note": "表示交换字母或词语的顺序。"
+              "text": "原稿：teh → 修改：the",
+              "note": "交换字母 h 与 e 的位置；校对时要标明需要调换的两个部分。"
             },
             {
               "label": "Capitalize / Lowercase",
-              "text": "改大小写",
-              "note": "表示把字母改为大写或小写。"
+              "text": "原稿：i visited seattle. → 修改：I visited Seattle.",
+              "note": "把句首代词 I 和专有地名 Seattle 改为大写。"
+            },
+            {
+              "label": "Add Punctuation",
+              "text": "原稿：Are you ready → 修改：Are you ready?",
+              "note": "在句末补入问号；实际符号形状按教材图例识别。"
             }
           ],
-          "misconception": "校对符号的形状是人为约定，不能只靠猜测。要先学会符号对应的修改动作，再练习在稿件中定位它。",
+          "misconception": "校对符号的形状是人为约定，不同教材或出版规范可能略有差异。不要只靠猜测符号；先确认它要求的修改动作，再定位原稿中需要删除、插入、交换或调整大小写/标点的位置。",
           "practice": {
             "prompt": "如果句子中多打了一个 the，校对者应该使用哪种修改动作？",
             "options": [
@@ -3278,7 +3328,7 @@ window.LG_COURSE = {
         {
           "title": "近义词、反义词和同形同音词",
           "question": "big 和 large 意思相近，为什么有时不能直接替换？",
-          "explanation": "Synonyms（近义词）意义相近，但语气、搭配或使用场景可能不同；Antonyms（反义词）表达相反或对立的意义；Homonyms（同形/同音异义词）在发音或拼写相同的情况下可能有不同意思。认识这些关系能帮助我们理解词义、避免误读，也能在写作时选择更合适的表达。",
+          "explanation": "Synonyms（近义词）意义相近，但语气、搭配或使用场景可能不同；Antonyms（反义词）表达相反或对立的意义；Homonyms（同形/同音异义词）是发音或拼写相同、意义不同的词。不同教材对 Homonyms 的范围可能略有不同；有些会进一步区分 Homophones（同音异形词，如 pair / pear）和 Homographs（同形异义词，如 lead，表示“铅”与“带领”时拼写相同、发音不同）。认识这些关系能帮助我们理解词义、避免误读，也能在写作时选择更合适的表达。",
           "examples": [
             {
               "label": "Synonyms",
@@ -3299,9 +3349,19 @@ window.LG_COURSE = {
               "label": "语气差异",
               "text": "slim / skinny",
               "note": "都可能描述身材瘦，但语气和褒贬色彩不同。"
+            },
+            {
+              "label": "Homophones",
+              "text": "pair / pear",
+              "note": "发音相同，拼写和意思不同；要靠上下文与拼写判断。"
+            },
+            {
+              "label": "Homographs",
+              "text": "lead (a metal) / lead (to guide)",
+              "note": "拼写相同，意思不同，读音也不同。"
             }
           ],
-          "misconception": "近义词不是完全相同的词；同形同音异义词也不能只靠字典中的第一个释义来判断。上下文会限定词义。",
+          "misconception": "近义词不是完全相同的词；同形/同音异义词也不能只靠字典中的第一个释义来判断。遇到 Homonyms 时，结合上下文；如果需要更精确描述，可区分 Homophones（同音）和 Homographs（同形）。",
           "toy": {
             "title": "词义配对实验室",
             "instruction": "句子在描述一只蝙蝠。选择 bat 在这里的意思。",
@@ -3822,7 +3882,7 @@ window.LG_COURSE = {
         {
           "title": "过渡词：怎样告诉读者句子之间的关系？",
           "question": "为什么 first、however、because、therefore 会改变读者理解句子的方式？",
-          "explanation": "Transitional Words（过渡词）帮助读者理解句子之间的逻辑关系。它们可以表示顺序（first、next、finally）、补充（also、in addition）、转折（however、although）、原因和结果（because、therefore、as a result）或例证（for example）。过渡词不是装饰；选择它之前，要先判断两句话之间真实存在什么关系。",
+          "explanation": "Transitional Words and Expressions（过渡词与过渡表达）帮助读者理解句子之间的逻辑关系，例如顺序、补充、转折、原因和结果、例证。注意：它们在语法上并不全是同一种词类。because、although 是 Subordinating Conjunctions（从属连词），会引出 Dependent Clause；however、therefore 是 Conjunctive Adverbs（连接副词），连接两个独立判断时通常用句号或分号处理；for example 是过渡表达。先判断两句话之间真实存在什么关系，再选择表达和标点。",
           "examples": [
             {
               "label": "顺序",
@@ -3843,9 +3903,19 @@ window.LG_COURSE = {
               "label": "举例",
               "text": "Many fruits contain vitamins. For example, oranges contain vitamin C.",
               "note": "for example 引出具体例子。"
+            },
+            {
+              "label": "从属连词表达让步",
+              "text": "Although the trail was difficult, we reached the top.",
+              "note": "although 引出 Dependent Clause；句首从属分句后用逗号。"
+            },
+            {
+              "label": "连接副词表达转折",
+              "text": "The trail was difficult; however, we reached the top.",
+              "note": "however 是 Conjunctive Adverb；前面用分号，后面用逗号。"
             }
           ],
-          "misconception": "不能为了让文章显得高级而随意插入 however 或 therefore。过渡词必须准确表达两句话之间的关系。",
+          "misconception": "不要把所有过渡表达都当成可以互换的连接词。although 引出从属分句；however 不能像 and 一样只用一个逗号连接两个独立分句。标点必须配合它的语法身份。",
           "toy": {
             "title": "逻辑连接词配对",
             "instruction": "两句话表达原因和结果，选择最合适的过渡词。",
@@ -3872,8 +3942,8 @@ window.LG_COURSE = {
               "for example 用于引出例子。",
               "first 用于表示顺序。"
             ],
-            "transfer": "用一个过渡词连接：I studied carefully. I passed the test.",
-            "transferAnswer": "例如：I studied carefully; therefore, I passed the test. therefore 表示结果。"
+            "transfer": "用 therefore 连接并表达明确的原因与结果：The road was closed. We took another route.",
+            "transferAnswer": "The road was closed; therefore, we took another route. therefore 是连接副词，前面用分号结束第一个独立分句，后面用逗号。"
           }
         },
         {
@@ -3974,8 +4044,8 @@ window.LG_COURSE = {
           "examples": [
             {
               "label": "Fact",
-              "text": "The library opens at 8:00 a.m.",
-              "note": "可以通过图书馆公布的时间表核查。"
+              "text": "Pure water freezes at about 0°C at standard atmospheric pressure.",
+              "note": "这是带有条件的可核查陈述；科学事实也要写清适用条件。"
             },
             {
               "label": "Opinion",
@@ -3989,8 +4059,8 @@ window.LG_COURSE = {
             },
             {
               "label": "Evidence",
-              "text": "A class reading log shows that students met more unfamiliar words.",
-              "note": "具体证据可以支持理由；实际写作时应确保资料真实。"
+              "text": "A class reading log records that students wrote down 18 unfamiliar words this week.",
+              "note": "这是一个示例记录；真实写作时要说明数据来自哪份记录，不能把编造的数据当成真实调查结果。"
             }
           ],
           "misconception": "观点不是错误，但不能把观点伪装成事实。说服性写作需要让读者区分作者主张、理由和可核查证据。",
@@ -4196,7 +4266,7 @@ window.LG_COURSE = {
         {
           "title": "读书报告：怎样用人物和文本证据介绍一本书？",
           "question": "为什么 Book Report 不能只是按顺序复述故事？",
-          "explanation": "Book Report（读书报告）要帮助读者了解作品内容，并通过人物、情节和具体文本细节展示理解。Character Sketch（人物素描）重点描述一个人物的特点，并用其言行或事件作为证据。报告通常包括书名、作者、主要内容、人物分析和个人评价；具体要求应按教师或任务清单执行。课程评估范围要求完成五份 Book Reports，因此应建立作品集，而不是只写一份样例。",
+          "explanation": "Book Report（读书报告）要帮助读者了解作品内容，并通过人物、情节和具体文本细节展示理解。它不是按章节复述故事。每份报告都应有基本结构：书名与作者、简洁摘要、Character Sketch（人物素描：特点 → 文本证据 → 解释）、个人回应或推荐。课程要求完成五份 Book Reports；五份作品可以使用同一基本结构，但每次选择不同的分析焦点，逐步从复述走向解释。",
           "examples": [
             {
               "label": "Character Trait",
@@ -4212,9 +4282,34 @@ window.LG_COURSE = {
               "label": "Explanation",
               "text": "Her choice shows that she values her friend’s safety.",
               "note": "解释证据如何支持人物特征。"
+            },
+            {
+              "label": "Report 1 · 故事主线",
+              "text": "概括主要人物、核心问题和解决方式。",
+              "note": "摘要只保留主线；再选一个人物特点，用一处具体行为或对话支持。"
+            },
+            {
+              "label": "Report 2 · 人物特点",
+              "text": "选一个人物，提出两个性格特点，各用一处文本细节支持。",
+              "note": "每个特点都要写出 Evidence，并解释它为什么能支持这个判断。"
+            },
+            {
+              "label": "Report 3 · 人物变化",
+              "text": "比较人物在故事开头与结尾的变化。",
+              "note": "分别找出前后两个具体行为或决定，说明变化发生在哪里。"
+            },
+            {
+              "label": "Report 4 · 环境与事件",
+              "text": "解释故事的时间或地点怎样影响人物选择或情节发展。",
+              "note": "不能只介绍场景；要说明场景与事件之间的联系，并用文本细节支持。"
+            },
+            {
+              "label": "Report 5 · 主题与评价",
+              "text": "提出一个你从故事中读到的主题，并评价这本书是否值得推荐。",
+              "note": "主题不能只写一个词；要用至少两个故事细节说明它如何呈现，再给出推荐理由。"
             }
           ],
-          "misconception": "人物评价不能只写 brave、kind、selfish 等形容词。要用具体行动或对话证明，并解释为什么这些证据支持你的判断。",
+          "misconception": "人物评价不能只写 brave、kind、selfish 等形容词。要用具体行动或对话证明，并解释为什么这些证据支持你的判断。五份报告不能只换书名、重复同一段摘要；每份都要保留基本结构，并完成不同的分析任务。",
           "toy": {
             "title": "人物证据配对",
             "instruction": "为“勇敢”这一人物特征选择最有力的文本证据。",
@@ -4248,7 +4343,7 @@ window.LG_COURSE = {
         {
           "title": "研究论文：怎样提出问题并寻找可靠资料？",
           "question": "为什么研究论文不能只把搜索到的句子复制到一起？",
-          "explanation": "Library Research Essay（图书馆研究论文）从一个可研究的问题开始。研究者需要搜集与问题相关的资料，判断来源是否可信，记录有用信息，并用自己的结构组织答案。资料中的事实、作者观点和自己的解释要区分开；直接引用、转述和自己的分析也要区分。课程要求完成一篇 Library Research Essay，具体题目、篇幅和引用格式需要根据当期教材与教师要求核对。",
+          "explanation": "Library Research Essay（图书馆研究论文）从一个可研究的问题开始。研究者需要搜集与问题相关的资料，判断来源是否可信，记录有用信息，并用自己的结构组织答案。初步判断来源时，可以问：作者或机构是谁，是否具备相关知识；出版者是否明确；资料有没有日期；重要事实是否有证据或出处；其他可靠来源是否能核对同一信息。资料中的事实、作者观点和自己的解释要区分开；直接引用、转述和自己的分析也要区分。课程要求完成一篇 Library Research Essay，具体题目、篇幅、来源数量和引用格式需要根据当期教材与教师要求核对。",
           "examples": [
             {
               "label": "Broad Topic",
@@ -4264,9 +4359,24 @@ window.LG_COURSE = {
               "label": "Useful Source Note",
               "text": "Record the author, title, publisher, date, and the relevant information.",
               "note": "搜集信息时同步记录来源，避免之后找不到出处。"
+            },
+            {
+              "label": "检查作者与机构",
+              "text": "Who wrote this page, and what organization published it?",
+              "note": "作者和机构信息帮助判断资料由谁负责；匿名页面不一定错误，但需要更多核查。"
+            },
+            {
+              "label": "检查日期与证据",
+              "text": "When was it published or updated? Does it show where its facts came from?",
+              "note": "过时信息或没有出处的断言需要谨慎处理。"
+            },
+            {
+              "label": "交叉核对",
+              "text": "Can another reliable source confirm the same important fact?",
+              "note": "关键事实不要只依赖一个来源；不同来源一致时，判断会更有依据。"
             }
           ],
-          "misconception": "研究不是收集越多网页越好。资料必须与研究问题相关、来源可核查，并且要记录出处。",
+          "misconception": "搜索结果排在前面，不等于来源一定可靠；网页写得漂亮，也不等于事实正确。要核对作者/机构、日期、证据和其他来源，不能把广告、个人意见或未经证实的说法当作事实。",
           "practice": {
             "prompt": "Which is the best research question for a short library essay?",
             "options": [
@@ -4287,7 +4397,7 @@ window.LG_COURSE = {
         {
           "title": "笔记卡与书目卡：怎样保存资料而不丢失出处？",
           "question": "为什么研究笔记和资料来源信息应该分开记录？",
-          "explanation": "Bibliography Card（书目卡）记录资料来源信息，帮助作者之后准确找到并识别来源；Note Card（笔记卡）记录从来源中得到的一个事实、观点、例子或引用，并标明它来自哪一张书目卡。分开记录可以避免把自己的想法误当成来源原话，也能减少遗漏出处的风险。具体书目格式要按教材或老师指定的规范执行。",
+          "explanation": "Bibliography Card（书目卡）记录资料来源信息，帮助作者之后准确找到并识别来源；Note Card（笔记卡）记录从来源中得到的一个事实、观点、例子或引用，并标明它来自哪一张书目卡。每条笔记还要保留页码、章节或网页标题等定位线索。直接引用必须用引号标明原话；Paraphrase（转述）要用自己的句子重新表达，不能只替换几个单词；自己的想法要另行标注，不能伪装成来源内容。",
           "examples": [
             {
               "label": "Bibliography Card",
@@ -4303,9 +4413,24 @@ window.LG_COURSE = {
               "label": "Own Thinking",
               "text": "This fact supports my second main point.",
               "note": "自己的分析要与来源信息区分开。"
+            },
+            {
+              "label": "Direct Quote",
+              "text": "“Sea turtles return to beaches to lay eggs.” (Source B1, p. 12)",
+              "note": "保留来源原话时使用引号，并记录来源编号和页码。"
+            },
+            {
+              "label": "Paraphrase",
+              "text": "When it is time to nest, a female sea turtle comes onto land to lay her eggs. (Source B1, p. 12)",
+              "note": "用自己的句子表达同一信息；即使改写了，也仍要标注来源。"
+            },
+            {
+              "label": "Own Thinking",
+              "text": "This information may help explain how sea turtles reproduce.",
+              "note": "这是作者自己的分析，应与来源原话和转述分开记录。"
             }
           ],
-          "misconception": "只复制资料内容却不记录出处，会让作者无法核查信息来源。书目卡记录来源；笔记卡记录从来源中取出的信息。",
+          "misconception": "转述不是把原文换几个近义词；必须真正理解后重新组织表达。直接引用要保留原话并加引号；转述不加引号但仍要注明来源；自己的想法要明确标记。",
           "toy": {
             "title": "卡片分类器",
             "instruction": "把“作者、书名、出版日期”放进正确的卡片。",
