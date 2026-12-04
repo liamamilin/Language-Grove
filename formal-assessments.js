@@ -3394,6 +3394,324 @@ window.LG_FORMAL_ASSESSMENTS = {
         "placeholder": "Write the pair in order",
         "explanation": "Both...and is the Correlative Conjunction pair. It connects the parallel nouns Mia and Leo."
       }
+    ],
+    "weekly-31": [
+      {
+        "id": "w31-q01",
+        "unitId": "mechanics",
+        "lessonIndex": 0,
+        "format": "multiple_choice",
+        "prompt": "Which sentence follows the capitalization rules taught in this course?",
+        "options": [
+          "on Friday, Emma and i visited Seattle.",
+          "On Friday, Emma and I visited Seattle.",
+          "On friday, Emma and I visited seattle."
+        ],
+        "answer": 1,
+        "explanation": "Capitalize the first word of the sentence, proper names such as Emma and Seattle, and the pronoun I wherever it appears."
+      },
+      {
+        "id": "w31-q02",
+        "unitId": "mechanics",
+        "lessonIndex": 1,
+        "format": "multiple_choice",
+        "prompt": "Which group contains only proper nouns?",
+        "options": [
+          "Monday, Seattle, Thanksgiving",
+          "summer, city, teacher",
+          "river, classroom, Friday"
+        ],
+        "answer": 0,
+        "explanation": "Monday, Seattle, and Thanksgiving name specific days, places, and holidays. The other groups contain common nouns or a season name."
+      },
+      {
+        "id": "w31-q03",
+        "unitId": "mechanics",
+        "lessonIndex": 2,
+        "format": "multiple_choice",
+        "prompt": "Which title follows the title-capitalization rule taught in this course?",
+        "options": [
+          "the Wind in the Willows",
+          "The Wind in the Willows",
+          "The wind In The Willows"
+        ],
+        "answer": 1,
+        "explanation": "Capitalize the first word and important words. The short preposition in remains lowercase in this title."
+      },
+      {
+        "id": "w31-q04",
+        "unitId": "mechanics",
+        "lessonIndex": 1,
+        "format": "multiple_choice",
+        "prompt": "Which sentence correctly capitalizes a family title used in place of a person's name?",
+        "options": [
+          "I asked my Mother to help.",
+          "I asked Mother to help.",
+          "I asked mother to help."
+        ],
+        "answer": 1,
+        "explanation": "Mother is capitalized when it is used as a name. In “my mother,” the possessive word my makes it a common family noun, so mother is lowercase."
+      },
+      {
+        "id": "w31-q05",
+        "unitId": "mechanics",
+        "lessonIndex": 0,
+        "format": "editing",
+        "prompt": "Correct the capitalization: “yesterday, emma and i visited the pacific ocean.”",
+        "acceptedAnswers": [
+          "Yesterday, Emma and I visited the Pacific Ocean."
+        ],
+        "placeholder": "Rewrite the complete sentence",
+        "explanation": "Capitalize the sentence beginning, the proper name Emma, the pronoun I, and both words in the proper name Pacific Ocean."
+      },
+      {
+        "id": "w31-q06",
+        "unitId": "mechanics",
+        "lessonIndex": 1,
+        "format": "editing",
+        "prompt": "Correct the capitalization: “we will meet grandma in july.”",
+        "acceptedAnswers": [
+          "We will meet Grandma in July."
+        ],
+        "placeholder": "Rewrite the complete sentence",
+        "explanation": "Capitalize the sentence beginning, Grandma when it is used as a name, and the month July."
+      },
+      {
+        "id": "w31-q07",
+        "unitId": "mechanics",
+        "lessonIndex": 2,
+        "format": "editing",
+        "prompt": "Correct the sentence and the book title's capitalization: “the secret garden is on the shelf.”",
+        "acceptedAnswers": [
+          "The Secret Garden is on the shelf."
+        ],
+        "placeholder": "Rewrite the complete sentence",
+        "explanation": "The sentence begins with a capital. In the title, The is the first word and Secret and Garden are important words."
+      },
+      {
+        "id": "w31-q08",
+        "unitId": "mechanics",
+        "lessonIndex": 0,
+        "format": "editing",
+        "prompt": "Correct the capitalization in the sentence and direct quotation: “my brother said, ‘i am ready.’”",
+        "acceptedAnswers": [
+          "My brother said, “I am ready.”"
+        ],
+        "placeholder": "Rewrite the complete sentence",
+        "explanation": "Capitalize the sentence beginning and the first word of the direct quotation. The pronoun I is always capitalized."
+      }
+    ],
+    "weekly-32": [
+      {
+        "id": "w32-q01",
+        "unitId": "mechanics",
+        "lessonIndex": 3,
+        "format": "multiple_choice",
+        "prompt": "Which end mark correctly completes this sentence: “I wonder where the bus is___”?",
+        "options": [
+          "?",
+          "!",
+          "."
+        ],
+        "answer": 2,
+        "explanation": "The whole sentence states what I wonder; it is an indirect question, not a direct question. It ends with a period."
+      },
+      {
+        "id": "w32-q02",
+        "unitId": "mechanics",
+        "lessonIndex": 4,
+        "format": "multiple_choice",
+        "prompt": "Which sentence punctuates a direct quotation correctly in American English?",
+        "options": [
+          "“Please sit down”, the teacher said.",
+          "“Please sit down,” the teacher said.",
+          "Please “sit down,” the teacher said."
+        ],
+        "answer": 1,
+        "explanation": "The quotation marks enclose the speaker's exact words. In American English, the comma is placed inside the closing quotation mark."
+      },
+      {
+        "id": "w32-q03",
+        "unitId": "mechanics",
+        "lessonIndex": 5,
+        "format": "multiple_choice",
+        "prompt": "Which sentence correctly uses a comma after an introductory dependent clause?",
+        "options": [
+          "Because it was raining we stayed inside.",
+          "Because it was raining, we stayed inside.",
+          "Because, it was raining we stayed inside."
+        ],
+        "answer": 1,
+        "explanation": "Because it was raining is an introductory dependent clause. Place a comma after the complete clause, not after the word because."
+      },
+      {
+        "id": "w32-q04",
+        "unitId": "mechanics",
+        "lessonIndex": 5,
+        "format": "multiple_choice",
+        "prompt": "Which sentence correctly uses a comma before a coordinating conjunction joining two independent clauses?",
+        "options": [
+          "The rain stopped, and the sun appeared.",
+          "The rain stopped and, the sun appeared.",
+          "The rain stopped and the sun, appeared."
+        ],
+        "answer": 0,
+        "explanation": "The rain stopped and the sun appeared are both independent clauses. A comma comes before the coordinating conjunction and."
+      },
+      {
+        "id": "w32-q05",
+        "unitId": "mechanics",
+        "lessonIndex": 3,
+        "format": "editing",
+        "prompt": "Add the correct end mark: “When does the library close”",
+        "acceptedAnswers": [
+          "When does the library close?"
+        ],
+        "placeholder": "Rewrite the complete sentence",
+        "explanation": "This is a direct question, so it ends with a question mark."
+      },
+      {
+        "id": "w32-q06",
+        "unitId": "mechanics",
+        "lessonIndex": 4,
+        "format": "editing",
+        "prompt": "Punctuate the direct quotation: “Maya said, I found the key.”",
+        "acceptedAnswers": [
+          "Maya said, “I found the key.”"
+        ],
+        "placeholder": "Rewrite the complete sentence",
+        "explanation": "Quotation marks enclose Maya's exact words. The comma after said introduces the quotation, and the final period belongs inside the closing quotation mark."
+      },
+      {
+        "id": "w32-q07",
+        "unitId": "mechanics",
+        "lessonIndex": 5,
+        "format": "editing",
+        "prompt": "Add the comma required after the introductory clause: “Because it was late we went home.”",
+        "acceptedAnswers": [
+          "Because it was late, we went home."
+        ],
+        "placeholder": "Rewrite the complete sentence",
+        "explanation": "Because it was late is a complete introductory dependent clause. Place the comma after it."
+      },
+      {
+        "id": "w32-q08",
+        "unitId": "mechanics",
+        "lessonIndex": 5,
+        "format": "editing",
+        "prompt": "Add the comma required for direct address: “Please listen children.”",
+        "acceptedAnswers": [
+          "Please listen, children."
+        ],
+        "placeholder": "Rewrite the complete sentence",
+        "explanation": "Children is the person being directly addressed. A comma separates a direct address from the rest of the sentence."
+      }
+    ],
+    "weekly-33": [
+      {
+        "id": "w33-q01",
+        "unitId": "mechanics",
+        "lessonIndex": 6,
+        "format": "multiple_choice",
+        "prompt": "Complete the sentence with the correct word: “The school changed ___ schedule.”",
+        "options": [
+          "it's",
+          "its",
+          "its'"
+        ],
+        "answer": 1,
+        "explanation": "Its shows possession. It's is a contraction of it is or it has; it does not show possession."
+      },
+      {
+        "id": "w33-q02",
+        "unitId": "mechanics",
+        "lessonIndex": 6,
+        "format": "multiple_choice",
+        "prompt": "Several dogs own the collars. Which phrase shows the correct plural possessive?",
+        "options": [
+          "the dog's collars",
+          "the dogs' collars",
+          "the dogs collars"
+        ],
+        "answer": 1,
+        "explanation": "Dogs is a regular plural ending in s. To show plural possession, add an apostrophe after the s: dogs'."
+      },
+      {
+        "id": "w33-q03",
+        "unitId": "mechanics",
+        "lessonIndex": 6,
+        "format": "multiple_choice",
+        "prompt": "Which sentence correctly uses a semicolon with the transitional word therefore?",
+        "options": [
+          "The road was icy; therefore, we drove slowly.",
+          "The road was icy, therefore; we drove slowly.",
+          "The road was icy; therefore we drove slowly."
+        ],
+        "answer": 0,
+        "explanation": "A semicolon separates the first independent clause from the transition. A comma follows the transitional word therefore."
+      },
+      {
+        "id": "w33-q04",
+        "unitId": "mechanics",
+        "lessonIndex": 6,
+        "format": "multiple_choice",
+        "prompt": "In a handwritten assignment, how should the title of a complete book be marked under this course's convention?",
+        "options": [
+          "Put quotation marks around the title.",
+          "Underline the title.",
+          "Write every letter in capital letters."
+        ],
+        "answer": 1,
+        "explanation": "A complete book is a long work. In handwriting, underline its title; in typed text, use italics."
+      },
+      {
+        "id": "w33-q05",
+        "unitId": "mechanics",
+        "lessonIndex": 6,
+        "format": "editing",
+        "prompt": "Correct the apostrophe error: “The cat cleaned it's paws.”",
+        "acceptedAnswers": [
+          "The cat cleaned its paws."
+        ],
+        "placeholder": "Rewrite the complete sentence",
+        "explanation": "Its is the possessive form. It's means it is or it has."
+      },
+      {
+        "id": "w33-q06",
+        "unitId": "mechanics",
+        "lessonIndex": 6,
+        "format": "editing",
+        "prompt": "Correct the possessive form: “The players helmets were on the bench.”",
+        "acceptedAnswers": [
+          "The players' helmets were on the bench."
+        ],
+        "placeholder": "Rewrite the complete sentence",
+        "explanation": "The helmets belong to several players. For a regular plural noun ending in s, place the apostrophe after the s."
+      },
+      {
+        "id": "w33-q07",
+        "unitId": "mechanics",
+        "lessonIndex": 6,
+        "format": "editing",
+        "prompt": "Correct the time and punctuation: “The meeting starts at 3 30, therefore we should arrive early.”",
+        "acceptedAnswers": [
+          "The meeting starts at 3:30; therefore, we should arrive early."
+        ],
+        "placeholder": "Rewrite the complete sentence",
+        "explanation": "Use a colon in a written time. Use a semicolon before the transitional word therefore and a comma after it."
+      },
+      {
+        "id": "w33-q08",
+        "unitId": "mechanics",
+        "lessonIndex": 7,
+        "format": "editing",
+        "prompt": "A proofreader marks the second “the” for deletion. Rewrite the corrected sentence: “The the lights went out.”",
+        "acceptedAnswers": [
+          "The lights went out."
+        ],
+        "placeholder": "Rewrite the complete sentence",
+        "explanation": "A deletion mark tells the writer to remove the marked extra word. Proofreading marks are instructions for specific editing actions."
+      }
     ]
   },
   "biweeklyTests": {
@@ -5625,6 +5943,201 @@ window.LG_FORMAL_ASSESSMENTS = {
         ],
         "placeholder": "Rewrite the complete sentence",
         "explanation": "Under is a Preposition here and needs an Object. Under the table is the complete Prepositional Phrase."
+      }
+    ],
+    "test-11": [
+      {
+        "id": "t11-q01",
+        "unitId": "mechanics",
+        "lessonIndex": 0,
+        "format": "multiple_choice",
+        "prompt": "Which sentence follows the capitalization rules?",
+        "options": [
+          "my cousin and I arrived in seattle on Monday.",
+          "My cousin and I arrived in Seattle on Monday.",
+          "My cousin and i arrived in Seattle on monday."
+        ],
+        "answer": 1,
+        "explanation": "Capitalize the first word of the sentence, the proper name Seattle, and the pronoun I. Monday is also capitalized as a day of the week."
+      },
+      {
+        "id": "t11-q02",
+        "unitId": "mechanics",
+        "lessonIndex": 2,
+        "format": "multiple_choice",
+        "prompt": "Which title is capitalized correctly?",
+        "options": [
+          "A wrinkle in time",
+          "A Wrinkle in Time",
+          "A Wrinkle In Time"
+        ],
+        "answer": 1,
+        "explanation": "Capitalize the first word and important words. The short preposition in remains lowercase."
+      },
+      {
+        "id": "t11-q03",
+        "unitId": "mechanics",
+        "lessonIndex": 3,
+        "format": "multiple_choice",
+        "prompt": "Which sentence uses the correct end mark?",
+        "options": [
+          "I wonder where she went?",
+          "I wonder where she went.",
+          "Where she went."
+        ],
+        "answer": 1,
+        "explanation": "I wonder where she went is a statement containing an indirect question, so it ends with a period."
+      },
+      {
+        "id": "t11-q04",
+        "unitId": "mechanics",
+        "lessonIndex": 4,
+        "format": "multiple_choice",
+        "prompt": "Which sentence correctly marks the speaker's exact words?",
+        "options": [
+          "Maya said, “I found the key.”",
+          "Maya said “I found the key”.",
+          "“Maya said, I found the key.”"
+        ],
+        "answer": 0,
+        "explanation": "Quotation marks enclose only the speaker's exact words. In American English, the period goes inside the closing quotation mark."
+      },
+      {
+        "id": "t11-q05",
+        "unitId": "mechanics",
+        "lessonIndex": 5,
+        "format": "multiple_choice",
+        "prompt": "Which sentence correctly separates three items in a series?",
+        "options": [
+          "We packed apples bread, and water.",
+          "We packed apples, bread, and water.",
+          "We packed, apples, bread and water."
+        ],
+        "answer": 1,
+        "explanation": "Use commas to separate items in a series. This course follows the serial-comma pattern shown in the lesson."
+      },
+      {
+        "id": "t11-q06",
+        "unitId": "mechanics",
+        "lessonIndex": 0,
+        "format": "short_answer",
+        "prompt": "Which English pronoun must always be capitalized, even in the middle of a sentence?",
+        "acceptedAnswers": [
+          "I"
+        ],
+        "placeholder": "Write the pronoun",
+        "explanation": "The first-person singular pronoun I is always capitalized, wherever it appears."
+      },
+      {
+        "id": "t11-q07",
+        "unitId": "mechanics",
+        "lessonIndex": 2,
+        "format": "short_answer",
+        "prompt": "In the title “A Walk in the Woods,” which short preposition remains lowercase under the taught title rule?",
+        "acceptedAnswers": [
+          "in"
+        ],
+        "placeholder": "Write the word",
+        "explanation": "The short preposition in remains lowercase because it is neither the first nor the last word of the title."
+      },
+      {
+        "id": "t11-q08",
+        "unitId": "mechanics",
+        "lessonIndex": 3,
+        "format": "short_answer",
+        "prompt": "What end mark belongs at the end of a direct question?",
+        "acceptedAnswers": [
+          "?",
+          "question mark"
+        ],
+        "placeholder": "Write the mark or its name",
+        "explanation": "A direct question ends with a question mark."
+      },
+      {
+        "id": "t11-q09",
+        "unitId": "mechanics",
+        "lessonIndex": 5,
+        "format": "short_answer",
+        "prompt": "What punctuation mark separates items in a series?",
+        "acceptedAnswers": [
+          "comma",
+          "a comma"
+        ],
+        "placeholder": "Write the punctuation mark",
+        "explanation": "Commas separate the items in a series so readers can see where one item ends and the next begins."
+      },
+      {
+        "id": "t11-q10",
+        "unitId": "mechanics",
+        "lessonIndex": 5,
+        "format": "short_answer",
+        "prompt": "In “Maya, please close the door,” what punctuation mark follows Maya because it is a direct address?",
+        "acceptedAnswers": [
+          "comma",
+          "a comma"
+        ],
+        "placeholder": "Write the punctuation mark",
+        "explanation": "A comma separates a person being directly addressed from the rest of the sentence."
+      },
+      {
+        "id": "t11-q11",
+        "unitId": "mechanics",
+        "lessonIndex": 0,
+        "format": "editing",
+        "prompt": "Correct capitalization: “we will visit emma in july.”",
+        "acceptedAnswers": [
+          "We will visit Emma in July."
+        ],
+        "placeholder": "Rewrite the complete sentence",
+        "explanation": "Capitalize the first word, the proper name Emma, and the month July."
+      },
+      {
+        "id": "t11-q12",
+        "unitId": "mechanics",
+        "lessonIndex": 2,
+        "format": "editing",
+        "prompt": "Correct the title capitalization: “the wind in the willows is my favorite book.”",
+        "acceptedAnswers": [
+          "The Wind in the Willows is my favorite book."
+        ],
+        "placeholder": "Rewrite the complete sentence",
+        "explanation": "Capitalize the first word and important words in the title; keep the short preposition in lowercase."
+      },
+      {
+        "id": "t11-q13",
+        "unitId": "mechanics",
+        "lessonIndex": 3,
+        "format": "editing",
+        "prompt": "Add the correct end mark: “Could you tell me when the store opens”",
+        "acceptedAnswers": [
+          "Could you tell me when the store opens?"
+        ],
+        "placeholder": "Rewrite the complete sentence",
+        "explanation": "The whole sentence is a direct question, even though it contains an indirect question. The whole sentence therefore ends with a question mark."
+      },
+      {
+        "id": "t11-q14",
+        "unitId": "mechanics",
+        "lessonIndex": 4,
+        "format": "editing",
+        "prompt": "Punctuate the direct quotation: “The teacher said, Please open your books.”",
+        "acceptedAnswers": [
+          "The teacher said, “Please open your books.”"
+        ],
+        "placeholder": "Rewrite the complete sentence",
+        "explanation": "Quotation marks enclose the teacher's exact words. The period is placed inside the closing quotation mark."
+      },
+      {
+        "id": "t11-q15",
+        "unitId": "mechanics",
+        "lessonIndex": 5,
+        "format": "editing",
+        "prompt": "Add the comma needed before the coordinating conjunction: “The rain stopped and the sun appeared.”",
+        "acceptedAnswers": [
+          "The rain stopped, and the sun appeared."
+        ],
+        "placeholder": "Rewrite the complete sentence",
+        "explanation": "The rain stopped and the sun appeared are two independent clauses joined by and, so place a comma before the conjunction."
       }
     ]
   }
