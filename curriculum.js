@@ -4011,7 +4011,7 @@ window.LG_COURSE = {
               "这是位置描述，与主题句的因果关系无关。"
             ],
             "transfer": "为“每天阅读有益”补充一个具体 Supporting Detail。",
-            "transferAnswer": "例如：Reading for twenty minutes each day introduces new vocabulary and ideas. 它提供了可验证、可展开的支持细节。"
+            "transferAnswer": "例如：Reading for twenty minutes each day can introduce new vocabulary and ideas. 这是一个具体、可展开的支持细节；如果要把它当作事实性证据，还需要提供可核对的观察或来源。"
           }
         },
         {
