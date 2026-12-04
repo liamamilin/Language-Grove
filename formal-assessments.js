@@ -2436,6 +2436,324 @@ window.LG_FORMAL_ASSESSMENTS = {
         "placeholder": "Write the verb",
         "explanation": "The compound subject The students and their teacher is plural, so it takes are."
       }
+    ],
+    "weekly-22": [
+      {
+        "id": "w22-q01",
+        "unitId": "verbs-agreement",
+        "lessonIndex": 7,
+        "format": "multiple_choice",
+        "prompt": "Choose the correct Past Participle: “The birds have ___ south for the winter.”",
+        "options": [
+          "flew",
+          "flown",
+          "flyed"
+        ],
+        "answer": 1,
+        "explanation": "Fly has the forms fly, flew, flown. Have is followed by the Past Participle flown."
+      },
+      {
+        "id": "w22-q02",
+        "unitId": "verbs-agreement",
+        "lessonIndex": 7,
+        "format": "multiple_choice",
+        "prompt": "Choose the standard Past form: “Yesterday, our class ___ the blue trail.”",
+        "options": [
+          "choose",
+          "chose",
+          "chosen"
+        ],
+        "answer": 1,
+        "explanation": "Chose is the simple Past form of choose. Chosen is the Past Participle."
+      },
+      {
+        "id": "w22-q03",
+        "unitId": "verbs-agreement",
+        "lessonIndex": 7,
+        "format": "multiple_choice",
+        "prompt": "Choose the correct verb: “After the storm, the river ___ over its banks.”",
+        "options": [
+          "rose",
+          "risen",
+          "rised"
+        ],
+        "answer": 0,
+        "explanation": "Rose is the simple Past form of rise. Risen is the Past Participle, and rised is not the standard form."
+      },
+      {
+        "id": "w22-q04",
+        "unitId": "verbs-agreement",
+        "lessonIndex": 8,
+        "format": "multiple_choice",
+        "prompt": "The old wooden gate made a long, rough sound as it opened. Which verb most precisely replaces “made a sound”?",
+        "options": [
+          "creaked",
+          "looked",
+          "waited"
+        ],
+        "answer": 0,
+        "explanation": "Creaked names the particular sound an old gate can make. It is more precise than the broad phrase made a sound."
+      },
+      {
+        "id": "w22-q05",
+        "unitId": "verbs-agreement",
+        "lessonIndex": 7,
+        "format": "short_answer",
+        "prompt": "Write the Past Participle of “hide”.",
+        "acceptedAnswers": [
+          "hidden"
+        ],
+        "placeholder": "Write the Past Participle",
+        "explanation": "Hide has the forms hide, hid, hidden. Hidden is the Past Participle."
+      },
+      {
+        "id": "w22-q06",
+        "unitId": "verbs-agreement",
+        "lessonIndex": 7,
+        "format": "short_answer",
+        "prompt": "Write the simple Past form of “sweep”.",
+        "acceptedAnswers": [
+          "swept"
+        ],
+        "placeholder": "Write the Past form",
+        "explanation": "The standard simple Past form of sweep is swept."
+      },
+      {
+        "id": "w22-q07",
+        "unitId": "verbs-agreement",
+        "lessonIndex": 7,
+        "format": "short_answer",
+        "prompt": "Write the Past Participle of “throw”.",
+        "acceptedAnswers": [
+          "thrown"
+        ],
+        "placeholder": "Write the Past Participle",
+        "explanation": "Throw has the forms throw, threw, thrown. Thrown is used as the Past Participle."
+      },
+      {
+        "id": "w22-q08",
+        "unitId": "verbs-agreement",
+        "lessonIndex": 8,
+        "format": "short_answer",
+        "prompt": "Replace “looked at the sample carefully” with one precise verb: “The scientist looked at the sample carefully.”",
+        "acceptedAnswers": [
+          "examined"
+        ],
+        "placeholder": "Write one precise verb",
+        "explanation": "Examined means looked at something carefully in order to learn about it. It expresses the action more directly."
+      }
+    ],
+    "weekly-23": [
+      {
+        "id": "w23-q01",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 0,
+        "format": "multiple_choice",
+        "prompt": "Choose the correct plural form of “shelf”.",
+        "options": [
+          "shelfs",
+          "shelves",
+          "shelfes"
+        ],
+        "answer": 1,
+        "explanation": "For many nouns ending in f, change f to v and add -es: shelf → shelves."
+      },
+      {
+        "id": "w23-q02",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 0,
+        "format": "multiple_choice",
+        "prompt": "Choose the correct plural form of “toy”.",
+        "options": [
+          "toies",
+          "toys",
+          "toyes"
+        ],
+        "answer": 1,
+        "explanation": "When a vowel comes before y, keep the y and add -s: toy → toys."
+      },
+      {
+        "id": "w23-q03",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 0,
+        "format": "multiple_choice",
+        "prompt": "Choose the correct plural form of “bus”.",
+        "options": [
+          "buses",
+          "buss",
+          "buse"
+        ],
+        "answer": 0,
+        "explanation": "A noun ending in s usually adds -es to form the plural: bus → buses."
+      },
+      {
+        "id": "w23-q04",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 0,
+        "format": "multiple_choice",
+        "prompt": "Which noun has the same form in the singular and plural?",
+        "options": [
+          "deer",
+          "mouse",
+          "goose"
+        ],
+        "answer": 0,
+        "explanation": "Deer can be singular or plural. Mouse changes to mice, and goose changes to geese."
+      },
+      {
+        "id": "w23-q05",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 0,
+        "format": "short_answer",
+        "prompt": "Write the plural form of “tooth”.",
+        "acceptedAnswers": [
+          "teeth"
+        ],
+        "placeholder": "Write the plural noun",
+        "explanation": "Tooth has the irregular plural teeth."
+      },
+      {
+        "id": "w23-q06",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 0,
+        "format": "short_answer",
+        "prompt": "Write the plural form of “city”.",
+        "acceptedAnswers": [
+          "cities"
+        ],
+        "placeholder": "Write the plural noun",
+        "explanation": "When a noun ends in a consonant + y, change y to i and add -es: city → cities."
+      },
+      {
+        "id": "w23-q07",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 0,
+        "format": "short_answer",
+        "prompt": "Write the plural form of “knife”.",
+        "acceptedAnswers": [
+          "knives"
+        ],
+        "placeholder": "Write the plural noun",
+        "explanation": "Knife has the irregular spelling change f → v before -es: knife → knives."
+      },
+      {
+        "id": "w23-q08",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 0,
+        "format": "short_answer",
+        "prompt": "Write the plural form of “goose”.",
+        "acceptedAnswers": [
+          "geese"
+        ],
+        "placeholder": "Write the plural noun",
+        "explanation": "Goose has the irregular plural geese."
+      }
+    ],
+    "weekly-24": [
+      {
+        "id": "w24-q01",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 1,
+        "format": "multiple_choice",
+        "prompt": "Which of these is a proper noun?",
+        "options": [
+          "river",
+          "Mount Rainier",
+          "mountain"
+        ],
+        "answer": 1,
+        "explanation": "Mount Rainier names a specific mountain, so it is a proper noun and is capitalized."
+      },
+      {
+        "id": "w24-q02",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 1,
+        "format": "multiple_choice",
+        "prompt": "Which word is an abstract noun?",
+        "options": [
+          "honesty",
+          "student",
+          "desk"
+        ],
+        "answer": 0,
+        "explanation": "Honesty names a quality or idea rather than a person, place, or physical object. It is an abstract noun."
+      },
+      {
+        "id": "w24-q03",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 1,
+        "format": "multiple_choice",
+        "prompt": "Which of these is a compound noun?",
+        "options": [
+          "toothbrush",
+          "very bright",
+          "runs quickly"
+        ],
+        "answer": 0,
+        "explanation": "Toothbrush combines tooth and brush into one noun naming an object."
+      },
+      {
+        "id": "w24-q04",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 1,
+        "format": "multiple_choice",
+        "prompt": "Which words are the appositive in this sentence? “My cousin, a skilled violinist, performed at the concert.”",
+        "options": [
+          "My cousin",
+          "a skilled violinist",
+          "performed at the concert"
+        ],
+        "answer": 1,
+        "explanation": "A skilled violinist renames and explains who my cousin is. It is the appositive."
+      },
+      {
+        "id": "w24-q05",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 1,
+        "format": "short_answer",
+        "prompt": "Write an abstract noun that names the quality of being kind.",
+        "acceptedAnswers": [
+          "kindness"
+        ],
+        "placeholder": "Write the abstract noun",
+        "explanation": "Kindness names the quality of being kind, so it is an abstract noun."
+      },
+      {
+        "id": "w24-q06",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 1,
+        "format": "short_answer",
+        "prompt": "In “The children visited the museum,” write the common noun that names a place.",
+        "acceptedAnswers": [
+          "museum"
+        ],
+        "placeholder": "Write the common noun",
+        "explanation": "Museum is a common noun naming a kind of place, not one specific named museum."
+      },
+      {
+        "id": "w24-q07",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 1,
+        "format": "short_answer",
+        "prompt": "Identify the appositive in this sentence: “Mrs. Patel, our science teacher, led the trip.”",
+        "acceptedAnswers": [
+          "our science teacher"
+        ],
+        "placeholder": "Write the appositive",
+        "explanation": "Our science teacher renames Mrs. Patel and adds information about her. It is the appositive."
+      },
+      {
+        "id": "w24-q08",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 1,
+        "format": "short_answer",
+        "prompt": "In “My brother, Daniel, painted the sign,” write the appositive.",
+        "acceptedAnswers": [
+          "Daniel"
+        ],
+        "placeholder": "Write the appositive",
+        "explanation": "Daniel renames My brother, so it is the appositive."
+      }
     ]
   },
   "biweeklyTests": {
@@ -4077,6 +4395,203 @@ window.LG_FORMAL_ASSESSMENTS = {
         ],
         "placeholder": "Rewrite the complete sentence",
         "explanation": "The simple subject is row, which is singular. The phrase of posters does not change the subject, so use is."
+      }
+    ],
+    "test-08": [
+      {
+        "id": "t08-q01",
+        "unitId": "verbs-agreement",
+        "lessonIndex": 7,
+        "format": "multiple_choice",
+        "prompt": "Choose the correct Past Participle: “The athlete has ___ three races this month.”",
+        "options": [
+          "ran",
+          "run",
+          "running"
+        ],
+        "answer": 1,
+        "explanation": "Run has the same form for its base and Past Participle: run. Has is followed by run, not the simple Past ran."
+      },
+      {
+        "id": "t08-q02",
+        "unitId": "verbs-agreement",
+        "lessonIndex": 8,
+        "format": "multiple_choice",
+        "prompt": "The old floor made a short, sharp sound under each step. Which verb most precisely replaces “made a sound”?",
+        "options": [
+          "creaked",
+          "watched",
+          "waited"
+        ],
+        "answer": 0,
+        "explanation": "Creaked names the particular sound the old floor makes. It is more precise than made a sound."
+      },
+      {
+        "id": "t08-q03",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 0,
+        "format": "multiple_choice",
+        "prompt": "Choose the correct plural form of “wolf”.",
+        "options": [
+          "wolfs",
+          "wolves",
+          "wolfes"
+        ],
+        "answer": 1,
+        "explanation": "Wolf changes f to v and adds -es: wolf → wolves."
+      },
+      {
+        "id": "t08-q04",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 0,
+        "format": "multiple_choice",
+        "prompt": "Choose the correct plural form of “tomato”.",
+        "options": [
+          "tomatos",
+          "tomatoes",
+          "tomatoies"
+        ],
+        "answer": 1,
+        "explanation": "Tomato forms its standard plural by adding -es: tomatoes."
+      },
+      {
+        "id": "t08-q05",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 1,
+        "format": "multiple_choice",
+        "prompt": "Which words are the appositive in this sentence? “The aquarium, a center for marine learning, opened early.”",
+        "options": [
+          "The aquarium",
+          "a center for marine learning",
+          "opened early"
+        ],
+        "answer": 1,
+        "explanation": "A center for marine learning renames and explains the aquarium. It is the appositive."
+      },
+      {
+        "id": "t08-q06",
+        "unitId": "verbs-agreement",
+        "lessonIndex": 7,
+        "format": "short_answer",
+        "prompt": "Write the Past Participle of “take”.",
+        "acceptedAnswers": [
+          "taken"
+        ],
+        "placeholder": "Write the Past Participle",
+        "explanation": "Take has the forms take, took, taken. Taken is the Past Participle."
+      },
+      {
+        "id": "t08-q07",
+        "unitId": "verbs-agreement",
+        "lessonIndex": 7,
+        "format": "short_answer",
+        "prompt": "Write the simple Past form of “freeze”.",
+        "acceptedAnswers": [
+          "froze"
+        ],
+        "placeholder": "Write the Past form",
+        "explanation": "Freeze has the forms freeze, froze, frozen. Froze is the simple Past form."
+      },
+      {
+        "id": "t08-q08",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 0,
+        "format": "short_answer",
+        "prompt": "Write the plural form of “woman”.",
+        "acceptedAnswers": [
+          "women"
+        ],
+        "placeholder": "Write the plural noun",
+        "explanation": "Woman has the irregular plural women."
+      },
+      {
+        "id": "t08-q09",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 0,
+        "format": "short_answer",
+        "prompt": "Write the plural form of “loaf”.",
+        "acceptedAnswers": [
+          "loaves"
+        ],
+        "placeholder": "Write the plural noun",
+        "explanation": "Loaf changes f to v and adds -es: loaf → loaves."
+      },
+      {
+        "id": "t08-q10",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 1,
+        "format": "short_answer",
+        "prompt": "Identify the appositive in this sentence: “Mr. James, the school librarian, recommended a book.”",
+        "acceptedAnswers": [
+          "the school librarian"
+        ],
+        "placeholder": "Write the appositive",
+        "explanation": "The school librarian renames Mr. James and adds information about him. It is the appositive."
+      },
+      {
+        "id": "t08-q11",
+        "unitId": "verbs-agreement",
+        "lessonIndex": 7,
+        "format": "editing",
+        "prompt": "A class is writing about a hike. Correct the verb form: “The hikers have took the wrong path.”",
+        "acceptedAnswers": [
+          "The hikers have taken the wrong path.",
+          "The hikers have taken the wrong path"
+        ],
+        "placeholder": "Rewrite the complete sentence",
+        "explanation": "Have must be followed by the Past Participle taken, not the simple Past form took."
+      },
+      {
+        "id": "t08-q12",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 0,
+        "format": "editing",
+        "prompt": "In the same account, correct the plural noun: “The child found two mouses near the trail.”",
+        "acceptedAnswers": [
+          "The child found two mice near the trail.",
+          "The child found two mice near the trail"
+        ],
+        "placeholder": "Rewrite the complete sentence",
+        "explanation": "Mouse has the irregular plural mice, not mouses."
+      },
+      {
+        "id": "t08-q13",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 0,
+        "format": "editing",
+        "prompt": "Correct the plural spelling: “We saw three foxs near the fence.”",
+        "acceptedAnswers": [
+          "We saw three foxes near the fence.",
+          "We saw three foxes near the fence"
+        ],
+        "placeholder": "Rewrite the complete sentence",
+        "explanation": "A noun ending in x usually adds -es: fox → foxes."
+      },
+      {
+        "id": "t08-q14",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 1,
+        "format": "editing",
+        "prompt": "Add the missing punctuation around the appositive: “Our guide a local naturalist showed us the nest.”",
+        "acceptedAnswers": [
+          "Our guide, a local naturalist, showed us the nest.",
+          "Our guide, a local naturalist, showed us the nest"
+        ],
+        "placeholder": "Rewrite the complete sentence",
+        "explanation": "A local naturalist renames our guide. Because it is extra information in this sentence, set it off with commas."
+      },
+      {
+        "id": "t08-q15",
+        "unitId": "verbs-agreement",
+        "lessonIndex": 7,
+        "format": "editing",
+        "prompt": "Correct the verb form: “The student has wrote a note.”",
+        "acceptedAnswers": [
+          "The student has written a note.",
+          "The student has written a note"
+        ],
+        "placeholder": "Rewrite the complete sentence",
+        "explanation": "Write has the forms write, wrote, written. Has must be followed by the Past Participle written."
       }
     ]
   }
