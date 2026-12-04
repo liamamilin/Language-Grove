@@ -749,4 +749,4 @@ if (errors.length) {
 const authored = course.units.filter((unit) => Array.isArray(unit.lessons));
 const lessons = authored.reduce((sum, unit) => sum + unit.lessons.length, 0);
 const toys = authored.reduce((sum, unit) => sum + unit.lessons.filter((lesson) => lesson.toy).length, 0);
-console.log("Course validation passed: " + course.units.length + " paths, " + authored.length + " authored paths, " + lessons + " lessons, " + toys + " interactive mini-labs, " + assessmentQuestionCount + " checkpoint questions, " + formalQuestionCount + " formal weekly questions, " + coverageIds.size + " scope coverage entries.");
+console.log("Course validation passed: " + course.units.length + " paths, " + authored.length + " authored paths, " + lessons + " lessons, " + toys + " interactive mini-labs, " + assessmentQuestionCount + " checkpoint questions, " + formalQuestionCount + " formal assessment questions, " + coverageIds.size + " scope coverage entries.");
