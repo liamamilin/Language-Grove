@@ -3712,6 +3712,307 @@ window.LG_FORMAL_ASSESSMENTS = {
         "placeholder": "Rewrite the complete sentence",
         "explanation": "A deletion mark tells the writer to remove the marked extra word. Proofreading marks are instructions for specific editing actions."
       }
+    ],
+    "weekly-34": [
+      {
+        "id": "w34-q01",
+        "unitId": "diction",
+        "lessonIndex": 0,
+        "format": "multiple_choice",
+        "prompt": "Which revision gives the reader a more specific description? “The drink tasted good.”",
+        "options": [
+          "The iced tea tasted slightly bitter.",
+          "The drink was very nice.",
+          "The thing tasted well."
+        ],
+        "answer": 0,
+        "explanation": "Iced tea names the drink, and slightly bitter gives a concrete description. The other choices remain vague or use an unsuitable word."
+      },
+      {
+        "id": "w34-q02",
+        "unitId": "diction",
+        "lessonIndex": 0,
+        "format": "multiple_choice",
+        "prompt": "Which revision removes unnecessary words without changing the meaning? “We plan to meet at this point in time.”",
+        "options": [
+          "We plan to meet now.",
+          "We plan to meet at this exact point in the present time.",
+          "We plan to make a plan to meet now."
+        ],
+        "answer": 0,
+        "explanation": "At this point in time can usually be shortened to now. The revision keeps the time meaning without repeating it."
+      },
+      {
+        "id": "w34-q03",
+        "unitId": "diction",
+        "lessonIndex": 1,
+        "format": "multiple_choice",
+        "prompt": "In “The puppy was timid during its first visit,” which word is closest in meaning to timid?",
+        "options": [
+          "shy",
+          "noisy",
+          "fearless"
+        ],
+        "answer": 0,
+        "explanation": "Shy is closest in meaning to timid in this context. Fearless expresses nearly the opposite idea."
+      },
+      {
+        "id": "w34-q04",
+        "unitId": "diction",
+        "lessonIndex": 2,
+        "format": "multiple_choice",
+        "prompt": "You need to know whether “charge” is a noun or a verb and compare its different definitions. Which tool should you consult first?",
+        "options": [
+          "A thesaurus",
+          "A dictionary",
+          "A list of antonyms"
+        ],
+        "answer": 1,
+        "explanation": "A dictionary provides pronunciation, part of speech, definitions, and examples. A thesaurus helps find related words but does not replace checking the dictionary entry."
+      },
+      {
+        "id": "w34-q05",
+        "unitId": "diction",
+        "lessonIndex": 0,
+        "format": "short_answer",
+        "prompt": "Replace the wordy phrase “at this point in time” with one concise word.",
+        "acceptedAnswers": "now",
+        "placeholder": "Write one word",
+        "explanation": "Now expresses the same time meaning with fewer unnecessary words."
+      },
+      {
+        "id": "w34-q06",
+        "unitId": "diction",
+        "lessonIndex": 1,
+        "format": "short_answer",
+        "prompt": "What is the term for a word that has the opposite meaning of another word?",
+        "acceptedAnswers": "antonym",
+        "placeholder": "Write the vocabulary term",
+        "explanation": "An antonym is a word with an opposite or contrasting meaning."
+      },
+      {
+        "id": "w34-q07",
+        "unitId": "diction",
+        "lessonIndex": 1,
+        "format": "short_answer",
+        "prompt": "In “Lena deposited her paycheck at the bank,” what does bank mean?",
+        "acceptedAnswers": "a financial institution",
+        "placeholder": "Write the meaning in a few words",
+        "explanation": "The words deposited and paycheck show that bank means a financial institution, not the land beside a river."
+      },
+      {
+        "id": "w34-q08",
+        "unitId": "diction",
+        "lessonIndex": 2,
+        "format": "short_answer",
+        "prompt": "Which reference tool helps you find synonyms and related words?",
+        "acceptedAnswers": "thesaurus",
+        "placeholder": "Write the tool's name",
+        "explanation": "A thesaurus lists synonyms and related words. Check each suggestion in context before replacing the original word."
+      }
+    ],
+    "weekly-35": [
+      {
+        "id": "w35-q01",
+        "unitId": "diction",
+        "lessonIndex": 3,
+        "format": "multiple_choice",
+        "prompt": "The agreement was made ___ the three schools, with each school named as a separate party.",
+        "options": [
+          "between",
+          "among",
+          "less"
+        ],
+        "answer": 0,
+        "explanation": "Between can describe a relationship among more than two clearly identified parties when their separate relationships are being considered."
+      },
+      {
+        "id": "w35-q02",
+        "unitId": "diction",
+        "lessonIndex": 3,
+        "format": "multiple_choice",
+        "prompt": "She felt comfortable ___ friends at the reunion.",
+        "options": [
+          "between",
+          "among",
+          "fewer"
+        ],
+        "answer": 1,
+        "explanation": "Among is natural when friends are treated as a group rather than as separately identified parties."
+      },
+      {
+        "id": "w35-q03",
+        "unitId": "diction",
+        "lessonIndex": 3,
+        "format": "multiple_choice",
+        "prompt": "In “May I borrow your pencil?” what does may express?",
+        "options": [
+          "physical ability",
+          "permission",
+          "past time"
+        ],
+        "answer": 1,
+        "explanation": "May is used here to ask permission. Can often asks about ability, though everyday requests may use can too."
+      },
+      {
+        "id": "w35-q04",
+        "unitId": "diction",
+        "lessonIndex": 4,
+        "format": "multiple_choice",
+        "prompt": "Choose the standard expression: “There are ___ pages in this edition than in the earlier one.”",
+        "options": [
+          "less",
+          "fewer",
+          "amount"
+        ],
+        "answer": 1,
+        "explanation": "Pages are countable items, so fewer is the usual choice."
+      },
+      {
+        "id": "w35-q05",
+        "unitId": "diction",
+        "lessonIndex": 4,
+        "format": "short_answer",
+        "prompt": "Complete the sentence: “The ___ of students in the room was twenty.”",
+        "acceptedAnswers": "number",
+        "placeholder": "Write one word",
+        "explanation": "Number is used with countable nouns such as students."
+      },
+      {
+        "id": "w35-q06",
+        "unitId": "diction",
+        "lessonIndex": 4,
+        "format": "short_answer",
+        "prompt": "Complete the sentence: “The ___ of water in the tank is low.”",
+        "acceptedAnswers": "amount",
+        "placeholder": "Write one word",
+        "explanation": "Amount is used with a noncount noun such as water."
+      },
+      {
+        "id": "w35-q07",
+        "unitId": "diction",
+        "lessonIndex": 3,
+        "format": "short_answer",
+        "prompt": "In “Can you swim?” what does can ask about?",
+        "acceptedAnswers": "ability",
+        "placeholder": "Write one word",
+        "explanation": "Can asks whether the person has the ability to swim."
+      },
+      {
+        "id": "w35-q08",
+        "unitId": "diction",
+        "lessonIndex": 4,
+        "format": "short_answer",
+        "prompt": "Complete the sentence: “There is ___ water in this bottle than in that one.”",
+        "acceptedAnswers": "less",
+        "placeholder": "Write one word",
+        "explanation": "Water is treated as a noncount noun, so less is the usual choice."
+      }
+    ],
+    "weekly-36": [
+      {
+        "id": "w36-q01",
+        "unitId": "inference",
+        "lessonIndex": 0,
+        "format": "multiple_choice",
+        "prompt": "Mina shook water from her umbrella and placed it by the door. Which inference is best supported?",
+        "options": [
+          "She may have come in from the rain.",
+          "She definitely walked through a thunderstorm.",
+          "She bought the umbrella yesterday."
+        ],
+        "answer": 0,
+        "explanation": "Water on the umbrella supports the possibility that Mina came in from the rain. The text does not establish a storm or when she bought the umbrella."
+      },
+      {
+        "id": "w36-q02",
+        "unitId": "inference",
+        "lessonIndex": 1,
+        "format": "multiple_choice",
+        "prompt": "Ben checked the clock three times and kept looking at the door. Which conclusion stays closest to the evidence?",
+        "options": [
+          "Ben may be waiting for someone.",
+          "Ben is waiting for his uncle from London.",
+          "Ben is angry with his teacher."
+        ],
+        "answer": 0,
+        "explanation": "Checking the clock and watching the door support the idea that Ben may be waiting. The text does not identify a person or explain his feelings."
+      },
+      {
+        "id": "w36-q03",
+        "unitId": "inference",
+        "lessonIndex": 2,
+        "format": "multiple_choice",
+        "prompt": "“The plants received no water for two weeks, so their leaves became dry.” Which event is the effect?",
+        "options": [
+          "The plants received no water.",
+          "Their leaves became dry.",
+          "Two weeks passed."
+        ],
+        "answer": 1,
+        "explanation": "The dry leaves are the result described after so. The lack of water is the cause."
+      },
+      {
+        "id": "w36-q04",
+        "unitId": "inference",
+        "lessonIndex": 3,
+        "format": "multiple_choice",
+        "prompt": "A paragraph explains that bees carry pollen between flowers and help many plants reproduce. Which is the best summary?",
+        "options": [
+          "Bees are small insects with wings.",
+          "Bees help many plants reproduce by carrying pollen between flowers.",
+          "I once saw a bee near my window."
+        ],
+        "answer": 1,
+        "explanation": "The second choice preserves the paragraph's central idea and important relationship without adding a personal detail."
+      },
+      {
+        "id": "w36-q05",
+        "unitId": "inference",
+        "lessonIndex": 0,
+        "format": "short_answer",
+        "prompt": "Sam yawned twice, rubbed his eyes, and closed his book. What is one reasonable inference about Sam? ",
+        "acceptedAnswers": [
+          "he may be tired",
+          "he is tired",
+          "he may be sleepy",
+          "he is sleepy",
+          "Sam is tired",
+          "Sam is sleepy"
+        ],
+        "placeholder": "Write a short inference",
+        "explanation": "Yawning and rubbing his eyes support the inference that Sam may be tired or sleepy, but they do not prove it with certainty."
+      },
+      {
+        "id": "w36-q06",
+        "unitId": "inference",
+        "lessonIndex": 1,
+        "format": "short_answer",
+        "prompt": "Mina shook water from her umbrella and placed it by the door. Name the textual clue that supports the inference that she may have come in from rain.",
+        "acceptedAnswers": "water on her umbrella",
+        "placeholder": "Write the evidence",
+        "explanation": "The water on the umbrella is the explicit clue. It supports the inference without proving that rain is the only possible cause."
+      },
+      {
+        "id": "w36-q07",
+        "unitId": "inference",
+        "lessonIndex": 2,
+        "format": "short_answer",
+        "prompt": "“The plants received no water for two weeks, so their leaves became dry.” Write the cause.",
+        "acceptedAnswers": "the plants received no water for two weeks",
+        "placeholder": "Write the cause",
+        "explanation": "The lack of water is the cause; dry leaves are the effect."
+      },
+      {
+        "id": "w36-q08",
+        "unitId": "inference",
+        "lessonIndex": 3,
+        "format": "short_answer",
+        "prompt": "What two things should a good summary preserve?",
+        "acceptedAnswers": "main idea and key supporting details",
+        "placeholder": "Write both elements",
+        "explanation": "A good summary keeps the main idea and the most important supporting details, using the writer's own words."
+      }
     ]
   },
   "biweeklyTests": {
@@ -6138,6 +6439,370 @@ window.LG_FORMAL_ASSESSMENTS = {
         ],
         "placeholder": "Rewrite the complete sentence",
         "explanation": "The rain stopped and the sun appeared are two independent clauses joined by and, so place a comma before the conjunction."
+      }
+    ],
+    "test-12": [
+      {
+        "id": "t12-q01",
+        "unitId": "mechanics",
+        "lessonIndex": 6,
+        "format": "multiple_choice",
+        "prompt": "Which sentence uses the possessive form correctly?",
+        "options": [
+          "The puppy wagged it's tail.",
+          "The puppy wagged its tail.",
+          "The puppy wagged its' tail."
+        ],
+        "answer": 1,
+        "explanation": "Its shows possession. It's means it is or it has; its' is not the possessive form."
+      },
+      {
+        "id": "t12-q02",
+        "unitId": "mechanics",
+        "lessonIndex": 6,
+        "format": "multiple_choice",
+        "prompt": "Which sentence correctly uses a semicolon to connect two closely related independent clauses?",
+        "options": [
+          "The room was dark; the lights were off.",
+          "The room was dark,; the lights were off.",
+          "The room was dark; because the lights were off."
+        ],
+        "answer": 0,
+        "explanation": "Both parts of the first sentence can stand alone as independent clauses. A semicolon can connect closely related independent clauses without a coordinating conjunction."
+      },
+      {
+        "id": "t12-q03",
+        "unitId": "diction",
+        "lessonIndex": 0,
+        "format": "multiple_choice",
+        "prompt": "Which revision replaces the vague sentence “The food was nice” with a more specific description?",
+        "options": [
+          "The soup had a rich, savory flavor.",
+          "The food was really very good.",
+          "The thing was nice to eat."
+        ],
+        "answer": 0,
+        "explanation": "Soup names the food, and rich, savory flavor describes it more precisely. The other choices remain vague or wordy."
+      },
+      {
+        "id": "t12-q04",
+        "unitId": "diction",
+        "lessonIndex": 1,
+        "format": "multiple_choice",
+        "prompt": "Which pair contains antonyms?",
+        "options": [
+          "generous / selfish",
+          "silent / quiet",
+          "begin / start"
+        ],
+        "answer": 0,
+        "explanation": "Generous and selfish express contrasting qualities. The other pairs are near-synonyms."
+      },
+      {
+        "id": "t12-q05",
+        "unitId": "mechanics",
+        "lessonIndex": 6,
+        "format": "multiple_choice",
+        "prompt": "In a handwritten assignment, how should the title of a complete book be marked under this course's convention?",
+        "options": [
+          "Put quotation marks around the title.",
+          "Underline the title.",
+          "Capitalize every letter in the title."
+        ],
+        "answer": 1,
+        "explanation": "For a complete book, underline the title in handwriting. In typed text, the usual equivalent is italics."
+      },
+      {
+        "id": "t12-q06",
+        "unitId": "mechanics",
+        "lessonIndex": 6,
+        "format": "short_answer",
+        "prompt": "Which punctuation mark separates the hour from the minutes in a written time such as 3:45?",
+        "acceptedAnswers": "colon",
+        "placeholder": "Write the punctuation mark",
+        "explanation": "A colon separates hours and minutes in a written time."
+      },
+      {
+        "id": "t12-q07",
+        "unitId": "mechanics",
+        "lessonIndex": 6,
+        "format": "short_answer",
+        "prompt": "Write the possessive form of the plural noun “children.”",
+        "acceptedAnswers": "children's",
+        "placeholder": "Write the possessive form",
+        "explanation": "Children is an irregular plural that does not end in s. Its possessive form adds apostrophe-s."
+      },
+      {
+        "id": "t12-q08",
+        "unitId": "diction",
+        "lessonIndex": 0,
+        "format": "short_answer",
+        "prompt": "Replace “at this point in time” with one concise word.",
+        "acceptedAnswers": "now",
+        "placeholder": "Write one word",
+        "explanation": "Now preserves the time meaning without the unnecessary phrase."
+      },
+      {
+        "id": "t12-q09",
+        "unitId": "diction",
+        "lessonIndex": 1,
+        "format": "short_answer",
+        "prompt": "In “Lena deposited her paycheck at the bank,” what does bank mean?",
+        "acceptedAnswers": "a financial institution",
+        "placeholder": "Write the meaning in a few words",
+        "explanation": "Deposited and paycheck show that bank means a financial institution."
+      },
+      {
+        "id": "t12-q10",
+        "unitId": "diction",
+        "lessonIndex": 2,
+        "format": "short_answer",
+        "prompt": "Which reference tool lists synonyms and related words?",
+        "acceptedAnswers": "thesaurus",
+        "placeholder": "Write the tool's name",
+        "explanation": "A thesaurus helps locate related words. Check the meaning and usage of a candidate before substituting it."
+      },
+      {
+        "id": "t12-q11",
+        "unitId": "mechanics",
+        "lessonIndex": 6,
+        "format": "editing",
+        "prompt": "Correct the possessive form: “The childrens books were on the table.”",
+        "acceptedAnswers": [
+          "The children's books were on the table."
+        ],
+        "placeholder": "Rewrite the complete sentence or response",
+        "explanation": "Children is an irregular plural noun that does not end in s, so its possessive form adds apostrophe-s."
+      },
+      {
+        "id": "t12-q12",
+        "unitId": "mechanics",
+        "lessonIndex": 6,
+        "format": "editing",
+        "prompt": "Correct the punctuation: “The lights went out therefore the room became dark.”",
+        "acceptedAnswers": [
+          "The lights went out; therefore, the room became dark."
+        ],
+        "placeholder": "Rewrite the complete sentence or response",
+        "explanation": "A semicolon separates the independent clauses. The transitional word therefore is followed by a comma."
+      },
+      {
+        "id": "t12-q13",
+        "unitId": "diction",
+        "lessonIndex": 0,
+        "format": "editing",
+        "prompt": "Remove unnecessary words while preserving the meaning: “At this point in time, the class should begin.”",
+        "acceptedAnswers": [
+          "The class should begin now."
+        ],
+        "placeholder": "Rewrite the complete sentence or response",
+        "explanation": "At this point in time can be shortened to now without losing the time meaning."
+      },
+      {
+        "id": "t12-q14",
+        "unitId": "diction",
+        "lessonIndex": 0,
+        "format": "editing",
+        "prompt": "Rewrite the vague sentence using the details provided: “The food was nice.” Details: the soup had a rich, savory flavor.",
+        "acceptedAnswers": [
+          "The soup had a rich, savory flavor."
+        ],
+        "placeholder": "Rewrite the complete sentence or response",
+        "explanation": "The revision replaces the vague words food and nice with the specific object soup and the precise description rich, savory flavor."
+      },
+      {
+        "id": "t12-q15",
+        "unitId": "mechanics",
+        "lessonIndex": 7,
+        "format": "editing",
+        "prompt": "A proofreader marks the second “the” for deletion. Rewrite the corrected sentence: “The the door was open.”",
+        "acceptedAnswers": [
+          "The door was open."
+        ],
+        "placeholder": "Rewrite the complete sentence or response",
+        "explanation": "A deletion mark instructs the writer to remove the extra word the."
+      }
+    ],
+    "test-13": [
+      {
+        "id": "t13-q01",
+        "unitId": "diction",
+        "lessonIndex": 3,
+        "format": "multiple_choice",
+        "prompt": "The agreement was made ___ the three clubs, each named as a separate party with its own responsibilities.",
+        "options": [
+          "between",
+          "among",
+          "less"
+        ],
+        "answer": 0,
+        "explanation": "Between can be used for clearly identified parties and their separate relationships, even when there are more than two."
+      },
+      {
+        "id": "t13-q02",
+        "unitId": "diction",
+        "lessonIndex": 3,
+        "format": "multiple_choice",
+        "prompt": "He felt relaxed ___ his teammates after the game.",
+        "options": [
+          "between",
+          "among",
+          "fewer"
+        ],
+        "answer": 1,
+        "explanation": "Among is appropriate when teammates are treated as a group."
+      },
+      {
+        "id": "t13-q03",
+        "unitId": "diction",
+        "lessonIndex": 4,
+        "format": "multiple_choice",
+        "prompt": "Which sentence uses a quantity word in the standard way?",
+        "options": [
+          "There are less pages in this edition.",
+          "There are fewer pages in this edition.",
+          "There are amount pages in this edition."
+        ],
+        "answer": 1,
+        "explanation": "Pages are countable, so fewer is the usual choice."
+      },
+      {
+        "id": "t13-q04",
+        "unitId": "inference",
+        "lessonIndex": 0,
+        "format": "multiple_choice",
+        "prompt": "The sidewalk is wet, and a child is carrying an umbrella. Which inference is best supported?",
+        "options": [
+          "It may have rained recently.",
+          "The child is going to become a scientist.",
+          "The sidewalk was painted blue."
+        ],
+        "answer": 0,
+        "explanation": "The wet sidewalk and umbrella support the possibility of recent rain, but do not prove the only cause."
+      },
+      {
+        "id": "t13-q05",
+        "unitId": "inference",
+        "lessonIndex": 3,
+        "format": "multiple_choice",
+        "prompt": "A paragraph explains that plants need sunlight to make food, water to carry nutrients, and healthy soil to provide support. Which is the best summary?",
+        "options": [
+          "Plants need sunlight, water, and healthy soil to grow.",
+          "Sunlight is bright, water is wet, and soil is brown.",
+          "I like gardens because they look beautiful."
+        ],
+        "answer": 0,
+        "explanation": "The first choice preserves the central idea and key conditions. The other choices list unrelated observations or a personal opinion."
+      },
+      {
+        "id": "t13-q06",
+        "unitId": "diction",
+        "lessonIndex": 3,
+        "format": "short_answer",
+        "prompt": "In “May I leave the room?” what does may express?",
+        "acceptedAnswers": "permission",
+        "placeholder": "Write one word",
+        "explanation": "May is used here to request permission."
+      },
+      {
+        "id": "t13-q07",
+        "unitId": "diction",
+        "lessonIndex": 4,
+        "format": "short_answer",
+        "prompt": "Complete the sentence: “The ___ of traffic increased during the morning.”",
+        "acceptedAnswers": "amount",
+        "placeholder": "Write one word",
+        "explanation": "Traffic is treated as a noncount quantity here, so amount is the usual choice."
+      },
+      {
+        "id": "t13-q08",
+        "unitId": "inference",
+        "lessonIndex": 1,
+        "format": "short_answer",
+        "prompt": "Ben checked the clock three times and kept looking at the door. What is one reasonable inference?",
+        "acceptedAnswers": "Ben may be waiting for someone",
+        "placeholder": "Write a short inference",
+        "explanation": "The repeated checks and attention to the door support that Ben may be waiting. The text does not say whom he expects."
+      },
+      {
+        "id": "t13-q09",
+        "unitId": "inference",
+        "lessonIndex": 2,
+        "format": "short_answer",
+        "prompt": "A strong wind blew, and several branches fell. What is the most likely cause of the branches falling?",
+        "acceptedAnswers": "the strong wind",
+        "placeholder": "Write the cause",
+        "explanation": "The strong wind is the event most likely to have caused the branches to fall."
+      },
+      {
+        "id": "t13-q10",
+        "unitId": "inference",
+        "lessonIndex": 1,
+        "format": "short_answer",
+        "prompt": "What must a reliable inference be based on?",
+        "acceptedAnswers": "textual clues",
+        "placeholder": "Write a short phrase",
+        "explanation": "A reliable inference connects a conclusion to clues in the text and does not add unsupported details."
+      },
+      {
+        "id": "t13-q11",
+        "unitId": "diction",
+        "lessonIndex": 4,
+        "format": "editing",
+        "prompt": "Correct the quantity word: “There are less chairs in this room today.”",
+        "acceptedAnswers": [
+          "There are fewer chairs in this room today."
+        ],
+        "placeholder": "Rewrite the complete sentence or response",
+        "explanation": "Chairs are countable items, so fewer is the usual choice."
+      },
+      {
+        "id": "t13-q12",
+        "unitId": "diction",
+        "lessonIndex": 4,
+        "format": "editing",
+        "prompt": "Correct the quantity word: “The amount of students increased.”",
+        "acceptedAnswers": [
+          "The number of students increased."
+        ],
+        "placeholder": "Rewrite the complete sentence or response",
+        "explanation": "Students are countable, so number is the usual choice."
+      },
+      {
+        "id": "t13-q13",
+        "unitId": "inference",
+        "lessonIndex": 1,
+        "format": "editing",
+        "prompt": "Revise the conclusion so it does not claim more than the evidence: “Ben checked the clock and watched the door. He was waiting for his cousin from London.”",
+        "acceptedAnswers": [
+          "Ben may have been waiting for someone."
+        ],
+        "placeholder": "Rewrite the complete sentence or response",
+        "explanation": "The clues support the possibility that Ben was waiting, but they do not identify a cousin or a location."
+      },
+      {
+        "id": "t13-q14",
+        "unitId": "inference",
+        "lessonIndex": 2,
+        "format": "editing",
+        "prompt": "Remove the unsupported cause from this sentence pair: “The bell rang, so Maya opened her notebook.”",
+        "acceptedAnswers": [
+          "The bell rang. Maya opened her notebook."
+        ],
+        "placeholder": "Rewrite the complete sentence or response",
+        "explanation": "The original wording claims the bell caused Maya to open her notebook. Without evidence for that connection, report the two events without asserting causation."
+      },
+      {
+        "id": "t13-q15",
+        "unitId": "inference",
+        "lessonIndex": 3,
+        "format": "editing",
+        "prompt": "Turn these notes into one concise summary sentence: “Bees are insects. Bees have wings. Bees carry pollen between flowers. Many plants reproduce with help from pollination.”",
+        "acceptedAnswers": [
+          "Bees help many plants reproduce by carrying pollen between flowers."
+        ],
+        "placeholder": "Rewrite the complete sentence or response",
+        "explanation": "The summary preserves the central relationship and removes details that are not needed to understand the main idea."
       }
     ]
   }
