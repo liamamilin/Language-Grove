@@ -37,7 +37,7 @@
     {week:35,title:"Usage：易混词选择",focus:"between/among、can/may、less/fewer、amount/number",scopeIds:["diction.usage"],questionTarget:8},
     {week:36,title:"Inference、Evidence 与 Summary",focus:"从文本线索推断并区分证据与猜测",scopeIds:["inference.evidence-summary"],questionTarget:8},
     {week:37,title:"Paragraph 与 Composition",focus:"段落组织、提纲、说服性表达和真实写作",scopeIds:["composition.paragraphs","composition.outlines-alliteration","composition.persuasion","composition.correspondence","composition.book-reports","composition.research-essay"],questionTarget:8}
-  ].map(item => ({...item,id:"weekly-"+String(item.week).padStart(2,"0"),requiredFormats:item.week===37?["multiple_choice","short_answer","editing","writing"]:["multiple_choice",([1,2,3,4,5,6,7,9,16,17,18].includes(item.week)?"short_answer":([8,12].includes(item.week)?"diagramming":([31,32,33].includes(item.week)?"editing":"short_answer")))),...([1,2,3,4,5,6,7,9,16,17,18].includes(item.week)?["editing"]:[])]}));
+  ].map(item => ({...item,id:"weekly-"+String(item.week).padStart(2,"0"),requiredFormats:item.week===37?["multiple_choice","short_answer","editing","writing"]:["multiple_choice",([1,2,3,4,5,6,7,9,16,17,18].includes(item.week)?"short_answer":([8,12].includes(item.week)?"diagramming":([31,32,33].includes(item.week)?"editing":"short_answer"))),...([1,2,3,4,5,6,7,9,16,17,18].includes(item.week)?["editing"]:[])]}));
 
   const testWindows = [
     {afterWeek:3,weeks:[1,2,3],title:"句子基础与表达目的"},
