@@ -391,7 +391,13 @@ window.LG_SCOPE_COVERAGE = {
         "t04-q12",
         "t04-q13",
         "t04-q14",
-        "t04-q15"
+        "t04-q15",
+        "w29-q01",
+        "w29-q05",
+        "w29-q06",
+        "t10-q08",
+        "t10-q09",
+        "t10-q15"
       ],
       "status": "mapped_pending_review"
     },
@@ -892,7 +898,21 @@ window.LG_SCOPE_COVERAGE = {
         "w27-q07",
         "w27-q08",
         "t09-q09",
-        "t09-q15"
+        "t09-q15",
+        "w28-q01",
+        "w28-q02",
+        "w28-q03",
+        "w28-q04",
+        "w28-q05",
+        "w28-q06",
+        "w28-q07",
+        "w28-q08",
+        "t10-q01",
+        "t10-q02",
+        "t10-q03",
+        "t10-q06",
+        "t10-q07",
+        "t10-q11"
       ],
       "status": "mapped_pending_review"
     },
@@ -935,7 +955,23 @@ window.LG_SCOPE_COVERAGE = {
         "t04-q12",
         "t04-q13",
         "t04-q14",
-        "t04-q15"
+        "t04-q15",
+        "w29-q01",
+        "w29-q02",
+        "w29-q03",
+        "w29-q04",
+        "w29-q05",
+        "w29-q06",
+        "w29-q07",
+        "w29-q08",
+        "w30-q01",
+        "w30-q02",
+        "w30-q05",
+        "t10-q04",
+        "t10-q08",
+        "t10-q09",
+        "t10-q14",
+        "t10-q15"
       ],
       "status": "mapped_pending_review"
     },
@@ -955,7 +991,16 @@ window.LG_SCOPE_COVERAGE = {
       ],
       "questions": [
         "u04-q02",
-        "u07-q03"
+        "u07-q03",
+        "w30-q03",
+        "w30-q04",
+        "w30-q06",
+        "w30-q07",
+        "w30-q08",
+        "t10-q05",
+        "t10-q10",
+        "t10-q12",
+        "t10-q13"
       ],
       "status": "mapped_pending_review"
     },

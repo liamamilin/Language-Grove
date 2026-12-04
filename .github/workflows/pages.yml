@@ -2,9 +2,9 @@ name: Deploy Language Grove to GitHub Pages
 
 on:
   push:
-    branches: ["main", "build/week19-21-test07-review", "build/week22-24-test08-review"]
+    branches: ["main", "build/**"]
   pull_request:
-    branches: ["main", "build/week16-18-test06", "build/week19-21-test07-review", "build/week22-24-test08-review"]
+    branches: ["main", "build/**"]
   workflow_dispatch:
 
 permissions:

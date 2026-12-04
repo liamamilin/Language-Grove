@@ -3073,6 +3073,327 @@ window.LG_FORMAL_ASSESSMENTS = {
         "placeholder": "Write the adjective",
         "explanation": "Surprisingly modifies the adjective bright and tells how bright the lantern was. An adverb can modify an adjective."
       }
+    ],
+    "weekly-28": [
+      {
+        "id": "w28-q01",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 7,
+        "format": "multiple_choice",
+        "prompt": "Of the two runners, Ava ran ___ than Mia.",
+        "options": [
+          "more quickly",
+          "most quickly",
+          "quicklier"
+        ],
+        "answer": 0,
+        "explanation": "The sentence compares two runners, so it needs the comparative form more quickly. Quicklier is not the standard comparative form."
+      },
+      {
+        "id": "w28-q02",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 7,
+        "format": "multiple_choice",
+        "prompt": "Which sentence correctly uses the comparative form of the adverb well?",
+        "options": [
+          "The athlete performed more well than yesterday.",
+          "The athlete performed better than yesterday.",
+          "The athlete performed best than yesterday."
+        ],
+        "answer": 1,
+        "explanation": "Well has the irregular comparative form better. Best is the superlative, and more well is not the standard form here."
+      },
+      {
+        "id": "w28-q03",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 7,
+        "format": "multiple_choice",
+        "prompt": "Which sentence expresses one clear negative in standard written English?",
+        "options": [
+          "I don't have no pencils.",
+          "I don't have any pencils.",
+          "I don't have nothing."
+        ],
+        "answer": 1,
+        "explanation": "In standard written English, don't and any form one clear negative. The other choices use two negative words in the same clause."
+      },
+      {
+        "id": "w28-q04",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 7,
+        "format": "multiple_choice",
+        "prompt": "Of all the students, Priya spoke ___ during the presentation.",
+        "options": [
+          "more clearly",
+          "most clearly",
+          "clearlier"
+        ],
+        "answer": 1,
+        "explanation": "The sentence compares Priya with all the students, so it needs the superlative adverb most clearly."
+      },
+      {
+        "id": "w28-q05",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 7,
+        "format": "short_answer",
+        "prompt": "Write the comparative form of the adverb “carefully.”",
+        "acceptedAnswers": [
+          "more carefully"
+        ],
+        "placeholder": "Write the comparative adverb",
+        "explanation": "Carefully is an -ly adverb. Its comparative form is made with more: more carefully."
+      },
+      {
+        "id": "w28-q06",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 7,
+        "format": "short_answer",
+        "prompt": "Complete the sentence with the comparative form of the adverb “well”: “After training, the dog performed ___ than before.”",
+        "acceptedAnswers": [
+          "better"
+        ],
+        "placeholder": "Write the comparative adverb",
+        "explanation": "Well has the irregular comparative form better. The sentence compares the dog's performance before and after training."
+      },
+      {
+        "id": "w28-q07",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 7,
+        "format": "short_answer",
+        "prompt": "Rewrite the sentence in standard written English using one clear negative: “I can't find nothing.”",
+        "acceptedAnswers": [
+          "I can't find anything.",
+          "I can find nothing."
+        ],
+        "placeholder": "Rewrite the complete sentence",
+        "explanation": "Use one negative structure: I can't find anything, or I can find nothing. The original sentence combines can't and nothing in one clause."
+      },
+      {
+        "id": "w28-q08",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 7,
+        "format": "short_answer",
+        "prompt": "In “The violinist played more softly than before,” write the comparative adverb phrase.",
+        "acceptedAnswers": [
+          "more softly"
+        ],
+        "placeholder": "Write the comparative adverb phrase",
+        "explanation": "More softly is the comparative adverb phrase. It modifies played and compares the way the violinist played."
+      }
+    ],
+    "weekly-29": [
+      {
+        "id": "w29-q01",
+        "unitId": "prepositions-conjunctions",
+        "lessonIndex": 0,
+        "format": "multiple_choice",
+        "prompt": "In “The hikers rested beneath the bridge,” what is the Object of the Preposition?",
+        "options": [
+          "The hikers",
+          "beneath",
+          "the bridge"
+        ],
+        "answer": 2,
+        "explanation": "The bridge is the Object of the Preposition beneath. The complete phrase beneath the bridge tells where the hikers rested."
+      },
+      {
+        "id": "w29-q02",
+        "unitId": "prepositions-conjunctions",
+        "lessonIndex": 2,
+        "format": "multiple_choice",
+        "prompt": "In “The book on the shelf fell,” which phrase identifies which book?",
+        "options": [
+          "on the shelf",
+          "fell",
+          "The book"
+        ],
+        "answer": 0,
+        "explanation": "On the shelf modifies the noun book and answers which book. The phrase functions as an Adjective Phrase."
+      },
+      {
+        "id": "w29-q03",
+        "unitId": "prepositions-conjunctions",
+        "lessonIndex": 2,
+        "format": "multiple_choice",
+        "prompt": "In “The dog slept under the porch,” what does “under the porch” modify?",
+        "options": [
+          "dog",
+          "slept",
+          "porch"
+        ],
+        "answer": 1,
+        "explanation": "Under the porch tells where the dog slept. The phrase modifies the verb slept and functions as an Adverb Phrase."
+      },
+      {
+        "id": "w29-q04",
+        "unitId": "prepositions-conjunctions",
+        "lessonIndex": 2,
+        "format": "multiple_choice",
+        "prompt": "Which sentence contains a Prepositional Phrase functioning as an Adjective Phrase?",
+        "options": [
+          "The children played in the garden.",
+          "The girl with curly hair smiled.",
+          "We arrived after lunch."
+        ],
+        "answer": 1,
+        "explanation": "With curly hair modifies the noun girl and identifies which girl. It functions as an Adjective Phrase."
+      },
+      {
+        "id": "w29-q05",
+        "unitId": "prepositions-conjunctions",
+        "lessonIndex": 0,
+        "format": "short_answer",
+        "prompt": "In “The bird nested among the branches,” write the complete Prepositional Phrase.",
+        "acceptedAnswers": [
+          "among the branches"
+        ],
+        "placeholder": "Write the complete Prepositional Phrase",
+        "explanation": "Among is the Preposition and the branches is its Object. Together they form the Prepositional Phrase among the branches."
+      },
+      {
+        "id": "w29-q06",
+        "unitId": "prepositions-conjunctions",
+        "lessonIndex": 0,
+        "format": "short_answer",
+        "prompt": "In “The train arrived before sunrise,” write the Object of the Preposition.",
+        "acceptedAnswers": [
+          "sunrise"
+        ],
+        "placeholder": "Write the Object of the Preposition",
+        "explanation": "Before is the Preposition. Sunrise is the noun that follows it and serves as its Object."
+      },
+      {
+        "id": "w29-q07",
+        "unitId": "prepositions-conjunctions",
+        "lessonIndex": 2,
+        "format": "short_answer",
+        "prompt": "In “The house near the river is old,” write the noun modified by “near the river.”",
+        "acceptedAnswers": [
+          "house",
+          "the house"
+        ],
+        "placeholder": "Write the noun",
+        "explanation": "Near the river identifies which house. The Prepositional Phrase modifies the noun house and functions as an Adjective Phrase."
+      },
+      {
+        "id": "w29-q08",
+        "unitId": "prepositions-conjunctions",
+        "lessonIndex": 2,
+        "format": "short_answer",
+        "prompt": "In “We played after lunch,” what is the function of “after lunch”?",
+        "acceptedAnswers": [
+          "adverb phrase"
+        ],
+        "placeholder": "Write Adjective Phrase or Adverb Phrase",
+        "explanation": "After lunch tells when we played. It modifies the verb played, so it functions as an Adverb Phrase."
+      }
+    ],
+    "weekly-30": [
+      {
+        "id": "w30-q01",
+        "unitId": "prepositions-conjunctions",
+        "lessonIndex": 1,
+        "format": "multiple_choice",
+        "prompt": "In “The children ran outside,” how is “outside” used?",
+        "options": [
+          "As a Preposition with an Object",
+          "As an Adverb without an Object",
+          "As a Conjunction"
+        ],
+        "answer": 1,
+        "explanation": "Outside has no Object of Preposition after it. It directly tells where the children ran, so it functions as an Adverb."
+      },
+      {
+        "id": "w30-q02",
+        "unitId": "prepositions-conjunctions",
+        "lessonIndex": 1,
+        "format": "multiple_choice",
+        "prompt": "In “The bird flew over the roof,” how is “over” used?",
+        "options": [
+          "As a Preposition with an Object",
+          "As an Adverb without an Object",
+          "As a Coordinating Conjunction"
+        ],
+        "answer": 0,
+        "explanation": "Over introduces the phrase over the roof. The roof is its Object of Preposition, so over functions as a Preposition."
+      },
+      {
+        "id": "w30-q03",
+        "unitId": "prepositions-conjunctions",
+        "lessonIndex": 3,
+        "format": "multiple_choice",
+        "prompt": "In “Mia waited, but Leo left,” what does “but” connect?",
+        "options": [
+          "Two nouns",
+          "Two independent clauses",
+          "A Preposition and its Object"
+        ],
+        "answer": 1,
+        "explanation": "Mia waited and Leo left are both independent clauses. But is a Coordinating Conjunction connecting them; the comma comes before the conjunction."
+      },
+      {
+        "id": "w30-q04",
+        "unitId": "prepositions-conjunctions",
+        "lessonIndex": 4,
+        "format": "multiple_choice",
+        "prompt": "Which pair is a Correlative Conjunction?",
+        "options": [
+          "because / when",
+          "either / or",
+          "and / but"
+        ],
+        "answer": 1,
+        "explanation": "Either...or is a pair of Correlative Conjunctions. Because and when are subordinating conjunctions; and and but are coordinating conjunctions."
+      },
+      {
+        "id": "w30-q05",
+        "unitId": "prepositions-conjunctions",
+        "lessonIndex": 1,
+        "format": "short_answer",
+        "prompt": "In “The children ran outside,” write the word functioning as an Adverb.",
+        "acceptedAnswers": [
+          "outside"
+        ],
+        "placeholder": "Write the Adverb",
+        "explanation": "Outside has no Object of Preposition in this sentence. It directly modifies ran by telling where the children ran."
+      },
+      {
+        "id": "w30-q06",
+        "unitId": "prepositions-conjunctions",
+        "lessonIndex": 3,
+        "format": "short_answer",
+        "prompt": "In “The sky darkened, yet the hikers continued,” write the Coordinating Conjunction.",
+        "acceptedAnswers": [
+          "yet"
+        ],
+        "placeholder": "Write the conjunction",
+        "explanation": "Yet connects the independent clauses The sky darkened and the hikers continued, expressing contrast."
+      },
+      {
+        "id": "w30-q07",
+        "unitId": "prepositions-conjunctions",
+        "lessonIndex": 4,
+        "format": "short_answer",
+        "prompt": "In “Because the bell rang, we lined up,” write the Subordinating Conjunction.",
+        "acceptedAnswers": [
+          "because"
+        ],
+        "placeholder": "Write the conjunction",
+        "explanation": "Because introduces the dependent clause the bell rang and expresses the reason we lined up."
+      },
+      {
+        "id": "w30-q08",
+        "unitId": "prepositions-conjunctions",
+        "lessonIndex": 4,
+        "format": "short_answer",
+        "prompt": "In “Both Mia and Leo joined the team,” write the Correlative Conjunction pair in order.",
+        "acceptedAnswers": [
+          "both...and",
+          "both and"
+        ],
+        "placeholder": "Write the pair in order",
+        "explanation": "Both...and is the Correlative Conjunction pair. It connects the parallel nouns Mia and Leo."
+      }
     ]
   },
   "biweeklyTests": {
@@ -5108,6 +5429,202 @@ window.LG_FORMAL_ASSESSMENTS = {
         ],
         "placeholder": "Rewrite the complete sentence",
         "explanation": "Clearly modifies the verb explained and tells how the speaker explained the rule. The adverb clearly is needed, not the adjective clear."
+      }
+    ],
+    "test-10": [
+      {
+        "id": "t10-q01",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 7,
+        "format": "multiple_choice",
+        "prompt": "Of all the runners, Ava ran ___ during the final lap.",
+        "options": [
+          "most quickly",
+          "more quickly",
+          "quicklier"
+        ],
+        "answer": 0,
+        "explanation": "The sentence compares Ava with all the runners, so it needs the superlative adverb most quickly."
+      },
+      {
+        "id": "t10-q02",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 7,
+        "format": "multiple_choice",
+        "prompt": "Which sentence correctly uses the comparative form of “well” as an adverb?",
+        "options": [
+          "The band played more well than before.",
+          "The band played better than before.",
+          "The band played best than before."
+        ],
+        "answer": 1,
+        "explanation": "Well has the irregular comparative form better. Best is the superlative, and more well is not the standard comparative form here."
+      },
+      {
+        "id": "t10-q03",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 7,
+        "format": "multiple_choice",
+        "prompt": "Which sentence uses standard written English to express a negative?",
+        "options": [
+          "We don't need no tickets.",
+          "We don't need any tickets.",
+          "We don't need nothing."
+        ],
+        "answer": 1,
+        "explanation": "Don't and any create one clear negative in standard written English. The other choices use two negative words in the same clause."
+      },
+      {
+        "id": "t10-q04",
+        "unitId": "prepositions-conjunctions",
+        "lessonIndex": 2,
+        "format": "multiple_choice",
+        "prompt": "In “The girl with curly hair smiled,” which word is modified by “with curly hair”?",
+        "options": [
+          "girl",
+          "smiled",
+          "hair"
+        ],
+        "answer": 0,
+        "explanation": "With curly hair identifies which girl. The phrase modifies the noun girl and functions as an Adjective Phrase."
+      },
+      {
+        "id": "t10-q05",
+        "unitId": "prepositions-conjunctions",
+        "lessonIndex": 4,
+        "format": "multiple_choice",
+        "prompt": "In “Because it rained, we stayed inside,” what kind of Conjunction is “because”?",
+        "options": [
+          "Coordinating Conjunction",
+          "Subordinating Conjunction",
+          "Correlative Conjunction"
+        ],
+        "answer": 1,
+        "explanation": "Because introduces the dependent clause it rained and shows its relationship to the main clause. It is a Subordinating Conjunction."
+      },
+      {
+        "id": "t10-q06",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 7,
+        "format": "short_answer",
+        "prompt": "Write the comparative form of the adverb “patiently.”",
+        "acceptedAnswers": [
+          "more patiently"
+        ],
+        "placeholder": "Write the comparative adverb",
+        "explanation": "Patiently is an -ly adverb, so its comparative form is made with more: more patiently."
+      },
+      {
+        "id": "t10-q07",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 7,
+        "format": "short_answer",
+        "prompt": "Rewrite the sentence in standard written English using one clear negative: “I didn't see nobody at the station.”",
+        "acceptedAnswers": [
+          "I didn't see anybody at the station.",
+          "I saw nobody at the station."
+        ],
+        "placeholder": "Rewrite the complete sentence",
+        "explanation": "Use one negative structure: I didn't see anybody at the station, or I saw nobody at the station. The original combines didn't and nobody in one clause."
+      },
+      {
+        "id": "t10-q08",
+        "unitId": "prepositions-conjunctions",
+        "lessonIndex": 0,
+        "format": "short_answer",
+        "prompt": "In “The bird flew over the roof,” write the Object of the Preposition.",
+        "acceptedAnswers": [
+          "roof",
+          "the roof"
+        ],
+        "placeholder": "Write the Object of the Preposition",
+        "explanation": "Over is the Preposition. Roof is the noun that follows it and serves as its Object."
+      },
+      {
+        "id": "t10-q09",
+        "unitId": "prepositions-conjunctions",
+        "lessonIndex": 0,
+        "format": "short_answer",
+        "prompt": "In “The girl with curly hair smiled,” write the complete Prepositional Phrase.",
+        "acceptedAnswers": [
+          "with curly hair"
+        ],
+        "placeholder": "Write the Prepositional Phrase",
+        "explanation": "With is the Preposition and curly hair is its Object. Together they form the complete Prepositional Phrase."
+      },
+      {
+        "id": "t10-q10",
+        "unitId": "prepositions-conjunctions",
+        "lessonIndex": 4,
+        "format": "short_answer",
+        "prompt": "In “Both the coach and the players agreed,” write the Correlative Conjunction pair in order.",
+        "acceptedAnswers": [
+          "both...and",
+          "both and"
+        ],
+        "placeholder": "Write the pair in order",
+        "explanation": "Both...and is the Correlative Conjunction pair. It connects the parallel noun phrases the coach and the players."
+      },
+      {
+        "id": "t10-q11",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 7,
+        "format": "editing",
+        "prompt": "Correct the double negative. Rewrite the complete sentence: “We don't need no tickets.”",
+        "acceptedAnswers": [
+          "We don't need any tickets.",
+          "We need no tickets."
+        ],
+        "placeholder": "Rewrite the complete sentence",
+        "explanation": "Standard written English uses one negative structure: We don't need any tickets, or We need no tickets. The original combines don't and no."
+      },
+      {
+        "id": "t10-q12",
+        "unitId": "prepositions-conjunctions",
+        "lessonIndex": 3,
+        "format": "editing",
+        "prompt": "Add the missing comma before the Coordinating Conjunction. Rewrite the complete sentence: “Mia waited but Leo left.”",
+        "acceptedAnswers": [
+          "Mia waited, but Leo left."
+        ],
+        "placeholder": "Rewrite the complete sentence",
+        "explanation": "But connects two independent clauses: Mia waited and Leo left. Place a comma before the Coordinating Conjunction."
+      },
+      {
+        "id": "t10-q13",
+        "unitId": "prepositions-conjunctions",
+        "lessonIndex": 4,
+        "format": "editing",
+        "prompt": "Correct the parallel structure in the Correlative Conjunction pair. Rewrite the complete sentence: “She likes both swimming and to ride a bike.”",
+        "acceptedAnswers": [
+          "She likes both swimming and riding a bike."
+        ],
+        "placeholder": "Rewrite the complete sentence",
+        "explanation": "Both...and should connect parallel grammatical forms. Swimming and riding are both -ing forms."
+      },
+      {
+        "id": "t10-q14",
+        "unitId": "prepositions-conjunctions",
+        "lessonIndex": 1,
+        "format": "editing",
+        "prompt": "Rewrite the sentence so “outside” functions as a Preposition with an Object: “The children ran outside.”",
+        "acceptedAnswers": [
+          "The children ran outside the house."
+        ],
+        "placeholder": "Rewrite the complete sentence",
+        "explanation": "Outside is an Adverb when it has no Object. In outside the house, outside is a Preposition and the house is its Object."
+      },
+      {
+        "id": "t10-q15",
+        "unitId": "prepositions-conjunctions",
+        "lessonIndex": 0,
+        "format": "editing",
+        "prompt": "Add the given Object “the table” to complete the Prepositional Phrase. Rewrite the complete sentence: “The cat slept under.”",
+        "acceptedAnswers": [
+          "The cat slept under the table."
+        ],
+        "placeholder": "Rewrite the complete sentence",
+        "explanation": "Under is a Preposition here and needs an Object. Under the table is the complete Prepositional Phrase."
       }
     ]
   }
