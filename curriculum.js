@@ -898,6 +898,11 @@ window.LG_COURSE = {
           ],
           "examples": [
             {
+              "label": "完整句子",
+              "text": "Maya sent her cousin a postcard from the post office.",
+              "note": "先整体读句子，再按下面步骤定位每个成分；不要把例句中的词拆开后脱离原句猜测。"
+            },
+            {
               "label": "Step 1 · Subject + Verb",
               "text": "Maya sent",
               "note": "谁发送？Maya 是 Subject；sent 是 Verb。"
