@@ -119,7 +119,7 @@
     const allowedSources = sourceIds ? new Set(sourceIds) : null;
     const pool = [];
     const sources = [
-      ...Object.entries(checkpoints || {}).map(([unitId, questions]) => ({unitId, questions})),
+      ...(allowedSources ? [] : Object.entries(checkpoints || {}).map(([unitId, questions]) => ({unitId, questions}))),
       ...Object.entries(formalBank?.weeklyQuizzes || {}).filter(([quizId]) => !allowedSources || allowedSources.has(quizId)).map(([quizId, questions]) => ({unitId: quizId, questions})),
       ...Object.entries(formalBank?.biweeklyTests || {}).filter(([testId]) => !allowedSources || allowedSources.has(testId)).map(([testId, questions]) => ({unitId: testId, questions}))
     ];
