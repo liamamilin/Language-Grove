@@ -1160,8 +1160,8 @@ window.LG_COURSE = {
             },
             {
               "label": "Eight Parts of Speech · One Sentence",
-              "text": "Wow, Mia quickly carried the blue box under the table, and she smiled.",
-              "note": "Wow = Interjection；Mia / box / table = Nouns；she = Pronoun；carried / smiled = Verbs；blue = Adjective；quickly = Adverb；under = Preposition；and = Conjunction。the 在本课程采用的传统学校语法中作为 Article / Adjective 类的限定成分学习。图解时先找主谓骨架，再标出修饰语、介词短语、并列关系和句子主干之外的感叹词。"
+              "text": "Wow, Mia quickly carried the blue box, and she smiled at the teacher.",
+              "note": "Wow = Interjection；Mia / box / teacher = Nouns；she = Pronoun；carried / smiled = Verbs；blue = Adjective；quickly = Adverb；at = Preposition；and = Conjunction。the 在本课程采用的传统学校语法中作为 Article / Adjective 类的限定成分学习。at the teacher 是介词短语，teacher 是介词宾语。图解时先找主谓骨架，再标出修饰语、介词短语、并列关系和句子主干之外的感叹词。"
             }
           ],
           "misconception": "动词不只表示可见动作。be 的八种形式表达存在或状态；它们也可能连接主语与补足信息，或帮助另一个主要动词。其他 linking verbs（如 become、seem、look、feel、smell、taste）也可能连接主语与描述；其中一些词在其他句子里还可以表示动作。判断时要看它在当前句子里的工作。",
