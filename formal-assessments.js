@@ -4044,7 +4044,7 @@ window.LG_FORMAL_ASSESSMENTS = {
         "explanation": "Identify the main idea first. Then choose only the details that are important for understanding it."
       }
     ],
-    "weekly-37": [
+    "weekly-37":     [
       {
         "id": "w37-q01",
         "unitId": "paragraphs",
@@ -7027,7 +7027,7 @@ window.LG_FORMAL_ASSESSMENTS = {
         "explanation": "The summary combines the central benefits in one sentence and removes the note-by-note repetition."
       }
     ],
-    "test-14": [
+    "test-14":     [
       {
         "id": "t14-q01",
         "unitId": "paragraphs",
