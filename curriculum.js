@@ -3857,17 +3857,17 @@ window.LG_COURSE = {
             {
               "label": "Cause",
               "text": "The sidewalk was wet.",
-              "note": "路面湿滑，是孩子们放慢脚步的原因。"
+              "note": "这是一个可能的原因线索；单独看这句话，还不能证明它导致了孩子们放慢脚步。"
             },
             {
               "label": "Effect",
               "text": "The children walked slowly.",
-              "note": "孩子们放慢脚步，是结果。"
+              "note": "这是观察到的结果线索；还需要判断它是否由湿滑路面造成。"
             },
             {
               "label": "因果连接词",
               "text": "The sidewalk was wet, so the children walked slowly.",
-              "note": "so 引出结果。"
+              "note": "so 表明作者把湿滑路面与放慢脚步写成因果关系；但连接词只显示作者提出了这个关系，不能单独证明现实中的因果判断一定正确。"
             },
             {
               "label": "只有先后顺序",
