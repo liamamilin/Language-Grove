@@ -1674,30 +1674,30 @@ window.LG_COURSE = {
         {
           "title": "不规则动词：为什么不能只靠词尾规则？",
           "question": "为什么 go 的过去式是 went，而不是 goed？",
-          "explanation": "Irregular Verbs（不规则动词）不会完全按照常见 -ed 规则形成 Past 或 Past Participle。它们的主要形式需要通过例句、对比和重复练习掌握。还要区分正式标准形式与非标准口语形式：例如 bring 的标准过去式是 brought，不是 brung；grow 的标准过去式是 grew，不是 growed。某些动词在现代英语中存在地区或语体差异，遇到这类词应单独说明，不要简单一概而论。",
+          "explanation": "Irregular Verbs（不规则动词）不会完全按照常见 -ed 规则形成 Past 或 Past Participle。它们的 Principal Parts（主要形式）需要通过例句、对比和重复练习掌握。本课每组形式都按四项排列：Base Form（动词原形）→ Present Participle（现在分词）→ Past（过去式）→ Past Participle（过去分词）。还要区分标准书面形式与非标准口语形式：例如 bring 的标准过去式是 brought，不是 brung；grow 的标准过去式是 grew，不是 growed。某些动词在现代英语中存在地区或语体差异，遇到这类词应单独说明，不要简单一概而论。",
           "examples": [
             {
               "label": "go",
-              "text": "go · went · gone",
+              "text": "go · going · went · gone",
               "note": "went 是 Past；gone 是 Past Participle。"
             },
             {
               "label": "bring",
-              "text": "bring · brought · brought",
-              "note": "标准形式使用 brought，不用 brung。"
+              "text": "bring · bringing · brought · brought",
+              "note": "标准形式使用 brought；brung 常见于部分非标准口语。"
             },
             {
               "label": "eat",
-              "text": "eat · ate · eaten",
+              "text": "eat · eating · ate · eaten",
               "note": "ate 是 Past；eaten 是 Past Participle。"
             },
             {
               "label": "grow",
-              "text": "grow · grew · grown",
-              "note": "标准形式不是 growed。"
+              "text": "grow · growing · grew · grown",
+              "note": "标准过去式是 grew；过去分词是 grown。"
             }
           ],
-          "misconception": "不要把 Past 和 Past Participle 混在一起，也不要因为某个形式听起来熟悉，就默认它适合正式书面英语。",
+          "misconception": "不规则动词仍然要区分四个主要形式。Past 和 Past Participle 有时相同（bring / brought / brought），有时不同（go / went / gone；eat / ate / eaten）。不要把两者混为一谈，也不要因为某个形式听起来熟悉，就默认它适合正式书面英语。",
           "practice": {
             "prompt": "完成句子：Yesterday, he ___ a letter. (write)",
             "options": [
@@ -1774,40 +1774,55 @@ window.LG_COURSE = {
         {
           "title": "常见动词形式：哪些写法不能只凭口语判断？",
           "question": "为什么 bringed、brung、growed 这样的形式听起来似乎合理，写在标准作业里却可能不合适？",
-          "explanation": "Troublesome Verb Forms（易混动词形式）需要结合标准动词变化和实际使用语境判断。有些动词的过去式或过去分词不按 -ed 规则变化；有些口语形式在部分地区常见，但正式书面作业通常要求教材或词典列出的标准形式。尤其要区分：burst 的过去式仍是 burst；bring 的标准过去式是 brought；eat 的过去式是 ate、过去分词是 eaten；grow 的过去式是 grew、过去分词是 grown。sneaked 与 snuck 在现代英语中都广泛使用，具体写作应遵循所用词典或课程要求。",
+          "explanation": "Troublesome Verb Forms（易混动词形式）需要结合标准动词变化和实际使用语境判断。有些动词的过去式或过去分词不按 -ed 规则变化；有些口语形式在部分地区常见，但正式书面作业通常要求教材或词典列出的标准形式。本课每组仍按四个主要形式排列：Base Form → Present Participle → Past → Past Participle。尤其要区分：burst 的 Past 和 Past Participle 都是 burst；bring 的标准过去式是 brought；eat 的过去式是 ate、过去分词是 eaten；grow 的过去式是 grew、过去分词是 grown。sneaked 与 snuck 在现代英语中都广泛使用，具体写作应遵循所用词典或课程要求。",
           "examples": [
             {
               "label": "burst",
-              "text": "burst → burst → burst",
-              "note": "不写成 bursted；busted 通常属于另一个动词 bust。"
+              "text": "burst · bursting · burst · burst",
+              "note": "Past 和 Past Participle 都是 burst；不要写成 bursted。Busted 通常属于另一个动词 bust。"
             },
             {
               "label": "bring",
-              "text": "bring → brought → brought",
-              "note": "标准形式是 brought；brung 常见于非标准口语。"
+              "text": "bring · bringing · brought · brought",
+              "note": "标准形式是 brought；brung 常见于部分非标准口语。"
             },
             {
               "label": "eat",
-              "text": "eat → ate → eaten",
+              "text": "eat · eating · ate · eaten",
               "note": "区分过去式 ate 与过去分词 eaten。"
             },
             {
               "label": "grow",
-              "text": "grow → grew → grown",
+              "text": "grow · growing · grew · grown",
               "note": "过去式是 grew，过去分词是 grown。"
             },
             {
-              "label": "其他常见易混形式",
-              "text": "climbed · drowned · attacked · stole / stolen · threw / thrown · thought",
-              "note": "不要写成 clumb、drownded、attackted、stoled、throwed、thunk。"
+              "label": "Regular Forms That Are Often Misspelled",
+              "text": "climb · climbing · climbed · climbed\n\ndrown · drowning · drowned · drowned\n\nattack · attacking · attacked · attacked",
+              "note": "这些是规则动词形式。标准写法是 climbed、drowned、attacked；不要写成 clumb、drownded、attackted。"
+            },
+            {
+              "label": "steal",
+              "text": "steal · stealing · stole · stolen",
+              "note": "过去式 stole 与过去分词 stolen 不同。"
+            },
+            {
+              "label": "throw",
+              "text": "throw · throwing · threw · thrown",
+              "note": "过去式 threw 与过去分词 thrown 不同。"
+            },
+            {
+              "label": "think",
+              "text": "think · thinking · thought · thought",
+              "note": "Past 和 Past Participle 都是 thought。"
             },
             {
               "label": "语体差异",
-              "text": "sneaked / snuck",
-              "note": "两种形式在现代英语中都常见；如果课程练习指定 sneaked，考试时按课程要求作答。"
+              "text": "sneak · sneaking · sneaked / snuck · sneaked / snuck",
+              "note": "sneaked 和 snuck 在现代英语中都常见；如果课程练习指定 sneaked，考试时按课程要求作答。"
             }
           ],
-          "misconception": "不能把所有听起来不正式的形式都简单归为“语法错误”。有些是地区或语体变体；学习时要区分标准变化形式、口语变体和不同词汇动词。",
+          "misconception": "不能把所有听起来不正式的形式都简单归为“语法错误”。有些是地区或语体变体；学习时要区分标准变化形式、口语变体和不同词汇动词。无论哪一种，都要分清 Past 与 Past Participle；遇到四个主要形式的任务时，不要漏掉 Present Participle。",
           "practice": {
             "prompt": "Yesterday, the boy ___ the ball across the field. (throw)",
             "options": [
@@ -1821,8 +1836,8 @@ window.LG_COURSE = {
               "正确。Yesterday 表示过去时间，使用 threw。",
               "thrown 是过去分词，通常需要助动词。"
             ],
-            "transfer": "写出 think 的三个主要形式，并用 thought 写一个过去时句子。",
-            "transferAnswer": "think → thought → thought。例如：I thought about the question yesterday。"
+            "transfer": "写出 think 的四个 Principal Parts，并用 thought 写一个过去时句子。",
+            "transferAnswer": "think · thinking · thought · thought。例如：I thought about the question yesterday."
           }
         },
         {
@@ -2376,6 +2391,11 @@ window.LG_COURSE = {
               "label": "不推荐的标准书面表达",
               "text": "I don't have no time.",
               "note": "两个否定词在这里叠加，容易造成标准书面语中的逻辑和用法问题。"
+            },
+            {
+              "label": "Short Adverb with -er / -est",
+              "text": "fast → faster → fastest",
+              "note": "fast 可以作形容词，也可以作副词；作副词修饰动作时，也可以用 faster / fastest 比较。"
             }
           ],
           "misconception": "双重否定在某些方言、文学或强调语境中可能有特定作用；本课针对的是标准学校书面英语，不把所有语言变体一概判为错误。",
