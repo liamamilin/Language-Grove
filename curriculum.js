@@ -1121,7 +1121,7 @@ window.LG_COURSE = {
         {
           "title": "动词：句子怎样表达动作、状态和时间？",
           "question": "为什么 is、runs、has finished 都可能是 Verb？",
-          "explanation": "Verb（动词）是句子谓语的核心。Grade 5 需要认识四种常见动词工作：Action Verb 表示身体或心理动作；State-of-being Verb 用 be 的形式表示存在或状态，常见形式是 am、is、are、was、were、be、being、been；Linking Verb 把主语与身份或性质连接起来；Helping Verb 与 Main Verb 一起构成 Verb Phrase。它们不是完全互斥的标签：be 形式表达状态时，也常在句中承担 linking function；当它帮助另一个主要动词时，则承担 helping function。图解时不要给每个词类硬分一个固定位置：先判断它在句子里承担什么成分，再用主线、斜线或虚线表示主谓、修饰、介词和并列关系。动词的时态和形式会在后续路径中系统学习。",
+          "explanation": "Verb（动词）是句子谓语的核心。Grade 5 需要认识四种常见动词工作：Action Verb 表示身体或心理动作；State-of-being Verb 用 be 的形式表示存在或状态，常见形式是 am、is、are、was、were、be、being、been；Linking Verb 把主语与身份或性质连接起来；Helping Verb 与 Main Verb 一起构成 Verb Phrase。它们不是完全互斥的标签：be 形式表达状态时，也常在句中承担 linking function；当它帮助另一个主要动词时，则承担 helping function。图解时不要给每个词类硬分一个固定位置：先找每个分句的 Subject 和 Verb；再把 Adjective、Adverb 连到它们修饰的词；把 Preposition 与 Object of Preposition 组成关系单元；用虚线或相应连接符号表示 Conjunction 所连接的并列单位；最后把 Interjection 放在主谓骨架之外。动词的时态和形式会在后续路径中系统学习。",
           "examples": [
             {
               "label": "Action Verb · Physical Action",
@@ -1168,35 +1168,35 @@ window.LG_COURSE = {
           "roleMap": [
             {
               "role": "Noun",
-              "value": "Mia — 放在主语、宾语或主语补足语位置，通常写在主线"
+              "value": "Mia / box / teacher — Mia 是第一分句的 Subject；box 是 Direct Object；teacher 是介词 at 的 Object"
             },
             {
               "role": "Pronoun",
-              "value": "She — 可以像名词一样占据主语、宾语或补足语位置"
+              "value": "she — 第二分句的 Subject，指回 Mia"
             },
             {
               "role": "Verb",
-              "value": "runs — 谓语动词写在主线的动词位置"
+              "value": "carried / smiled — 分别是两个分句的主要动词，写在各自的谓语位置"
             },
             {
               "role": "Adjective",
-              "value": "blue — 用斜线连接它所修饰的名词 bag"
+              "value": "blue — 修饰名词 box，用斜线连接到 box"
             },
             {
               "role": "Adverb",
-              "value": "quickly — 用斜线连接它所修饰的动词 runs"
+              "value": "quickly — 修饰动词 carried，用斜线连接到 carried"
             },
             {
               "role": "Preposition",
-              "value": "under — 用斜线引出介词宾语 table"
+              "value": "at — 引出介词短语 at the teacher；teacher 是 Object of Preposition"
             },
             {
               "role": "Conjunction",
-              "value": "and — 用虚线连接并列的词、短语或分句"
+              "value": "and — 连接两个 Independent Clauses：Mia quickly carried the blue box / she smiled at the teacher"
             },
             {
               "role": "Interjection",
-              "value": "Wow! — 与句子的主谓主线分开表示"
+              "value": "Wow — 是 Interjection，表达说话者反应，放在主谓骨架之外"
             }
           ],
           "practice": {
