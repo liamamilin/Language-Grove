@@ -4470,14 +4470,14 @@ window.LG_FORMAL_ASSESSMENTS = {
         "unitId": "clauses-sentences",
         "lessonIndex": 2,
         "format": "multiple_choice",
-        "prompt": "What kind of sentence is “Mia packed lunch, and Leo filled the bottles.”?",
+        "prompt": "What kind of sentence is “The wind grew stronger, but the boat stayed near the shore.”?",
         "options": [
           "Simple",
           "Compound",
           "Complex"
         ],
         "answer": 1,
-        "explanation": "Two Independent Clauses are joined by the coordinating conjunction and."
+        "explanation": "The wind grew stronger and the boat stayed near the shore are two Independent Clauses joined by the coordinating conjunction but. That makes the sentence Compound."
       },
       {
         "id": "t02-q06",
@@ -4520,12 +4520,12 @@ window.LG_FORMAL_ASSESSMENTS = {
         "unitId": "clauses-sentences",
         "lessonIndex": 2,
         "format": "short_answer",
-        "prompt": "How many Independent Clauses are in “The rain stopped, so we went outside.”? Write the number as a word.",
+        "prompt": "How many Independent Clauses are in “After the lights went out, the family found candles.”? Write the number as a word.",
         "acceptedAnswers": [
-          "two"
+          "one"
         ],
         "placeholder": "Write the number",
-        "explanation": "The rain stopped and we went outside can each stand alone, so there are two Independent Clauses."
+        "explanation": "After the lights went out is a Dependent Clause. The family found candles is the only Independent Clause, so the answer is one."
       },
       {
         "id": "t02-q10",
@@ -5010,36 +5010,36 @@ window.LG_FORMAL_ASSESSMENTS = {
         "unitId": "complements-diagramming",
         "lessonIndex": 2,
         "format": "short_answer",
-        "prompt": "In “The winner became our captain.”, write the Predicate Nominative.",
+        "prompt": "In “Our neighbor became the mayor.”, write the Predicate Nominative.",
         "acceptedAnswers": [
-          "our captain"
+          "the mayor"
         ],
         "placeholder": "Write the Predicate Nominative",
-        "explanation": "Our captain identifies the Subject the winner."
+        "explanation": "The mayor identifies the Subject our neighbor after the Linking Verb became."
       },
       {
         "id": "t04-q07",
         "unitId": "complements-diagramming",
         "lessonIndex": 3,
         "format": "short_answer",
-        "prompt": "In “The sky became dark.”, write the Predicate Adjective.",
+        "prompt": "In “The soup tasted salty.”, write the Predicate Adjective.",
         "acceptedAnswers": [
-          "dark"
+          "salty"
         ],
         "placeholder": "Write the Predicate Adjective",
-        "explanation": "Dark describes the Subject the sky through became."
+        "explanation": "Salty describes the Subject the soup through the Linking Verb tasted."
       },
       {
         "id": "t04-q08",
         "unitId": "complements-diagramming",
         "lessonIndex": 0,
         "format": "short_answer",
-        "prompt": "In “The coach praised them.”, write the Direct Object.",
+        "prompt": "In “The guide welcomed us.”, write the Direct Object.",
         "acceptedAnswers": [
-          "them"
+          "us"
         ],
         "placeholder": "Write the Direct Object",
-        "explanation": "Praised whom? Them is the Direct Object."
+        "explanation": "Welcomed whom? Us is the Direct Object receiving the action."
       },
       {
         "id": "t04-q09",
@@ -5345,13 +5345,13 @@ window.LG_FORMAL_ASSESSMENTS = {
         "unitId": "nouns-pronouns-modifiers",
         "lessonIndex": 1,
         "format": "short_answer",
-        "prompt": "In “Mrs. Green visited Paris.”, write one Proper Noun.",
+        "prompt": "In “Mr. Chen traveled to Boston.”, write one Proper Noun.",
         "acceptedAnswers": [
-          "Mrs. Green",
-          "Paris"
+          "Mr. Chen",
+          "Boston"
         ],
         "placeholder": "Write one Proper Noun",
-        "explanation": "Mrs. Green is a particular person and Paris is a particular place. Either is a Proper Noun."
+        "explanation": "Mr. Chen names a particular person, and Boston names a particular place. Either is a Proper Noun."
       },
       {
         "id": "t05-q08",
@@ -5531,12 +5531,12 @@ window.LG_FORMAL_ASSESSMENTS = {
         "unitId": "nouns-pronouns-modifiers",
         "lessonIndex": 1,
         "format": "short_answer",
-        "prompt": "In “Mr. Lee, our science teacher, opened the lab.”, write the Appositive.",
+        "prompt": "In “Our neighbor, a skilled carpenter, repaired the gate.”, write the Appositive.",
         "acceptedAnswers": [
-          "our science teacher"
+          "a skilled carpenter"
         ],
         "placeholder": "Write the Appositive",
-        "explanation": "Our science teacher renames Mr. Lee and is therefore an Appositive."
+        "explanation": "A skilled carpenter renames and further identifies our neighbor. It is the Appositive."
       },
       {
         "id": "t06-q07",
