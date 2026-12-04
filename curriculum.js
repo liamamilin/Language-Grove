@@ -324,7 +324,7 @@ window.LG_COURSE = {
             "failure": "这部分虽然包含主语和谓语，但 when 让它依附于另一部分。再检查哪一段可以独立站立。"
           },
           "question": "The dog barked when the door opened. 这句话里，为什么能找到两组“谁 + 做什么”？",
-          "explanation": "我们已经知道，一个句子可以先找 Subject 和 Predicate。但更长的句子可能包含不止一组主谓关系。通常，包含主语和谓语的一组词叫 Clause（分句）。在祈使句中，主语 you 往往不说出来，但在结构上仍然可以理解，例如 Open the door. 可以理解为 [You] open the door.。注意：Clause 只是结构单位，不代表它一定能独立成为完整句子。先把句子拆成几组主谓关系，再判断每一组与其他部分的关系。",
+          "explanation": "我们已经知道，一个句子可以先找 Subject 和 Predicate。但更长的句子可能包含不止一组主谓关系。通常，包含主语和谓语的一组词叫 Clause（分句）。在祈使句中，主语 you 往往不说出来，但在结构上仍然可以理解，例如 Open the door! 就是一个省略了主语 you 的祈使句。注意：Clause 只是结构单位，不代表它一定能独立成为完整句子。先把句子拆成几组主谓关系，再判断每一组与其他部分的关系。",
           "examples": [
             {
               "label": "第一组主谓关系",
