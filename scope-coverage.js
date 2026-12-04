@@ -692,8 +692,7 @@ window.LG_SCOPE_COVERAGE = {
         "t07-q02",
         "t07-q06",
         "t07-q07",
-        "t07-q11",
-        "t07-q13"
+        "t07-q11"
       ],
       "status": "mapped_pending_review"
     },
