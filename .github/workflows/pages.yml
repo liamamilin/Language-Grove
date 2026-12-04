@@ -4,7 +4,7 @@ on:
   push:
     branches: ["main"]
   pull_request:
-    branches: ["main"]
+    branches: ["main", "build/week16-18-test06"]
   workflow_dispatch:
 
 permissions:
