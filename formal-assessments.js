@@ -4417,14 +4417,14 @@ window.LG_FORMAL_ASSESSMENTS = {
         "unitId": "verbs-agreement",
         "lessonIndex": 8,
         "format": "multiple_choice",
-        "prompt": "The old floor made a short, sharp sound under each step. Which verb most precisely replaces “made a sound”?",
+        "prompt": "The mechanic looked over the engine carefully to find a leak. Which verb most precisely replaces “looked over”?",
         "options": [
-          "creaked",
-          "watched",
+          "inspected",
+          "carried",
           "waited"
         ],
         "answer": 0,
-        "explanation": "Creaked names the particular sound the old floor makes. It is more precise than made a sound."
+        "explanation": "Inspected means examined something carefully to check its condition. It expresses the mechanic's action more precisely."
       },
       {
         "id": "t08-q03",
