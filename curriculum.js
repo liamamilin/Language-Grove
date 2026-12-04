@@ -899,7 +899,7 @@ window.LG_COURSE = {
           "examples": [
             {
               "label": "完整句子",
-              "text": "Maya sent her cousin a postcard from the post office.",
+              "text": "Maya sent her cousin a postcard from camp.",
               "note": "先整体读句子，再按下面步骤定位每个成分；不要把例句中的词拆开后脱离原句猜测。"
             },
             {
@@ -919,8 +919,8 @@ window.LG_COURSE = {
             },
             {
               "label": "Step 4 · Prepositional Phrase",
-              "text": "from the post office",
-              "note": "from 是 Preposition；the post office 是 Object of Preposition。"
+              "text": "from camp",
+              "note": "from 是 Preposition；camp 是 Object of Preposition。from camp 补充说明发送这件事发生的来源地点。"
             },
             {
               "label": "Step 5 · 换一种结构再判断",
