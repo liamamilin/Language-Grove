@@ -3788,7 +3788,9 @@ window.LG_FORMAL_ASSESSMENTS = {
         "lessonIndex": 1,
         "format": "short_answer",
         "prompt": "What is the term for a word that has the opposite meaning of another word?",
-        "acceptedAnswers": "antonym",
+        "acceptedAnswers": [
+          "antonym"
+        ],
         "placeholder": "Write the vocabulary term",
         "explanation": "An antonym is a word with an opposite or contrasting meaning."
       },
@@ -3812,7 +3814,9 @@ window.LG_FORMAL_ASSESSMENTS = {
         "lessonIndex": 2,
         "format": "short_answer",
         "prompt": "Which reference tool helps you find synonyms and related words?",
-        "acceptedAnswers": "thesaurus",
+        "acceptedAnswers": [
+          "thesaurus"
+        ],
         "placeholder": "Write the tool's name",
         "explanation": "A thesaurus lists synonyms and related words. Check each suggestion in context before replacing the original word."
       }
@@ -3880,7 +3884,9 @@ window.LG_FORMAL_ASSESSMENTS = {
         "lessonIndex": 4,
         "format": "short_answer",
         "prompt": "Complete the sentence: “The ___ of students in the room was twenty.”",
-        "acceptedAnswers": "number",
+        "acceptedAnswers": [
+          "number"
+        ],
         "placeholder": "Write one word",
         "explanation": "Number is used with countable nouns such as students."
       },
@@ -3890,7 +3896,9 @@ window.LG_FORMAL_ASSESSMENTS = {
         "lessonIndex": 4,
         "format": "short_answer",
         "prompt": "Complete the sentence: “The ___ of water in the tank is low.”",
-        "acceptedAnswers": "amount",
+        "acceptedAnswers": [
+          "amount"
+        ],
         "placeholder": "Write one word",
         "explanation": "Amount is used with a noncount noun such as water."
       },
@@ -3900,7 +3908,9 @@ window.LG_FORMAL_ASSESSMENTS = {
         "lessonIndex": 3,
         "format": "short_answer",
         "prompt": "In “Can you swim?” what does can ask about?",
-        "acceptedAnswers": "ability",
+        "acceptedAnswers": [
+          "ability"
+        ],
         "placeholder": "Write one word",
         "explanation": "Can asks whether the person has the ability to swim."
       },
@@ -3910,7 +3920,9 @@ window.LG_FORMAL_ASSESSMENTS = {
         "lessonIndex": 4,
         "format": "short_answer",
         "prompt": "Complete the sentence: “There is ___ water in this bottle than in that one.”",
-        "acceptedAnswers": "less",
+        "acceptedAnswers": [
+          "less"
+        ],
         "placeholder": "Write one word",
         "explanation": "Water is treated as a noncount noun, so less is the usual choice."
       }
@@ -6536,7 +6548,9 @@ window.LG_FORMAL_ASSESSMENTS = {
         "lessonIndex": 6,
         "format": "short_answer",
         "prompt": "Which punctuation mark separates the hour from the minutes in a written time such as 3:45?",
-        "acceptedAnswers": "colon",
+        "acceptedAnswers": [
+          "colon"
+        ],
         "placeholder": "Write the punctuation mark",
         "explanation": "A colon separates hours and minutes in a written time."
       },
@@ -6546,7 +6560,9 @@ window.LG_FORMAL_ASSESSMENTS = {
         "lessonIndex": 6,
         "format": "short_answer",
         "prompt": "Write the possessive form of the plural noun “children.”",
-        "acceptedAnswers": "children's",
+        "acceptedAnswers": [
+          "children's"
+        ],
         "placeholder": "Write the possessive form",
         "explanation": "Children is an irregular plural that does not end in s. Its possessive form adds apostrophe-s."
       },
@@ -6583,7 +6599,9 @@ window.LG_FORMAL_ASSESSMENTS = {
         "lessonIndex": 2,
         "format": "short_answer",
         "prompt": "Which reference tool lists synonyms and related words?",
-        "acceptedAnswers": "thesaurus",
+        "acceptedAnswers": [
+          "thesaurus"
+        ],
         "placeholder": "Write the tool's name",
         "explanation": "A thesaurus helps locate related words. Check the meaning and usage of a candidate before substituting it."
       },
@@ -6777,7 +6795,9 @@ window.LG_FORMAL_ASSESSMENTS = {
         "lessonIndex": 1,
         "format": "short_answer",
         "prompt": "What must a reliable inference be based on?",
-        "acceptedAnswers": "textual clues",
+        "acceptedAnswers": [
+          "textual clues"
+        ],
         "placeholder": "Write a short phrase",
         "explanation": "A reliable inference connects a conclusion to clues in the text and does not add unsupported details."
       },
