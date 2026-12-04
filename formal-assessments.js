@@ -14,7 +14,7 @@ window.LG_FORMAL_ASSESSMENTS = {
           "The little brown dog chased the ball."
         ],
         "answer": 2,
-        "explanation": "The second group expresses a complete thought. The first only names an object; the third begins with Because and leaves the reader waiting for the main clause."
+        "explanation": "The little brown dog chased the ball expresses a complete thought and can stand independently. The little brown dog only names an object; Because the little brown dog chased the ball is a dependent clause that leaves the reader waiting for a main clause."
       },
       {
         "id": "w01-q02",
@@ -3982,7 +3982,7 @@ window.LG_FORMAL_ASSESSMENTS = {
           "Recycling helps reduce waste by reusing materials."
         ],
         "answer": 2,
-        "explanation": "The first choice keeps the central idea and removes individual examples and personal opinion."
+        "explanation": "Recycling helps reduce waste by reusing materials captures the central idea. Glass can break when it falls is one detail, and I like sorting bottles at home is a personal opinion."
       },
       {
         "id": "w36-q05",
@@ -6900,7 +6900,7 @@ window.LG_FORMAL_ASSESSMENTS = {
           "Regular exercise supports health in several ways."
         ],
         "answer": 2,
-        "explanation": "The first choice captures the paragraph's central idea without adding a personal opinion or reducing it to one detail."
+        "explanation": "Regular exercise supports health in several ways captures the central idea. The sentence about muscles is only one detail, and the statement about enjoying running is a personal opinion."
       },
       {
         "id": "t13-q06",
