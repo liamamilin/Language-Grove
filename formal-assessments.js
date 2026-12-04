@@ -1399,7 +1399,7 @@ window.LG_FORMAL_ASSESSMENTS = {
         "unitId": "complements-diagramming",
         "lessonIndex": 5,
         "format": "diagramming",
-        "prompt": "Map the Subject, Predicate, Preposition, and Object of the Preposition.",
+        "prompt": "Map the Subject, Simple Verb, Preposition, and Object of the Preposition.",
         "diagram": {
           "sentence": "The cat slept under the table.",
           "slots": [
@@ -1409,7 +1409,7 @@ window.LG_FORMAL_ASSESSMENTS = {
             },
             {
               "key": "predicate",
-              "label": "Predicate"
+              "label": "Simple Verb"
             },
             {
               "key": "preposition",
@@ -1427,7 +1427,7 @@ window.LG_FORMAL_ASSESSMENTS = {
           "preposition": "under",
           "objectOfPreposition": "the table"
         },
-        "explanation": "The cat is the Subject; slept is the Predicate; under introduces the Prepositional Phrase; the table is the Object of the Preposition."
+        "explanation": "The cat is the Subject; slept is the Simple Verb, the core of the Predicate. The complete Predicate is slept under the table. Under is the Preposition; the table (or the old table) is its Object."
       },
       {
         "id": "w12-q08",
@@ -4044,7 +4044,7 @@ window.LG_FORMAL_ASSESSMENTS = {
         "explanation": "Identify the main idea first. Then choose only the details that are important for understanding it."
       }
     ],
-    "weekly-37":     [
+    "weekly-37": [
       {
         "id": "w37-q01",
         "unitId": "paragraphs",
@@ -5141,7 +5141,7 @@ window.LG_FORMAL_ASSESSMENTS = {
         "unitId": "complements-diagramming",
         "lessonIndex": 5,
         "format": "diagramming",
-        "prompt": "Map the Subject, Predicate, Preposition, and Object of the Preposition.",
+        "prompt": "Map the Subject, Simple Verb, Preposition, and Object of the Preposition.",
         "diagram": {
           "sentence": "The cat slept under the old table.",
           "slots": [
@@ -5151,7 +5151,7 @@ window.LG_FORMAL_ASSESSMENTS = {
             },
             {
               "key": "predicate",
-              "label": "Predicate"
+              "label": "Simple Verb"
             },
             {
               "key": "preposition",
@@ -5169,7 +5169,7 @@ window.LG_FORMAL_ASSESSMENTS = {
           "preposition": "under",
           "objectOfPreposition": "the old table"
         },
-        "explanation": "The cat is the Subject; slept is the Predicate; under introduces the phrase; the old table is its Object."
+        "explanation": "The cat is the Subject; slept is the Simple Verb, the core of the Predicate. The complete Predicate is slept under the table. Under is the Preposition; the table (or the old table) is its Object."
       },
       {
         "id": "t04-q14",
@@ -7027,7 +7027,7 @@ window.LG_FORMAL_ASSESSMENTS = {
         "explanation": "The summary combines the central benefits in one sentence and removes the note-by-note repetition."
       }
     ],
-    "test-14":     [
+    "test-14": [
       {
         "id": "t14-q01",
         "unitId": "paragraphs",
