@@ -108,7 +108,7 @@ window.LG_COURSE = {
         {
           "title": "中心词与完整部分不是一回事",
           "question": "为什么 The three excited children from our street 是完整主语，而 children 只是主语中心词？",
-          "explanation": "一个句子部分可以由多个词组成。Simple Subject 是主语中最核心的名词或代词；Complete Subject 包含这个中心词以及所有修饰、限定它的词。Simple Verb 是谓语中的动词核心；Complete Predicate 则包含动词以及关于主语的其他说明。",
+          "explanation": "一个句子部分可以由多个词组成。Simple Subject 是主语中最核心的名词或代词；Complete Subject 包含这个中心词以及所有修饰、限定它的词。Simple Verb 指谓语中的动词核心；如果句子里有 Helping Verb，要把 Main Verb、Helping Verb 和完整 Verb Phrase 区分开。例如 The pilot has landed the plane. 中，landed 是 Main Verb，has 是 Helping Verb，has landed 是完整 Verb Phrase，has landed the plane 才是 Complete Predicate。不要把主要动词、整个动词短语和完整谓语混为一谈。",
           "examples": [
             {
               "label": "Complete Subject",
@@ -129,6 +129,11 @@ window.LG_COURSE = {
               "label": "Complete Predicate",
               "text": "built a treehouse in the backyard.",
               "note": "完整谓语。"
+            },
+            {
+              "label": "Main Verb · Helping Verb · Verb Phrase",
+              "text": "The pilot has landed the plane.",
+              "note": "landed 是 Main Verb；has 是 Helping Verb；has landed 是 Verb Phrase；has landed the plane 是 Complete Predicate。"
             }
           ],
           "misconception": "不要把主语中心词误当成完整主语，也不要把动词核心误当成完整谓语。",
@@ -873,7 +878,7 @@ window.LG_COURSE = {
         {
           "title": "把句子里的角色放回同一张结构图",
           "question": "Maya sent her cousin a postcard after lunch. 怎样同时区分主语、动词、两个宾语和介词宾语？",
-          "explanation": "综合分析时不要从名词开始猜它是什么成分，而要按结构一步步定位。第一步，找到主要动词，确认句子表达的动作或连接关系；第二步，问“谁做了这件事”，找 Subject；第三步，如果是及物动作，问“做了什么/谁”，找 Direct Object；第四步，如果还有接收者，问“给谁/为谁”，找 Indirect Object；第五步，圈出介词短语，分别找 Preposition 和 Object of Preposition。最后再检查：这个名词的身份是由它所在的结构决定的，不是由它表示人还是物决定的。",
+          "explanation": "综合分析时不要从名词开始猜它是什么成分，而要按结构一步步定位。第一步，找到主要动词，确认句子表达的动作或连接关系；第二步，问“谁做了这件事”，找 Subject；第三步，如果是及物动作，问“做了什么/谁”，找 Direct Object；第四步，如果还有接收者，问“给谁/为谁”，找 Indirect Object；第五步，圈出介词短语，分别找 Preposition 和 Object of Preposition。完成角色识别后，还可以把常见结构概括成 Sentence Patterns（句型模式）：S–V（The baby slept.）、S–V–DO（Mia opened the window.）、S–V–IO–DO（Mia sent her cousin a postcard.）、S–LV–PN（My aunt is a pilot.）、S–LV–PA（The soup smells delicious.）。这些缩写是结构速记，不代替实际分析；介词短语中的 Object of Preposition 仍属于介词短语内部，不能误判为 Direct Object。最后再检查：一个名词的身份由它所在的结构决定，不是由它表示人还是物决定的。",
           "roleMap": [
             {
               "role": "Subject",
@@ -926,6 +931,31 @@ window.LG_COURSE = {
               "label": "Step 5 · 换一种结构再判断",
               "text": "Maya sent a postcard to her cousin.",
               "note": "现在 her cousin 由介词 to 引出，因此它是 Object of Preposition，不再是 Indirect Object。"
+            },
+            {
+              "label": "Pattern · Subject + Verb",
+              "text": "The baby slept.",
+              "note": "S–V：Subject = The baby；Verb = slept。没有 Direct Object。"
+            },
+            {
+              "label": "Pattern · Subject + Verb + Direct Object",
+              "text": "Mia opened the window.",
+              "note": "S–V–DO：opened 是 Verb；the window 是 Direct Object。"
+            },
+            {
+              "label": "Pattern · Subject + Linking Verb + Predicate Nominative",
+              "text": "My aunt is a pilot.",
+              "note": "S–LV–PN：is 连接主语 My aunt 与重新命名主语的 a pilot。"
+            },
+            {
+              "label": "Pattern · Subject + Linking Verb + Predicate Adjective",
+              "text": "The soup smells delicious.",
+              "note": "S–LV–PA：smells 连接主语 The soup 与描述它的 delicious。"
+            },
+            {
+              "label": "Pattern · Subject + Verb + Indirect Object + Direct Object",
+              "text": "Maya sent her cousin a postcard.",
+              "note": "S–V–IO–DO：her cousin 是接收者；a postcard 是被发送的东西。"
             }
           ],
           "misconception": "同一个名词不能只凭词义决定语法身份。her cousin 在 Maya sent her cousin a postcard 中是 Indirect Object；在 Maya sent a postcard to her cousin 中则是 Object of Preposition。先找它与动词、介词之间的结构关系，再命名成分。",
