@@ -1859,30 +1859,45 @@ window.LG_COURSE = {
         {
           "title": "一个还是多个？名词怎样表示数量？",
           "question": "为什么 one child 变成 two children，而不是 two childs？",
-          "explanation": "Noun Number（名词数）区分 Singular（单数）与 Plural（复数）。许多可数名词在复数形式后加 -s 或 -es；以辅音字母 + y 结尾的名词通常把 y 变为 i 再加 -es；部分以 f / fe 结尾的名词会变化；还有一些名词属于 Irregular Plurals（不规则复数），需要单独记忆。拼写规则是模式，不是保证没有例外的公式。",
+          "explanation": "Noun Number（名词数）先回答一个问题：你说的是一个，还是多个？许多可数名词直接加 -s；以 s、x、z、ch、sh 结尾的名词通常加 -es；辅音字母 + y 结尾通常把 y 变 i 再加 -es，而元音字母 + y 结尾通常直接加 -s。部分以 f / fe 结尾的名词会变成 -ves；部分以 o 结尾的名词加 -es，也有一些只加 -s。不规则复数则需要单独记忆。先观察词尾，再选择常见模式；遇到例外时查词典，不要把规则当成没有例外的公式。不可数名词也不能随意加复数词尾。",
           "examples": [
             {
               "label": "通常加 -s",
               "text": "book → books",
-              "note": "最常见的复数变化。"
+              "note": "多数可数名词直接加 -s。"
             },
             {
               "label": "加 -es",
               "text": "box → boxes",
-              "note": "以 x 结尾，通常加 -es。"
+              "note": "以 x 结尾，通常加 -es；s、z、ch、sh 结尾也常见同一模式。"
             },
             {
-              "label": "辅音 + y",
-              "text": "city → cities",
-              "note": "y 变 i，再加 -es。"
+              "label": "辅音 + y / 元音 + y",
+              "text": "city → cities · toy → toys",
+              "note": "辅音字母 + y 通常变 y 为 i 再加 -es；元音字母 + y 通常直接加 -s。"
+            },
+            {
+              "label": "部分 f / fe 变 -ves",
+              "text": "leaf → leaves · knife → knives",
+              "note": "这是一种常见模式，但不是所有 f / fe 结尾的名词都会这样变化。"
+            },
+            {
+              "label": "f / fe 的例外",
+              "text": "roof → roofs",
+              "note": "roof 直接加 -s，不写成 rooves。遇到不确定的词要查词典。"
+            },
+            {
+              "label": "部分 -o 结尾",
+              "text": "tomato → tomatoes · photo → photos",
+              "note": "有些 -o 结尾的名词加 -es，有些只加 -s，不能只凭最后一个字母判断。"
             },
             {
               "label": "不规则复数",
               "text": "child → children · mouse → mice",
-              "note": "不能简单加 -s，需要记忆标准形式。"
+              "note": "这些形式不能通过简单添加 -s 或 -es 得到，需要记忆标准形式。"
             }
           ],
-          "misconception": "不要把所有名词都套用 -s 规则。先看词尾，再识别常见不规则形式；不可数名词也不能随意加复数词尾。",
+          "misconception": "不要把某一条词尾规则套到所有名词：不是所有 f / fe 都变成 -ves，也不是所有 -o 都加 -es。roof → roofs、photo → photos 就是常见提醒。先判断名词是否可数，再检查词尾模式；不确定时查词典。",
           "toy": {
             "title": "名词数量变形机",
             "instruction": "把 child 放进复数转换器，选择标准形式。",
@@ -2042,7 +2057,7 @@ window.LG_COURSE = {
         {
           "title": "代词要指向谁？先行词必须清楚",
           "question": "When Anna spoke to Maria, she smiled. 这里的 she 可能指谁？",
-          "explanation": "Antecedent（先行词）是代词所指向的名词或名词短语。代词应当在数、人称和意义上与先行词保持一致，而且指向要清楚。如果一句话中有两个可能的先行词，读者就可能不知道代词指谁。Interrogative Pronouns（疑问代词）用来提出问题，如 who、whom、whose、which、what；Demonstrative Pronouns（指示代词）用 this、that、these、those 指示人或事物。",
+          "explanation": "代词可以减少重复，但前提是读者知道它指向谁或什么。Antecedent（先行词）是代词所代替或指向的名词或名词短语；代词通常要在数、人称上与先行词一致，而且指向必须清楚。除了常见的人称代词，本课还认识三组形式：Interrogative Pronouns（疑问代词）who、whom、whose、which、what 用来提问；Demonstrative Pronouns（指示代词）this、that、these、those 用来指出对象；Compound Pronouns（复合代词）由人称代词与 -self / -selves 组合而成，如 myself、yourself、himself、herself、itself、ourselves、yourselves、themselves。复合代词可以表示动作回到主语本人（Mia taught herself），也可以强调主语本人（Mia herself baked the cake）。",
           "examples": [
             {
               "label": "清楚的先行词",
@@ -2063,9 +2078,29 @@ window.LG_COURSE = {
               "label": "Demonstrative Pronoun",
               "text": "Those are my shoes.",
               "note": "Those 指向特定的鞋子。"
+            },
+            {
+              "label": "Interrogative Pronoun",
+              "text": "Whom did you invite?",
+              "note": "whom 用来询问动作的对象；who 常用来询问主语或执行动作的人。"
+            },
+            {
+              "label": "Demonstrative Pronoun",
+              "text": "These are my shoes.",
+              "note": "These 指向一组具体的鞋子，代替名词短语。"
+            },
+            {
+              "label": "Compound Pronoun · Reflexive",
+              "text": "Mia taught herself to swim.",
+              "note": "herself 指回主语 Mia；教与学习的对象是同一个人。"
+            },
+            {
+              "label": "Compound Pronoun · Emphatic",
+              "text": "The principal herself greeted us.",
+              "note": "herself 强调 principal 本人；去掉 herself，句子的主干仍然完整。"
             }
           ],
-          "misconception": "代词与先行词一致，不等于读者一定能知道它指谁。除了数和人称，还要检查句子是否存在多个可能的先行词。",
+          "misconception": "代词与先行词在人称、数上保持一致，不代表指向一定清楚；When Anna spoke to Maria, she smiled. 中 she 仍可能指 Anna 或 Maria。复合代词也不能当作 I / me 的高级替代词：应说 Mia and I went home，而不是 Mia and myself went home。只有当代词回指主语本人或用于强调时，才使用 -self / -selves 形式。",
           "practice": {
             "prompt": "The players packed their bags. 代词 their 指向什么？",
             "options": [
