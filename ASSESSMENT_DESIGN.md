@@ -96,7 +96,6 @@ The automated validator checks:
 Not yet implemented:
 
 - Larger question pools and calibrated equivalent forms.
-- Larger question pools and calibrated equivalent forms.
 - Randomized but reproducible assessment forms.
 - Comprehensive cross-path tests and explicit coverage weighting.
 - Freehand sentence-diagram drawing and automated semantic grading of long-form writing. The current writing rubric is an explicit learner self-assessment, not an AI or teacher judgment; diagramming uses structured answer fields, while short-answer and editing checks use constrained accepted-answer sets.
