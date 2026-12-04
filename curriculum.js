@@ -1509,7 +1509,7 @@ window.LG_COURSE = {
         {
           "title": "一个动词的四个主要形式",
           "question": "为什么 write、writing、wrote、written 都属于同一个动词，却不能随意放进同一个位置？",
-          "explanation": "英语动词通常需要掌握四个 Principal Parts（主要形式）：Present / Base Form（现在式形式/原形）、Present Participle（现在分词，常以 -ing 结尾）、Past（过去式）、Past Participle（过去分词）。例如 write / writing / wrote / written。要特别注意：Present Participle 这个名称不表示它单独就是现在时态；writing 只是动词形式，必须与助动词组合才能构成进行时态。She is writing. 是现在进行时；She was writing. 是过去进行时。规则动词的过去式和过去分词通常相同，例如 walk / walking / walked / walked；不规则动词则可能不同。助动词会决定后面需要哪一种形式。",
+          "explanation": "英语动词通常需要掌握四个 Principal Parts（主要形式）：Present Principal Part / Base Form（第一主要形式/动词原形）、Present Participle（现在分词，常以 -ing 结尾）、Past（过去式）、Past Participle（过去分词）。例如 write / writing / wrote / written。这里的第一项通常用字典里的原形表示，但不要把 Base Form 和所有一般现在时形式混为一谈：I write every day. 中用原形 write；She writes every day. 中第三人称单数要加 -s。还要特别注意：Present Participle 这个名称不表示它单独就是现在时态；writing 只是动词形式，必须与助动词组合才能构成进行时态。She is writing. 是现在进行时；She was writing. 是过去进行时。规则动词的过去式和过去分词通常相同，例如 walk / walking / walked / walked；不规则动词则可能不同。助动词会决定后面需要哪一种形式。",
           "examples": [
             {
               "label": "Regular Verb",
@@ -1535,9 +1535,14 @@ window.LG_COURSE = {
               "label": "形式与结构搭配",
               "text": "She wrote a letter. / She has written a letter.",
               "note": "第一句用 Past；第二句 has 后面用 Past Participle。"
+            },
+            {
+              "label": "Base Form and Present Tense",
+              "text": "I write every day. / She writes every day.",
+              "note": "write 是动词原形；一般现在时中，主语为 he / she / it 等第三人称单数时，通常要写 writes。"
             }
           ],
-          "misconception": "Present Participle 不等于 Present Tense。writing、running 等 -ing 形式本身不说明动作发生在现在；She was writing 仍然是过去进行时。Past 和 Past Participle 也不是同一个概念：go / went / gone。",
+          "misconception": "Present Principal Part 常用动词原形表示，但它不等于一般现在时的所有形式：I write，She writes。Present Participle 也不等于 Present Tense：writing 本身不说明动作发生在现在；She was writing 仍然是过去进行时。Past 和 Past Participle 也不是同一个概念：go / went / gone。",
           "practice": {
             "prompt": "选择 write 的 Past Participle。",
             "options": [
@@ -3815,7 +3820,7 @@ window.LG_COURSE = {
               "这是时间信息，不是句子明确指出的结果。"
             ],
             "transfer": "A strong wind blew, and several branches fell. 仅凭这句话，能确定风导致树枝掉落吗？",
-            "transferAnswer": "可以作出有依据的因果推断：强风很可能导致树枝掉落；但若要求严格证明，还需要更多线索，例如树枝折断的描述。"
+            "transferAnswer": "不能确定。强风是树枝掉落的一个合理原因，所以可以作出“风可能导致树枝掉落”的推断；但这句话只把两件事并列呈现，没有明确证明因果关系。若要更有把握，还需要额外线索，例如树枝被风吹断的描述。"
           }
         },
         {
