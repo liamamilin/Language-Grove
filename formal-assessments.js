@@ -5209,7 +5209,7 @@ window.LG_FORMAL_ASSESSMENTS = {
           "preposition": "beside",
           "objectOfPreposition": "the door"
         },
-        "explanation": "The students is the Subject; placed is the Verb; the boxes receive the action and are the Direct Object; beside is the Preposition; the door is its Object."
+        "explanation": "The Subject is The students; placed is the Verb; the boxes receive the action and are the Direct Object; beside is the Preposition; the door is its Object."
       },
       {
         "id": "t04-q15",
