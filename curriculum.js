@@ -1121,25 +1121,45 @@ window.LG_COURSE = {
         {
           "title": "动词：句子怎样表达动作、状态和时间？",
           "question": "为什么 is、runs、has finished 都可能是 Verb？",
-          "explanation": "Verb（动词）是句子谓语的核心。它可以表达动作，也可以表达存在或状态；有时还需要 Helping Verb（助动词）与主要动词一起构成 Verb Phrase。Action Verb 表示动作，State-of-being / Linking Verb 表示存在、状态或连接关系。动词的时态和形式会在后续路径中系统学习。",
+          "explanation": "Verb（动词）是句子谓语的核心。Grade 5 需要认识四种常见动词工作：Action Verb 表示身体或心理动作；State-of-being Verb 用 be 的形式表示存在或状态，常见形式是 am、is、are、was、were、be、being、been；Linking Verb 把主语与身份或性质连接起来；Helping Verb 与 Main Verb 一起构成 Verb Phrase。它们不是完全互斥的标签：be 形式表达状态时，也常在句中承担 linking function；当它帮助另一个主要动词时，则承担 helping function。动词的时态和形式会在后续路径中系统学习。",
           "examples": [
             {
-              "label": "Action Verb",
+              "label": "Action Verb · Physical Action",
               "text": "The horse runs.",
-              "note": "runs 表示动作。"
+              "note": "runs 表示身体动作。"
+            },
+            {
+              "label": "Action Verb · Mental Action",
+              "text": "The student remembers the answer.",
+              "note": "remembers 表示心理活动；Action Verb 不只表示看得见的身体动作。"
+            },
+            {
+              "label": "State-of-being Verb",
+              "text": "The horse is calm.",
+              "note": "is 是 be 的一种形式，表达主语的状态；在这个句子里，它也把主语与形容词 calm 连接起来。"
             },
             {
               "label": "Linking Verb",
-              "text": "The horse is calm.",
-              "note": "is 连接主语与描述状态的形容词。"
+              "text": "The horse became calm.",
+              "note": "became 不是 be 的形式，但它把主语 The horse 与描述状态的 calm 连接起来。"
             },
             {
               "label": "Helping + Main Verb",
               "text": "The horse has finished its meal.",
-              "note": "has 帮助主要动词 finished 构成动词短语。"
+              "note": "has 帮助主要动词 finished 构成 Verb Phrase。"
+            },
+            {
+              "label": "One Form, Different Work",
+              "text": "The soup smells fresh. / The cook smelled the soup.",
+              "note": "第一句 smells 连接主语与性质，是 Linking Verb；第二句 smelled 表示闻这个动作，是 Action Verb。"
+            },
+            {
+              "label": "State-of-being Verb Forms",
+              "text": "am · is · are · was · were · be · being · been",
+              "note": "这八个 be 形式要熟悉；具体句子中再判断它是在表达状态、连接主语补足信息，还是帮助另一个主要动词。"
             }
           ],
-          "misconception": "动词不只表示可见动作。is、are、was 等也可以承担谓语核心；has、will、can 等还可能作为助动词。",
+          "misconception": "动词不只表示可见动作。be 的八种形式表达存在或状态；它们也可能连接主语与补足信息，或帮助另一个主要动词。其他 linking verbs（如 become、seem、look、feel、smell、taste）也可能连接主语与描述；其中一些词在其他句子里还可以表示动作。判断时要看它在当前句子里的工作。",
           "practice": {
             "prompt": "在 The birds have returned. 中，哪个词组共同构成 Verb Phrase？",
             "options": [
@@ -1408,7 +1428,7 @@ window.LG_COURSE = {
         {
           "title": "动词表达动作、连接状态，还是帮助另一个动词？",
           "question": "is 在 The child is tired. 和 The child is running. 中，为什么承担不同工作？",
-          "explanation": "Verb 不只是一种“动作词”。Action Verb 表示动作；Linking Verb 把主语与身份、性质或状态连接起来；Helping Verb 则与主要动词一起构成 Verb Phrase。判断时要看动词在当前句子里的关系，而不是死记某个词永远属于哪一类。be 动词尤其典型：后面接形容词时可能是 Linking Verb，接 -ing 主要动词时可能是 Helping Verb。",
+          "explanation": "Verb 不只是一种“动作词”。Action Verb 表示身体或心理动作；State-of-being Verb 使用 be 的形式表达存在或状态；Linking Verb 把主语与身份或性质连接起来；Helping Verb 则与 Main Verb 一起构成 Verb Phrase。要注意，这些标签描述的是不同方面：be 的形式可以表达状态，并在句中连接主语与补足信息；当它帮助另一个主要动词时，又承担 Helping Verb 的工作。其他常见 Linking Verbs 包括 become、seem、look、feel、smell、taste 等，但这些词有时也能表示动作。判断时要看它在当前句子里的关系，而不是死记某个词永远属于哪一类。",
           "examples": [
             {
               "label": "Action Verb",
@@ -1416,17 +1436,27 @@ window.LG_COURSE = {
               "note": "runs 表示孩子做出的动作。"
             },
             {
-              "label": "Linking Verb",
+              "label": "State-of-being Form Used as a Linking Verb",
               "text": "The child is tired.",
-              "note": "is 把主语 The child 与状态 tired 连接起来。"
+              "note": "is 是 be 的状态形式，并连接主语 The child 与描述状态的 tired。"
+            },
+            {
+              "label": "Non-be Linking Verb",
+              "text": "The child became tired.",
+              "note": "became 把主语 The child 与状态 tired 连接起来。"
             },
             {
               "label": "Helping Verb + Main Verb",
               "text": "The child is running.",
               "note": "is 帮助主要动词 running 构成 Verb Phrase。"
+            },
+            {
+              "label": "Same Verb · Linking or Action",
+              "text": "The soup smells fresh. / The cook smelled the soup.",
+              "note": "第一句 smells 描述 soup，是 Linking Verb；第二句 smelled 表示闻的动作，是 Action Verb。"
             }
           ],
-          "misconception": "不能把 is 一律判成 Linking Verb，也不能把它一律判成 Helping Verb。要看它后面连接的是主语补足信息，还是另一个主要动词。",
+          "misconception": "不要把四种动词工作当成互不重叠的单词清单。be 的形式可能表达状态并连接主语，也可能帮助另一个主要动词；同一个感官动词也可能在一个句子里作 Linking Verb，在另一个句子里作 Action Verb。先找出句子里的主语、动词及其后面的成分，再判断动词承担的工作。",
           "practice": {
             "prompt": "在 The leaves became yellow. 中，became 是哪一种动词？",
             "options": [
@@ -1794,32 +1824,32 @@ window.LG_COURSE = {
             {
               "label": "eat",
               "text": "eat · eating · ate · eaten",
-              "note": "区分过去式 ate 与过去分词 eaten。"
+              "note": "区分过去式 ate 与过去分词 eaten；et 和 aten 是非标准形式，标准书面英语使用 ate / eaten。"
             },
             {
               "label": "grow",
               "text": "grow · growing · grew · grown",
-              "note": "过去式是 grew，过去分词是 grown。"
+              "note": "过去式是 grew，过去分词是 grown；growed 不是标准书面形式。"
             },
             {
               "label": "Regular Forms That Are Often Misspelled",
               "text": "climb · climbing · climbed · climbed\n\ndrown · drowning · drowned · drowned\n\nattack · attacking · attacked · attacked",
-              "note": "这些是规则动词形式。标准写法是 climbed、drowned、attacked；不要写成 clumb、drownded、attackted。"
+              "note": "这些是规则动词形式：climb → climbed、drown → drowned、attack → attacked；过去式与过去分词的拼写相同。clumb 和 drownded 不是标准书面形式。"
             },
             {
               "label": "steal",
               "text": "steal · stealing · stole · stolen",
-              "note": "过去式 stole 与过去分词 stolen 不同。"
+              "note": "过去式 stole 与过去分词 stolen 不同；stold 和 stoled 不是标准书面形式。"
             },
             {
               "label": "throw",
               "text": "throw · throwing · threw · thrown",
-              "note": "过去式 threw 与过去分词 thrown 不同。"
+              "note": "过去式 threw 与过去分词 thrown 不同；throwed 不是标准书面形式。"
             },
             {
               "label": "think",
               "text": "think · thinking · thought · thought",
-              "note": "Past 和 Past Participle 都是 thought。"
+              "note": "Past 和 Past Participle 都是 thought；thunk 不是标准书面形式。"
             },
             {
               "label": "语体差异",
@@ -2255,7 +2285,7 @@ window.LG_COURSE = {
         {
           "title": "比较级和最高级：怎样比较两个或多个对象？",
           "question": "为什么 tall、taller、tallest 表达的比较范围不同？",
-          "explanation": "Degrees of Comparison（比较等级）通常分为 Positive（原级）、Comparative（比较级）和 Superlative（最高级）。原级描述性质本身；比较级通常用于比较两个对象；最高级通常用于在三个或更多对象中指出程度最突出的一个。短形容词常加 -er / -est；较长形容词常用 more / most。还要观察拼写变化：以辅音字母 + y 结尾时，通常把 y 变 i 再加 -er / -est（happy → happier → happiest）；以不发音 e 结尾时通常加 -r / -st（large → larger → largest）；部分重读闭音节词要双写末尾辅音（big → bigger → biggest）。部分常用词是不规则变化，需要记忆。",
+          "explanation": "Degrees of Comparison（比较等级）通常分为 Positive（原级）、Comparative（比较级）和 Superlative（最高级）。原级描述性质本身；比较级通常用于比较两个对象；最高级通常用于在三个或更多对象中指出程度最突出的一个。短形容词常加 -er / -est；许多较长形容词用 more / most。双音节形容词不能只按长度机械判断：以辅音字母 + y 结尾的词常把 y 变 i 再加 -er / -est（happy → happier → happiest）；以 -le 结尾的一些词也常用词尾变化（simple → simpler → simplest）；另一些双音节词通常用 more / most（careful → more careful → most careful）。还要观察拼写变化：以不发音 e 结尾时通常加 -r / -st（large → larger → largest）；部分重读闭音节词要双写末尾辅音（big → bigger → biggest）。有些词存在不同用法或固定搭配，遇到不确定的形式要查词典。部分常用词是不规则变化，需要记忆。",
           "examples": [
             {
               "label": "Positive",
@@ -2288,6 +2318,16 @@ window.LG_COURSE = {
               "note": "部分重读闭音节词双写末尾辅音，再加 -er / -est。"
             },
             {
+              "label": "Two-syllable adjective · suffix form",
+              "text": "simple → simpler → simplest",
+              "note": "部分双音节形容词，尤其以 -le 结尾的词，可以使用 -er / -est。"
+            },
+            {
+              "label": "Two-syllable adjective · more / most",
+              "text": "careful → more careful → most careful",
+              "note": "另一些双音节形容词通常使用 more / most；不能只按音节数作机械判断。"
+            },
+            {
               "label": "Irregular",
               "text": "good → better → best",
               "note": "不能写成 gooder / goodest。"
@@ -2303,7 +2343,7 @@ window.LG_COURSE = {
               "note": "表示数量少时使用 less / least；不要机械添加 -er / -est。"
             }
           ],
-          "misconception": "不要把比较级和最高级混用。比较对象数量与句子里的 than、the 等线索可以帮助判断。 good / bad 等常用形容词有不规则比较形式，需要单独记忆。",
+          "misconception": "不要把比较级和最高级混用，也不要重复叠加两种比较形式：more taller、most tallest 都不符合标准用法。比较对象数量与句子里的 than、the 等线索可以帮助判断。good / bad 等常用形容词有不规则比较形式，需要单独记忆。",
           "practice": {
             "prompt": "选择 good 的最高级。",
             "options": [
