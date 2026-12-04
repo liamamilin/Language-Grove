@@ -3613,7 +3613,7 @@ window.LG_FORMAL_ASSESSMENTS = {
         "unitId": "mechanics",
         "lessonIndex": 6,
         "format": "multiple_choice",
-        "prompt": "Complete the sentence with the correct word: “The dog wagged ___ tail.”",
+        "prompt": "Complete the sentence with the correct word: “The school changed ___ schedule.”",
         "options": [
           "it's",
           "its",
@@ -3669,9 +3669,9 @@ window.LG_FORMAL_ASSESSMENTS = {
         "unitId": "mechanics",
         "lessonIndex": 6,
         "format": "editing",
-        "prompt": "Correct the apostrophe error: “The dog wagged it's tail.”",
+        "prompt": "Correct the apostrophe error: “The cat cleaned it's paws.”",
         "acceptedAnswers": [
-          "The dog wagged its tail."
+          "The cat cleaned its paws."
         ],
         "placeholder": "Rewrite the complete sentence",
         "explanation": "Its is the possessive form. It's means it is or it has."
@@ -3681,12 +3681,12 @@ window.LG_FORMAL_ASSESSMENTS = {
         "unitId": "mechanics",
         "lessonIndex": 6,
         "format": "editing",
-        "prompt": "Correct the possessive form: “The girls uniforms were blue.”",
+        "prompt": "Correct the possessive form: “The players helmets were on the bench.”",
         "acceptedAnswers": [
-          "The girls' uniforms were blue."
+          "The players' helmets were on the bench."
         ],
         "placeholder": "Rewrite the complete sentence",
-        "explanation": "The uniforms belong to several girls. For a regular plural noun ending in s, place the apostrophe after the s."
+        "explanation": "The helmets belong to several players. For a regular plural noun ending in s, place the apostrophe after the s."
       },
       {
         "id": "w33-q07",
@@ -5953,12 +5953,12 @@ window.LG_FORMAL_ASSESSMENTS = {
         "format": "multiple_choice",
         "prompt": "Which sentence follows the capitalization rules?",
         "options": [
-          "We will visit emma in July.",
-          "We will visit Emma in July.",
-          "We will visit Emma in july."
+          "my cousin and I arrived in seattle on Monday.",
+          "My cousin and I arrived in Seattle on Monday.",
+          "My cousin and i arrived in Seattle on monday."
         ],
         "answer": 1,
-        "explanation": "Emma is a proper name and July is the name of a month, so both are capitalized."
+        "explanation": "Capitalize the first word of the sentence, the proper name Seattle, and the pronoun I. Monday is also capitalized as a day of the week."
       },
       {
         "id": "t11-q02",
@@ -5967,9 +5967,9 @@ window.LG_FORMAL_ASSESSMENTS = {
         "format": "multiple_choice",
         "prompt": "Which title is capitalized correctly?",
         "options": [
-          "A walk in the Woods",
-          "A Walk in the Woods",
-          "A Walk In The Woods"
+          "A wrinkle in time",
+          "A Wrinkle in Time",
+          "A Wrinkle In Time"
         ],
         "answer": 1,
         "explanation": "Capitalize the first word and important words. The short preposition in remains lowercase."
@@ -6096,9 +6096,9 @@ window.LG_FORMAL_ASSESSMENTS = {
         "unitId": "mechanics",
         "lessonIndex": 2,
         "format": "editing",
-        "prompt": "Correct the title capitalization: “a walk in the woods is my favorite book.”",
+        "prompt": "Correct the title capitalization: “the wind in the willows is my favorite book.”",
         "acceptedAnswers": [
-          "A Walk in the Woods is my favorite book."
+          "The Wind in the Willows is my favorite book."
         ],
         "placeholder": "Rewrite the complete sentence",
         "explanation": "Capitalize the first word and important words in the title; keep the short preposition in lowercase."
