@@ -278,7 +278,13 @@ window.LG_SCOPE_COVERAGE = {
           0
         ]
       ],
-      "questions": [],
+      "questions": [
+        "w34-q02",
+        "w34-q05",
+        "t12-q08",
+        "t12-q13",
+        "t12-q14"
+      ],
       "status": "mapped_pending_review"
     },
     {
@@ -1152,7 +1158,13 @@ window.LG_SCOPE_COVERAGE = {
         "w33-q03",
         "w33-q05",
         "w33-q06",
-        "w33-q07"
+        "w33-q07",
+        "t12-q01",
+        "t12-q02",
+        "t12-q06",
+        "t12-q07",
+        "t12-q11",
+        "t12-q12"
       ],
       "status": "mapped_pending_review"
     },
@@ -1172,7 +1184,9 @@ window.LG_SCOPE_COVERAGE = {
       ],
       "questions": [
         "w33-q04",
-        "w33-q08"
+        "w33-q08",
+        "t12-q05",
+        "t12-q15"
       ],
       "status": "mapped_pending_review"
     },
@@ -1191,7 +1205,14 @@ window.LG_SCOPE_COVERAGE = {
         ]
       ],
       "questions": [
-        "u05-q05"
+        "u05-q05",
+        "w34-q01",
+        "w34-q02",
+        "w34-q05",
+        "t12-q03",
+        "t12-q08",
+        "t12-q13",
+        "t12-q14"
       ],
       "status": "mapped_pending_review"
     },
@@ -1210,7 +1231,15 @@ window.LG_SCOPE_COVERAGE = {
         ]
       ],
       "questions": [
-        "u09-q03"
+        "u09-q03",
+        "w34-q03",
+        "w34-q04",
+        "w34-q06",
+        "w34-q07",
+        "w34-q08",
+        "t12-q04",
+        "t12-q09",
+        "t12-q10"
       ],
       "status": "mapped_pending_review"
     },
@@ -1230,7 +1259,22 @@ window.LG_SCOPE_COVERAGE = {
       ],
       "questions": [
         "u09-q01",
-        "u09-q02"
+        "u09-q02",
+        "w35-q01",
+        "w35-q02",
+        "w35-q03",
+        "w35-q04",
+        "w35-q05",
+        "w35-q06",
+        "w35-q07",
+        "w35-q08",
+        "t13-q01",
+        "t13-q02",
+        "t13-q03",
+        "t13-q06",
+        "t13-q07",
+        "t13-q11",
+        "t13-q12"
       ],
       "status": "mapped_pending_review"
     },
@@ -1259,7 +1303,23 @@ window.LG_SCOPE_COVERAGE = {
       "questions": [
         "u10-q01",
         "u10-q02",
-        "u10-q03"
+        "u10-q03",
+        "w36-q01",
+        "w36-q02",
+        "w36-q03",
+        "w36-q04",
+        "w36-q05",
+        "w36-q06",
+        "w36-q07",
+        "w36-q08",
+        "t13-q04",
+        "t13-q05",
+        "t13-q08",
+        "t13-q09",
+        "t13-q10",
+        "t13-q13",
+        "t13-q14",
+        "t13-q15"
       ],
       "status": "mapped_pending_review"
     },
