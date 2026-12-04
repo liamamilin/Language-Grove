@@ -4040,11 +4040,11 @@ window.LG_FORMAL_ASSESSMENTS = {
           "the central idea",
           "central idea"
         ],
-        "placeholder": "Write both elements",
+        "placeholder": "Write the main idea",
         "explanation": "Identify the main idea first. Then choose only the details that are important for understanding it."
       }
     ],
-    "weekly-37":     [
+    "weekly-37": [
       {
         "id": "w37-q01",
         "unitId": "paragraphs",
@@ -6907,12 +6907,12 @@ window.LG_FORMAL_ASSESSMENTS = {
         "unitId": "diction",
         "lessonIndex": 3,
         "format": "short_answer",
-        "prompt": "In “Visitors may enter after 9 a.m.,” what does may express?",
+        "prompt": "A museum sign says, “Visitors may enter after 9 a.m.” In this notice, what does may express?",
         "acceptedAnswers": [
           "permission"
         ],
         "placeholder": "Write one word",
-        "explanation": "May indicates that visitors are allowed to enter after the stated time."
+        "explanation": "The museum sign states when visitors are allowed to enter. In this context, may expresses permission."
       },
       {
         "id": "t13-q07",
@@ -7027,7 +7027,7 @@ window.LG_FORMAL_ASSESSMENTS = {
         "explanation": "The summary combines the central benefits in one sentence and removes the note-by-note repetition."
       }
     ],
-    "test-14":     [
+    "test-14": [
       {
         "id": "t14-q01",
         "unitId": "paragraphs",
