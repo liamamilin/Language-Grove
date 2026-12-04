@@ -2663,7 +2663,7 @@ window.LG_COURSE = {
             {
               "label": "表示否定并列",
               "text": "She did not complain, nor did she leave.",
-              "note": "nor 连接两个否定相关的独立分句。"
+              "note": "nor 连接两个否定相关的独立分句；第二分句以 nor 开头时，常把助动词 did 放到主语 she 前（nor did she leave）。这是倒装语序，不是漏写或乱序。"
             }
           ],
           "misconception": "不是每个 and 或 but 都会制造 Compound Sentence。先检查连词两侧是不是各有完整的 Subject + Predicate。",
@@ -2687,7 +2687,7 @@ window.LG_COURSE = {
         {
           "title": "从属连词与关联连词：怎样表达依赖和成对关系？",
           "question": "Because it rained, we stayed inside. 为什么 because 和 and 不能互换？",
-          "explanation": "Subordinating Conjunction（从属连词）引出 Dependent Clause，建立原因、时间、条件、让步等关系，例如 because、when、if、although、before、after、while。从属分句有自己的主语和谓语，但不能像 Independent Clause 一样独立表达完整意思。若它放在句首，通常在从属分句结束后加逗号；放在主句后面时，通常不需要逗号。Because it rained. 不能在这里单独充当完整句子；要补上主句，例如 Because it rained, we stayed inside. Correlative Conjunctions（关联连词）成对使用，例如 either...or、neither...nor、both...and、not only...but also。成对结构要注意连接的单位保持平行，例如 both reading and writing、either tea or water。",
+          "explanation": "Subordinating Conjunction（从属连词）引出 Dependent Clause，建立原因、时间、条件、让步等关系，例如 because、when、if、although、before、after、while。从属分句有自己的主语和谓语，但不能像 Independent Clause 一样独立表达完整意思。判断同一个词的词类时，要看它后面接的结构：after lunch 中 after 后接名词短语，是 Preposition；after the movie ended 中 after 引出含有 Subject 和 Predicate 的 Dependent Clause，是 Subordinating Conjunction。若从属分句放在句首，通常在从属分句结束后加逗号；放在主句后面时，通常不需要逗号。Because it rained. 不能在这里单独充当完整句子；要补上主句，例如 Because it rained, we stayed inside. Correlative Conjunctions（关联连词）成对使用，例如 either...or、neither...nor、both...and、not only...but also。成对结构要注意连接的单位保持平行，例如 both reading and writing、either tea or water。",
           "examples": [
             {
               "label": "原因",
@@ -2698,6 +2698,11 @@ window.LG_COURSE = {
               "label": "时间",
               "text": "We left after the movie ended.",
               "note": "after 引出时间从句；放在主句后面时通常不加逗号。"
+            },
+            {
+              "label": "One Word · Preposition or Subordinating Conjunction",
+              "text": "We left after lunch. / We left after the movie ended.",
+              "note": "after lunch：after 后接名词短语 lunch，是 Preposition；after the movie ended：after 引出含有 Subject the movie 和 Predicate ended 的 Dependent Clause，是 Subordinating Conjunction。"
             },
             {
               "label": "条件",
