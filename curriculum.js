@@ -516,7 +516,7 @@ window.LG_COURSE = {
             "failure": "这仍然是句子追尾：要么缺少连接标记，要么只用逗号连接了两个完整句子。"
           },
           "question": "The rain stopped, we went outside. 为什么这句话仍然有问题？",
-          "explanation": "Run-on Sentence 不是“句子太长”，而是两个或多个 Independent Clauses 没有用正确方式连接。它和 Sentence Fragment 的问题正好相反：Fragment 缺少能够独立成立的完整分句；Run-on 则是有两个或更多独立分句，却没有正确处理它们之间的边界。常见两种：Fused Sentence（两个独立分句直接挨在一起，中间没有合适标点或连接词）；Comma Splice（只用逗号连接两个独立分句）。修复方法包括：拆成两个句子；用分号连接；或在逗号后加合适的并列连词。若使用 however、therefore 等连接副词，通常用分号结束前一分句，并在连接副词后加逗号。",
+          "explanation": "Run-on Sentence 不是“句子太长”，而是两个或多个 Independent Clauses 没有用正确方式连接。它和 Sentence Fragment 的问题正好相反：Fragment 缺少能够独立成立的完整分句；Run-on 则是有两个或更多独立分句，却没有正确处理它们之间的边界。常见两种：Fused Sentence（两个独立分句直接挨在一起，中间没有合适标点或连接词）；Comma Splice（只用逗号连接两个独立分句）。修复方法包括：拆成两个句子；用分号连接；在逗号后加合适的并列连词；也可以把其中一个意思改写成从属分句，用 when、because、although 等引导词建立依赖关系，并在句首从属分句结束后加逗号。若使用 however、therefore 等连接副词，通常用分号结束前一分句，并在连接副词后加逗号。",
           "examples": [
             {
               "label": "Fused Sentence",
@@ -527,6 +527,11 @@ window.LG_COURSE = {
               "label": "Comma Splice",
               "text": "The rain stopped, we went outside.",
               "note": "逗号不能单独承担连接两个独立分句的任务。"
+            },
+            {
+              "label": "用 Introductory Dependent Clause 修复",
+              "text": "原句：The bell rang the students left. → 修改：When the bell rang, the students left.",
+              "note": "When 引出 Dependent Clause；从属分句放在句首，结束后加逗号，再接 Independent Clause。"
             },
             {
               "label": "并列连词修复",
