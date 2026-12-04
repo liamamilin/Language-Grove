@@ -1002,6 +1002,11 @@ window.LG_COURSE = {
               "label": "Verb",
               "text": "Please light the candle.",
               "note": "light 表示点燃这个动作，作动词。"
+            },
+            {
+              "label": "词类与句子成分同时观察",
+              "text": "The curious puppy quickly chased the ball.",
+              "note": "curious 是 Adjective，修饰 puppy；puppy 是 Noun，同时作 Subject；quickly 是 Adverb，修饰 chased；chased 是 Verb；ball 是 Noun，同时作 Direct Object。The 和 the 限定名词，后面学习形容词与冠词时再展开。"
             }
           ],
           "misconception": "词类不是单纯按单词拼写决定的。light 在三个句子里拼写相同，但承担的工作不同。",
@@ -2058,6 +2063,11 @@ window.LG_COURSE = {
               "note": "mine 独立表示所属，不再跟名词。"
             },
             {
+              "label": "His in two positions",
+              "text": "This is his coat. / The coat is his.",
+              "note": "his 放在 coat 前时修饰名词；单独位于 is 后时表示所属。拼写相同，但句中位置和作用不同。"
+            },
+            {
               "label": "Compound Subject",
               "text": "Mia and I cleaned the room.",
               "note": "I 是主语的一部分；可以拆开检查：I cleaned the room。"
@@ -2191,7 +2201,7 @@ window.LG_COURSE = {
         {
           "title": "形容词还有哪些形式？冠词、所有格和专有形容词",
           "question": "a book、my book、an American book 中，a、my、American 分别提供什么信息？",
-          "explanation": "形容词除了描述性质，还可以限定数量、所属或类别。在本课程采用的传统八大词类框架中，Articles（冠词）a、an、the 以及放在名词前表示所属的形式都作为形容词类的限定成分学习；现代语法常把它们归入 Determiners（限定词）。Proper Adjectives（专有形容词）由专有名词派生，通常首字母大写，例如 America → American。表示所属的形式要分清：Maya's、my、your、his、her、its、our、their 可以放在名词前修饰它；传统学校语法常把 my、your 等称为 Possessive Adjectives，现代语法也常称它们为 Possessive Determiners。mine、yours、hers、ours、theirs 则可以独立使用，不直接放在名词前。某些 -ing 或 -ed 形式也可以像形容词一样修饰名词，例如 a barking dog、a broken window。",
+          "explanation": "形容词除了描述性质，还可以限定数量、所属或类别。在本课程采用的传统八大词类框架中，Articles（冠词）a、an、the 以及放在名词前表示所属的形式都作为形容词类的限定成分学习；现代语法常把它们归入 Determiners（限定词）。Proper Adjectives（专有形容词）由专有名词派生，通常首字母大写，例如 America → American。表示所属的形式要分清：Maya's、my、your、his、her、its、our、their 可以放在名词前修饰它；传统学校语法常把 my、your 等称为 Possessive Adjectives，现代语法也常称它们为 Possessive Determiners。mine、yours、his、hers、ours、theirs 则可以独立使用，不直接放在名词前。某些 -ing 或 -ed 形式也可以像形容词一样修饰名词，例如 a barking dog、a broken window。",
           "examples": [
             {
               "label": "Articles",
