@@ -4720,50 +4720,65 @@ window.LG_COURSE = {
         {
           "title": "五段式研究论文：怎样让读者跟随一条完整论证？",
           "question": "一篇研究论文怎样从提出问题，逐步走到有证据支持的结论？",
-          "explanation": "Five-Paragraph Research Essay（五段式研究论文）是一种适合初学者练习组织论证的结构：第一段 Introduction 提出主题、背景和中心论点；第二至第四段分别展开三个主要理由或研究发现，每段围绕一个中心句，提供资料证据并解释证据与论点的关系；第五段 Conclusion 综合主要发现，回应研究问题，不突然引入新的核心论点。这是组织写作的一种教学框架，不意味着所有真实研究论文都必须永远写成五段。",
+          "explanation": "Five-Paragraph Research Essay（五段式研究论文）是一种适合初学者练习组织论证的结构：第一段 Introduction 提出主题、必要背景和中心论点；第二至第四段分别展开三个主要理由或研究发现。每个主体段落都要有一个清楚的中心句，再用可靠资料中的事实、例子或解释作为 Evidence（证据），随后说明证据怎样支持本段中心以及全文论点。第五段 Conclusion 综合主要发现，回应研究问题，不突然引入新的核心论点。这是组织写作的一种教学框架，不意味着所有真实研究论文都必须永远写成五段。下面的完整示范使用美国政府机构公开资料；文中的括号标注对应文末来源表，内容是转述，不是直接引语。",
           "examples": [
             {
               "label": "Paragraph 1 — Introduction",
-              "text": "Bees do more than collect nectar. They also help flowering plants reproduce. This essay explains how they do it.",
-              "note": "介绍主题并提出中心论点；正式写作时可根据资料补充背景和研究问题。"
+              "text": "Bees do more than collect nectar. They also help flowering plants reproduce. This essay explains how bees move pollen, why that movement matters to plants, and how pollination supports food production.",
+              "note": "开头介绍主题，并明确告诉读者论文将回答什么问题。最后一句是中心论点，预告三个主体段落的推进方向。"
             },
             {
               "label": "Paragraph 2 — Main Point 1",
-              "text": "Bees visit flowers to collect nectar and pollen.",
-              "note": "解释蜜蜂与花朵接触的起点；需要引用可靠资料，并说明这一步为何重要。"
+              "text": "Bees visit flowers to find food, including nectar and pollen. As they land and move around, pollen can stick to their bodies. When a bee visits another flower, some of that pollen may be left on the flower’s reproductive parts. The USDA Natural Resources Conservation Service explains that pollinators can transfer pollen during flower visits (USDA NRCS, n.d.). This is how a bee can carry pollen beyond the flower where it first collected food.",
+              "note": "中心句提出蜜蜂访问花朵；中间加入来源支持的过程信息；最后解释这些信息怎样说明花粉会从一朵花移动到另一朵花。"
             },
             {
               "label": "Paragraph 3 — Main Point 2",
-              "text": "Pollen can stick to a bee's body and move to another flower.",
-              "note": "解释花粉如何从一朵花移动到另一朵花；用来源证据支持过程描述。"
+              "text": "Moving pollen matters because it can help flowering plants reproduce. The National Park Service explains that pollen movement can fertilize a plant and help it make seeds and fruits (National Park Service, 2025). In other words, pollination is not only a bee moving between flowers. It is also a step that can help a plant produce the next generation.",
+              "note": "这一段解释花粉转移对植物的作用。证据说明结果，后两句把科学信息转化成读者容易理解的解释。"
             },
             {
               "label": "Paragraph 4 — Main Point 3",
-              "text": "When pollen reaches the right part of a compatible flower, it can help that plant form seeds.",
-              "note": "解释花粉转移带来的结果；并非每次花朵接触都会形成种子，花粉还要到达合适的花朵部位。"
+              "text": "Pollination matters to people, too. The USDA Natural Resources Conservation Service reports that about 35 percent of the world’s food crops depend on animal pollinators to reproduce (USDA NRCS, n.d.). This figure refers to animal pollinators as a group, not to bees alone. It shows that pollination supports food production as well as the reproduction of wild plants.",
+              "note": "用有来源的数字支持第三个论点，并准确说明数字指的是动物传粉者整体，不能误写成“35 percent of crops depend on bees”。"
             },
             {
               "label": "Paragraph 5 — Conclusion",
-              "text": "By carrying pollen between flowers, bees help many flowering plants reproduce.",
-              "note": "综合三个主体段落，回应研究问题；不添加前文没有论证的新主张。"
+              "text": "Bees help many flowering plants by carrying pollen from flower to flower. That transfer can help plants produce seeds and fruits, and animal pollination also supports many food crops. By understanding how pollination works, we can see why bees and other pollinators matter to plants, ecosystems, and people.",
+              "note": "综合三个主体段落并回应开头的问题；不加入前文没有讨论的新主题。"
+            },
+            {
+              "label": "Complete Five-Paragraph Essay — Read as One Piece",
+              "text": "How Bees Help Flowering Plants\n\nBees do more than collect nectar. They also help flowering plants reproduce. This essay explains how bees move pollen, why that movement matters to plants, and how pollination supports food production.\n\nBees visit flowers to find food, including nectar and pollen. As they land and move around, pollen can stick to their bodies. When a bee visits another flower, some of that pollen may be left on the flower’s reproductive parts. The USDA Natural Resources Conservation Service explains that pollinators can transfer pollen during flower visits (USDA NRCS, n.d.). This is how a bee can carry pollen beyond the flower where it first collected food.\n\nMoving pollen matters because it can help flowering plants reproduce. The National Park Service explains that pollen movement can fertilize a plant and help it make seeds and fruits (National Park Service, 2025). In other words, pollination is not only a bee moving between flowers. It is also a step that can help a plant produce the next generation.\n\nPollination matters to people, too. The USDA Natural Resources Conservation Service reports that about 35 percent of the world’s food crops depend on animal pollinators to reproduce (USDA NRCS, n.d.). This figure refers to animal pollinators as a group, not to bees alone. It shows that pollination supports food production as well as the reproduction of wild plants.\n\nBees help many flowering plants by carrying pollen from flower to flower. That transfer can help plants produce seeds and fruits, and animal pollination also supports many food crops. By understanding how pollination works, we can see why bees and other pollinators matter to plants, ecosystems, and people.",
+              "note": "这是一篇完整的五段式示范。读者可以追踪：中心论点 → 三个主体论点 → 来源证据 → 作者解释 → 结论。"
+            },
+            {
+              "label": "Source List — Match the In-Text Citations",
+              "text": "USDA NRCS, n.d. — U.S. Department of Agriculture, Natural Resources Conservation Service. “Insects and Pollinators.” No publication date is shown on the page. https://www.nrcs.usda.gov/conservation-basics/animals/insects-pollinators\n\nNational Park Service, 2025. “About Pollinators.” Last updated June 13, 2025. https://www.nps.gov/subjects/pollinators/what-is-a-pollinator.htm\n\nAccessed December 4, 2026.",
+              "note": "文中的 (USDA NRCS, n.d.) 和 (National Park Service, 2025) 分别对应这里的两条来源。n.d. 表示网页没有标出发布日期；访问日期记录查阅来源的时间。"
+            },
+            {
+              "label": "Evidence → Explanation",
+              "text": "Evidence: USDA NRCS reports that about 35 percent of the world’s food crops rely on animal pollinators for reproduction (USDA NRCS, n.d.).\n\nExplanation: This means pollination affects more than wild flowers. It also supports the production of many crops people eat.",
+              "note": "证据用自己的句子准确转述来源，并标明出处；解释则由作者说明这条信息为什么与自己的论点有关。若要逐字使用来源原话，必须准确保留原文并加引号。"
             }
           ],
-          "misconception": "五段式不是把同一个理由拆成三段凑篇幅。三个主体段落应分别解释一个过程中的不同环节；每段都需要来源证据和作者自己的解释。上面的蜜蜂句子是段落中心示范，不是已经完成的研究论文，也不能代替真实资料和引用。",
+          "misconception": "不要把五段式写成“开头一句、主体三句、结尾一句”。主体段落必须展开：提出本段中心 → 提供来源证据或具体例子 → 解释证据怎样支持中心。引用和转述都要标明来源；直接引用才需要保留原话并加引号。不要把关于动物传粉者的数据改写成只关于蜜蜂的数据。",
           "practice": {
-            "prompt": "在五段式研究论文中，哪一段通常负责综合发现并回应研究问题？",
+            "prompt": "在示范论文第四段中，哪一句提供了可核对的来源证据？",
             "options": [
-              "Introduction",
-              "Body Paragraph 2",
-              "Conclusion"
+              "Pollination matters to people, too.",
+              "The USDA Natural Resources Conservation Service reports that about 35 percent of the world’s food crops depend on animal pollinators to reproduce (USDA NRCS, n.d.).",
+              "It shows that pollination supports food production as well as the reproduction of wild plants."
             ],
-            "answer": 2,
+            "answer": 1,
             "feedback": [
-              "Introduction 提出主题与论点。",
-              "第二段是主体论证的一部分。",
-              "正确。Conclusion 综合全文并回应研究问题。"
+              "这是段落的中心句，提出这一段要讨论的重点。",
+              "正确。这句话提供了来自 USDA NRCS 的具体信息，并用括号标明来源。",
+              "这是作者对证据意义的解释，不是来源中的数据本身。"
             ],
-            "transfer": "为“蜜蜂如何帮助植物”设计三个不同的主体段落主题。",
-            "transferAnswer": "例如：1. 蜜蜂怎样把花粉从一朵花带到另一朵花；2. 授粉怎样帮助植物形成种子和果实；3. 授粉对生态系统和食物生产有什么影响。每段再寻找对应可靠资料。"
+            "transfer": "选择一个主体段落，标出它的中心句、来源证据和作者解释。再说明证据怎样支持全文中心论点。",
+            "transferAnswer": "答案应能区分三个部分：Topic Sentence（本段中心）；Evidence（有来源标注、可以回到原资料核对的信息）；Explanation（作者说明证据为什么支持本段中心和全文论点）。不能只把来源信息抄下来而不解释。"
           }
         },
         {
