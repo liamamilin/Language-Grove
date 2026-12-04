@@ -113,7 +113,7 @@ Not yet implemented:
 5. Only then begin marking individual portfolio and evaluation scope requirements complete.
 6. Add learner-facing history, progress trends, and export / backup.
 
-The current skill diagnostic only covers scope items that already have linked checkpoint or formal assessment questions. It does not claim that all official scope requirements have been assessed. The weekly and biweekly blueprint remains a plan until its tagged item pools and sessions are implemented.
+The current skill diagnostic only covers scope items that already have linked checkpoint or formal assessment questions. It does not claim that all official scope requirements have been assessed. All thirty-seven weekly and fourteen biweekly assessment sessions and their tagged item pools are now implemented; they still require the planned overall content-quality review, and the portfolio workflows remain incomplete.
 
 The progression is:
 
