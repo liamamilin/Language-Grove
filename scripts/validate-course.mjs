@@ -129,16 +129,27 @@ for (const week of [22, 23, 24]) {
   const questions = formalAssessments.weeklyQuizzes[quizId] || [];
   check(questions.length === 8, quizId + " must contain exactly eight independent questions");
   check(questions.filter(question => question.format === "multiple_choice").length === 4 && questions.filter(question => question.format === "short_answer").length === 4, quizId + " must contain four multiple-choice and four short-answer questions");
+  const assembledWeek = assessmentEngine.assembleAssessment(assessmentProgram.weeklyQuizzes[week - 1].scopeIds, {}, 8, quizId, assessmentProgram.weeklyQuizzes[week - 1].requiredFormats, formalAssessments, [quizId]);
+  check(assembledWeek.ready && assembledWeek.questions.length === 8, quizId + " must assemble all eight authored weekly items");
+  check(assembledWeek.questions.filter(question => question.format === "multiple_choice").length === 4 && assembledWeek.questions.filter(question => question.format === "short_answer").length === 4, quizId + " assembled form must preserve the four/four format balance");
+  check(assembledWeek.questions.every(question => questions.some(item => item.id === question.id)), quizId + " must not substitute diagnostic or other assessment questions");
 }
 const eighthTestItems = formalAssessments.biweeklyTests["test-08"] || [];
 check(eighthTestItems.length === 15, "Test 08 must contain fifteen independent questions");
 check(eighthTestItems.filter(question => question.format === "multiple_choice").length === 5 && eighthTestItems.filter(question => question.format === "short_answer").length === 5 && eighthTestItems.filter(question => question.format === "editing").length === 5, "Test 08 must contain five multiple-choice, five short-answer, and five editing questions");
+const eighthTestPlanForAssembly = assessmentProgram.biweeklyTests[7];
+const eighthTestAssembly = assessmentEngine.assembleAssessment(eighthTestPlanForAssembly.scopeIds, {}, eighthTestPlanForAssembly.questionTarget, "test-08", eighthTestPlanForAssembly.requiredFormats, formalAssessments, ["test-08"]);
+check(eighthTestAssembly.ready && eighthTestAssembly.questions.length === 15, "Test 08 must assemble all fifteen authored items");
+check(eighthTestAssembly.questions.filter(question => question.format === "multiple_choice").length === 5 && eighthTestAssembly.questions.filter(question => question.format === "short_answer").length === 5 && eighthTestAssembly.questions.filter(question => question.format === "editing").length === 5, "Test 08 assembled form must preserve the five/five/five format balance");
+check(eighthTestAssembly.questions.every(question => eighthTestItems.some(item => item.id === question.id)), "Test 08 must not substitute diagnostic or other assessment questions");
 
 const weeklyQuestionIds = new Set(Object.values(formalAssessments.weeklyQuizzes).flat().map(question => question.id));
 for (const question of Object.values(formalAssessments.biweeklyTests).flat()) check(!weeklyQuestionIds.has(question.id), question.id + " must not reuse a weekly quiz item");
 const programReadiness = assessmentEngine.getProgramReadiness(assessmentProgram, {}, formalAssessments);
 for (const planItem of [...assessmentProgram.weeklyQuizzes, ...assessmentProgram.biweeklyTests]) {
   const assembled = assessmentEngine.assembleAssessment(planItem.scopeIds, {}, planItem.questionTarget, planItem.id, planItem.requiredFormats, formalAssessments, [planItem.id]);
+  const ownBank = formalAssessments.weeklyQuizzes[planItem.id] || formalAssessments.biweeklyTests[planItem.id] || [];
+  check(assembled.questions.every(question => ownBank.some(item => item.id === question.id)), planItem.id + " must assemble only questions from its own formal bank");
   check(new Set(assembled.questions.map(question => question.id)).size === assembled.questions.length, planItem.id + " assembly must not repeat question IDs");
   check(assembled.ready === (assembled.questions.length >= planItem.questionTarget && assembled.missingFormats.length === 0), planItem.id + " readiness must require both enough questions and every required response format");
   for (const question of assembled.questions) check(question.matchedScopeIds.some(scopeId => planItem.scopeIds.includes(scopeId)), planItem.id + " contains a question outside its scope blueprint");
