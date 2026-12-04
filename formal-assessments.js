@@ -2711,12 +2711,12 @@ window.LG_FORMAL_ASSESSMENTS = {
         "unitId": "nouns-pronouns-modifiers",
         "lessonIndex": 1,
         "format": "short_answer",
-        "prompt": "Write an abstract noun that names the quality of being kind.",
+        "prompt": "Write the abstract noun formed by adding “-ness” to “kind”.",
         "acceptedAnswers": [
           "kindness"
         ],
         "placeholder": "Write the abstract noun",
-        "explanation": "Kindness names the quality of being kind, so it is an abstract noun."
+        "explanation": "Add -ness to kind to form kindness. Kindness names a quality, so it is an Abstract Noun."
       },
       {
         "id": "w24-q06",
@@ -3002,14 +3002,14 @@ window.LG_FORMAL_ASSESSMENTS = {
         "unitId": "nouns-pronouns-modifiers",
         "lessonIndex": 6,
         "format": "multiple_choice",
-        "prompt": "Choose the correct word: “After a good night's rest, I felt ___.”",
+        "prompt": "Which sentence uses “well” as an adjective meaning healthy?",
         "options": [
-          "good",
-          "wellness",
-          "well"
+          "The team played well.",
+          "The well was deep.",
+          "The patient is well."
         ],
         "answer": 2,
-        "explanation": "Well can be an adjective meaning healthy. Felt is a linking verb here, so the sentence needs an adjective describing I."
+        "explanation": "In The patient is well, well describes the patient after the Linking Verb is and means healthy. In the first sentence it modifies played; in the second it is a noun naming a water source."
       },
       {
         "id": "w27-q04",
@@ -3350,12 +3350,12 @@ window.LG_FORMAL_ASSESSMENTS = {
         "unitId": "prepositions-conjunctions",
         "lessonIndex": 1,
         "format": "short_answer",
-        "prompt": "In “The children ran outside,” write the word functioning as an Adverb.",
+        "prompt": "In “The children waited nearby,” write the word functioning as an Adverb.",
         "acceptedAnswers": [
-          "outside"
+          "nearby"
         ],
         "placeholder": "Write the Adverb",
-        "explanation": "Outside has no Object of Preposition in this sentence. It directly modifies ran by telling where the children ran."
+        "explanation": "Nearby tells where the children waited. It modifies the Verb waited and functions as an Adverb."
       },
       {
         "id": "w30-q06",
