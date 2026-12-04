@@ -550,16 +550,16 @@ window.LG_COURSE = {
             },
             {
               "label": "转场词",
-              "text": "The rain stopped. Then, we went outside.",
-              "note": "Then 放在新句句首并用逗号；不能只靠 Then 把两个独立分句用逗号粘在一起。"
+              "text": "The rain stopped. Then we went outside.",
+              "note": "句号结束第一个独立分句；Then 引出下一句。Then 这样的简短副词后通常可以不加逗号，若为了强调停顿也可按风格处理。"
             },
             {
               "label": "用句首引导词拆分 Run-together",
-              "text": "The bell rang. Then, the students left.",
-              "note": "句号结束第一个独立分句；Then 引出下一句，后面用逗号。"
+              "text": "The bell rang. Then the students left.",
+              "note": "句号结束第一个独立分句；Then 引出下一句。重点是先正确结束前一句，而不是依赖 Then 后面的逗号。"
             }
           ],
-          "misconception": "不要认为在两个句子之间加一个逗号就能解决所有连接问题。也不要把 however、therefore 当成 and、but 这样的并列连词。 句首 First、Next、Then、However 等引导词后常用逗号，但它们本身不能替代句号、分号或并列连词。 如果用 Then、Next 等句首引导词拆开两个动作，必须先正确结束前一句；不能只在两个独立分句之间插入一个逗号。",
+          "misconception": "不要认为在两个句子之间加一个逗号就能解决所有连接问题。也不要把 however、therefore 当成 and、but 这样的并列连词。句首 however 之后通常用逗号；First、Next 等步骤引导词后常用逗号；Then 这样的简短副词后逗号通常可省略。无论后面是否加逗号，都必须先正确结束前一个独立分句，不能只用一个逗号连接两个独立分句。",
           "practice": {
             "prompt": "哪一个正确修复了 The bell rang, the students left.？",
             "options": [
@@ -1509,12 +1509,12 @@ window.LG_COURSE = {
         {
           "title": "一个动词的四个主要形式",
           "question": "为什么 write、writing、wrote、written 都属于同一个动词，却不能随意放进同一个位置？",
-          "explanation": "英语动词通常需要掌握四个 Principal Parts（主要形式）：Present（现在式/原形）、Present Participle（现在分词，常以 -ing 结尾）、Past（过去式）、Past Participle（过去分词）。规则动词的过去式和过去分词通常相同，例如 walk / walking / walked / walked；不规则动词则可能变化不同，例如 write / writing / wrote / written。助动词会决定后面需要哪一种形式。",
+          "explanation": "英语动词通常需要掌握四个 Principal Parts（主要形式）：Present / Base Form（现在式形式/原形）、Present Participle（现在分词，常以 -ing 结尾）、Past（过去式）、Past Participle（过去分词）。例如 write / writing / wrote / written。要特别注意：Present Participle 这个名称不表示它单独就是现在时态；writing 只是动词形式，必须与助动词组合才能构成进行时态。She is writing. 是现在进行时；She was writing. 是过去进行时。规则动词的过去式和过去分词通常相同，例如 walk / walking / walked / walked；不规则动词则可能不同。助动词会决定后面需要哪一种形式。",
           "examples": [
             {
               "label": "Regular Verb",
               "text": "walk · walking · walked · walked",
-              "note": "过去式和过去分词形式相同。"
+              "note": "过去式和过去分词拼写相同。"
             },
             {
               "label": "Irregular Verb",
@@ -1522,12 +1522,22 @@ window.LG_COURSE = {
               "note": "wrote 是 Past；written 是 Past Participle。"
             },
             {
+              "label": "Present Participle is a form, not a tense",
+              "text": "She is writing. / She was writing.",
+              "note": "writing 在两句中都是 Present Participle；is 和 was 决定整个 Verb Phrase 分别表达现在进行或过去进行。"
+            },
+            {
+              "label": "Be 的主要形式",
+              "text": "be · being · was / were · been",
+              "note": "be 的过去式按主语使用 was 或 were；been 是 Past Participle。"
+            },
+            {
               "label": "形式与结构搭配",
               "text": "She wrote a letter. / She has written a letter.",
               "note": "第一句用 Past；第二句 has 后面用 Past Participle。"
             }
           ],
-          "misconception": "Past 和 Past Participle 不是同一个概念。规则动词可能拼写相同，但不规则动词经常不同：go / went / gone。",
+          "misconception": "Present Participle 不等于 Present Tense。writing、running 等 -ing 形式本身不说明动作发生在现在；She was writing 仍然是过去进行时。Past 和 Past Participle 也不是同一个概念：go / went / gone。",
           "practice": {
             "prompt": "选择 write 的 Past Participle。",
             "options": [
@@ -2082,7 +2092,7 @@ window.LG_COURSE = {
         {
           "title": "代词要指向谁？先行词必须清楚",
           "question": "When Anna spoke to Maria, she smiled. 这里的 she 可能指谁？",
-          "explanation": "代词可以减少重复，但前提是读者知道它指向谁或什么。Antecedent（先行词）是代词所代替或指向的名词或名词短语；代词通常要在数、人称上与先行词一致，而且指向必须清楚。除了常见的人称代词，本课还认识三组形式：Interrogative Pronouns（疑问代词）who、whom、whose、which、what 用来提问；Demonstrative Pronouns（指示代词）this、that、these、those 用来指出对象；Compound Pronouns（复合代词）由人称代词与 -self / -selves 组合而成，如 myself、yourself、himself、herself、itself、ourselves、yourselves、themselves。复合代词可以表示动作回到主语本人（Mia taught herself），也可以强调主语本人（Mia herself baked the cake）。",
+          "explanation": "代词可以减少重复，但前提是读者知道它指向谁或什么。Antecedent（先行词）是代词所代替或指向的名词或名词短语；代词通常要在数、人称上与先行词一致，而且指向必须清楚。还要注意，同一个词有时可以作代词，有时放在名词前作限定词：Those are mine. 中 Those 独立指向一组物品，是 Demonstrative Pronoun；Those shoes are mine. 中 Those 限定名词 shoes，是 Demonstrative Determiner。Whose is this? 中 Whose 独立询问所属者，是 Interrogative Pronoun；Whose bag is this? 中 Whose 限定名词 bag。Compound Pronouns（复合代词）由人称代词与 -self / -selves 组合而成，如 myself、yourself、himself、herself、itself、ourselves、yourselves、themselves。它们可以表示动作回到主语本人（Mia taught herself），也可以强调主语本人（Mia herself baked the cake）。",
           "examples": [
             {
               "label": "清楚的先行词",
@@ -2123,9 +2133,29 @@ window.LG_COURSE = {
               "label": "Compound Pronoun · Emphatic",
               "text": "The principal herself greeted us.",
               "note": "herself 强调 principal 本人；去掉 herself，句子的主干仍然完整。"
+            },
+            {
+              "label": "Demonstrative Pronoun",
+              "text": "Those are my shoes.",
+              "note": "Those 独立指向鞋子，没有紧跟一个名词。"
+            },
+            {
+              "label": "Demonstrative Determiner",
+              "text": "Those shoes are mine.",
+              "note": "Those 放在名词 shoes 前，限定是哪一双鞋；这里不单独代替名词短语。"
+            },
+            {
+              "label": "Interrogative Pronoun",
+              "text": "Whose is this?",
+              "note": "Whose 独立询问物品属于谁。"
+            },
+            {
+              "label": "Interrogative Determiner",
+              "text": "Whose bag is this?",
+              "note": "Whose 放在名词 bag 前，询问这是谁的包。"
             }
           ],
-          "misconception": "代词与先行词在人称、数上保持一致，不代表指向一定清楚；When Anna spoke to Maria, she smiled. 中 she 仍可能指 Anna 或 Maria。复合代词也不能当作 I / me 的高级替代词：应说 Mia and I went home，而不是 Mia and myself went home。只有当代词回指主语本人或用于强调时，才使用 -self / -selves 形式。",
+          "misconception": "代词与先行词在人称、数上保持一致，不代表指向一定清楚；When Anna spoke to Maria, she smiled. 中 she 仍可能指 Anna 或 Maria。同一个词也不一定永远是代词：Those are mine 中 Those 是代词；Those shoes are mine 中 Those 限定名词 shoes。复合代词不能当作 I / me 的高级替代词；应说 Mia and I went home，而不是 Mia and myself went home。",
           "practice": {
             "prompt": "The players packed their bags. 代词 their 指向什么？",
             "options": [
@@ -3045,25 +3075,40 @@ window.LG_COURSE = {
         {
           "title": "引号：怎样准确标出别人说过的话？",
           "question": "读者怎样知道哪些词是说话者原话，而不是作者转述？",
-          "explanation": "Quotation Marks（引号）用于标出直接引语，也用于某些短篇作品标题。直接引语要保留说话者实际说出的内容；引述语与说话者说明部分之间的逗号、句号和问号按美式书写约定放置。直接引语的第一个词通常大写。书籍、报纸、杂志、长篇作品通常使用斜体或手写下划线；诗歌、歌曲、短篇文章等短作品标题常使用引号。",
+          "explanation": "Quotation Marks（引号）用于标出直接引语，也用于某些短篇作品标题。直接引语要保留说话者实际说出的内容。若引号内是一个完整句子，它的第一个词通常大写；若只把原话中的一个词或短语嵌入作者自己的句子，不要因为它位于引号开头就自动大写。引述语与说话者说明部分之间的逗号、句号和问号按美式书写约定放置：逗号和句号通常放在结束引号内；问号或感叹号要看它属于引语本身还是整个句子。书籍、报纸、杂志、长篇作品通常使用斜体或手写下划线；诗歌、歌曲、短篇文章等短作品标题常使用引号。",
           "examples": [
             {
-              "label": "直接引语",
+              "label": "完整直接引语",
               "text": "Maya said, “I found the key.”",
-              "note": "引号内是 Maya 的原话。"
+              "note": "引号内是完整原话；句首 I 大写，句号放在美式结束引号内。"
             },
             {
               "label": "引语在前",
               "text": "“I found the key,” Maya said.",
-              "note": "逗号放在美式引号内。"
+              "note": "引号内的完整句子被说话者说明打断；逗号放在结束引号内。"
+            },
+            {
+              "label": "嵌入句子的引语片段",
+              "text": "The coach called the team “ready to compete.”",
+              "note": "ready to compete 是嵌入作者句子的短语片段，不是独立完整句子；不因它位于引号开头就把 ready 改成大写。"
+            },
+            {
+              "label": "引语本身是问题",
+              "text": "Maya asked, “Are you ready?”",
+              "note": "问号属于引语本身，放在引号内。"
+            },
+            {
+              "label": "整个句子是问题",
+              "text": "Did Maya really say, “We are ready”?",
+              "note": "引语本身是陈述句；整个外层句子在提问，所以问号放在结束引号外。"
             },
             {
               "label": "短作品标题",
               "text": "We read “The Road Not Taken.”",
-              "note": "诗歌标题使用引号。"
+              "note": "诗歌标题使用引号；句号按美式书写约定放在结束引号内。"
             }
           ],
-          "misconception": "不要把直接引语和间接转述混在一起。She said that she was ready. 是转述，不需要用引号框住整句。",
+          "misconception": "不要把直接引语和间接转述混在一起。She said that she was ready. 是转述，不需要引号。也不要把所有引号内的第一个词都大写：完整引语句子通常大写，嵌入作者句子的引语片段则按原句结构处理。问号和感叹号的位置取决于它属于引语还是外层句子。",
           "toy": {
             "title": "引语边界修复器",
             "instruction": "选择正确标出直接引语的句子。",
