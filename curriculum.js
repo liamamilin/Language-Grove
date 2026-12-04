@@ -1797,6 +1797,11 @@ window.LG_COURSE = {
               "note": "过去式是 grew，过去分词是 grown。"
             },
             {
+              "label": "Regular Forms That Are Often Misspelled",
+              "text": "climb · climbing · climbed · climbed\n\ndrown · drowning · drowned · drowned\n\nattack · attacking · attacked · attacked",
+              "note": "这些是规则动词形式。标准写法是 climbed、drowned、attacked；不要写成 clumb、drownded、attackted。"
+            },
+            {
               "label": "steal",
               "text": "steal · stealing · stole · stolen",
               "note": "过去式 stole 与过去分词 stolen 不同。"
