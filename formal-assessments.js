@@ -4021,7 +4021,7 @@ window.LG_FORMAL_ASSESSMENTS = {
       {
         "id": "t07-q11",
         "unitId": "verbs-agreement",
-        "lessonIndex": 5,
+        "lessonIndex": 2,
         "format": "editing",
         "prompt": "A student is revising a paragraph about a field trip. Correct the verb in this sentence: “The guide has explain how birds build nests.”",
         "acceptedAnswers": [
