@@ -1160,6 +1160,40 @@ window.LG_COURSE = {
             }
           ],
           "misconception": "动词不只表示可见动作。be 的八种形式表达存在或状态；它们也可能连接主语与补足信息，或帮助另一个主要动词。其他 linking verbs（如 become、seem、look、feel、smell、taste）也可能连接主语与描述；其中一些词在其他句子里还可以表示动作。判断时要看它在当前句子里的工作。",
+          "roleMap": [
+            {
+              "role": "Noun",
+              "value": "Mia — 放在主语、宾语或主语补足语位置，通常写在主线"
+            },
+            {
+              "role": "Pronoun",
+              "value": "She — 可以像名词一样占据主语、宾语或补足语位置"
+            },
+            {
+              "role": "Verb",
+              "value": "runs — 谓语动词写在主线的动词位置"
+            },
+            {
+              "role": "Adjective",
+              "value": "blue — 用斜线连接它所修饰的名词 bag"
+            },
+            {
+              "role": "Adverb",
+              "value": "quickly — 用斜线连接它所修饰的动词 runs"
+            },
+            {
+              "role": "Preposition",
+              "value": "under — 用斜线引出介词宾语 table"
+            },
+            {
+              "role": "Conjunction",
+              "value": "and — 用虚线连接并列的词、短语或分句"
+            },
+            {
+              "role": "Interjection",
+              "value": "Wow! — 与句子的主谓主线分开表示"
+            }
+          ],
           "practice": {
             "prompt": "在 The birds have returned. 中，哪个词组共同构成 Verb Phrase？",
             "options": [
