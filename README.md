@@ -19,9 +19,9 @@ Learning paths grow from this question. The curriculum map is the coverage audit
 - ASSESSMENT_DESIGN.md: checkpoint/review behavior, data rules, limitations, and next build sequence.
 - assessment-engine.js: maps checkpoint and formal responses to official scope items, calculates evidence-based skill status, and assembles deterministic assessment forms.
 - SCOPE_COVERAGE_AUDIT.md: verified content additions, remaining gaps, and completion rules.
-- scope-coverage.js: machine-readable mapping from grouped official scope items to lessons and checkpoint questions.
+- scope-coverage.js: machine-readable mapping from grouped official scope items to lessons and checkpoint/formal assessment questions.
 - curriculum.js: 12 learning paths, official scope audit dimensions, and authored lesson content.
-- app.js: course portal, path navigation, lesson renderer, answer feedback, transfer prompts, mini-labs, structural maps, local progress, skill diagnostics, formal weekly quiz sessions, structured diagramming, and written-response review.
+- app.js: course portal, path navigation, lesson renderer, answer feedback, transfer prompts, mini-labs, structural maps, local progress, skill diagnostics, formal weekly and cumulative assessment sessions, structured diagramming, and written-response review.
 - styles.css: responsive course, lesson, mini-lab, and structural diagram interface.
 - scripts/validate-course.mjs: validates curriculum structure, lesson data, assessment mappings, skill diagnosis, and runtime behavior before deployment.
 - .github/workflows/pages.yml: runs the content validator before publishing to GitHub Pages.
