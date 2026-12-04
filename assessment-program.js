@@ -15,9 +15,9 @@
     {week:13,title:"八大词类：从语境识别功能",focus:"在真实句子中判断词语承担的语法工作",scopeIds:["parts-of-speech.all-eight"],questionTarget:8},
     {week:14,title:"Nouns 与 Pronouns",focus:"名词类别、数与代词基本形式",scopeIds:["nouns.number","nouns.types","pronouns.case-compound"],questionTarget:8},
     {week:15,title:"Verbs、Adjectives 与 Adverbs",focus:"区分动词、形容词和副词在句中的作用",scopeIds:["verbs.types-phrases","adjectives","adverbs"],questionTarget:8},
-    {week:16,title:"Prepositions、Conjunctions、Interjections",focus:"识别关系、连接和感叹功能",scopeIds:["prepositions","conjunctions","interjections"],questionTarget:8},
-    {week:17,title:"词类综合辨析",focus:"在陌生句子中整合八大词类和修饰关系",scopeIds:["parts-of-speech.all-eight","nouns.number","nouns.types","pronouns.case-compound","adjectives","adverbs"],questionTarget:8},
-    {week:18,title:"Action、Linking 与 Helping Verbs",focus:"识别动词类型和完整 Verb Phrase",scopeIds:["verbs.types-phrases"],questionTarget:8},
+    {week:16,title:"Nouns 与 Pronouns：进阶应用",focus:"在同位语、复合结构、先行词与代词一致关系中准确使用名词和代词",scopeIds:["nouns.types","nouns.functions","pronouns.case-compound","pronouns.antecedents-types","pronouns.agreement","parts-of-speech.all-eight"],questionTarget:8},
+    {week:17,title:"Verb Forms、Tense 与 Subject–Verb Agreement",focus:"根据句子时间和结构选择动词形式，并让动词与真正的主语保持一致",scopeIds:["verbs.types-phrases","verbs.tense-principal-parts","verbs.subject-verb-agreement","pronouns.agreement"],questionTarget:8},
+    {week:18,title:"Verb Spelling、Irregular Forms 与 Effective Verbs",focus:"应用动词词尾拼写规则，识别不规则变化，并根据事实选择准确动词",scopeIds:["verbs.tense-principal-parts","verbs.spelling-irregular","verbs.effective"],questionTarget:8},
     {week:19,title:"Four Principal Parts",focus:"识别动词四种基本形式",scopeIds:["verbs.tense-principal-parts"],questionTarget:8},
     {week:20,title:"Tense 与 Verb Spelling",focus:"根据时间和形式选择正确动词",scopeIds:["verbs.tense-principal-parts","verbs.spelling-irregular"],questionTarget:8},
     {week:21,title:"Subject–Verb Agreement",focus:"处理主语与动词之间的数一致关系",scopeIds:["verbs.subject-verb-agreement","pronouns.agreement"],questionTarget:8},
@@ -37,7 +37,7 @@
     {week:35,title:"Usage：易混词选择",focus:"between/among、can/may、less/fewer、amount/number",scopeIds:["diction.usage"],questionTarget:8},
     {week:36,title:"Inference、Evidence 与 Summary",focus:"从文本线索推断并区分证据与猜测",scopeIds:["inference.evidence-summary"],questionTarget:8},
     {week:37,title:"Paragraph 与 Composition",focus:"段落组织、提纲、说服性表达和真实写作",scopeIds:["composition.paragraphs","composition.outlines-alliteration","composition.persuasion","composition.correspondence","composition.book-reports","composition.research-essay"],questionTarget:8}
-  ].map(item => ({...item,id:"weekly-"+String(item.week).padStart(2,"0"),requiredFormats:["multiple_choice",([1,2,3,4,5,6,7,9].includes(item.week)?"short_answer":([8,12].includes(item.week)?"diagramming":([31,32,33].includes(item.week)?"editing":(item.week===37?"writing":"short_answer")))),...([1,2,3,4,5,6,7,9].includes(item.week)?["editing"]:[])]}));
+  ].map(item => ({...item,id:"weekly-"+String(item.week).padStart(2,"0"),requiredFormats:["multiple_choice",([1,2,3,4,5,6,7,9,16,17,18].includes(item.week)?"short_answer":([8,12].includes(item.week)?"diagramming":([31,32,33].includes(item.week)?"editing":(item.week===37?"writing":"short_answer")))),...([1,2,3,4,5,6,7,9,16,17,18].includes(item.week)?["editing"]:[])]}));
 
   const testWindows = [
     {afterWeek:3,weeks:[1,2,3],title:"句子基础与表达目的"},
@@ -45,7 +45,7 @@
     {afterWeek:9,weeks:[7,8,9],title:"句子修复与动词补足"},
     {afterWeek:12,weeks:[10,11,12],title:"补足成分与综合图解"},
     {afterWeek:15,weeks:[13,14,15],title:"词类、名词与动词"},
-    {afterWeek:18,weeks:[16,17,18],title:"词类综合与动词类型"},
+    {afterWeek:18,weeks:[16,17,18],title:"名词、代词与动词综合应用"},
     {afterWeek:21,weeks:[19,20,21],title:"动词形式、时态与一致"},
     {afterWeek:24,weeks:[22,23,24],title:"动词应用与名词系统"},
     {afterWeek:27,weeks:[25,26,27],title:"代词与修饰语"},
