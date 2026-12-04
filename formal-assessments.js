@@ -2116,6 +2116,326 @@ window.LG_FORMAL_ASSESSMENTS = {
         "placeholder": "Rewrite the complete sentence",
         "explanation": "Go is irregular. Its Past form is went, not goed."
       }
+    ],
+    "weekly-19": [
+      {
+        "id": "w19-q01",
+        "unitId": "verbs-agreement",
+        "lessonIndex": 2,
+        "format": "multiple_choice",
+        "prompt": "In “The glass has broken.”, which word is the Past Participle?",
+        "options": [
+          "glass",
+          "has",
+          "broken"
+        ],
+        "answer": 2,
+        "explanation": "Broken is the Past Participle of break. Has is a Helping Verb."
+      },
+      {
+        "id": "w19-q02",
+        "unitId": "verbs-agreement",
+        "lessonIndex": 2,
+        "format": "multiple_choice",
+        "prompt": "Which sequence gives the four Principal Parts of “drive” in the correct order?",
+        "options": [
+          "drive, driving, drove, driven",
+          "drive, drove, driving, driven",
+          "drive, driving, driven, drove"
+        ],
+        "answer": 0,
+        "explanation": "The four Principal Parts are Present, Present Participle, Past, and Past Participle: drive, driving, drove, driven."
+      },
+      {
+        "id": "w19-q03",
+        "unitId": "verbs-agreement",
+        "lessonIndex": 2,
+        "format": "multiple_choice",
+        "prompt": "Choose the simple Past form: “Yesterday, the bell ___ three times.”",
+        "options": [
+          "ring",
+          "rang",
+          "rung"
+        ],
+        "answer": 1,
+        "explanation": "Rang is the simple Past form of ring. Rung is its Past Participle."
+      },
+      {
+        "id": "w19-q04",
+        "unitId": "verbs-agreement",
+        "lessonIndex": 2,
+        "format": "multiple_choice",
+        "prompt": "Choose the correct word: “The choir has ___ the final song.”",
+        "options": [
+          "sang",
+          "sung",
+          "singing"
+        ],
+        "answer": 1,
+        "explanation": "Has needs the Past Participle sung, not the simple Past form sang."
+      },
+      {
+        "id": "w19-q05",
+        "unitId": "verbs-agreement",
+        "lessonIndex": 2,
+        "format": "short_answer",
+        "prompt": "Write the four Principal Parts of “swim” in order.",
+        "acceptedAnswers": [
+          "swim, swimming, swam, swum",
+          "swim / swimming / swam / swum",
+          "swim swimming swam swum"
+        ],
+        "placeholder": "Write all four forms in order",
+        "explanation": "The four Principal Parts are swim, swimming, swam, and swum. Swam is the Past form; swum is the Past Participle."
+      },
+      {
+        "id": "w19-q06",
+        "unitId": "verbs-agreement",
+        "lessonIndex": 2,
+        "format": "short_answer",
+        "prompt": "Write the Past Participle of “freeze”.",
+        "acceptedAnswers": [
+          "frozen"
+        ],
+        "placeholder": "Write the Past Participle",
+        "explanation": "Freeze is irregular: freeze, freezing, froze, frozen. Frozen is the Past Participle."
+      },
+      {
+        "id": "w19-q07",
+        "unitId": "verbs-agreement",
+        "lessonIndex": 2,
+        "format": "short_answer",
+        "prompt": "Write the simple Past form of “teach”.",
+        "acceptedAnswers": [
+          "taught"
+        ],
+        "placeholder": "Write the simple Past form",
+        "explanation": "Teach is irregular. Its simple Past form is taught."
+      },
+      {
+        "id": "w19-q08",
+        "unitId": "verbs-agreement",
+        "lessonIndex": 2,
+        "format": "short_answer",
+        "prompt": "Write the Past Participle of “forget”.",
+        "acceptedAnswers": [
+          "forgotten"
+        ],
+        "placeholder": "Write the Past Participle",
+        "explanation": "Forget has the forms forget, forgetting, forgot, forgotten. Forgotten is the Past Participle."
+      }
+    ],
+    "weekly-20": [
+      {
+        "id": "w20-q01",
+        "unitId": "verbs-agreement",
+        "lessonIndex": 3,
+        "format": "multiple_choice",
+        "prompt": "Choose the verb that shows a regular action in the present: “Every winter, the lake ___.”",
+        "options": [
+          "froze",
+          "freezes",
+          "will freeze"
+        ],
+        "answer": 1,
+        "explanation": "Every winter describes a repeated action, so the sentence uses the Present form freezes."
+      },
+      {
+        "id": "w20-q02",
+        "unitId": "verbs-agreement",
+        "lessonIndex": 3,
+        "format": "multiple_choice",
+        "prompt": "Choose the Future form: “Next month, our class ___ the science museum.”",
+        "options": [
+          "visited",
+          "will visit",
+          "visits"
+        ],
+        "answer": 1,
+        "explanation": "Will visit expresses an action that is expected to happen in the future."
+      },
+      {
+        "id": "w20-q03",
+        "unitId": "verbs-agreement",
+        "lessonIndex": 4,
+        "format": "multiple_choice",
+        "prompt": "Choose the correct Past form: “Yesterday, Maya ___ the final page.”",
+        "options": [
+          "copyed",
+          "copied",
+          "copying"
+        ],
+        "answer": 1,
+        "explanation": "When a verb ends in a consonant + y, change y to i before adding -ed: copy → copied."
+      },
+      {
+        "id": "w20-q04",
+        "unitId": "verbs-agreement",
+        "lessonIndex": 4,
+        "format": "multiple_choice",
+        "prompt": "Choose the correctly spelled Past form of “admit”.",
+        "options": [
+          "admited",
+          "admitted",
+          "admittied"
+        ],
+        "answer": 1,
+        "explanation": "Admit has a short vowel followed by a consonant, with the stress on the final syllable. Double the final t before adding -ed: admitted."
+      },
+      {
+        "id": "w20-q05",
+        "unitId": "verbs-agreement",
+        "lessonIndex": 4,
+        "format": "short_answer",
+        "prompt": "Write the Past form of “reply”.",
+        "acceptedAnswers": [
+          "replied"
+        ],
+        "placeholder": "Write the Past form",
+        "explanation": "Reply ends in a consonant + y, so y changes to i before -ed: replied."
+      },
+      {
+        "id": "w20-q06",
+        "unitId": "verbs-agreement",
+        "lessonIndex": 4,
+        "format": "short_answer",
+        "prompt": "Write the -ing form of “invite”.",
+        "acceptedAnswers": [
+          "inviting"
+        ],
+        "placeholder": "Write the -ing form",
+        "explanation": "Invite ends in a silent e. Drop the e before adding -ing: inviting."
+      },
+      {
+        "id": "w20-q07",
+        "unitId": "verbs-agreement",
+        "lessonIndex": 4,
+        "format": "short_answer",
+        "prompt": "Write the Present form of “study” used with the subject “she”.",
+        "acceptedAnswers": [
+          "studies"
+        ],
+        "placeholder": "Write the verb form",
+        "explanation": "With a third-person singular subject such as she, study changes to studies in the Present Tense."
+      },
+      {
+        "id": "w20-q08",
+        "unitId": "verbs-agreement",
+        "lessonIndex": 4,
+        "format": "short_answer",
+        "prompt": "Write the Past form of “occur”.",
+        "acceptedAnswers": [
+          "occurred"
+        ],
+        "placeholder": "Write the Past form",
+        "explanation": "Occur doubles its final r before adding -ed: occurred."
+      }
+    ],
+    "weekly-21": [
+      {
+        "id": "w21-q01",
+        "unitId": "verbs-agreement",
+        "lessonIndex": 6,
+        "format": "multiple_choice",
+        "prompt": "Choose the correct verb: “The pages in the notebook ___ blank.”",
+        "options": [
+          "is",
+          "are",
+          "was"
+        ],
+        "answer": 1,
+        "explanation": "The simple subject is pages, which is plural. The verb must be plural: are."
+      },
+      {
+        "id": "w21-q02",
+        "unitId": "verbs-agreement",
+        "lessonIndex": 6,
+        "format": "multiple_choice",
+        "prompt": "Choose the correct verb: “The captain of the team ___ ready.”",
+        "options": [
+          "are",
+          "is",
+          "were"
+        ],
+        "answer": 1,
+        "explanation": "The simple subject is captain, not team. Captain is singular, so use is."
+      },
+      {
+        "id": "w21-q03",
+        "unitId": "verbs-agreement",
+        "lessonIndex": 6,
+        "format": "multiple_choice",
+        "prompt": "Choose the correct verb: “My aunt and uncle ___ next door.”",
+        "options": [
+          "lives",
+          "live",
+          "living"
+        ],
+        "answer": 1,
+        "explanation": "Aunt and uncle form a compound subject. A compound subject joined by and is plural, so use live."
+      },
+      {
+        "id": "w21-q04",
+        "unitId": "verbs-agreement",
+        "lessonIndex": 6,
+        "format": "multiple_choice",
+        "prompt": "Choose the correct verb: “The stack of papers ___ on the desk.”",
+        "options": [
+          "are",
+          "is",
+          "were"
+        ],
+        "answer": 1,
+        "explanation": "The simple subject is stack, which is singular. The plural noun papers is inside a prepositional phrase and does not control the verb."
+      },
+      {
+        "id": "w21-q05",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 8,
+        "format": "short_answer",
+        "prompt": "Complete the sentence with the correct form of “be”: “They ___ ready for the trip.”",
+        "acceptedAnswers": [
+          "are"
+        ],
+        "placeholder": "Write the verb",
+        "explanation": "They is a plural subject pronoun, so its matching form of be is are."
+      },
+      {
+        "id": "w21-q06",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 8,
+        "format": "short_answer",
+        "prompt": "Complete the sentence with the correct form of “be”: “I ___ responsible for the keys.”",
+        "acceptedAnswers": [
+          "am"
+        ],
+        "placeholder": "Write the verb",
+        "explanation": "The subject pronoun I takes am."
+      },
+      {
+        "id": "w21-q07",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 8,
+        "format": "short_answer",
+        "prompt": "Complete the sentence with the correct form of “be”: “She ___ ready for the contest.”",
+        "acceptedAnswers": [
+          "is"
+        ],
+        "placeholder": "Write the verb",
+        "explanation": "The subject pronoun she is third-person singular and takes is."
+      },
+      {
+        "id": "w21-q08",
+        "unitId": "verbs-agreement",
+        "lessonIndex": 6,
+        "format": "short_answer",
+        "prompt": "Complete the sentence with the correct form of “be”: “The students and their teacher ___ waiting.”",
+        "acceptedAnswers": [
+          "are"
+        ],
+        "placeholder": "Write the verb",
+        "explanation": "The compound subject The students and their teacher is plural, so it takes are."
+      }
     ]
   },
   "biweeklyTests": {
@@ -3563,6 +3883,200 @@ window.LG_FORMAL_ASSESSMENTS = {
         ],
         "placeholder": "Rewrite the complete sentence",
         "explanation": "Shook replaces the vague phrase made the branches move with a precise verb while preserving the stated action."
+      }
+    ],
+    "test-07": [
+      {
+        "id": "t07-q01",
+        "unitId": "verbs-agreement",
+        "lessonIndex": 2,
+        "format": "multiple_choice",
+        "prompt": "In “The package has been delivered.”, which word is the Past Participle of “deliver”?",
+        "options": [
+          "delivery",
+          "delivered",
+          "delivering"
+        ],
+        "answer": 1,
+        "explanation": "Delivered is the Past Participle of deliver. It completes the verb phrase has been delivered."
+      },
+      {
+        "id": "t07-q02",
+        "unitId": "verbs-agreement",
+        "lessonIndex": 3,
+        "format": "multiple_choice",
+        "prompt": "Choose the Future form: “Tomorrow, the bus ___ at noon.”",
+        "options": [
+          "arrives",
+          "arrived",
+          "will arrive"
+        ],
+        "answer": 2,
+        "explanation": "Tomorrow points to the future. Will arrive is the Future form."
+      },
+      {
+        "id": "t07-q03",
+        "unitId": "verbs-agreement",
+        "lessonIndex": 6,
+        "format": "multiple_choice",
+        "prompt": "Choose the correct verb: “The collection of maps ___ near the entrance.”",
+        "options": [
+          "are",
+          "is",
+          "were"
+        ],
+        "answer": 1,
+        "explanation": "The simple subject is collection, which is singular. The plural noun maps is inside a prepositional phrase and does not control the verb."
+      },
+      {
+        "id": "t07-q04",
+        "unitId": "verbs-agreement",
+        "lessonIndex": 6,
+        "format": "multiple_choice",
+        "prompt": "Choose the correct verb: “The instructions ___ clear.”",
+        "options": [
+          "is",
+          "are",
+          "was"
+        ],
+        "answer": 1,
+        "explanation": "Instructions is a plural subject, so it takes are."
+      },
+      {
+        "id": "t07-q05",
+        "unitId": "verbs-agreement",
+        "lessonIndex": 4,
+        "format": "multiple_choice",
+        "prompt": "Choose the correctly spelled Past form of “prefer”.",
+        "options": [
+          "prefered",
+          "preferred",
+          "preferrred"
+        ],
+        "answer": 1,
+        "explanation": "Prefer has the stress on its final syllable. Double the final r before adding -ed: preferred."
+      },
+      {
+        "id": "t07-q06",
+        "unitId": "verbs-agreement",
+        "lessonIndex": 2,
+        "format": "short_answer",
+        "prompt": "Write the four Principal Parts of “drink” in order.",
+        "acceptedAnswers": [
+          "drink, drinking, drank, drunk",
+          "drink / drinking / drank / drunk",
+          "drink drinking drank drunk"
+        ],
+        "placeholder": "Write all four forms in order",
+        "explanation": "The four Principal Parts are drink, drinking, drank, and drunk. Drank is the Past form; drunk is the Past Participle."
+      },
+      {
+        "id": "t07-q07",
+        "unitId": "verbs-agreement",
+        "lessonIndex": 2,
+        "format": "short_answer",
+        "prompt": "Write the Past Participle of “break”.",
+        "acceptedAnswers": [
+          "broken"
+        ],
+        "placeholder": "Write the Past Participle",
+        "explanation": "Break is irregular: break, breaking, broke, broken. Broken is the Past Participle."
+      },
+      {
+        "id": "t07-q08",
+        "unitId": "verbs-agreement",
+        "lessonIndex": 4,
+        "format": "short_answer",
+        "prompt": "Write the Past form of “refer”.",
+        "acceptedAnswers": [
+          "referred"
+        ],
+        "placeholder": "Write the Past form",
+        "explanation": "Refer doubles its final r before adding -ed: referred."
+      },
+      {
+        "id": "t07-q09",
+        "unitId": "verbs-agreement",
+        "lessonIndex": 4,
+        "format": "short_answer",
+        "prompt": "Write the Present form of “watch” used with the subject “she”.",
+        "acceptedAnswers": [
+          "watches"
+        ],
+        "placeholder": "Write the verb form",
+        "explanation": "With a third-person singular subject, add -es to watch: she watches."
+      },
+      {
+        "id": "t07-q10",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 8,
+        "format": "short_answer",
+        "prompt": "Complete the sentence with the correct form of “be”: “You ___ responsible for the materials.”",
+        "acceptedAnswers": [
+          "are"
+        ],
+        "placeholder": "Write the verb",
+        "explanation": "The subject pronoun you takes are."
+      },
+      {
+        "id": "t07-q11",
+        "unitId": "verbs-agreement",
+        "lessonIndex": 2,
+        "format": "editing",
+        "prompt": "A student is revising a paragraph about a field trip. Correct the verb in this sentence: “The guide has explain how birds build nests.”",
+        "acceptedAnswers": [
+          "The guide has explained how birds build nests."
+        ],
+        "placeholder": "Rewrite the complete sentence",
+        "explanation": "Has must be followed by the Past Participle explained, not the base form explain."
+      },
+      {
+        "id": "t07-q12",
+        "unitId": "verbs-agreement",
+        "lessonIndex": 6,
+        "format": "editing",
+        "prompt": "In the same paragraph, correct the verb: “Two volunteers collects leaves for a display.”",
+        "acceptedAnswers": [
+          "Two volunteers collect leaves for a display."
+        ],
+        "placeholder": "Rewrite the complete sentence",
+        "explanation": "The simple subject volunteers is plural, so the Present verb must be collect."
+      },
+      {
+        "id": "t07-q13",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 8,
+        "format": "editing",
+        "prompt": "In the same paragraph, correct the verb: “Each of the students have a notebook.”",
+        "acceptedAnswers": [
+          "Each of the students has a notebook."
+        ],
+        "placeholder": "Rewrite the complete sentence",
+        "explanation": "Each is a singular indefinite pronoun. It takes has, even though students is plural inside the phrase of the students."
+      },
+      {
+        "id": "t07-q14",
+        "unitId": "verbs-agreement",
+        "lessonIndex": 4,
+        "format": "editing",
+        "prompt": "In the same paragraph, correct the spelling of the verb: “The guide is prepareing a chart.”",
+        "acceptedAnswers": [
+          "The guide is preparing a chart."
+        ],
+        "placeholder": "Rewrite the complete sentence",
+        "explanation": "Prepare ends in a silent e. Drop the e before adding -ing: preparing."
+      },
+      {
+        "id": "t07-q15",
+        "unitId": "verbs-agreement",
+        "lessonIndex": 6,
+        "format": "editing",
+        "prompt": "In the same paragraph, correct the verb: “The row of posters are beside the door.”",
+        "acceptedAnswers": [
+          "The row of posters is beside the door."
+        ],
+        "placeholder": "Rewrite the complete sentence",
+        "explanation": "The simple subject is row, which is singular. The phrase of posters does not change the subject, so use is."
       }
     ]
   }
