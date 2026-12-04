@@ -3871,12 +3871,12 @@ window.LG_COURSE = {
         {
           "title": "摘要：怎样保留重点而不重复全文？",
           "question": "一段文字有很多细节，怎样用更少的话保留最重要的信息？",
-          "explanation": "Summary（摘要/概要）用自己的话简洁呈现文本的中心意思和关键支持信息。写摘要时按四步进行：先确定文本主要谈什么；再用一句话说出作者最重要的观点或信息；接着挑选真正支持中心意思的关键细节；最后删去重复、次要例子和与中心无关的内容，用自己的话压缩表达。完成后回看原文，检查有没有遗漏核心信息、歪曲原意或添加原文没有提供的新结论。摘要不应加入个人评价，也不应把原文逐句复制。它与 Retelling（复述）不同：复述可能按顺序讲出许多事件，摘要只保留理解文本所必需的核心内容。",
+          "explanation": "Summary（摘要/概要）用自己的话简洁呈现文本的中心意思和关键支持信息。先分清三个层次：Topic（主题）回答“这段文字谈什么”；Main Idea（中心意思）用一个完整判断说明作者关于主题最重要的内容；Supporting Details（支持细节）提供事实、原因、例子或解释来支撑中心意思。写摘要时按四步进行：先确定文本的 Topic；再用一句话说出 Main Idea；接着挑选真正支持中心意思的关键细节；最后删去重复、次要例子和与中心无关的内容，用自己的话压缩表达。完成后回看原文，检查有没有遗漏核心信息、歪曲原意或添加原文没有提供的新结论。摘要通常明显短于原文，但不以最短为目标；它必须保留理解原文所必需的信息。摘要不应加入个人评价，也不应把原文逐句复制。它与 Retelling（复述）不同：复述可能按顺序讲出许多事件，摘要只保留理解文本所必需的核心内容。",
           "examples": [
             {
               "label": "原始信息",
               "text": "A garden needs sunlight, water, and healthy soil. Plants use sunlight to make food. Water helps carry nutrients. Healthy soil provides support and minerals.",
-              "note": "文本包含中心意思和多个支持细节。"
+              "note": "第一句提出 Main Idea：植物生长需要阳光、水和健康土壤；后面三句分别解释这三项条件，是 Supporting Details。"
             },
             {
               "label": "过度复述",
@@ -3886,7 +3886,7 @@ window.LG_COURSE = {
             {
               "label": "有效摘要",
               "text": "Plants need sunlight, water, and healthy soil to grow.",
-              "note": "保留中心意思和关键条件，删去次要解释。"
+              "note": "用一句话保留中心意思，把三个支持细节压缩成并列项目。"
             }
           ],
           "misconception": "摘要不是只截取第一句话，也不是加入“我觉得”。要先理解全文，再用自己的话保留中心和关键细节。",
