@@ -1121,7 +1121,7 @@ window.LG_COURSE = {
         {
           "title": "动词：句子怎样表达动作、状态和时间？",
           "question": "为什么 is、runs、has finished 都可能是 Verb？",
-          "explanation": "Verb（动词）是句子谓语的核心。Grade 5 需要认识四种常见动词工作：Action Verb 表示身体或心理动作；State-of-being Verb 用 be 的形式表示存在或状态，常见形式是 am、is、are、was、were、be、being、been；Linking Verb 把主语与身份或性质连接起来；Helping Verb 与 Main Verb 一起构成 Verb Phrase。它们不是完全互斥的标签：be 形式表达状态时，也常在句中承担 linking function；当它帮助另一个主要动词时，则承担 helping function。动词的时态和形式会在后续路径中系统学习。",
+          "explanation": "Verb（动词）是句子谓语的核心。Grade 5 需要认识四种常见动词工作：Action Verb 表示身体或心理动作；State-of-being Verb 用 be 的形式表示存在或状态，常见形式是 am、is、are、was、were、be、being、been；Linking Verb 把主语与身份或性质连接起来；Helping Verb 与 Main Verb 一起构成 Verb Phrase。它们不是完全互斥的标签：be 形式表达状态时，也常在句中承担 linking function；当它帮助另一个主要动词时，则承担 helping function。图解时不要给每个词类硬分一个固定位置：先判断它在句子里承担什么成分，再用主线、斜线或虚线表示主谓、修饰、介词和并列关系。动词的时态和形式会在后续路径中系统学习。",
           "examples": [
             {
               "label": "Action Verb · Physical Action",
@@ -1157,6 +1157,11 @@ window.LG_COURSE = {
               "label": "State-of-being Verb Forms",
               "text": "am · is · are · was · were · be · being · been",
               "note": "这八个 be 形式要熟悉；具体句子中再判断它是在表达状态、连接主语补足信息，还是帮助另一个主要动词。"
+            },
+            {
+              "label": "Eight Parts of Speech · One Sentence",
+              "text": "Wow, Mia quickly carried the blue box under the table, and she smiled.",
+              "note": "Wow = Interjection；Mia / box / table = Nouns；she = Pronoun；carried / smiled = Verbs；blue = Adjective；quickly = Adverb；under = Preposition；and = Conjunction。the 在本课程采用的传统学校语法中作为 Article / Adjective 类的限定成分学习。图解时先找主谓骨架，再标出修饰语、介词短语、并列关系和句子主干之外的感叹词。"
             }
           ],
           "misconception": "动词不只表示可见动作。be 的八种形式表达存在或状态；它们也可能连接主语与补足信息，或帮助另一个主要动词。其他 linking verbs（如 become、seem、look、feel、smell、taste）也可能连接主语与描述；其中一些词在其他句子里还可以表示动作。判断时要看它在当前句子里的工作。",
