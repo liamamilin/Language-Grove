@@ -3962,8 +3962,8 @@ window.LG_COURSE = {
             },
             {
               "label": "Supporting Detail",
-              "text": "A regular walk gives the heart and muscles physical activity.",
-              "note": "解释散步怎样提供身体活动，直接支持中心观点。"
+              "text": "Walking regularly gives the heart and muscles a chance to work.",
+              "note": "说明规律散步怎样提供身体活动，直接支持中心观点。"
             },
             {
               "label": "Supporting Example",
