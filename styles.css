@@ -295,3 +295,30 @@
 
 .diagram-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin-top:14px;padding:14px;background:#f8f7f1;border:1px solid var(--line);border-radius:12px}
 .diagram-grid .diagram-part{min-width:0}
+
+
+/* Long-form writing response and learner-scored analytic rubric */
+.writing-task{display:grid;gap:14px;margin-top:14px}
+.writing-source{padding:14px 16px;border:1px solid var(--line);border-left:3px solid var(--green-dark);border-radius:10px;background:#f7f6ef}
+.writing-source strong{display:block;margin-bottom:6px;font-size:11px;color:var(--green-dark)}
+.writing-source p{margin:0;font-size:13px;line-height:1.75;color:var(--ink)}
+.writing-response{min-height:190px;font-size:14px;line-height:1.8}
+.writing-meta{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:var(--muted);font-size:11px}
+.writing-meta strong{color:var(--green-dark);font-variant-numeric:tabular-nums}
+.writing-rubric{display:grid;gap:10px;padding:15px;border:1px solid var(--line);border-radius:12px;background:#faf9f4}
+.writing-rubric-intro h4{margin:0 0 5px;font-size:14px;color:var(--ink)}
+.writing-rubric-intro p,.writing-rubric-heading p{margin:0;color:var(--muted);font-size:12px;line-height:1.65}
+.writing-rubric-criterion{display:grid;grid-template-columns:minmax(0,1fr) 125px;gap:12px;align-items:start;padding:13px 0;border-top:1px solid var(--line)}
+.writing-rubric-heading h5{margin:0 0 5px;font-size:13px;color:var(--ink)}
+.writing-rubric-rating{display:grid;gap:5px;color:var(--muted);font-size:10px;font-weight:700}
+.writing-rubric-rating select{width:100%;padding:9px 8px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);font:inherit;font-size:12px}
+.writing-rubric-rating select:disabled{background:#f0efe8;color:var(--muted)}
+.writing-rubric-levels{margin-top:8px;color:var(--muted);font-size:11px}
+.writing-rubric-levels summary{cursor:pointer;color:var(--green-dark);font-weight:600}
+.writing-rubric-levels ol{padding-left:20px;line-height:1.7}
+.writing-rubric-levels li{margin:3px 0}
+.writing-rubric-note,.draft-status{margin:0;padding:10px 12px;border-radius:8px;background:#f1f2eb;color:var(--muted);font-size:11px;line-height:1.7}
+.writing-result-summary{margin-top:12px}
+.writing-result-summary small{display:block;margin-top:7px;line-height:1.65}
+.writing-score-line{margin:8px 0;padding:9px 12px;border-radius:8px;background:#f1f2eb;color:var(--green-dark);font-size:12px;font-weight:700}
+@media(max-width:620px){.writing-rubric-criterion{grid-template-columns:1fr}.writing-rubric-rating{max-width:180px}.writing-meta{display:grid;gap:4px}}

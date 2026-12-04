@@ -20,6 +20,18 @@ const assessmentProgram = context.window.LG_ASSESSMENT_PROGRAM;
 const formalAssessments = context.window.LG_FORMAL_ASSESSMENTS;
 const errors = [];
 const check = (condition, message) => { if (!condition) errors.push(message); };
+const checkWritingQuestion = (question) => {
+  check(typeof question.sourceMaterial === "string" && question.sourceMaterial.length > 0, question.id + " writing task needs supplied source material or a clear task context");
+  check(Number.isInteger(question.minWords) && question.minWords >= 30, question.id + " writing task needs a meaningful minimum word count");
+  const criteria = question.rubric?.criteria;
+  check(Array.isArray(criteria) && criteria.length === 4, question.id + " writing task needs four analytic rubric criteria");
+  const criterionIds = (criteria || []).map(item => item.id);
+  check(criterionIds.every(id => typeof id === "string" && id.length > 0) && new Set(criterionIds).size === criterionIds.length, question.id + " rubric criteria need unique IDs");
+  for (const criterion of criteria || []) {
+    check(Boolean(criterion.title && criterion.description), question.id + " rubric criterion is missing its title or description");
+    check(Array.isArray(criterion.levels) && criterion.levels.length === 5 && criterion.levels.every(level => typeof level === "string" && level.length > 0), question.id + " rubric criterion must define five anchored score levels");
+  }
+};
 const checkDiagramQuestion = (question) => {
   const slots = question.diagram?.slots;
   const keys = Array.isArray(slots) ? slots.map(slot => slot?.key) : [];
@@ -84,7 +96,7 @@ for (const [quizId, questions] of Object.entries(formalAssessments.weeklyQuizzes
     check(!assessmentIds.has(question.id), "Duplicate question ID across checkpoint and formal banks: " + question.id);
     assessmentIds.add(question.id);
     formalQuestionIds.add(question.id);
-    check(["multiple_choice","short_answer","editing","diagramming"].includes(question.format), question.id + " uses an unsupported formal response format");
+    check(["multiple_choice","short_answer","editing","diagramming","writing"].includes(question.format), question.id + " uses an unsupported formal response format");
     const unit = course.units.find(item => item.id === question.unitId && item.status === "active");
     check(Boolean(unit), question.id + " references an unknown or inactive learning path");
     if (unit) check(Number.isInteger(question.lessonIndex) && question.lessonIndex >= 0 && question.lessonIndex < unit.lessons.length, question.id + " points to an invalid lesson index");
@@ -93,6 +105,8 @@ for (const [quizId, questions] of Object.entries(formalAssessments.weeklyQuizzes
       check(Number.isInteger(question.answer) && question.answer >= 0 && question.answer < (question.options || []).length, question.id + " has an invalid answer index");
     } else if (question.format === "diagramming") {
       checkDiagramQuestion(question);
+    } else if (question.format === "writing") {
+      checkWritingQuestion(question);
     } else {
       check(Array.isArray(question.acceptedAnswers) && question.acceptedAnswers.length > 0, question.id + " needs at least one accepted response");
     }
@@ -108,7 +122,7 @@ for (const [testId, questions] of Object.entries(formalAssessments.biweeklyTests
     check(!assessmentIds.has(question.id), "Duplicate question ID across checkpoint, weekly, and cumulative banks: " + question.id);
     assessmentIds.add(question.id);
     formalQuestionIds.add(question.id);
-    check(["multiple_choice","short_answer","editing","diagramming"].includes(question.format), question.id + " uses an unsupported cumulative response format");
+    check(["multiple_choice","short_answer","editing","diagramming","writing"].includes(question.format), question.id + " uses an unsupported cumulative response format");
     const unit = course.units.find(item => item.id === question.unitId && item.status === "active");
     check(Boolean(unit), question.id + " references an unknown or inactive learning path");
     if (unit) check(Number.isInteger(question.lessonIndex) && question.lessonIndex >= 0 && question.lessonIndex < unit.lessons.length, question.id + " points to an invalid lesson index");
@@ -117,13 +131,15 @@ for (const [testId, questions] of Object.entries(formalAssessments.biweeklyTests
       check(Number.isInteger(question.answer) && question.answer >= 0 && question.answer < (question.options || []).length, question.id + " has an invalid answer index");
     } else if (question.format === "diagramming") {
       checkDiagramQuestion(question);
+    } else if (question.format === "writing") {
+      checkWritingQuestion(question);
     } else {
       check(Array.isArray(question.acceptedAnswers) && question.acceptedAnswers.length > 0, question.id + " needs at least one accepted response");
     }
   }
 }
-check(Object.keys(formalAssessments.weeklyQuizzes).length === 36, "The first twelve build blocks must contain exactly thirty-six authored weekly quiz banks");
-check(Object.keys(formalAssessments.biweeklyTests).length === 13, "The first thirteen cumulative test banks must be independently authored");
+check(Object.keys(formalAssessments.weeklyQuizzes).length === 37, "All thirty-seven weekly quiz banks must be independently authored");
+check(Object.keys(formalAssessments.biweeklyTests).length === 14, "All fourteen cumulative test banks must be independently authored");
 for (const week of [22, 23, 24, 25, 26, 27]) {
   const quizId = "weekly-" + String(week).padStart(2, "0");
   const questions = formalAssessments.weeklyQuizzes[quizId] || [];
@@ -226,7 +242,44 @@ for (const testNumber of [12, 13]) {
 }
 
 
-check(formalQuestionCount === 484, "The first thirty-six weekly quizzes and thirteen cumulative tests must contain 484 independent formal questions");
+
+const week37Items = formalAssessments.weeklyQuizzes["weekly-37"] || [];
+const week37Plan = assessmentProgram.weeklyQuizzes[36];
+check(week37Items.length === 8, "Week 37 must contain exactly eight independent questions");
+check(week37Items.filter(question => question.format === "multiple_choice").length === 4 && week37Items.filter(question => question.format === "short_answer").length === 2 && week37Items.filter(question => question.format === "editing").length === 1 && week37Items.filter(question => question.format === "writing").length === 1, "Week 37 must contain four multiple-choice, two short-answer, one editing, and one writing question");
+const week37Assembly = assessmentEngine.assembleAssessment(week37Plan.scopeIds, {}, week37Plan.questionTarget, "weekly-37", week37Plan.requiredFormats, formalAssessments, ["weekly-37"]);
+check(week37Assembly.ready && week37Assembly.questions.length === 8, "Week 37 must assemble all eight independent questions");
+check(week37Assembly.questions.every(question => week37Items.some(item => item.id === question.id)), "Week 37 must assemble only its own dedicated question bank");
+check(week37Plan.requiredFormats.join(",") === "multiple_choice,short_answer,editing,writing", "Week 37 must require all four response formats");
+check(week37Items.every(question => question.unitId === "paragraphs" && question.lessonIndex >= 0 && question.lessonIndex <= 5), "Week 37 questions must map to the six taught paragraph/composition lessons");
+const test14Items = formalAssessments.biweeklyTests["test-14"] || [];
+const test14Plan = assessmentProgram.biweeklyTests[13];
+check(test14Items.length === 15, "Test 14 must contain exactly fifteen independent questions");
+check(test14Items.filter(question => question.format === "multiple_choice").length === 5 && test14Items.filter(question => question.format === "short_answer").length === 5 && test14Items.filter(question => question.format === "editing").length === 4 && test14Items.filter(question => question.format === "writing").length === 1, "Test 14 must contain five multiple-choice, five short-answer, four editing, and one writing question");
+const test14Assembly = assessmentEngine.assembleAssessment(test14Plan.scopeIds, {}, test14Plan.questionTarget, "test-14", test14Plan.requiredFormats, formalAssessments, ["test-14"]);
+check(test14Assembly.ready && test14Assembly.questions.length === 15, "Test 14 must assemble all fifteen independent questions");
+check(test14Assembly.questions.every(question => test14Items.some(item => item.id === question.id)), "Test 14 must assemble only its own dedicated question bank");
+check(test14Plan.afterWeek === 37 && test14Plan.weeks.join(",") === "37", "Test 14 must use the canonical final Week 37 window");
+check(test14Plan.requiredFormats.join(",") === "multiple_choice,short_answer,editing,writing", "Test 14 must require a real writing response as well as the other formats");
+check(test14Items.every(question => question.unitId === "paragraphs" && question.lessonIndex >= 0 && question.lessonIndex <= 5), "Test 14 questions must map to the taught paragraph/composition lessons");
+const compositionQuestionScopes = {
+  "composition.paragraphs": ["w37-q01","w37-q02","w37-q07","t14-q01","t14-q02","t14-q06","t14-q07","t14-q11","t14-q12"],
+  "composition.outlines-alliteration": ["w37-q03","w37-q04","w37-q05","t14-q03","t14-q04","t14-q08","t14-q09","t14-q13"],
+  "composition.persuasion": ["w37-q06","w37-q08","t14-q05","t14-q10","t14-q14","t14-q15"]
+};
+for (const [scopeId, questionIds] of Object.entries(compositionQuestionScopes)) {
+  const scopeItem = scopeCoverage.items.find(item => item.id === scopeId);
+  check(Boolean(scopeItem), "Missing composition scope " + scopeId);
+  for (const questionId of questionIds) check(scopeItem?.questions.includes(questionId), questionId + " must be linked to " + scopeId);
+}
+const paragraphPath = course.units.find(unit => unit.id === "paragraphs");
+check(Boolean(paragraphPath) && paragraphPath.lessons.length === 6, "The paragraph path must contain all six teaching lessons required for Week 37");
+for (const lessonIndex of [0,1,2,3,4,5]) {
+  const lesson = paragraphPath?.lessons[lessonIndex];
+  check(Boolean(lesson?.explanation && lesson?.practice?.prompt && lesson?.practice?.transfer && lesson?.practice?.transferAnswer), "Paragraph/composition lesson " + lessonIndex + " needs teaching, practice, and transfer content");
+}
+
+check(formalQuestionCount === 507, "All thirty-seven weekly quizzes and fourteen cumulative tests must contain 507 independent formal questions");
 const weeklyQuestionIds = new Set(Object.values(formalAssessments.weeklyQuizzes).flat().map(question => question.id));
 for (const question of Object.values(formalAssessments.biweeklyTests).flat()) check(!weeklyQuestionIds.has(question.id), question.id + " must not reuse a weekly quiz item");
 const programReadiness = assessmentEngine.getProgramReadiness(assessmentProgram, {}, formalAssessments);
@@ -239,8 +292,8 @@ for (const planItem of [...assessmentProgram.weeklyQuizzes, ...assessmentProgram
   for (const question of assembled.questions) check(question.matchedScopeIds.some(scopeId => planItem.scopeIds.includes(scopeId)), planItem.id + " contains a question outside its scope blueprint");
 }
 check(programReadiness.weekly.length === 37 && programReadiness.tests.length === 14, "Assessment readiness must cover all planned assessments");
-check(programReadiness.weeklyReadyCount === 36, "Exactly the first thirty-six weekly quizzes should be ready after this build");
-check(programReadiness.testReadyCount === 13, "Exactly the first thirteen cumulative tests should be ready after this build");
+check(programReadiness.weeklyReadyCount === 37, "All thirty-seven weekly quizzes should be ready after this build");
+check(programReadiness.testReadyCount === 14, "All fourteen cumulative tests should be ready after this build");
 const sampleWeek = assessmentProgram.weeklyQuizzes[0];
 const sampleAssemblyA = assessmentEngine.assembleAssessment(sampleWeek.scopeIds, {}, sampleWeek.questionTarget, sampleWeek.id, sampleWeek.requiredFormats, formalAssessments, [sampleWeek.id]);
 const sampleAssemblyB = assessmentEngine.assembleAssessment(sampleWeek.scopeIds, {}, sampleWeek.questionTarget, sampleWeek.id, sampleWeek.requiredFormats, formalAssessments, [sampleWeek.id]);
@@ -351,7 +404,7 @@ try {
   const afterReviewState = JSON.parse(memory["language-grove-learning-v2"]);
   check(afterReviewState.skillStats[reviewedScopeId].attempts >= 2, "Spaced review did not add new skill-level evidence");
   click({ action: "assessment-center" });
-  check(appNode.innerHTML.includes("已开放正式周测 · Week 1–36") && appNode.innerHTML.includes("8 / 8 道题已备妥") && appNode.innerHTML.includes('data-action="formal-quiz:weekly-09"') && appNode.innerHTML.includes('data-action="formal-quiz:weekly-36"'), "Formal weekly quiz launch cards did not render all thirty-six weeks");
+  check(appNode.innerHTML.includes("已开放正式周测 · Week 1–37") && appNode.innerHTML.includes("8 / 8 道题已备妥") && appNode.innerHTML.includes('data-action="formal-quiz:weekly-09"') && appNode.innerHTML.includes('data-action="formal-quiz:weekly-37"'), "Formal weekly quiz launch cards did not render all thirty-six weeks");
   click({ action: "formal-quiz:weekly-01" });
   check(appNode.innerHTML.includes("WEEKLY QUIZ") && appNode.innerHTML.includes("提交正式周测"), "Formal weekly quiz session did not render");
   const firstWeek = assessmentEngine.assembleAssessment(assessmentProgram.weeklyQuizzes[0].scopeIds, {}, assessmentProgram.weeklyQuizzes[0].questionTarget, "weekly-01", assessmentProgram.weeklyQuizzes[0].requiredFormats, formalAssessments, ["weekly-01"]);
@@ -378,7 +431,7 @@ try {
     check(latest.quizId === planItem.id && latest.score === latest.total, planItem.id + " did not complete and score all response formats");
   }
   click({ action: "assessment-center" });
-  check(appNode.innerHTML.includes("CUMULATIVE TESTS") && appNode.innerHTML.includes('data-action="formal-test:test-01"') && appNode.innerHTML.includes('data-action="formal-test:test-03"') && appNode.innerHTML.includes('data-action="formal-test:test-04"') && appNode.innerHTML.includes('data-action="formal-test:test-05"') && appNode.innerHTML.includes('data-action="formal-test:test-06"') && appNode.innerHTML.includes('data-action="formal-test:test-07"') && appNode.innerHTML.includes('data-action="formal-test:test-08"') && appNode.innerHTML.includes('data-action="formal-test:test-09"') && appNode.innerHTML.includes('data-action="formal-test:test-10"') && appNode.innerHTML.includes('data-action="formal-test:test-11"') && appNode.innerHTML.includes('data-action="formal-test:test-12"') && appNode.innerHTML.includes('data-action="formal-test:test-13"'), "Ready cumulative test launch cards did not render all thirteen tests");
+  check(appNode.innerHTML.includes("CUMULATIVE TESTS") && appNode.innerHTML.includes('data-action="formal-test:test-01"') && appNode.innerHTML.includes('data-action="formal-test:test-03"') && appNode.innerHTML.includes('data-action="formal-test:test-04"') && appNode.innerHTML.includes('data-action="formal-test:test-05"') && appNode.innerHTML.includes('data-action="formal-test:test-06"') && appNode.innerHTML.includes('data-action="formal-test:test-07"') && appNode.innerHTML.includes('data-action="formal-test:test-08"') && appNode.innerHTML.includes('data-action="formal-test:test-09"') && appNode.innerHTML.includes('data-action="formal-test:test-10"') && appNode.innerHTML.includes('data-action="formal-test:test-11"') && appNode.innerHTML.includes('data-action="formal-test:test-12"') && appNode.innerHTML.includes('data-action="formal-test:test-14"'), "Ready cumulative test launch cards did not render all thirteen tests");
   click({ action: "formal-test:test-01" });
   check(appNode.innerHTML.includes("BIWEEKLY TEST") && appNode.innerHTML.includes("提交阶段测试"), "Cumulative test session did not render");
   const firstTest = assessmentEngine.assembleAssessment(assessmentProgram.biweeklyTests[0].scopeIds, {}, assessmentProgram.biweeklyTests[0].questionTarget, "test-01", assessmentProgram.biweeklyTests[0].requiredFormats, formalAssessments, ["test-01"]);
@@ -740,7 +793,7 @@ try {
   const clickLater = (dataset) => laterTestsNode.handlers.click({ target: { closest() { return { dataset }; } } });
   const inputLater = (dataset, value) => laterTestsNode.handlers.input({ target: { dataset, value } });
   clickLater({ action: "assessment-center" });
-  check(laterTestsNode.innerHTML.includes('data-action="formal-quiz:weekly-36"') && laterTestsNode.innerHTML.includes('data-action="formal-test:test-12"') && laterTestsNode.innerHTML.includes('data-action="formal-test:test-13"'), "Week 36, Test 12, or Test 13 learner launch card did not render");
+  check(laterTestsNode.innerHTML.includes('data-action="formal-quiz:weekly-36"') && laterTestsNode.innerHTML.includes('data-action="formal-test:test-12"') && laterTestsNode.innerHTML.includes('data-action="formal-test:test-13"'), "Week 37, Test 12, Test 13, or Test 14 learner launch card did not render");
   for (const testNumber of [12, 13]) {
     const testId = "test-" + String(testNumber).padStart(2, "0");
     clickLater({ action: "formal-test:" + testId });
@@ -767,6 +820,116 @@ try {
     }
     if (testNumber === 12) clickLater({ action: "assessment-center" });
   }
+
+  const writingAssessmentMemory = { "language-grove-progress-v1": "{}" };
+  const writingAssessmentNode = {
+    innerHTML: "",
+    handlers: {},
+    submitButton: {disabled:true},
+    addEventListener(type, handler) { this.handlers[type] = handler; },
+    querySelector() { return this.submitButton; }
+  };
+  const writingAssessmentRuntime = {
+    window: { ...context.window, scrollTo() {} },
+    document: { querySelector() { return writingAssessmentNode; } },
+    localStorage: {
+      getItem(key) { return writingAssessmentMemory[key] ?? null; },
+      setItem(key, value) { writingAssessmentMemory[key] = value; }
+    }
+  };
+  vm.runInNewContext(read("app.js"), writingAssessmentRuntime, { filename: "app.js Week 37 writing assessment runtime" });
+  const clickWritingAssessment = dataset => writingAssessmentNode.handlers.click({ target: { closest() { return { dataset }; } } });
+  const inputWritingAssessment = (dataset,value) => writingAssessmentNode.handlers.input({ target: { dataset,value } });
+  const changeWritingAssessment = (dataset,value) => writingAssessmentNode.handlers.change({ target: { dataset,value } });
+  clickWritingAssessment({action:"assessment-center"});
+  check(writingAssessmentNode.innerHTML.includes('data-action="formal-quiz:weekly-37"') && writingAssessmentNode.innerHTML.includes('data-action="formal-test:test-14"'), "Week 37 or Test 14 launch card is missing");
+  clickWritingAssessment({action:"formal-quiz:weekly-37"});
+  const week37RuntimeAssembly = assessmentEngine.assembleAssessment(week37Plan.scopeIds, {}, week37Plan.questionTarget, "weekly-37", week37Plan.requiredFormats, formalAssessments, ["weekly-37"]);
+  const week37WritingQuestion = week37RuntimeAssembly.questions.find(question=>question.format==="writing");
+  const sampleParagraph = "I believe our school should add a weekly class garden period. Students can learn how plants grow by caring for them and observing changes. They can also practice working together and recording what they notice. In a fictional class observation, 16 of 22 students said they understood plant needs better after four weeks. This example supports the idea that a garden can make lessons more practical. For these reasons, a weekly garden period would help students learn.";
+  for (const question of week37RuntimeAssembly.questions) {
+    if (question.format === "multiple_choice") clickWritingAssessment({formalQuestion:question.id,formalOption:String(question.answer)});
+    else if (question.format === "writing") {
+      inputWritingAssessment({formalAnswer:question.id},sampleParagraph);
+      for (const criterion of question.rubric.criteria) changeWritingAssessment({formalRubric:question.id,formalCriterion:criterion.id},"3");
+    } else inputWritingAssessment({formalAnswer:question.id},question.acceptedAnswers[0]);
+  }
+  clickWritingAssessment({action:"submit-formal-quiz"});
+  const week37State = JSON.parse(writingAssessmentMemory["language-grove-learning-v2"]);
+  const week37Result = week37State.formalQuizResults.find(item=>item.quizId==="weekly-37");
+  check(Boolean(week37Result) && week37Result.score===7 && week37Result.total===7 && week37Result.questionCount===8 && week37Result.writingScore===12 && week37Result.writingMaxScore===16, "Week 37 must separately record objective score and writing rubric self-assessment");
+  const persuasionStat = week37State.skillStats["composition.persuasion"];
+  check(!week37State.reviewItems[week37WritingQuestion.id] && !persuasionStat?.questionEvidence?.[week37WritingQuestion.id], "Writing self-assessment must not be misrepresented as objective mastery evidence");
+
+  const draftMemory = { "language-grove-progress-v1": "{}" };
+  const draftNode = {
+    innerHTML: "",
+    handlers: {},
+    submitButton: {disabled:true},
+    addEventListener(type, handler) { this.handlers[type] = handler; },
+    querySelector() { return this.submitButton; }
+  };
+  const draftRuntime = {
+    window: { ...context.window, scrollTo() {} },
+    document: { querySelector() { return draftNode; } },
+    localStorage: {
+      getItem(key) { return draftMemory[key] ?? null; },
+      setItem(key, value) { draftMemory[key] = value; }
+    }
+  };
+  vm.runInNewContext(read("app.js"), draftRuntime, { filename: "app.js Test 14 draft persistence runtime" });
+  const clickDraft = dataset => draftNode.handlers.click({ target: { closest() { return { dataset }; } } });
+  const inputDraft = (dataset,value) => draftNode.handlers.input({ target: { dataset,value } });
+  const changeDraft = (dataset,value) => draftNode.handlers.change({ target: { dataset,value } });
+  clickDraft({action:"assessment-center"});
+  clickDraft({action:"formal-test:test-14"});
+  const test14RuntimeAssembly = assessmentEngine.assembleAssessment(test14Plan.scopeIds, {}, test14Plan.questionTarget, "test-14", test14Plan.requiredFormats, formalAssessments, ["test-14"]);
+  const test14WritingQuestion = test14RuntimeAssembly.questions.find(question=>question.format==="writing");
+  const savedParagraph = "I believe our school should provide a weekly outdoor reading period. Reading outside can make a familiar activity feel fresh and can give students a quiet place to focus. It also offers a chance to notice nature while enjoying a book. In the fictional class survey, 20 of 25 students said outdoor reading made them more interested in books. This result supports the idea for those students, although it does not prove everyone will feel the same. Therefore, a weekly outdoor reading period is worth trying.";
+  inputDraft({formalAnswer:test14WritingQuestion.id},savedParagraph);
+  changeDraft({formalRubric:test14WritingQuestion.id,formalCriterion:test14WritingQuestion.rubric.criteria[0].id},"3");
+  clickDraft({action:"assessment-center"});
+  const savedDraftState = JSON.parse(draftMemory["language-grove-learning-v2"]);
+  check(Boolean(savedDraftState.formalQuizDrafts["test-14"]), "Test 14 writing draft must persist before submission");
+  check(draftNode.innerHTML.includes("未完成草稿已自动保存"), "Assessment center must indicate that a draft can be resumed");
+  const resumedNode = {
+    innerHTML: "",
+    handlers: {},
+    submitButton: {disabled:true},
+    addEventListener(type, handler) { this.handlers[type] = handler; },
+    querySelector() { return this.submitButton; }
+  };
+  const resumedRuntime = {
+    window: { ...context.window, scrollTo() {} },
+    document: { querySelector() { return resumedNode; } },
+    localStorage: {
+      getItem(key) { return draftMemory[key] ?? null; },
+      setItem(key, value) { draftMemory[key] = value; }
+    }
+  };
+  vm.runInNewContext(read("app.js"), resumedRuntime, { filename: "app.js Test 14 resume runtime" });
+  const clickResumed = dataset => resumedNode.handlers.click({ target: { closest() { return { dataset }; } } });
+  const inputResumed = (dataset,value) => resumedNode.handlers.input({ target: { dataset,value } });
+  const changeResumed = (dataset,value) => resumedNode.handlers.change({ target: { dataset,value } });
+  clickResumed({action:"assessment-center"});
+  check(resumedNode.innerHTML.includes("继续未完成测评"), "A saved Test 14 draft must offer a resume action");
+  clickResumed({action:"formal-test:test-14"});
+  check(resumedNode.innerHTML.includes(savedParagraph) && resumedNode.innerHTML.includes('data-formal-rubric="t14-q15"'), "Reopening Test 14 must restore the writing draft and rubric fields");
+  for (const question of test14RuntimeAssembly.questions) {
+    if (question.format === "multiple_choice") clickResumed({formalQuestion:question.id,formalOption:String(question.answer)});
+    else if (question.format === "writing") {
+      inputResumed({formalAnswer:question.id},savedParagraph);
+      for (const criterion of question.rubric.criteria) changeResumed({formalRubric:question.id,formalCriterion:criterion.id},"3");
+    } else inputResumed({formalAnswer:question.id},question.acceptedAnswers[0]);
+  }
+  clickResumed({action:"submit-formal-quiz"});
+  const test14State = JSON.parse(draftMemory["language-grove-learning-v2"]);
+  const test14Result = test14State.formalQuizResults.find(item=>item.assessmentType==="biweekly"&&item.quizId==="test-14");
+  check(Boolean(test14Result) && test14Result.score===14 && test14Result.total===14 && test14Result.questionCount===15 && test14Result.writingScore===12 && test14Result.writingMaxScore===16, "Test 14 must score objective questions and preserve the separate 4-criterion writing self-assessment");
+  check(!test14State.formalQuizDrafts["test-14"], "A submitted Test 14 draft must be cleared");
+  check(!test14State.reviewItems[test14WritingQuestion.id], "A writing response must not be added to the objectively scored wrong-answer queue");
+  check(!Object.values(test14State.skillStats).some(stat=>stat.questionEvidence?.[test14WritingQuestion.id]), "A writing self-rating must not count as objective skill mastery evidence");
+
   const writtenMemory = { "language-grove-progress-v1": "{}" };
   const writtenAppNode = {
     innerHTML: "",
