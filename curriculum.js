@@ -3226,7 +3226,7 @@ window.LG_COURSE = {
         {
           "title": "撇号、冒号、分号和作品标题格式",
           "question": "为什么 it's、its、dogs' 和 dog's 不能互换？",
-          "explanation": "Apostrophe（撇号）常用于 Contractions（缩写形式）和 Possessives（所有格）。it's = it is 或 it has；its 表示所属。单数名词所有格通常加 's；以 s 结尾的规则复数名词所有格通常只加撇号；不规则复数名词所有格通常加 's。Colon（冒号）在本课程范围内用于圣经章节/节编号、书面时间和商务信件称呼之后。Semicolon（分号）可连接关系紧密、没有并列连词连接的两个独立分句；过渡词 however、therefore 等前面常用分号，后面用逗号。作品标题在手写作业中可按教材要求使用下划线；数字排版通常使用斜体。",
+          "explanation": "Apostrophe（撇号）常用于 Contractions（缩写形式）和 Possessives（所有格）。it's = it is 或 it has；its 表示所属。单数名词所有格通常加 's；以 s 结尾的规则复数名词所有格通常只加撇号；不规则复数名词所有格通常加 's。Colon（冒号）在本课程范围内用于圣经章节/节编号、书面时间和商务信件称呼之后。Semicolon（分号）可连接关系紧密、没有并列连词连接的两个独立分句；过渡词 however、therefore 等前面常用分号，后面用逗号。作品标题要区分长作品和短作品：手写时，书籍、报纸、杂志、船舶、飞机、火车、航天器、戏剧、电影、雕塑和绘画等长作品或命名对象通常用下划线；排版时通常用斜体。诗歌、歌曲、短篇故事、文章等短作品通常用引号。不同出版规范可能有细节差异，本课按教材约定练习。",
           "examples": [
             {
               "label": "Contraction",
@@ -3259,17 +3259,22 @@ window.LG_COURSE = {
               "note": "两个关系紧密、没有并列连词连接的独立分句可以用分号连接。"
             },
             {
-              "label": "Long work title",
-              "text": "Charlotte's Web",
-              "note": "手写时可按教材要求加下划线；排版时通常用斜体。"
+              "label": "Long works · underline / italics",
+              "text": "Charlotte's Web · The Seattle Times · National Geographic · Hamlet · The Lion King · Mona Lisa",
+              "note": "书籍、报纸、杂志、戏剧、电影和绘画等长作品，手写时按教材约定下划线，排版时通常用斜体。"
             },
             {
-              "label": "Named works and vehicles",
-              "text": "Titanic · The Lion King · The Star-Spangled Banner",
-              "note": "船舶、电影、戏剧、艺术作品等较长作品标题，手写时按教材约定下划线，排版时通常用斜体。"
+              "label": "Named vehicles · underline / italics",
+              "text": "Titanic · Spirit of St. Louis · Orient Express · Space Shuttle Endeavour",
+              "note": "船舶、飞机、火车和航天器的专名，手写时按教材约定下划线，排版时通常用斜体。"
+            },
+            {
+              "label": "Short works · quotation marks",
+              "text": "“The Road Not Taken” · “The Star-Spangled Banner” · “The Tell-Tale Heart”",
+              "note": "诗歌、歌曲和短篇故事等短作品标题使用引号，不要与长作品的下划线/斜体规则混在一起。"
             }
           ],
-          "misconception": "撇号不是复数标记：apple's 通常表示一个苹果的所属关系，不是 apples 的复数。it's 和 its 的区别也不能靠发音判断。",
+          "misconception": "撇号不是复数标记：apple's 通常表示一个苹果的所属关系，不是 apples 的复数。it's 和 its 的区别也不能靠发音判断。标题格式也不能一概而论：长作品和命名交通工具通常使用下划线/斜体；诗歌、歌曲、短篇故事和文章等短作品通常使用引号。",
           "toy": {
             "title": "撇号侦探",
             "instruction": "句子要表达“猫的爪子”。找出正确的所有格形式。",
