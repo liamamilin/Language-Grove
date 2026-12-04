@@ -71,7 +71,7 @@ The blueprint defines:
 
 The deterministic scope-based assembly function and readiness dashboard are implemented. Each weekly quiz reads only its own item bank; cumulative tests read their separate test bank. Readiness requires both the target number of distinct questions and every required response format.
 
-Current status: **21 of 37 weekly quizzes and 7 of 14 cumulative tests are ready and available as learner sessions.** The twenty-one weekly banks contain 169 questions total; the seven cumulative test banks contain 105 additional independent questions. Weekly and cumulative sessions support multiple choice, short answer, constrained editing, and structured diagramming where required. The remaining 16 weekly banks and 7 cumulative test banks still need authored items. Do not present the blueprint or readiness dashboard as a completed assessment program.
+Current status: **24 of 37 weekly quizzes and 8 of 14 cumulative tests are ready and available as learner sessions.** The twenty-four weekly banks contain 193 questions total; the eight cumulative test banks contain 120 additional independent questions. Weekly and cumulative sessions support multiple choice, short answer, constrained editing, and structured diagramming where required. The remaining 13 weekly banks and 6 cumulative test banks still need authored items. Do not present the blueprint or readiness dashboard as a completed assessment program.
 
 ## 6. Data integrity rules
 
@@ -93,7 +93,7 @@ The automated validator checks:
 
 Not yet implemented:
 
-- The remaining 16 weekly quiz banks and 7 biweekly test banks, with sufficient tagged items for every scheduled assessment.
+- The remaining 13 weekly quiz banks and 6 biweekly test banks, with sufficient tagged items for every scheduled assessment.
 - Larger question pools and calibrated equivalent forms.
 - Randomized but reproducible assessment forms.
 - Comprehensive cross-path tests and explicit coverage weighting.
@@ -105,8 +105,8 @@ Not yet implemented:
 
 ## 8. Next build sequence
 
-1. Complete Weeks 22–24 with independent multi-format item banks and learner sessions.
-2. Build the eighth separate cumulative test bank after Week 24; do not count reused weekly questions as independent test items.
+1. Complete Weeks 25–27 with independent multi-format item banks and learner sessions.
+2. Build the ninth separate cumulative test bank after Week 27; do not count reused weekly questions as independent test items.
 3. Continue in three-week blocks, adding item variants and exact scope mappings.
 4. Add rubric-scored writing responses and richer diagramming interactions where the curriculum requires constructed work.
 5. Build the five-report portfolio and the research essay workflow.
