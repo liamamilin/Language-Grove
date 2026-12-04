@@ -3953,27 +3953,27 @@ window.LG_COURSE = {
         {
           "title": "支持细节和结尾句：怎样把中心讲充分？",
           "question": "提出一个中心观点后，读者还需要什么才能相信或理解它？",
-          "explanation": "Supporting Details（支持细节）为主题句提供解释、事实、例子或理由。Concluding Sentence（结尾句）收束段落，回扣中心，但不应只是机械重复主题句。写作时可以先问：读者为什么要相信这个观点？需要知道哪些事实？结尾句怎样让这一段自然结束？",
+          "explanation": "Supporting Details（支持细节）为主题句提供解释、事实、例子或理由。每条细节都应承担明确工作：解释为什么主题句成立、提供可核对的证据，或用具体情境展示观点怎样应用。一个例子即使和主题有关，也不一定真正支持主题句；要问它是否让读者更清楚地理解中心。Concluding Sentence（结尾句）收束段落，回扣中心，但不应只是机械重复主题句，也不应突然引入新主题。",
           "examples": [
             {
               "label": "Topic Sentence",
-              "text": "Walking is a simple way to improve health.",
-              "note": "提出中心观点。"
+              "text": "Walking is a simple way to add healthy movement to a daily routine.",
+              "note": "提出段落中心：散步可以成为日常活动的一部分。"
             },
             {
               "label": "Supporting Detail",
-              "text": "A daily walk strengthens the heart and muscles.",
-              "note": "提供支持理由。"
+              "text": "A regular walk gives the heart and muscles physical activity.",
+              "note": "解释散步怎样提供身体活动，直接支持中心观点。"
             },
             {
               "label": "Supporting Example",
-              "text": "Students can walk with friends after school.",
-              "note": "提供具体可执行的例子。"
+              "text": "For example, a student can walk with a family member for 20 minutes after school.",
+              "note": "把建议放进具体日常情境，说明怎样实践；这是应用示例，不是医学研究证据。"
             },
             {
               "label": "Concluding Sentence",
-              "text": "For these reasons, walking is an easy habit worth keeping.",
-              "note": "回扣中心并收束段落。"
+              "text": "For these reasons, a short daily walk can be an easy habit to keep.",
+              "note": "回扣中心并收束段落，没有突然换题。"
             }
           ],
           "misconception": "支持细节不能只是重复主题句。它要增加解释、证据或例子；结尾句也不应突然引入一个新主题。",
@@ -4160,45 +4160,65 @@ window.LG_COURSE = {
         {
           "title": "事实、观点与说服性段落",
           "question": "为什么“我认为这项规则很好”与“这项规则每天节省十分钟”需要不同的支持方式？",
-          "explanation": "Fact（事实）可以通过证据核查；Opinion（观点）表达个人判断、偏好或评价。Persuasive Paragraph（说服性段落）试图让读者接受一个观点，需要明确的 Topic Sentence / Claim，再用理由、事实、例子或可靠证据支持，最后用 Concluding Sentence 收束。说服不是只把观点重复很多次，而是让读者看见理由和证据。",
+          "explanation": "Fact（事实）是能够通过证据核查的陈述；Opinion（观点）表达个人判断、偏好或评价。Persuasive Paragraph（说服性段落）试图让读者接受一个有争议空间的主张（Claim），需要用相关理由（Reasons）、具体例子或可核对证据（Evidence）支持，再解释证据为什么与主张有关，最后用 Concluding Sentence 收束。证据不能被夸大：一份班级记录只能说明记录中的学生报告了什么，不能自动证明所有学生都会得到相同结果。说服不是重复观点，而是让读者看见主张、理由、证据和解释之间的联系。",
           "examples": [
             {
               "label": "Fact",
               "text": "Pure water freezes at about 0°C at standard atmospheric pressure.",
-              "note": "这是带有条件的可核查陈述；科学事实也要写清适用条件。"
+              "note": "这是带有条件的可核查陈述；科学陈述也要写清适用条件。"
             },
             {
               "label": "Opinion",
-              "text": "The library is the best place to study.",
-              "note": "best 是评价，需要说明判断标准和理由。"
+              "text": "A class garden is the most exciting school activity.",
+              "note": "most exciting 是评价，需要说明判断标准和理由。"
             },
             {
-              "label": "Claim + Reason",
-              "text": "Students should have reading time because it builds vocabulary.",
-              "note": "提出观点，并给出原因。"
+              "label": "Claim",
+              "text": "Our school should add a weekly class-garden period.",
+              "note": "这是一个可以讨论、需要理由支持的建议，不是已经被证明的事实。"
             },
             {
-              "label": "Evidence",
-              "text": "A class reading log records that students wrote down 18 unfamiliar words this week.",
-              "note": "这是一个示例记录；真实写作时要说明数据来自哪份记录，不能把编造的数据当成真实调查结果。"
+              "label": "Reason",
+              "text": "Students can observe how plants change instead of only reading about them.",
+              "note": "理由说明为什么学校安排园艺时间可能有价值。"
+            },
+            {
+              "label": "Evidence · Fictional Classroom Record",
+              "text": "After four weeks of caring for a class garden, 16 of 22 students said they understood plant needs better.",
+              "note": "这是为课程练习创作的虚构课堂记录，不是真实研究结果。它记录的是学生的自我报告。"
+            },
+            {
+              "label": "Explanation",
+              "text": "This result suggests that many students in this class felt they understood plant needs better. It does not prove that every student learned more or that the same result would occur at another school.",
+              "note": "解释证据能支持什么，也明确它不能证明什么。"
+            },
+            {
+              "label": "Complete Persuasive Paragraph · Read as One Piece",
+              "text": "Should Our School Add a Weekly Class-Garden Period?\n\nOur school should add a weekly class-garden period. First, gardening lets students observe how plants change instead of only reading about them. A fictional classroom record reports that after four weeks of caring for a class garden, 16 of 22 students said they understood plant needs better. This result suggests that many students in this class felt they understood plant needs better, but it does not prove that every student learned more or that the same result would occur at another school. In addition, students can practice sharing tools and caring for a common space. For these reasons, the school should try a weekly garden period and review what students learn.",
+              "note": "这段示范依次呈现 Claim（句1）→ Reason（句2）→ Evidence（句3）→ Explanation and evidence limit（句4）→ Another Reason（句5）→ Conclusion（句6）。First、In addition、For these reasons 分别帮助读者跟随论述。记录是虚构教学数据，不能当作真实研究。"
+            },
+            {
+              "label": "Evidence Is Not the Same as Proof of Every Claim",
+              "text": "The record says 16 of 22 students reported better understanding. / It does not show that all students improved, that test scores rose, or that every school would get the same result.",
+              "note": "准确使用证据时，结论的范围不能超过数据实际支持的范围。"
             }
           ],
-          "misconception": "观点不是错误，但不能把观点伪装成事实。说服性写作需要让读者区分作者主张、理由和可核查证据。",
+          "misconception": "观点不是错误，但不能把观点伪装成事实。Claim 是作者希望读者接受的主张；Reason 说明为什么支持它；Evidence 提供可核对的事实、例子或资料；Explanation 说明证据怎样支持主张。证据不能被夸大：22 名学生的自我报告不能证明所有学生的客观学习效果。",
           "practice": {
-            "prompt": "哪一句是可以直接核查的 Fact？",
+            "prompt": "Which statement can be checked against the fictional class record?",
             "options": [
-              "Summer is the best season.",
-              "Water freezes at 0°C under standard atmospheric pressure.",
-              "Everyone loves this book."
+              "A class garden is the most exciting school activity.",
+              "After four weeks, 16 of 22 students said they understood plant needs better.",
+              "Every student will learn more if the school adds a garden period."
             ],
             "answer": 1,
             "feedback": [
-              "这是个人评价。",
-              "正确。这是可以通过科学测量核查的陈述，并注明了条件。",
-              "Everyone 是绝对化判断，文本没有提供证据。"
+              "这是评价性的 Opinion，不是记录中可以核对的结果。",
+              "正确。这句话准确报告虚构课堂记录中的人数和学生自我报告；它不等于客观证明每个人都学得更多。",
+              "这是对未来的绝对化预测，记录并没有证明这一点。"
             ],
-            "transfer": "为“学校应该增加户外阅读时间”写一个理由和一个可核查的支持细节。",
-            "transferAnswer": "例如：Outdoor reading gives students a quiet change of setting. A school survey could record whether students report better concentration outdoors. 理由提出机制，调查结果提供可核查证据。"
+            "transfer": "选择一个你希望学校改进的事情，写出一个 Claim、两个相关 Reasons、一条具体 Evidence，以及一句 Explanation，说明证据怎样支持主张。最后用一句话收束，并确保结论没有超过证据能支持的范围。",
+            "transferAnswer": "答案应清楚区分 Claim（希望读者接受的主张）、Reasons（支持主张的理由）、Evidence（可核对的事实、例子或资料）和 Explanation（证据与主张之间的联系）。若证据来自小范围调查，要说明调查对象，不能把结果推广到所有人。"
           }
         }
       ]
@@ -4416,7 +4436,7 @@ window.LG_COURSE = {
         {
           "title": "读书报告：怎样用人物和文本证据介绍一本书？",
           "question": "为什么 Book Report 不能只是按顺序复述故事？",
-          "explanation": "Book Report（读书报告）要帮助读者了解作品内容，并通过人物、情节和具体文本细节展示理解。它不是按章节复述故事。可以按四步组织：Book Information（书名、作者、类型）；Brief Summary（用自己的话概括主要人物、核心问题和关键事件）；Character Sketch（提出人物特点 → 找出具体行为或对话作为证据 → 解释证据为什么支持这个特点）；Personal Response（说明自己的评价或推荐理由）。下面先用一个虚构的教学故事演示结构，人物和情节都是为本课编写的，不对应真实出版物。课程要求完成五份 Book Reports；五份作品可以使用同一基本结构，但每次选择不同的分析焦点，逐步从复述走向解释。",
+          "explanation": "Book Report（读书报告）要帮助读者了解作品内容，并通过人物、情节和具体文本细节展示理解。它不是按章节复述故事。可以按四步组织：Book Information（书名、作者、类型）；Brief Summary（用自己的话概括主要人物、核心问题和关键事件）；Character Sketch（提出人物特点 → 找出具体行为或对话作为证据 → 解释证据为什么支持这个特点）；Personal Response（说明自己的评价或推荐理由）。课程要求完成五份 Book Reports。为了避免五份作品只是重复同一份摘要，Language Grove 提供五种练习焦点作为递进建议；它们不是 Abeka 官方指定的五个题目，具体作品与任务仍按教师要求选择。",
           "examples": [
             {
               "label": "Teaching Story · Fictional",
@@ -4425,8 +4445,8 @@ window.LG_COURSE = {
             },
             {
               "label": "Book Information",
-              "text": "Title: The Lost Kite\nAuthor: Fictional classroom example\nType: Short story",
-              "note": "作者栏明确标记为课堂虚构示范，避免把虚构作品当作真实出版书目。"
+              "text": "Title: The Lost Kite\nAuthor: Language Grove (fictional teaching example)\nType: Short story",
+              "note": "书目信息要区分书名、作者和作品类型。这里的故事是本课虚构示范，作者标记为 Language Grove 教学示例，不对应真实出版物。"
             },
             {
               "label": "Brief Summary",
@@ -4455,11 +4475,16 @@ window.LG_COURSE = {
             },
             {
               "label": "Complete Book Report · Read as One Piece",
-              "text": "The Lost Kite\n(Fictional classroom example)\n\nSummary: Ben's kite gets caught in a tree. Mia notices that he is upset, asks the park caretaker to retrieve it safely, and returns it to him.\n\nCharacter Sketch: Mia is thoughtful and responsible. Instead of climbing the tree herself, she asks an adult to help. This action shows that she wants to help Ben while also thinking about safety.\n\nPersonal Response: I would recommend this story because it shows how a small, careful action can make a difference to another person.",
-              "note": "这是一份完整的短篇示范：摘要交代故事主线，人物素描按“特点 → 证据 → 解释”展开，个人回应给出推荐理由。故事为课堂虚构内容，不对应真实出版物。"
+              "text": "The Lost Kite\nAuthor: Language Grove (fictional teaching example)\nType: Short story\n\nSummary: Ben's kite gets caught in a tree. Mia notices that he is upset, asks the park caretaker to retrieve it safely, and returns it to him.\n\nCharacter Sketch: Mia is thoughtful and responsible. Instead of climbing the tree herself, she asks the park caretaker to retrieve the kite safely. This action shows that she wants to help Ben while also thinking about safety.\n\nPersonal Response: I would recommend this story because it shows how a small, careful action can make a difference to another person.",
+              "note": "这是一份完整的短篇示范：先列书名、作者和类型，再用自己的话概括故事主线；人物素描按“特点 → 证据 → 解释”展开；个人回应给出推荐理由。故事为课堂虚构内容，不对应真实出版物。"
+            },
+            {
+              "label": "Five-Report Practice Sequence · Suggested, Not Official Titles",
+              "text": "1. Story Overview — summarize the main character, central problem, key events, and resolution.\n2. Character Sketch — explain one character trait using specific actions or dialogue.\n3. Problem and Solution — explain how the main problem develops and how it is resolved.\n4. Setting and Events — explain how the time or place affects what characters do.\n5. Personal Response — evaluate the book and recommend it to a particular reader, using reasons from the text.",
+              "note": "这是 Language Grove 为五份读书报告设计的练习递进建议，不是 Abeka 官方指定题目。每份报告仍需基于实际读过的作品，并遵守教师给出的任务要求。"
             }
           ],
-          "misconception": "人物评价不能只写 brave、kind、selfish 等形容词。要用具体行动或对话证明，并解释为什么这些证据支持你的判断。摘要要压缩故事主线；Character Sketch 要解释人物；Personal Response 要表达有理由的评价。虚构教学示例不能被当作真实书籍或真实引文。",
+          "misconception": "人物评价不能只写 brave、kind、selfish 等形容词。要用具体行动或对话证明，并解释为什么这些证据支持你的判断。摘要要压缩故事主线；Character Sketch 要解释人物；Personal Response 要表达有理由的评价。五份报告不能只复制同一份摘要模板；可以逐步练习不同分析焦点，但不能把本课程建议的五种焦点误认为官方指定题目。虚构教学示例不能被当作真实书籍或真实引文。",
           "toy": {
             "title": "人物证据配对",
             "instruction": "为“勇敢”这一人物特征选择最有力的文本证据。",
