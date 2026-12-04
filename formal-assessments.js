@@ -2754,6 +2754,325 @@ window.LG_FORMAL_ASSESSMENTS = {
         "placeholder": "Write the appositive",
         "explanation": "Daniel renames My brother, so it is the appositive."
       }
+    ],
+    "weekly-25": [
+      {
+        "id": "w25-q01",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 2,
+        "format": "multiple_choice",
+        "prompt": "The librarian handed the map to Carlos and ___.",
+        "options": [
+          "I",
+          "me",
+          "mine"
+        ],
+        "answer": 1,
+        "explanation": "Me is in the Objective Case because it is the object of the preposition to. Remove Carlos and check: The librarian handed the map to me."
+      },
+      {
+        "id": "w25-q02",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 2,
+        "format": "multiple_choice",
+        "prompt": "Choose the sentence that uses a pronoun correctly in a compound subject.",
+        "options": [
+          "Me and Ava will lead the tour.",
+          "Ava and I will lead the tour.",
+          "Ava and me will lead the tour."
+        ],
+        "answer": 1,
+        "explanation": "I is in the Subjective Case because Ava and I form the subject of will lead. Remove Ava and check: I will lead the tour."
+      },
+      {
+        "id": "w25-q03",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 3,
+        "format": "multiple_choice",
+        "prompt": "The musicians packed their instruments before they boarded the bus. Which noun is the antecedent of “they”?",
+        "options": [
+          "their instruments",
+          "the musicians",
+          "the bus"
+        ],
+        "answer": 1,
+        "explanation": "They refers to the musicians. The noun musicians is the antecedent; instruments and bus are not the people who boarded."
+      },
+      {
+        "id": "w25-q04",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 3,
+        "format": "multiple_choice",
+        "prompt": "Which word is the interrogative pronoun in “Whose is this?”",
+        "options": [
+          "Whose",
+          "jacket",
+          "door"
+        ],
+        "answer": 0,
+        "explanation": "Whose asks who owns something and stands in place of the noun being asked about. It is an interrogative pronoun."
+      },
+      {
+        "id": "w25-q05",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 2,
+        "format": "short_answer",
+        "prompt": "Complete the sentence with a possessive pronoun: “The blue bicycle belongs to us. It is ___.”",
+        "acceptedAnswers": [
+          "ours"
+        ],
+        "placeholder": "Write the possessive pronoun",
+        "explanation": "Ours is the possessive pronoun that shows the bicycle belongs to us. It stands alone without a following noun."
+      },
+      {
+        "id": "w25-q06",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 3,
+        "format": "short_answer",
+        "prompt": "In “Several of the campers said they were ready,” write the antecedent of “they.”",
+        "acceptedAnswers": [
+          "the campers",
+          "campers"
+        ],
+        "placeholder": "Write the antecedent",
+        "explanation": "They refers to the campers. The campers is the antecedent of the pronoun."
+      },
+      {
+        "id": "w25-q07",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 3,
+        "format": "short_answer",
+        "prompt": "In “Whom did the director invite to the rehearsal?”, write the interrogative pronoun.",
+        "acceptedAnswers": [
+          "whom"
+        ],
+        "placeholder": "Write the interrogative pronoun",
+        "explanation": "Whom introduces the question and functions as the object of invite. It is an interrogative pronoun in the Objective Case."
+      },
+      {
+        "id": "w25-q08",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 8,
+        "format": "short_answer",
+        "prompt": "Complete the sentence with the correct form of be: “Both of the finalists ___ ready to begin.”",
+        "acceptedAnswers": [
+          "are"
+        ],
+        "placeholder": "Write the correct verb",
+        "explanation": "Both refers to two finalists and is treated as plural, so it takes are."
+      }
+    ],
+    "weekly-26": [
+      {
+        "id": "w26-q01",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 4,
+        "format": "multiple_choice",
+        "prompt": "The museum displayed ___ unusual fossil. Which article correctly completes the sentence?",
+        "options": [
+          "a",
+          "an",
+          "the"
+        ],
+        "answer": 1,
+        "explanation": "Unusual begins with a vowel sound, so the correct article for this first mention is an."
+      },
+      {
+        "id": "w26-q02",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 4,
+        "format": "multiple_choice",
+        "prompt": "Which word is a Proper Adjective in “The class studied Brazilian music”?",
+        "options": [
+          "class",
+          "studied",
+          "Brazilian"
+        ],
+        "answer": 2,
+        "explanation": "Brazilian comes from the proper noun Brazil and describes the kind of music. It is a Proper Adjective and begins with a capital letter."
+      },
+      {
+        "id": "w26-q03",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 5,
+        "format": "multiple_choice",
+        "prompt": "Of the three sketches, this is the ___ one.",
+        "options": [
+          "good",
+          "better",
+          "best"
+        ],
+        "answer": 2,
+        "explanation": "Best is the irregular superlative form of good. It is used to compare one item with three or more."
+      },
+      {
+        "id": "w26-q04",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 4,
+        "format": "multiple_choice",
+        "prompt": "Choose the correct word: “___ notebook is on the desk.”",
+        "options": [
+          "Our",
+          "Ours",
+          "We"
+        ],
+        "answer": 0,
+        "explanation": "Our is the possessive form used before a noun. Ours stands alone, as in The notebook is ours."
+      },
+      {
+        "id": "w26-q05",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 4,
+        "format": "short_answer",
+        "prompt": "Complete the sentence with the correct article: “The scout wore ___ uniform.”",
+        "acceptedAnswers": [
+          "a"
+        ],
+        "placeholder": "Write the article",
+        "explanation": "Uniform begins with the consonant sound /y/, so the correct article is a, not an."
+      },
+      {
+        "id": "w26-q06",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 5,
+        "format": "short_answer",
+        "prompt": "Write the comparative form of the adjective “careful.”",
+        "acceptedAnswers": [
+          "more careful"
+        ],
+        "placeholder": "Write the comparative form",
+        "explanation": "Careful is a longer adjective and normally forms its comparative with more: more careful."
+      },
+      {
+        "id": "w26-q07",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 4,
+        "format": "short_answer",
+        "prompt": "In “We admired the Japanese garden,” write the Proper Adjective.",
+        "acceptedAnswers": [
+          "Japanese"
+        ],
+        "placeholder": "Write the Proper Adjective",
+        "explanation": "Japanese comes from the proper noun Japan and describes the garden. Proper Adjectives are capitalized."
+      },
+      {
+        "id": "w26-q08",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 4,
+        "format": "short_answer",
+        "prompt": "Rewrite “the bicycles belonging to the children” as a possessive noun phrase.",
+        "acceptedAnswers": [
+          "the children's bicycles"
+        ],
+        "placeholder": "Write the possessive noun phrase",
+        "explanation": "Children is an irregular plural that does not end in s. Add apostrophe + s to form children's."
+      }
+    ],
+    "weekly-27": [
+      {
+        "id": "w27-q01",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 6,
+        "format": "multiple_choice",
+        "prompt": "After the long hike, the hikers felt ___.",
+        "options": [
+          "tired",
+          "tiredly",
+          "tiring"
+        ],
+        "answer": 0,
+        "explanation": "Felt is a linking verb here. Tired describes the hikers, so an adjective is needed."
+      },
+      {
+        "id": "w27-q02",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 6,
+        "format": "multiple_choice",
+        "prompt": "Which sentence uses an adverb to modify a verb?",
+        "options": [
+          "The graceful dancer bowed.",
+          "The dancer bowed gracefully.",
+          "The dancer was graceful."
+        ],
+        "answer": 1,
+        "explanation": "Gracefully modifies the action bowed and tells how the dancer bowed. It is an adverb."
+      },
+      {
+        "id": "w27-q03",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 6,
+        "format": "multiple_choice",
+        "prompt": "Choose the correct word: “After a good night's rest, I felt ___.”",
+        "options": [
+          "good",
+          "well",
+          "wellness"
+        ],
+        "answer": 1,
+        "explanation": "Well can be an adjective meaning healthy. Felt is a linking verb here, so the sentence needs an adjective describing I."
+      },
+      {
+        "id": "w27-q04",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 6,
+        "format": "multiple_choice",
+        "prompt": "In “The runner moved fast,” how is “fast” used?",
+        "options": [
+          "Adjective",
+          "Adverb",
+          "Noun"
+        ],
+        "answer": 1,
+        "explanation": "Fast modifies the verb moved and tells how the runner moved. Fast can function as an adverb even though it does not end in -ly."
+      },
+      {
+        "id": "w27-q05",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 6,
+        "format": "short_answer",
+        "prompt": "In “The audience listened attentively,” write the adverb.",
+        "acceptedAnswers": [
+          "attentively"
+        ],
+        "placeholder": "Write the adverb",
+        "explanation": "Attentively modifies listened and tells how the audience listened."
+      },
+      {
+        "id": "w27-q06",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 6,
+        "format": "short_answer",
+        "prompt": "Complete the sentence with an adjective: “The blankets feel ___.”",
+        "acceptedAnswers": [
+          "soft"
+        ],
+        "placeholder": "Write the adjective",
+        "explanation": "Feel is a linking verb in this sentence. Soft describes the blankets, so an adjective is needed."
+      },
+      {
+        "id": "w27-q07",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 6,
+        "format": "short_answer",
+        "prompt": "Write the adverb form of “patient.”",
+        "acceptedAnswers": [
+          "patiently"
+        ],
+        "placeholder": "Write the adverb",
+        "explanation": "Patiently is the adverb form. It can modify a verb, as in waited patiently."
+      },
+      {
+        "id": "w27-q08",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 6,
+        "format": "short_answer",
+        "prompt": "In “The lantern was surprisingly bright,” write the adjective that “surprisingly” modifies.",
+        "acceptedAnswers": [
+          "bright"
+        ],
+        "placeholder": "Write the adjective",
+        "explanation": "Surprisingly modifies the adjective bright and tells how bright the lantern was. An adverb can modify an adjective."
+      }
     ]
   },
   "biweeklyTests": {
@@ -4592,6 +4911,203 @@ window.LG_FORMAL_ASSESSMENTS = {
         ],
         "placeholder": "Rewrite the complete sentence",
         "explanation": "Write has the forms write, wrote, written. Has must be followed by the Past Participle written."
+      }
+    ],
+    "test-09": [
+      {
+        "id": "t09-q01",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 2,
+        "format": "multiple_choice",
+        "prompt": "The invitation was sent to Priya and ___.",
+        "options": [
+          "I",
+          "me",
+          "mine"
+        ],
+        "answer": 1,
+        "explanation": "Me is in the Objective Case because it is the object of the preposition to. Remove Priya and check: The invitation was sent to me."
+      },
+      {
+        "id": "t09-q02",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 3,
+        "format": "multiple_choice",
+        "prompt": "The geese returned to the pond after they crossed the field. What is the antecedent of “they”?",
+        "options": [
+          "the geese",
+          "the pond",
+          "the field"
+        ],
+        "answer": 0,
+        "explanation": "They refers to the geese. The noun phrase the geese is the antecedent."
+      },
+      {
+        "id": "t09-q03",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 4,
+        "format": "multiple_choice",
+        "prompt": "Which article correctly completes a first mention of the noun in “The class adopted ___ uniform rule for the new season”?",
+        "options": [
+          "a",
+          "an",
+          "the"
+        ],
+        "answer": 0,
+        "explanation": "Uniform begins with the consonant sound /y/, so a is used for this first mention. The choice depends on the opening sound, not simply the first written letter."
+      },
+      {
+        "id": "t09-q04",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 5,
+        "format": "multiple_choice",
+        "prompt": "Of the two proposals, this one is ___.",
+        "options": [
+          "more practical",
+          "most practical",
+          "practicaler"
+        ],
+        "answer": 0,
+        "explanation": "The sentence compares two proposals, so it needs the comparative form more practical, not a superlative."
+      },
+      {
+        "id": "t09-q05",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 6,
+        "format": "multiple_choice",
+        "prompt": "The audience remained ___ throughout the speech.",
+        "options": [
+          "silent",
+          "silently",
+          "silence"
+        ],
+        "answer": 0,
+        "explanation": "Remained is a linking verb here. Silent describes the audience, so the sentence needs an adjective."
+      },
+      {
+        "id": "t09-q06",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 2,
+        "format": "short_answer",
+        "prompt": "In “The blue medals are theirs,” write the possessive pronoun.",
+        "acceptedAnswers": [
+          "theirs"
+        ],
+        "placeholder": "Write the possessive pronoun",
+        "explanation": "Theirs is a possessive pronoun. It shows ownership and stands alone without a following noun."
+      },
+      {
+        "id": "t09-q07",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 3,
+        "format": "short_answer",
+        "prompt": "In “Who called the office this morning?”, write the interrogative pronoun.",
+        "acceptedAnswers": [
+          "who"
+        ],
+        "placeholder": "Write the interrogative pronoun",
+        "explanation": "Who introduces the question and stands for the person being asked about. It is an interrogative pronoun."
+      },
+      {
+        "id": "t09-q08",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 5,
+        "format": "short_answer",
+        "prompt": "Write the comparative form of the adjective “bad.”",
+        "acceptedAnswers": [
+          "worse"
+        ],
+        "placeholder": "Write the comparative form",
+        "explanation": "Bad has the irregular forms bad, worse, worst. Worse is the comparative form."
+      },
+      {
+        "id": "t09-q09",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 6,
+        "format": "short_answer",
+        "prompt": "In “The skater moved gracefully across the ice,” write the adverb.",
+        "acceptedAnswers": [
+          "gracefully"
+        ],
+        "placeholder": "Write the adverb",
+        "explanation": "Gracefully modifies the verb moved and tells how the skater moved."
+      },
+      {
+        "id": "t09-q10",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 8,
+        "format": "short_answer",
+        "prompt": "Complete the sentence with the correct form of be: “Many of the visitors ___ waiting outside.”",
+        "acceptedAnswers": [
+          "are"
+        ],
+        "placeholder": "Write the correct verb",
+        "explanation": "Many refers to more than one visitor, so it takes the plural verb are."
+      },
+      {
+        "id": "t09-q11",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 2,
+        "format": "editing",
+        "prompt": "Correct the pronoun case. Rewrite the complete sentence: “The principal spoke to he and his sister after the ceremony.”",
+        "acceptedAnswers": [
+          "The principal spoke to him and his sister after the ceremony.",
+          "The principal spoke to him and his sister after the ceremony"
+        ],
+        "placeholder": "Rewrite the complete sentence",
+        "explanation": "Him is in the Objective Case because it follows the preposition to. The corrected sentence is The principal spoke to him and his sister after the ceremony."
+      },
+      {
+        "id": "t09-q12",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 3,
+        "format": "editing",
+        "prompt": "Rewrite the sentence so it is clear that the captain answered: “When the coach called the captain, he answered at once.”",
+        "acceptedAnswers": [
+          "When the coach called the captain, the captain answered at once.",
+          "When the coach called the captain, the captain answered at once"
+        ],
+        "placeholder": "Rewrite the complete sentence",
+        "explanation": "He could refer to either the coach or the captain. Repeating the captain makes the antecedent clear."
+      },
+      {
+        "id": "t09-q13",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 4,
+        "format": "editing",
+        "prompt": "Correct the article: “The students visited an European castle.”",
+        "acceptedAnswers": [
+          "The students visited a European castle.",
+          "The students visited a European castle"
+        ],
+        "placeholder": "Rewrite the complete sentence",
+        "explanation": "European begins with the consonant sound /y/, so the correct article is a, not an."
+      },
+      {
+        "id": "t09-q14",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 5,
+        "format": "editing",
+        "prompt": "Correct the comparative form: “Of the two routes, this one is more safer.”",
+        "acceptedAnswers": [
+          "Of the two routes, this one is safer.",
+          "Of the two routes, this one is safer"
+        ],
+        "placeholder": "Rewrite the complete sentence",
+        "explanation": "Safer is already the comparative form of safe. Do not add more to an adjective that already uses -er."
+      },
+      {
+        "id": "t09-q15",
+        "unitId": "nouns-pronouns-modifiers",
+        "lessonIndex": 6,
+        "format": "editing",
+        "prompt": "Correct the adjective/adverb form: “The speaker explained the rule clear.”",
+        "acceptedAnswers": [
+          "The speaker explained the rule clearly.",
+          "The speaker explained the rule clearly"
+        ],
+        "placeholder": "Rewrite the complete sentence",
+        "explanation": "Clearly modifies the verb explained and tells how the speaker explained the rule. The adverb clearly is needed, not the adjective clear."
       }
     ]
   }
