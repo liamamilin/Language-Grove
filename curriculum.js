@@ -4289,6 +4289,11 @@ window.LG_COURSE = {
               "label": "Editing",
               "text": "Correct spelling, punctuation, and grammar.",
               "note": "处理语言和格式准确性。"
+            },
+            {
+              "label": "Publishing / Sharing",
+              "text": "Read the finished report to a partner, submit it to the teacher, or display it for the intended readers.",
+              "note": "交付阶段让作品真正到达读者；读者和交付方式应与写作目的相匹配。"
             }
           ],
           "misconception": "Revising 和 Editing 不是同一件事。修改主要检查内容和结构；编辑主要检查语言规范。只改拼写，不能解决论证缺失或段落顺序混乱。",
