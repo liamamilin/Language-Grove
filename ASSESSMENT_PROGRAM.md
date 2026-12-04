@@ -1,8 +1,8 @@
 # Language Grove — 37 Weekly Quizzes & 14 Biweekly Tests
 
-> Status: first thirty-six weekly quizzes and first thirteen cumulative tests are authored and learner-facing; the final Week 37 quiz and Test 14 still need their own item banks and learner sessions. Test 14 also needs a working writing-response format and rubric scoring. The 37-week sequence below is a proposed teaching and assessment arrangement for Language Grove. It is **not** claimed to reproduce Abeka's unpublished week-by-week pacing.
+> Status: all thirty-seven weekly quizzes and fourteen cumulative tests have independent item banks and learner-facing sessions. Week 37 and Test 14 include resumable writing responses with learner-scored analytic rubrics. The 37-week sequence below is a proposed teaching and assessment arrangement for Language Grove. It is **not** claimed to reproduce Abeka's unpublished week-by-week pacing.
 
-The canonical machine-readable week and test definitions live in `assessment-program.js`. The dashboard reads these definitions and shows how many distinct linked questions are available for each assessment. A form is not marked ready until its pool reaches the target size. It also checks the required response formats. The 47-question checkpoint bank remains a separate multiple-choice diagnostic bank. The first thirty-six weekly quizzes and first thirteen cumulative tests now have their own independent item banks, meet their question-count and response-format requirements, and are available as learner sessions. Current readiness is 36 / 37 weekly quizzes and 13 / 14 cumulative tests.
+The canonical machine-readable week and test definitions live in `assessment-program.js`. The dashboard reads these definitions and shows how many distinct linked questions are available for each assessment. A form is not marked ready until its pool reaches the target size. It also checks the required response formats. The 47-question checkpoint bank remains a separate multiple-choice diagnostic bank. All thirty-seven weekly quizzes and fourteen cumulative tests now have their own independent item banks, meet their question-count and response-format requirements, and are available as learner sessions. Current readiness is 37 / 37 weekly quizzes and 14 / 14 cumulative tests.
 
 ## Design rules
 
@@ -56,7 +56,7 @@ The weekly quiz is a short retrieval check (target: 8–10 items, 10–15 minute
 | 34 | Diction: specific words, synonyms, homonyms, dictionary/thesaurus | Choose words by meaning and context | Parts of speech |
 | 35 | Between/among, can/may, less/fewer, amount/number | Correct usage and explain choice | Noun countability |
 | 36 | Inference, evidence, cause/effect, summary | Separate text evidence from unsupported claims | Paragraph main idea |
-| 37 | Paragraph unity, support, transitions, outlines, persuasive writing, composition portfolio | Integrated writing and revision task | Mechanics, diction, evidence |
+| 37 | Paragraph unity, supporting details, transitions, topic and sentence outlines, alliteration, fact vs. opinion, persuasive writing | Integrated paragraph revision and a rubric-guided persuasive paragraph | Mechanics, diction, evidence |
 
 ## Proposed 14 biweekly tests
 
@@ -77,7 +77,7 @@ The source specifies a count of 14 tests, but the public scope sequence does not
 | 11 | After Week 32 | Capitalization and punctuation | Proofread an integrated passage |
 | 12 | After Week 34 | Mechanics and diction | Explain context-sensitive word choices |
 | 13 | After Week 36 | Usage, inference, evidence, summary | Support an inference and write a concise summary |
-| 14 | After Week 37 | Whole-course integration and composition | Revise a paragraph and complete a short writing task |
+| 14 | After Week 37 | Paragraph unity, outlines, alliteration, fact vs. opinion, persuasive writing | Revise a paragraph and produce a persuasive paragraph using supplied evidence and a four-criterion rubric |
 
 ## Assessment construction specification
 
@@ -125,6 +125,6 @@ An item without a traceable scope ID and source lesson must not enter a scored a
 
 ## Current implementation boundary
 
-The repository has 47 path-checkpoint questions and a separate formal bank with 289 questions across the first thirty-six weekly quizzes (8, 8, 9, followed by thirty-three banks of 8 items) plus 195 independent questions across the first thirteen cumulative tests (15 each). These sessions are learner-facing and support multiple choice, short answer, constrained editing, and structured diagramming. Attempts are saved locally; incorrect written responses can be reviewed through the spaced-review queue.
+The repository has 47 path-checkpoint questions and a separate formal bank with 297 questions across all thirty-seven weekly quizzes (8, 8, 9, followed by thirty-four banks of 8 items) plus 210 independent questions across all fourteen cumulative tests (15 each). These sessions are learner-facing and support multiple choice, short answer, constrained editing, structured diagramming, and long-form writing. Writing drafts are automatically saved in browser-local storage and restored when the learner reopens an unfinished assessment. Each writing task has four anchored rubric criteria scored from 0–4; learners select their own ratings. The resulting writing score is stored separately from objective scores and does not create automatic skill-mastery evidence. Incorrect objective and constrained-response answers can be reviewed through the spaced-review queue.
 
-Current readiness is **36 / 37 weekly quizzes** and **13 / 14 biweekly tests**. Cumulative tests have separate item banks and are not allowed to borrow weekly quiz questions to appear ready. Only Week 37 and Test 14 remain. Test 14's planned writing response is not yet supported by the learner interface or scoring engine. Do not present the blueprint as a finished assessment program.
+Current readiness is **37 / 37 weekly quizzes** and **14 / 14 biweekly tests**. All 507 formal questions are independently authored and mapped to taught lessons and scope items. Cumulative tests have separate item banks and do not borrow weekly quiz questions. Week 37 and Test 14 now include paragraph organization, outlines, alliteration, fact versus opinion, persuasive writing, and a resumable writing response with a separate four-criterion self-assessment rubric. This is learner self-assessment, not automated semantic grading.
