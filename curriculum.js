@@ -986,7 +986,7 @@ window.LG_COURSE = {
         {
           "title": "词类是词语的固定身份，还是它在句子里的工作？",
           "question": "light 为什么既可以是名词，也可以是形容词，还可以是动词？",
-          "explanation": "我们已经看到，一个词在句子里会承担不同的成分工作。现在再向下看：词语本身也有类别。Parts of Speech（词类）是根据词语在具体句子中的意义和语法功能来判断的。不要只背一张词表，也不要认为一个拼写永远只属于一种词类。先看它在当前句子里做什么，再判断类别。",
+          "explanation": "我们已经看到，一个词在句子里会承担不同的成分工作。现在再向下看：词语本身也有类别。Parts of Speech（词类）是根据词语在具体句子中的意义和语法功能来判断的。它回答“这个词属于哪一类”；Sentence Parts（句子成分）回答“这个词或词组在句子里承担什么工作”。名词可以作 Subject、Direct Object 或 Object of Preposition；代词也可以作 Subject。词类与句子成分不是一回事，也不是一一对应的。不要只背一张词表，也不要认为一个拼写永远只属于一种词类。先看它在当前句子里做什么，再判断类别。",
           "examples": [
             {
               "label": "Noun",
@@ -1077,7 +1077,7 @@ window.LG_COURSE = {
         {
           "title": "代词：怎样避免反复说同一个名字？",
           "question": "Maya found Maya's notebook. Maya put the notebook in Maya's bag. 怎样让表达更自然？",
-          "explanation": "Pronoun（代词）可以代替名词，或指向语境中已经出现的人和事物。被代词指向的名词叫 Antecedent（先行词）。例如 She 指向 Maya，it 指向 notebook。代词能减少重复，但必须让读者清楚知道它指向谁或什么。后续课程还会学习代词的主格、宾格和所有格。",
+          "explanation": "Pronoun（代词）可以代替名词或名词短语，也可以直接指向说话者、听者或语境中已经明确的人和事物。当前文中有一个明确的名词或名词短语被代词指回时，它叫 Antecedent（先行词）。例如 She 指向 Maya，it 指向 notebook。代词能减少重复，但必须让读者清楚知道它指向谁或什么。后续课程还会学习代词的主格、宾格和所有格。",
           "examples": [
             {
               "label": "重复表达",
@@ -1124,7 +1124,7 @@ window.LG_COURSE = {
               "note": "runs 表示动作。"
             },
             {
-              "label": "State-of-being / Linking Verb",
+              "label": "Linking Verb",
               "text": "The horse is calm.",
               "note": "is 连接主语与描述状态的形容词。"
             },
@@ -1155,7 +1155,7 @@ window.LG_COURSE = {
         {
           "title": "形容词：怎样让名词更具体？",
           "question": "在 three red balloons 中，three 和 red 分别给读者增加了什么信息？",
-          "explanation": "Adjective（形容词）修饰名词或代词，帮助读者知道是哪一个、多少个、什么样的。它可以表示性质、颜色、数量、顺序或所属关系。形容词也可能出现在 Linking Verb 后面，直接描述主语；这种 Predicate Adjective 会在句子成分路径中深入学习。",
+          "explanation": "Adjective（形容词）修饰名词或代词，帮助读者知道是哪一个、多少个、什么样的。它可以表示性质、颜色、数量、顺序或所属关系。形容词也可能出现在 Linking Verb 后面，直接描述主语；这种 Predicate Adjective 会在句子成分路径中深入学习。本课程沿用传统学校语法的八大词类框架，把冠词、指示词和所有格限定形式作为形容词类学习；现代语法有时把这些放在名词前、用于限定名词的词另称为 Determiners（限定词）。",
           "examples": [
             {
               "label": "性质与颜色",
@@ -1165,7 +1165,7 @@ window.LG_COURSE = {
             {
               "label": "限定是哪一个",
               "text": "that book",
-              "note": "that 指明是哪一本书。"
+              "note": "that 指明是哪一本书；按本课程采用的传统学校语法，它是 Demonstrative Adjective，现代语法常称 Demonstrative Determiner。"
             },
             {
               "label": "形容词描述主语",
@@ -1194,7 +1194,7 @@ window.LG_COURSE = {
         {
           "title": "副词：怎样补充动作和修饰程度？",
           "question": "quickly、very、quite 为什么都可以是 Adverb，却修饰不同对象？",
-          "explanation": "Adverb（副词）可以修饰动词、形容词或另一个副词。它常补充动作怎样、何时、何地发生，或说明程度。不要把副词简单理解为“以 -ly 结尾的词”：fast、often、very 等也可以是副词；有些 -ly 词又可能是形容词，例如 friendly。",
+          "explanation": "Adverb（副词）可以修饰动词、形容词或另一个副词。它常补充动作怎样、何时、何地发生，或说明程度。判断副词时，先找它修饰的对象，再问它补充了什么信息；不要只凭词尾判断。不要把副词简单理解为“以 -ly 结尾的词”：fast、often、very 等也可以是副词；有些 -ly 词又可能是形容词，例如 friendly。",
           "examples": [
             {
               "label": "修饰动词",
@@ -1246,7 +1246,7 @@ window.LG_COURSE = {
         {
           "title": "介词：怎样表达地点、时间和其他关系？",
           "question": "under the table、after lunch、toward the station 有什么共同结构？",
-          "explanation": "Preposition（介词）表达一个名词或代词与其他内容之间的关系，例如地点、时间、方向或来源。介词通常与它的 Object of Preposition 一起组成 Prepositional Phrase。under the table 中，under 表示位置关系，the table 是介词宾语。介词短语可以进一步修饰名词或动词，后续课程会区分 Adjective Phrase 和 Adverb Phrase。",
+          "explanation": "Preposition（介词）表达一个名词或代词与其他内容之间的关系，例如地点、时间、方向或来源。介词通常与它的 Object of Preposition 一起组成 Prepositional Phrase。注意，同一个词在不同结构中可能承担不同工作：after lunch 中 after 是介词；after the bell rang 中 after 引出从属分句，属于从属连词，后面会进一步学习。under the table 中，under 表示位置关系，the table 是介词宾语。介词短语可以进一步修饰名词或动词，后续课程会区分 Adjective Phrase 和 Adverb Phrase。",
           "examples": [
             {
               "label": "地点关系",
@@ -1442,7 +1442,7 @@ window.LG_COURSE = {
         {
           "title": "助动词怎样和主要动词组队？",
           "question": "has finished、will go、is reading 为什么都不只由一个动词构成？",
-          "explanation": "Helping Verb（助动词）与 Main Verb（主要动词）一起构成 Verb Phrase。常见助动词可以按组记忆：be 组 am/is/are/was/were/be/being/been；have 组 have/has/had；do 组 do/does/did；情态助动词 shall/will/should/would/may/might/must/can/could。助动词帮助表达时态、进行状态、完成关系、可能性、能力或必要性。要注意：同一个词不一定永远是助动词。She has a map. 中 has 表示“拥有”，是 Main Verb；She has finished. 中 has 帮助 finished 构成 Verb Phrase。Do your homework. 中 do 表示动作；Do you agree? 中 do 帮助构成疑问句。",
+          "explanation": "Helping Verb（助动词）与 Main Verb（主要动词）一起构成 Verb Phrase。常见助动词可以按组记忆：be 组 am/is/are/was/were/be/being/been；have 组 have/has/had；do 组 do/does/did；情态助动词 shall/will/should/would/may/might/must/can/could。还要观察它们后面接什么形式：进行结构常见 be + Present Participle（is reading）；完成结构常见 have + Past Participle（has finished）；情态助动词后接 Base Form（will go、can swim）；do/does/did 在疑问句和否定句中帮助主要动词使用原形（Do you agree? / She does not agree.）。助动词帮助表达时态、进行状态、完成关系、可能性、能力或必要性。要注意：同一个词不一定永远是助动词。She has a map. 中 has 表示“拥有”，是 Main Verb；She has finished. 中 has 帮助 finished 构成 Verb Phrase。Do your homework. 中 do 表示动作；Do you agree? 中 do 帮助构成疑问句。",
           "examples": [
             {
               "label": "be + -ing",
@@ -1914,7 +1914,7 @@ window.LG_COURSE = {
         {
           "title": "一个还是多个？名词怎样表示数量？",
           "question": "为什么 one child 变成 two children，而不是 two childs？",
-          "explanation": "Noun Number（名词数）先回答一个问题：你说的是一个，还是多个？许多可数名词直接加 -s；以 s、x、z、ch、sh 结尾的名词通常加 -es；辅音字母 + y 结尾通常把 y 变 i 再加 -es，而元音字母 + y 结尾通常直接加 -s。部分以 f / fe 结尾的名词会变成 -ves；部分以 o 结尾的名词加 -es，也有一些只加 -s。不规则复数则需要单独记忆。先观察词尾，再选择常见模式；遇到例外时查词典，不要把规则当成没有例外的公式。不可数名词也不能随意加复数词尾。",
+          "explanation": "Noun Number（名词数）先回答一个问题：你说的是一个，还是多个？可数名词可以直接数出数量，例如 one book、two books；不可数名词如 water、information 通常不直接加复数 -s，常用 some water、a piece of information 等方式表达数量。许多可数名词直接加 -s；以 s、x、ch、sh 结尾的名词通常加 -es；以 z 结尾时常要先双写 z 再加 -es，例如 quiz → quizzes；辅音字母 + y 结尾通常把 y 变 i 再加 -es，而元音字母 + y 结尾通常直接加 -s。部分以 f / fe 结尾的名词会变成 -ves；部分以 o 结尾的名词加 -es，也有一些只加 -s。不规则复数则需要单独记忆。先观察词尾，再选择常见模式；遇到例外时查词典，不要把规则当成没有例外的公式。不可数名词也不能随意加复数词尾。",
           "examples": [
             {
               "label": "通常加 -s",
@@ -2112,7 +2112,7 @@ window.LG_COURSE = {
         {
           "title": "代词要指向谁？先行词必须清楚",
           "question": "When Anna spoke to Maria, she smiled. 这里的 she 可能指谁？",
-          "explanation": "代词可以减少重复，但前提是读者知道它指向谁或什么。Antecedent（先行词）是代词所代替或指向的名词或名词短语；代词通常要在数、人称上与先行词一致，而且指向必须清楚。还要注意，同一个词有时可以作代词，有时放在名词前作限定词：Those are mine. 中 Those 独立指向一组物品，是 Demonstrative Pronoun；Those shoes are mine. 中 Those 限定名词 shoes，是 Demonstrative Determiner。Whose is this? 中 Whose 独立询问所属者，是 Interrogative Pronoun；Whose bag is this? 中 Whose 限定名词 bag。Compound Pronouns（复合代词）由人称代词与 -self / -selves 组合而成，如 myself、yourself、himself、herself、itself、ourselves、yourselves、themselves。它们可以表示动作回到主语本人（Mia taught herself），也可以强调主语本人（Mia herself baked the cake）。",
+          "explanation": "代词可以减少重复，但前提是读者知道它指向谁或什么。Antecedent（先行词）是代词所代替或指向的名词或名词短语；代词通常要在数、人称上与先行词一致，而且指向必须清楚。还要注意，同一个词有时可以独立代替名词短语，作代词；有时放在名词前限定它：Those are mine. 中 Those 独立指向一组物品，是 Demonstrative Pronoun；Those shoes are mine. 中 Those 限定名词 shoes，按本课程的传统学校语法称 Demonstrative Adjective，现代语法常称 Demonstrative Determiner。Whose is this? 中 Whose 独立询问所属者，是 Interrogative Pronoun；Whose bag is this? 中 Whose 限定名词 bag，按传统学校语法称 Interrogative Adjective，现代语法常称 Interrogative Determiner。Compound Pronouns（复合代词）由人称代词与 -self / -selves 组合而成，如 myself、yourself、himself、herself、itself、ourselves、yourselves、themselves。它们可以表示动作回到主语本人（Mia taught herself），也可以强调主语本人（Mia herself baked the cake）。",
           "examples": [
             {
               "label": "清楚的先行词",
@@ -2137,7 +2137,7 @@ window.LG_COURSE = {
             {
               "label": "Interrogative Pronoun",
               "text": "Whom did you invite?",
-              "note": "whom 用来询问动作的对象；who 常用来询问主语或执行动作的人。"
+              "note": "whom 是传统语法中的宾格形式，用来询问动作的对象；日常会话中 who 也常用于宾语位置，但正式写作和学校语法练习通常要求区分 who 与 whom。"
             },
             {
               "label": "Demonstrative Pronoun",
@@ -2155,14 +2155,9 @@ window.LG_COURSE = {
               "note": "herself 强调 principal 本人；去掉 herself，句子的主干仍然完整。"
             },
             {
-              "label": "Demonstrative Pronoun",
-              "text": "Those are my shoes.",
-              "note": "Those 独立指向鞋子，没有紧跟一个名词。"
-            },
-            {
-              "label": "Demonstrative Determiner",
+              "label": "Demonstrative Adjective / Determiner",
               "text": "Those shoes are mine.",
-              "note": "Those 放在名词 shoes 前，限定是哪一双鞋；这里不单独代替名词短语。"
+              "note": "Those 放在名词 shoes 前，限定是哪一双鞋；按传统学校语法称 Demonstrative Adjective，现代语法常称 Demonstrative Determiner。"
             },
             {
               "label": "Interrogative Pronoun",
@@ -2170,9 +2165,9 @@ window.LG_COURSE = {
               "note": "Whose 独立询问物品属于谁。"
             },
             {
-              "label": "Interrogative Determiner",
+              "label": "Interrogative Adjective / Determiner",
               "text": "Whose bag is this?",
-              "note": "Whose 放在名词 bag 前，询问这是谁的包。"
+              "note": "Whose 放在名词 bag 前，询问这是谁的包；按传统学校语法称 Interrogative Adjective，现代语法常称 Interrogative Determiner。"
             }
           ],
           "misconception": "代词与先行词在人称、数上保持一致，不代表指向一定清楚；When Anna spoke to Maria, she smiled. 中 she 仍可能指 Anna 或 Maria。同一个词也不一定永远是代词：Those are mine 中 Those 是代词；Those shoes are mine 中 Those 限定名词 shoes。复合代词不能当作 I / me 的高级替代词；应说 Mia and I went home，而不是 Mia and myself went home。",
@@ -2196,7 +2191,7 @@ window.LG_COURSE = {
         {
           "title": "形容词还有哪些形式？冠词、所有格和专有形容词",
           "question": "a book、my book、an American book 中，a、my、American 分别提供什么信息？",
-          "explanation": "形容词除了描述性质，还可以限定数量、所属或类别。Articles（冠词）a、an、the 用来限定名词；Proper Adjectives（专有形容词）由专有名词派生，通常首字母大写，例如 America → American。表示所属的形式要分清：Maya's、my、your、his、her、its、our、their 可以放在名词前修饰它；传统学校语法常把 my、your 等称为 Possessive Adjectives，现代语法也常称它们为 Possessive Determiners。mine、yours、hers、ours、theirs 则可以独立使用，不直接放在名词前。某些 -ing 或 -ed 形式也可以像形容词一样修饰名词，例如 a barking dog、a broken window。",
+          "explanation": "形容词除了描述性质，还可以限定数量、所属或类别。在本课程采用的传统八大词类框架中，Articles（冠词）a、an、the 以及放在名词前表示所属的形式都作为形容词类的限定成分学习；现代语法常把它们归入 Determiners（限定词）。Proper Adjectives（专有形容词）由专有名词派生，通常首字母大写，例如 America → American。表示所属的形式要分清：Maya's、my、your、his、her、its、our、their 可以放在名词前修饰它；传统学校语法常把 my、your 等称为 Possessive Adjectives，现代语法也常称它们为 Possessive Determiners。mine、yours、hers、ours、theirs 则可以独立使用，不直接放在名词前。某些 -ing 或 -ed 形式也可以像形容词一样修饰名词，例如 a barking dog、a broken window。",
           "examples": [
             {
               "label": "Articles",
@@ -2250,7 +2245,7 @@ window.LG_COURSE = {
         {
           "title": "比较级和最高级：怎样比较两个或多个对象？",
           "question": "为什么 tall、taller、tallest 表达的比较范围不同？",
-          "explanation": "Degrees of Comparison（比较等级）通常分为 Positive（原级）、Comparative（比较级）和 Superlative（最高级）。原级描述性质本身；比较级用于比较两个对象；最高级通常用于三个或更多对象中的极端程度。短形容词常加 -er / -est；较长形容词常用 more / most。部分常用词是不规则变化，需要记忆。",
+          "explanation": "Degrees of Comparison（比较等级）通常分为 Positive（原级）、Comparative（比较级）和 Superlative（最高级）。原级描述性质本身；比较级通常用于比较两个对象；最高级通常用于在三个或更多对象中指出程度最突出的一个。短形容词常加 -er / -est；较长形容词常用 more / most。还要观察拼写变化：以辅音字母 + y 结尾时，通常把 y 变 i 再加 -er / -est（happy → happier → happiest）；以不发音 e 结尾时通常加 -r / -st（large → larger → largest）；部分重读闭音节词要双写末尾辅音（big → bigger → biggest）。部分常用词是不规则变化，需要记忆。",
           "examples": [
             {
               "label": "Positive",
@@ -2266,6 +2261,21 @@ window.LG_COURSE = {
               "label": "Superlative",
               "text": "Mia is the tallest in the class.",
               "note": "在班级范围内比较多人，指出最高者。"
+            },
+            {
+              "label": "Spelling Pattern · y → i",
+              "text": "happy → happier → happiest",
+              "note": "辅音字母 + y 结尾，通常把 y 变 i 再加 -er / -est。"
+            },
+            {
+              "label": "Spelling Pattern · final e",
+              "text": "large → larger → largest",
+              "note": "以不发音 e 结尾，通常直接加 -r / -st。"
+            },
+            {
+              "label": "Spelling Pattern · double consonant",
+              "text": "big → bigger → biggest",
+              "note": "部分重读闭音节词双写末尾辅音，再加 -er / -est。"
             },
             {
               "label": "Irregular",
