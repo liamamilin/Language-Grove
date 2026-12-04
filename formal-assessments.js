@@ -3827,35 +3827,35 @@ window.LG_FORMAL_ASSESSMENTS = {
         "unitId": "diction",
         "lessonIndex": 3,
         "format": "multiple_choice",
-        "prompt": "The agreement was made ___ the three schools, with each school named as a separate party.",
+        "prompt": "The negotiations continued ___ the union, the school board, and the city council, each with separate responsibilities.",
         "options": [
           "between",
           "among",
-          "less"
+          "fewer"
         ],
         "answer": 0,
-        "explanation": "Between can describe a relationship among more than two clearly identified parties when their separate relationships are being considered."
+        "explanation": "Between can describe separate relationships among more than two clearly identified parties when their individual roles are being considered."
       },
       {
         "id": "w35-q02",
         "unitId": "diction",
         "lessonIndex": 3,
         "format": "multiple_choice",
-        "prompt": "She felt comfortable ___ friends at the reunion.",
+        "prompt": "The picnic basket was placed ___ the blankets and folding chairs.",
         "options": [
           "between",
           "among",
-          "fewer"
+          "less"
         ],
         "answer": 1,
-        "explanation": "Among is natural when friends are treated as a group rather than as separately identified parties."
+        "explanation": "Among is natural when the blankets and chairs are treated as a group of surrounding objects."
       },
       {
         "id": "w35-q03",
         "unitId": "diction",
         "lessonIndex": 3,
         "format": "multiple_choice",
-        "prompt": "In “May I borrow your pencil?” what does may express?",
+        "prompt": "A guest asks, “May I sit here?” What does may express?",
         "options": [
           "physical ability",
           "permission",
@@ -3883,48 +3883,48 @@ window.LG_FORMAL_ASSESSMENTS = {
         "unitId": "diction",
         "lessonIndex": 4,
         "format": "short_answer",
-        "prompt": "Complete the sentence: “The ___ of students in the room was twenty.”",
+        "prompt": "Complete the sentence: “The ___ of apples in the basket was twelve.”",
         "acceptedAnswers": [
           "number"
         ],
         "placeholder": "Write one word",
-        "explanation": "Number is used with countable nouns such as students."
+        "explanation": "Apples are countable items, so number is the usual choice."
       },
       {
         "id": "w35-q06",
         "unitId": "diction",
         "lessonIndex": 4,
         "format": "short_answer",
-        "prompt": "Complete the sentence: “The ___ of water in the tank is low.”",
+        "prompt": "Complete the sentence: “The ___ of furniture in the room surprised us.”",
         "acceptedAnswers": [
           "amount"
         ],
         "placeholder": "Write one word",
-        "explanation": "Amount is used with a noncount noun such as water."
+        "explanation": "Furniture is treated as a noncount noun, so amount is the usual choice."
       },
       {
         "id": "w35-q07",
         "unitId": "diction",
         "lessonIndex": 3,
         "format": "short_answer",
-        "prompt": "In “Can you swim?” what does can ask about?",
+        "prompt": "In “Can you lift this box?” what does can ask about?",
         "acceptedAnswers": [
           "ability"
         ],
         "placeholder": "Write one word",
-        "explanation": "Can asks whether the person has the ability to swim."
+        "explanation": "Can asks whether the person has the ability to lift the box."
       },
       {
         "id": "w35-q08",
         "unitId": "diction",
         "lessonIndex": 4,
         "format": "short_answer",
-        "prompt": "Complete the sentence: “There is ___ water in this bottle than in that one.”",
+        "prompt": "Complete the sentence: “There is ___ traffic on this road today than yesterday.”",
         "acceptedAnswers": [
           "less"
         ],
         "placeholder": "Write one word",
-        "explanation": "Water is treated as a noncount noun, so less is the usual choice."
+        "explanation": "Traffic is treated as a noncount quantity, so less is the usual choice."
       }
     ],
     "weekly-36": [
@@ -6598,12 +6598,15 @@ window.LG_FORMAL_ASSESSMENTS = {
         "unitId": "diction",
         "lessonIndex": 2,
         "format": "short_answer",
-        "prompt": "Which reference tool lists synonyms and related words?",
+        "prompt": "Before replacing a word with a suggestion from a thesaurus, what should you check?",
         "acceptedAnswers": [
-          "thesaurus"
+          "the meaning and context",
+          "meaning and context",
+          "the word's meaning and context",
+          "context and part of speech"
         ],
-        "placeholder": "Write the tool's name",
-        "explanation": "A thesaurus helps locate related words. Check the meaning and usage of a candidate before substituting it."
+        "placeholder": "Write what you should check",
+        "explanation": "A thesaurus offers related words, not perfect substitutes. Check the candidate's meaning, part of speech, tone, and fit in the sentence."
       },
       {
         "id": "t12-q11",
@@ -6766,15 +6769,15 @@ window.LG_FORMAL_ASSESSMENTS = {
         "unitId": "inference",
         "lessonIndex": 1,
         "format": "short_answer",
-        "prompt": "Ava packed a lunch, a map, and a water bottle before leaving at dawn. What is one reasonable inference?",
+        "prompt": "A student brought an empty cup and waited beside the water fountain. What is one reasonable inference?",
         "acceptedAnswers": [
-          "Ava may be going on an outing",
-          "Ava may be going on a trip",
-          "she may be going on an outing",
-          "she may be going on a trip"
+          "the student may want water",
+          "the student may be thirsty",
+          "the student wants a drink",
+          "the student may want a drink"
         ],
         "placeholder": "Write a short inference",
-        "explanation": "The items support an outing or trip, but they do not establish a particular destination."
+        "explanation": "The empty cup and waiting by a fountain support the possibility that the student wants water. They do not prove the student's exact reason."
       },
       {
         "id": "t13-q09",
@@ -6818,24 +6821,24 @@ window.LG_FORMAL_ASSESSMENTS = {
         "unitId": "diction",
         "lessonIndex": 4,
         "format": "editing",
-        "prompt": "Correct the quantity word: “The amount of students increased.”",
+        "prompt": "Correct the quantity word: “The amount of tickets sold increased.”",
         "acceptedAnswers": [
-          "The number of students increased."
+          "The number of tickets sold increased."
         ],
         "placeholder": "Rewrite the complete sentence or response",
-        "explanation": "Students are countable, so number is the usual choice."
+        "explanation": "Tickets are countable, so number is the usual choice."
       },
       {
         "id": "t13-q13",
         "unitId": "inference",
         "lessonIndex": 1,
         "format": "editing",
-        "prompt": "Revise the conclusion so it does not claim more than the evidence: “The restaurant sign said ‘Closed,’ and the chairs were stacked on the tables. The manager was angry with the staff.”",
+        "prompt": "Revise the conclusion so it does not claim more than the evidence: “The sky grew dark, and the wind became stronger. The storm would begin at exactly 3 p.m.”",
         "acceptedAnswers": [
-          "The restaurant may be closed."
+          "A storm may be approaching."
         ],
         "placeholder": "Rewrite the complete sentence or response",
-        "explanation": "The sign and stacked chairs support the inference that the restaurant may be closed. They do not reveal the manager's feelings."
+        "explanation": "Darkening skies and stronger wind support the possibility that a storm is approaching. They do not establish an exact start time."
       },
       {
         "id": "t13-q14",
