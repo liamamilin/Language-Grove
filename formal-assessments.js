@@ -3719,28 +3719,28 @@ window.LG_FORMAL_ASSESSMENTS = {
         "unitId": "diction",
         "lessonIndex": 0,
         "format": "multiple_choice",
-        "prompt": "Which revision gives the reader a more specific description? “The drink tasted good.”",
+        "prompt": "Which revision gives the reader a more specific picture? “The machine made a noise.”",
         "options": [
-          "The iced tea tasted slightly bitter.",
-          "The drink was very nice.",
-          "The thing tasted well."
+          "The old engine rattled loudly.",
+          "The machine made a sound.",
+          "The thing was noisy."
         ],
         "answer": 0,
-        "explanation": "Iced tea names the drink, and slightly bitter gives a concrete description. The other choices remain vague or use an unsuitable word."
+        "explanation": "Old engine names the object, and rattled loudly describes the sound more precisely. The other choices remain vague."
       },
       {
         "id": "w34-q02",
         "unitId": "diction",
         "lessonIndex": 0,
         "format": "multiple_choice",
-        "prompt": "Which revision removes unnecessary words without changing the meaning? “We plan to meet at this point in time.”",
+        "prompt": "Which revision removes unnecessary words without changing the meaning? “We are in agreement with your idea.”",
         "options": [
-          "We plan to meet now.",
-          "We plan to meet at this exact point in the present time.",
-          "We plan to make a plan to meet now."
+          "We agree with your idea.",
+          "We are in a state of agreement about your idea.",
+          "We have an agreement that we agree with your idea."
         ],
         "answer": 0,
-        "explanation": "At this point in time can usually be shortened to now. The revision keeps the time meaning without repeating it."
+        "explanation": "We agree expresses the same meaning directly. The other choices keep or add unnecessary words."
       },
       {
         "id": "w34-q03",
@@ -3775,10 +3775,12 @@ window.LG_FORMAL_ASSESSMENTS = {
         "unitId": "diction",
         "lessonIndex": 0,
         "format": "short_answer",
-        "prompt": "Replace the wordy phrase “at this point in time” with one concise word.",
-        "acceptedAnswers": "now",
+        "prompt": "Replace the wordy phrase “due to the fact that” with one concise word.",
+        "acceptedAnswers": [
+          "because"
+        ],
         "placeholder": "Write one word",
-        "explanation": "Now expresses the same time meaning with fewer unnecessary words."
+        "explanation": "Because expresses the same cause relationship without the longer phrase."
       },
       {
         "id": "w34-q06",
@@ -3795,10 +3797,14 @@ window.LG_FORMAL_ASSESSMENTS = {
         "unitId": "diction",
         "lessonIndex": 1,
         "format": "short_answer",
-        "prompt": "In “Lena deposited her paycheck at the bank,” what does bank mean?",
-        "acceptedAnswers": "a financial institution",
-        "placeholder": "Write the meaning in a few words",
-        "explanation": "The words deposited and paycheck show that bank means a financial institution, not the land beside a river."
+        "prompt": "In “Lena deposited her paycheck at the bank,” which context clues show that bank means a financial institution?",
+        "acceptedAnswers": [
+          "deposited and paycheck",
+          "paycheck and deposited",
+          "the paycheck and the word deposited"
+        ],
+        "placeholder": "Write the context clues",
+        "explanation": "Deposited and paycheck point to a financial institution rather than the land beside a river."
       },
       {
         "id": "w34-q08",
@@ -3915,103 +3921,115 @@ window.LG_FORMAL_ASSESSMENTS = {
         "unitId": "inference",
         "lessonIndex": 0,
         "format": "multiple_choice",
-        "prompt": "Mina shook water from her umbrella and placed it by the door. Which inference is best supported?",
+        "prompt": "Nora brought a suitcase to the train station and checked the departure board. Which inference is best supported?",
         "options": [
-          "She may have come in from the rain.",
-          "She definitely walked through a thunderstorm.",
-          "She bought the umbrella yesterday."
+          "She may be preparing to travel.",
+          "She definitely missed her train.",
+          "She works at the station."
         ],
         "answer": 0,
-        "explanation": "Water on the umbrella supports the possibility that Mina came in from the rain. The text does not establish a storm or when she bought the umbrella."
+        "explanation": "A suitcase and checking the departure board support the possibility that Nora is preparing to travel. The text does not say whether she missed a train or works there."
       },
       {
         "id": "w36-q02",
         "unitId": "inference",
         "lessonIndex": 1,
         "format": "multiple_choice",
-        "prompt": "Ben checked the clock three times and kept looking at the door. Which conclusion stays closest to the evidence?",
+        "prompt": "Ava packed a lunch, a map, and a water bottle before leaving at dawn. What is the best-supported inference?",
         "options": [
-          "Ben may be waiting for someone.",
-          "Ben is waiting for his uncle from London.",
-          "Ben is angry with his teacher."
+          "She may be going on an outing or trip.",
+          "She is certainly moving to another country.",
+          "She has forgotten where she lives."
         ],
         "answer": 0,
-        "explanation": "Checking the clock and watching the door support the idea that Ben may be waiting. The text does not identify a person or explain his feelings."
+        "explanation": "The packed items support an outing or trip, but they do not establish a destination or a move."
       },
       {
         "id": "w36-q03",
         "unitId": "inference",
         "lessonIndex": 2,
         "format": "multiple_choice",
-        "prompt": "“The plants received no water for two weeks, so their leaves became dry.” Which event is the effect?",
+        "prompt": "“The battery was empty, so the flashlight stopped working.” Which event is the effect?",
         "options": [
-          "The plants received no water.",
-          "Their leaves became dry.",
-          "Two weeks passed."
+          "The battery was empty.",
+          "The flashlight stopped working.",
+          "The flashlight was new."
         ],
         "answer": 1,
-        "explanation": "The dry leaves are the result described after so. The lack of water is the cause."
+        "explanation": "The flashlight stopping is the result introduced by so. The empty battery is the cause."
       },
       {
         "id": "w36-q04",
         "unitId": "inference",
         "lessonIndex": 3,
         "format": "multiple_choice",
-        "prompt": "A paragraph explains that bees carry pollen between flowers and help many plants reproduce. Which is the best summary?",
+        "prompt": "A paragraph explains that recycling lets people reuse paper, glass, and metal instead of throwing them away. Which is the best summary?",
         "options": [
-          "Bees are small insects with wings.",
-          "Bees help many plants reproduce by carrying pollen between flowers.",
-          "I once saw a bee near my window."
+          "Recycling helps reduce waste by reusing materials.",
+          "Glass can break when it falls.",
+          "I like sorting bottles at home."
         ],
-        "answer": 1,
-        "explanation": "The second choice preserves the paragraph's central idea and important relationship without adding a personal detail."
+        "answer": 0,
+        "explanation": "The first choice keeps the central idea and removes individual examples and personal opinion."
       },
       {
         "id": "w36-q05",
         "unitId": "inference",
         "lessonIndex": 0,
         "format": "short_answer",
-        "prompt": "Sam yawned twice, rubbed his eyes, and closed his book. What is one reasonable inference about Sam? ",
+        "prompt": "After a long race, Eli was breathing hard and leaned against the fence. What is one reasonable inference about Eli?",
         "acceptedAnswers": [
-          "he may be tired",
-          "he is tired",
-          "he may be sleepy",
-          "he is sleepy",
-          "Sam is tired",
-          "Sam is sleepy"
+          "Eli may be tired",
+          "Eli is tired",
+          "he may be out of breath",
+          "Eli may need rest",
+          "he may need rest"
         ],
         "placeholder": "Write a short inference",
-        "explanation": "Yawning and rubbing his eyes support the inference that Sam may be tired or sleepy, but they do not prove it with certainty."
+        "explanation": "Breathing hard and leaning against the fence after a race support the inference that Eli may be tired or out of breath."
       },
       {
         "id": "w36-q06",
         "unitId": "inference",
         "lessonIndex": 1,
         "format": "short_answer",
-        "prompt": "Mina shook water from her umbrella and placed it by the door. Name the textual clue that supports the inference that she may have come in from rain.",
-        "acceptedAnswers": "water on her umbrella",
+        "prompt": "A restaurant sign says “Closed,” and the chairs are stacked on the tables. Name one textual clue that supports the inference that the restaurant is not serving customers.",
+        "acceptedAnswers": [
+          "the closed sign",
+          "the chairs are stacked on the tables",
+          "the sign says closed",
+          "chairs stacked on the tables"
+        ],
         "placeholder": "Write the evidence",
-        "explanation": "The water on the umbrella is the explicit clue. It supports the inference without proving that rain is the only possible cause."
+        "explanation": "The sign and stacked chairs are visible clues that the restaurant is closed. A good inference points to evidence in the text or scene."
       },
       {
         "id": "w36-q07",
         "unitId": "inference",
         "lessonIndex": 2,
         "format": "short_answer",
-        "prompt": "“The plants received no water for two weeks, so their leaves became dry.” Write the cause.",
-        "acceptedAnswers": "the plants received no water for two weeks",
+        "prompt": "“The battery was empty, so the flashlight stopped working.” Write the cause.",
+        "acceptedAnswers": [
+          "the battery was empty",
+          "an empty battery"
+        ],
         "placeholder": "Write the cause",
-        "explanation": "The lack of water is the cause; dry leaves are the effect."
+        "explanation": "The empty battery is the cause; the flashlight stopping is the effect."
       },
       {
         "id": "w36-q08",
         "unitId": "inference",
         "lessonIndex": 3,
         "format": "short_answer",
-        "prompt": "What two things should a good summary preserve?",
-        "acceptedAnswers": "main idea and key supporting details",
+        "prompt": "When writing a summary, what should you identify before choosing supporting details?",
+        "acceptedAnswers": [
+          "the main idea",
+          "main idea",
+          "the central idea",
+          "central idea"
+        ],
         "placeholder": "Write both elements",
-        "explanation": "A good summary keeps the main idea and the most important supporting details, using the writer's own words."
+        "explanation": "Identify the main idea first. Then choose only the details that are important for understanding it."
       }
     ]
   },
@@ -6475,14 +6493,14 @@ window.LG_FORMAL_ASSESSMENTS = {
         "unitId": "diction",
         "lessonIndex": 0,
         "format": "multiple_choice",
-        "prompt": "Which revision replaces the vague sentence “The food was nice” with a more specific description?",
+        "prompt": "Which revision replaces the vague sentence “The performance was good” with a more specific description?",
         "options": [
-          "The soup had a rich, savory flavor.",
-          "The food was really very good.",
-          "The thing was nice to eat."
+          "The violinist played a clear, steady melody.",
+          "The performance was really very nice.",
+          "The thing was good to watch."
         ],
         "answer": 0,
-        "explanation": "Soup names the food, and rich, savory flavor describes it more precisely. The other choices remain vague or wordy."
+        "explanation": "The violinist and the clear, steady melody give the reader concrete information. The other choices remain vague or wordy."
       },
       {
         "id": "t12-q04",
@@ -6537,20 +6555,27 @@ window.LG_FORMAL_ASSESSMENTS = {
         "unitId": "diction",
         "lessonIndex": 0,
         "format": "short_answer",
-        "prompt": "Replace “at this point in time” with one concise word.",
-        "acceptedAnswers": "now",
+        "prompt": "Replace the wordy phrase “for the purpose of” with one concise word when it means an intended action.",
+        "acceptedAnswers": [
+          "to"
+        ],
         "placeholder": "Write one word",
-        "explanation": "Now preserves the time meaning without the unnecessary phrase."
+        "explanation": "To can express purpose directly, as in “We met to plan the trip.”"
       },
       {
         "id": "t12-q09",
         "unitId": "diction",
         "lessonIndex": 1,
         "format": "short_answer",
-        "prompt": "In “Lena deposited her paycheck at the bank,” what does bank mean?",
-        "acceptedAnswers": "a financial institution",
+        "prompt": "In “The river overflowed its bank,” what does bank mean?",
+        "acceptedAnswers": [
+          "the land beside a river",
+          "land beside a river",
+          "the river's edge",
+          "riverbank"
+        ],
         "placeholder": "Write the meaning in a few words",
-        "explanation": "Deposited and paycheck show that bank means a financial institution."
+        "explanation": "The word river and the verb overflowed show that bank means the land beside a river, not a financial institution."
       },
       {
         "id": "t12-q10",
@@ -6591,12 +6616,12 @@ window.LG_FORMAL_ASSESSMENTS = {
         "unitId": "diction",
         "lessonIndex": 0,
         "format": "editing",
-        "prompt": "Remove unnecessary words while preserving the meaning: “At this point in time, the class should begin.”",
+        "prompt": "Remove unnecessary words while preserving the meaning: “In the event that the bell rings, line up.”",
         "acceptedAnswers": [
-          "The class should begin now."
+          "If the bell rings, line up."
         ],
         "placeholder": "Rewrite the complete sentence or response",
-        "explanation": "At this point in time can be shortened to now without losing the time meaning."
+        "explanation": "If expresses the same condition more directly than in the event that."
       },
       {
         "id": "t12-q14",
@@ -6629,28 +6654,28 @@ window.LG_FORMAL_ASSESSMENTS = {
         "unitId": "diction",
         "lessonIndex": 3,
         "format": "multiple_choice",
-        "prompt": "The agreement was made ___ the three clubs, each named as a separate party with its own responsibilities.",
+        "prompt": "The fence was built ___ the three gardens, with separate sections dividing each pair of plots.",
         "options": [
           "between",
           "among",
-          "less"
+          "fewer"
         ],
         "answer": 0,
-        "explanation": "Between can be used for clearly identified parties and their separate relationships, even when there are more than two."
+        "explanation": "Between can describe separate relationships among more than two clearly identified places or parties."
       },
       {
         "id": "t13-q02",
         "unitId": "diction",
         "lessonIndex": 3,
         "format": "multiple_choice",
-        "prompt": "He felt relaxed ___ his teammates after the game.",
+        "prompt": "The missing key was found ___ the fallen leaves.",
         "options": [
           "between",
           "among",
-          "fewer"
+          "less"
         ],
         "answer": 1,
-        "explanation": "Among is appropriate when teammates are treated as a group."
+        "explanation": "Among is appropriate when the leaves are treated as a group or surrounding mass."
       },
       {
         "id": "t13-q03",
@@ -6659,80 +6684,92 @@ window.LG_FORMAL_ASSESSMENTS = {
         "format": "multiple_choice",
         "prompt": "Which sentence uses a quantity word in the standard way?",
         "options": [
-          "There are less pages in this edition.",
-          "There are fewer pages in this edition.",
-          "There are amount pages in this edition."
+          "This basket has less oranges than that one.",
+          "This basket has fewer oranges than that one.",
+          "This basket has amount oranges than that one."
         ],
         "answer": 1,
-        "explanation": "Pages are countable, so fewer is the usual choice."
+        "explanation": "Oranges are countable items, so fewer is the usual choice."
       },
       {
         "id": "t13-q04",
         "unitId": "inference",
         "lessonIndex": 0,
         "format": "multiple_choice",
-        "prompt": "The sidewalk is wet, and a child is carrying an umbrella. Which inference is best supported?",
+        "prompt": "Nora brought a suitcase to the train station and checked the departure board. Which inference is best supported?",
         "options": [
-          "It may have rained recently.",
-          "The child is going to become a scientist.",
-          "The sidewalk was painted blue."
+          "She may be preparing to travel.",
+          "She definitely missed her train.",
+          "She works at the station."
         ],
         "answer": 0,
-        "explanation": "The wet sidewalk and umbrella support the possibility of recent rain, but do not prove the only cause."
+        "explanation": "A suitcase and checking the departure board support the possibility that Nora is preparing to travel. The text does not establish more specific details."
       },
       {
         "id": "t13-q05",
         "unitId": "inference",
         "lessonIndex": 3,
         "format": "multiple_choice",
-        "prompt": "A paragraph explains that plants need sunlight to make food, water to carry nutrients, and healthy soil to provide support. Which is the best summary?",
+        "prompt": "A paragraph explains that regular exercise strengthens muscles, supports heart health, and can improve energy. Which is the best summary?",
         "options": [
-          "Plants need sunlight, water, and healthy soil to grow.",
-          "Sunlight is bright, water is wet, and soil is brown.",
-          "I like gardens because they look beautiful."
+          "Regular exercise supports health in several ways.",
+          "Muscles are found throughout the body.",
+          "I enjoy running with my friends."
         ],
         "answer": 0,
-        "explanation": "The first choice preserves the central idea and key conditions. The other choices list unrelated observations or a personal opinion."
+        "explanation": "The first choice captures the paragraph's central idea without adding a personal opinion or reducing it to one detail."
       },
       {
         "id": "t13-q06",
         "unitId": "diction",
         "lessonIndex": 3,
         "format": "short_answer",
-        "prompt": "In “May I leave the room?” what does may express?",
-        "acceptedAnswers": "permission",
+        "prompt": "In “Visitors may enter after 9 a.m.,” what does may express?",
+        "acceptedAnswers": [
+          "permission"
+        ],
         "placeholder": "Write one word",
-        "explanation": "May is used here to request permission."
+        "explanation": "May indicates that visitors are allowed to enter after the stated time."
       },
       {
         "id": "t13-q07",
         "unitId": "diction",
         "lessonIndex": 4,
         "format": "short_answer",
-        "prompt": "Complete the sentence: “The ___ of traffic increased during the morning.”",
-        "acceptedAnswers": "amount",
+        "prompt": "Complete the sentence: “The ___ of luggage on the bus exceeded the limit.”",
+        "acceptedAnswers": [
+          "amount"
+        ],
         "placeholder": "Write one word",
-        "explanation": "Traffic is treated as a noncount quantity here, so amount is the usual choice."
+        "explanation": "Luggage is treated as a noncount quantity, so amount is the usual choice."
       },
       {
         "id": "t13-q08",
         "unitId": "inference",
         "lessonIndex": 1,
         "format": "short_answer",
-        "prompt": "Ben checked the clock three times and kept looking at the door. What is one reasonable inference?",
-        "acceptedAnswers": "Ben may be waiting for someone",
+        "prompt": "Ava packed a lunch, a map, and a water bottle before leaving at dawn. What is one reasonable inference?",
+        "acceptedAnswers": [
+          "Ava may be going on an outing",
+          "Ava may be going on a trip",
+          "she may be going on an outing",
+          "she may be going on a trip"
+        ],
         "placeholder": "Write a short inference",
-        "explanation": "The repeated checks and attention to the door support that Ben may be waiting. The text does not say whom he expects."
+        "explanation": "The items support an outing or trip, but they do not establish a particular destination."
       },
       {
         "id": "t13-q09",
         "unitId": "inference",
         "lessonIndex": 2,
         "format": "short_answer",
-        "prompt": "A strong wind blew, and several branches fell. What is the most likely cause of the branches falling?",
-        "acceptedAnswers": "the strong wind",
+        "prompt": "“The battery was empty, so the flashlight stopped working.” What is the cause?",
+        "acceptedAnswers": [
+          "the battery was empty",
+          "an empty battery"
+        ],
         "placeholder": "Write the cause",
-        "explanation": "The strong wind is the event most likely to have caused the branches to fall."
+        "explanation": "The empty battery is the cause of the flashlight stopping."
       },
       {
         "id": "t13-q10",
@@ -6773,36 +6810,36 @@ window.LG_FORMAL_ASSESSMENTS = {
         "unitId": "inference",
         "lessonIndex": 1,
         "format": "editing",
-        "prompt": "Revise the conclusion so it does not claim more than the evidence: “Ben checked the clock and watched the door. He was waiting for his cousin from London.”",
+        "prompt": "Revise the conclusion so it does not claim more than the evidence: “The restaurant sign said ‘Closed,’ and the chairs were stacked on the tables. The manager was angry with the staff.”",
         "acceptedAnswers": [
-          "Ben may have been waiting for someone."
+          "The restaurant may be closed."
         ],
         "placeholder": "Rewrite the complete sentence or response",
-        "explanation": "The clues support the possibility that Ben was waiting, but they do not identify a cousin or a location."
+        "explanation": "The sign and stacked chairs support the inference that the restaurant may be closed. They do not reveal the manager's feelings."
       },
       {
         "id": "t13-q14",
         "unitId": "inference",
         "lessonIndex": 2,
         "format": "editing",
-        "prompt": "Remove the unsupported cause from this sentence pair: “The bell rang, so Maya opened her notebook.”",
+        "prompt": "Remove the unsupported cause from this sentence pair: “The dog barked, so the mail carrier dropped the package.”",
         "acceptedAnswers": [
-          "The bell rang. Maya opened her notebook."
+          "The dog barked. The mail carrier dropped the package."
         ],
         "placeholder": "Rewrite the complete sentence or response",
-        "explanation": "The original wording claims the bell caused Maya to open her notebook. Without evidence for that connection, report the two events without asserting causation."
+        "explanation": "The two events are reported, but the sentence provides no evidence that the barking caused the package to be dropped."
       },
       {
         "id": "t13-q15",
         "unitId": "inference",
         "lessonIndex": 3,
         "format": "editing",
-        "prompt": "Turn these notes into one concise summary sentence: “Bees are insects. Bees have wings. Bees carry pollen between flowers. Many plants reproduce with help from pollination.”",
+        "prompt": "Turn these notes into one concise summary sentence: “Exercise strengthens muscles. It supports heart health. Regular activity can improve energy.”",
         "acceptedAnswers": [
-          "Bees help many plants reproduce by carrying pollen between flowers."
+          "Regular exercise supports health by strengthening muscles and improving heart health."
         ],
         "placeholder": "Rewrite the complete sentence or response",
-        "explanation": "The summary preserves the central relationship and removes details that are not needed to understand the main idea."
+        "explanation": "The summary combines the central benefits in one sentence and removes the note-by-note repetition."
       }
     ]
   }
