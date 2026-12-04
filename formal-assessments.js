@@ -3469,12 +3469,12 @@ window.LG_FORMAL_ASSESSMENTS = {
         "unitId": "mechanics",
         "lessonIndex": 1,
         "format": "editing",
-        "prompt": "Correct the capitalization: “we will meet grandma in july.”",
+        "prompt": "Correct the capitalization: “we will meet grandma lee in july.”",
         "acceptedAnswers": [
-          "We will meet Grandma in July."
+          "We will meet Grandma Lee in July."
         ],
         "placeholder": "Rewrite the complete sentence",
-        "explanation": "Capitalize the sentence beginning, Grandma when it is used as a name, and the month July."
+        "explanation": "Capitalize the sentence beginning, Grandma Lee (a family title used with a name), and the month July."
       },
       {
         "id": "w31-q07",
@@ -3989,16 +3989,16 @@ window.LG_FORMAL_ASSESSMENTS = {
         "unitId": "inference",
         "lessonIndex": 0,
         "format": "short_answer",
-        "prompt": "After a long race, Eli was breathing hard and leaned against the fence. What is one reasonable inference about Eli?",
+        "prompt": "After a long race, Eli was breathing hard and leaned against the fence. What is one cautious inference about Eli?",
         "acceptedAnswers": [
           "Eli may be tired",
-          "Eli is tired",
+          "Eli may be exhausted",
           "he may be out of breath",
           "Eli may need rest",
           "he may need rest"
         ],
         "placeholder": "Write a short inference",
-        "explanation": "Breathing hard and leaning against the fence after a race support the inference that Eli may be tired or out of breath."
+        "explanation": "Breathing hard and leaning against the fence after a race support a cautious inference that Eli may be tired, out of breath, or need rest. The text does not tell us his exact condition."
       },
       {
         "id": "w36-q06",
