@@ -4275,30 +4275,40 @@ window.LG_COURSE = {
         {
           "title": "友好信件、明信片和感谢便条",
           "question": "写给朋友的信，为什么需要固定的组成部分？",
-          "explanation": "Friendly Letter（友好信件）通常包含 Heading（日期/寄信人信息）、Greeting（称呼）、Body（正文）、Closing（结束语）和 Signature（署名）。Postcard（明信片）空间有限，通常包含简短正文和收件人地址；Thank-you Note（感谢便条）要明确表达感谢对象、感谢原因和具体细节。格式是读者共享的约定，需要按任务选择。",
+          "explanation": "不同通信任务有不同读者、目的和格式。Friendly Letter（友好信件）写给熟悉的人，通常包含 Heading（日期/寄信人信息）、Greeting、Body、Closing 和 Signature；正文可以自然、亲切，但仍要把事情说清楚。Postcard（明信片）空间有限，正文要简短，通常在背面一侧写消息，另一侧写收件人地址并留出邮票位置；它不需要像信件那样装入信封。Thank-you Note（感谢便条）要明确写出感谢对象、感谢原因和具体细节，让收件人知道你真正感谢什么。下面的样例展示完整信息如何组织，不要求每封信都使用完全相同的句子。",
           "examples": [
             {
-              "label": "Heading",
-              "text": "May 12, 2026",
-              "note": "写信日期。"
+              "label": "Friendly Letter · Heading + Greeting",
+              "text": "May 12, 2026\\nDear Anna,",
+              "note": "日期放在信件开头；称呼后用逗号。"
             },
             {
-              "label": "Greeting",
-              "text": "Dear Anna,",
-              "note": "友好信件称呼后使用逗号。"
+              "label": "Friendly Letter · Body",
+              "text": "How are you? Our class visited the science museum on Friday. I enjoyed the space exhibit because I could see how the planets move. I wish you could have come with us!",
+              "note": "正文先问候，再分享具体经历和感受；每个句子都服务于写信目的。"
             },
             {
-              "label": "Body",
-              "text": "Thank you for inviting me to your concert.",
-              "note": "正文表达主要信息。"
+              "label": "Friendly Letter · Closing + Signature",
+              "text": "Your friend,\\nMia",
+              "note": "结束语和署名完成信件。"
             },
             {
-              "label": "Closing + Signature",
-              "text": "Your friend, / Mia",
-              "note": "结束语与署名完成信件。"
+              "label": "Postcard · Message",
+              "text": "Dear Ben,\\nWe arrived at the coast today. The waves are huge, and I found a smooth shell for you. I wish you were here!\\nMia",
+              "note": "明信片空间有限，保留地点、一个具体细节和简短情感即可。"
+            },
+            {
+              "label": "Postcard · Address Side",
+              "text": "邮票位置\\nBen Carter\\n[Street Address]\\n[City, State ZIP]",
+              "note": "收件人姓名和邮寄地址写在地址一侧；方括号内容是填写提示，不是真实地址。"
+            },
+            {
+              "label": "Thank-you Note",
+              "text": "Dear Aunt Rosa,\\nThank you for the sketchbook you gave me. I used it to draw the trees in our garden, and the thick pages made it easy to use colored pencils. Your gift made me feel encouraged to keep drawing.\\nLove,\\nMia",
+              "note": "感谢便条说明感谢什么、具体怎样使用礼物，以及它带来的影响。"
             }
           ],
-          "misconception": "感谢便条不只是写一句 Thank you。要说明感谢什么，以及对方的行为为什么对你有帮助。",
+          "misconception": "友好信件、明信片和感谢便条不是同一种格式。明信片的正文要短，并需要收件人邮寄地址；感谢便条不能只写 Thank you，还要说明感谢的具体原因；友好信件则可以展开分享经历。",
           "toy": {
             "title": "信件格式拼图",
             "instruction": "选择友好信件中通常放在正文前面的部分。",
@@ -4332,30 +4342,35 @@ window.LG_COURSE = {
         {
           "title": "商务信件与电子邮件：正式沟通怎样组织？",
           "question": "给朋友写信和联系一个机构，为什么格式与语气需要变化？",
-          "explanation": "Business Letter（商务信件）面向正式对象，通常包含 Heading、Inside Address（收件人地址）、Greeting、Body、Closing 和 Signature。正式信件称呼后按教材约定使用冒号。Email（电子邮件）通常包含 Email Address、Subject Line（主题行）、Greeting、Body、Closing 和 Signature。主题行应准确概括目的；正文要清楚、礼貌，并根据收件人调整正式程度。",
+          "explanation": "Business Letter（商务信件）面向机构或正式对象，通常使用清楚、礼貌、直接的语气，并包含 Heading、Inside Address（收件人地址）、Greeting、Body、Closing 和 Signature。正式信件称呼后按教材约定使用冒号。Email（电子邮件）通常包含收件人地址、Subject Line（主题行）、Greeting、Body、Closing 和 Signature；主题行应准确概括目的，正文先说明写信原因，再给出必要信息或请求。正式程度要根据收件人和任务调整。下面分别展示完整范例；方括号是需要由写信人替换的信息。",
           "examples": [
             {
-              "label": "Business Letter",
-              "text": "Dear Ms. Carter:",
-              "note": "正式信件称呼后使用冒号。"
+              "label": "Business Letter · Heading + Inside Address",
+              "text": "May 12, 2026\\nMs. Elena Carter\\nGreen Valley Library\\n[Street Address]\\n[City, State ZIP]",
+              "note": "先写寄信日期，再写收件人姓名、机构和邮寄地址。"
             },
             {
-              "label": "Inside Address",
-              "text": "Ms. Carter / Green Valley Library",
-              "note": "提供收件人和机构信息。"
+              "label": "Business Letter · Greeting + Body",
+              "text": "Dear Ms. Carter:\\n\\nI am writing to ask whether the library offers a summer reading program for fifth-grade students. If a program is available, could you please send me the schedule and registration information? Thank you for your time and help.",
+              "note": "称呼后用冒号；第一句说明写信目的，后面提出明确请求。"
             },
             {
-              "label": "Email Subject",
-              "text": "Question About Library Hours",
-              "note": "主题行简短说明邮件目的。"
+              "label": "Business Letter · Closing + Signature",
+              "text": "Sincerely,\\nMia Chen",
+              "note": "正式结束语和署名完成信件。"
             },
             {
-              "label": "Email Body",
-              "text": "Could you please confirm the Saturday opening hours?",
-              "note": "正文直接、礼貌地提出请求。"
+              "label": "Email · Header",
+              "text": "To: [recipient's email address]\\nSubject: Question About the Summer Reading Program",
+              "note": "To 是实际邮件收件人字段；Subject 用一句话说明邮件目的。"
+            },
+            {
+              "label": "Email · Complete Message",
+              "text": "Dear Ms. Carter,\\n\\nI am interested in the summer reading program for fifth-grade students. Could you please tell me when registration opens and whether students need to sign up in person?\\n\\nThank you for your help.\\n\\nBest regards,\\nMia Chen",
+              "note": "邮件正文仍需要称呼、清楚的问题、礼貌结尾和署名；友好或正式语气取决于收件人。"
             }
           ],
-          "misconception": "邮件不是可以忽略格式的随意聊天。主题、称呼、正文和结尾仍然帮助收件人理解目的和语气。",
+          "misconception": "正式沟通不是堆砌复杂词语。写信人要让收件人迅速看懂写信目的、需要采取的行动和相关信息。商务信件与邮件的格式不同，但都需要明确主题、礼貌语气和完整信息。",
           "practice": {
             "prompt": "哪一个最适合作为询问图书馆开放时间的邮件主题？",
             "options": [
@@ -4376,50 +4391,45 @@ window.LG_COURSE = {
         {
           "title": "读书报告：怎样用人物和文本证据介绍一本书？",
           "question": "为什么 Book Report 不能只是按顺序复述故事？",
-          "explanation": "Book Report（读书报告）要帮助读者了解作品内容，并通过人物、情节和具体文本细节展示理解。它不是按章节复述故事。每份报告都应有基本结构：书名与作者、简洁摘要、Character Sketch（人物素描：特点 → 文本证据 → 解释）、个人回应或推荐。课程要求完成五份 Book Reports；五份作品可以使用同一基本结构，但每次选择不同的分析焦点，逐步从复述走向解释。",
+          "explanation": "Book Report（读书报告）要帮助读者了解作品内容，并通过人物、情节和具体文本细节展示理解。它不是按章节复述故事。可以按四步组织：Book Information（书名、作者、类型）；Brief Summary（用自己的话概括主要人物、核心问题和关键事件）；Character Sketch（提出人物特点 → 找出具体行为或对话作为证据 → 解释证据为什么支持这个特点）；Personal Response（说明自己的评价或推荐理由）。下面先用一个虚构的教学故事演示结构，人物和情节都是为本课编写的，不对应真实出版物。课程要求完成五份 Book Reports；五份作品可以使用同一基本结构，但每次选择不同的分析焦点，逐步从复述走向解释。",
           "examples": [
             {
-              "label": "Character Trait",
-              "text": "The main character is courageous.",
-              "note": "提出人物特征，但还需要证据。"
+              "label": "Teaching Story · Fictional",
+              "text": "The Lost Kite（虚构教学故事）",
+              "note": "故事梗概：Ben 的风筝挂在树上。Mia 没有冒险爬树，而是请管理员帮忙取下风筝，再把它还给 Ben。"
             },
             {
-              "label": "Text Evidence",
-              "text": "She returned to help her friend despite the danger.",
-              "note": "人物在危险中帮助朋友，支持“勇敢”这一判断。"
+              "label": "Book Information",
+              "text": "Title: The Lost Kite\\nAuthor: Fictional classroom example\\nType: Short story",
+              "note": "作者栏明确标记为课堂虚构示范，避免把虚构作品当作真实出版书目。"
             },
             {
-              "label": "Explanation",
-              "text": "Her choice shows that she values her friend’s safety.",
-              "note": "解释证据如何支持人物特征。"
+              "label": "Brief Summary",
+              "text": "Ben's kite gets stuck in a tree. Mia notices that he is upset, finds an adult to help, and returns the kite to him.",
+              "note": "摘要保留人物、问题和关键解决过程，不逐个复述所有细节。"
             },
             {
-              "label": "Report 1 · 故事主线",
-              "text": "概括主要人物、核心问题和解决方式。",
-              "note": "摘要只保留主线；再选一个人物特点，用一处具体行为或对话支持。"
+              "label": "Character Sketch · Trait",
+              "text": "Mia is thoughtful and responsible.",
+              "note": "先提出人物特点；这只是判断，还需要文本证据。"
             },
             {
-              "label": "Report 2 · 人物特点",
-              "text": "选一个人物，提出两个性格特点，各用一处文本细节支持。",
-              "note": "每个特点都要写出 Evidence，并解释它为什么能支持这个判断。"
+              "label": "Character Sketch · Evidence",
+              "text": "Instead of climbing the tree herself, Mia asks the park caretaker to help.",
+              "note": "这是虚构故事中的具体行为，能支持人物做事谨慎、考虑安全的判断。"
             },
             {
-              "label": "Report 3 · 人物变化",
-              "text": "比较人物在故事开头与结尾的变化。",
-              "note": "分别找出前后两个具体行为或决定，说明变化发生在哪里。"
+              "label": "Character Sketch · Explanation",
+              "text": "Mia wants to help Ben, but she also recognizes that climbing the tree could be dangerous. Her choice shows that she thinks about other people and acts responsibly.",
+              "note": "解释证据与人物特点之间的关系；不要让读者自己猜为什么这个行为能证明特点。"
             },
             {
-              "label": "Report 4 · 环境与事件",
-              "text": "解释故事的时间或地点怎样影响人物选择或情节发展。",
-              "note": "不能只介绍场景；要说明场景与事件之间的联系，并用文本细节支持。"
-            },
-            {
-              "label": "Report 5 · 主题与评价",
-              "text": "提出一个你从故事中读到的主题，并评价这本书是否值得推荐。",
-              "note": "主题不能只写一个词；要用至少两个故事细节说明它如何呈现，再给出推荐理由。"
+              "label": "Personal Response",
+              "text": "I would recommend this story because Mia solves a small problem by noticing what Ben needs and choosing a safe way to help.",
+              "note": "评价要给出理由，并与故事中的具体行为联系起来。"
             }
           ],
-          "misconception": "人物评价不能只写 brave、kind、selfish 等形容词。要用具体行动或对话证明，并解释为什么这些证据支持你的判断。五份报告不能只换书名、重复同一段摘要；每份都要保留基本结构，并完成不同的分析任务。",
+          "misconception": "人物评价不能只写 brave、kind、selfish 等形容词。要用具体行动或对话证明，并解释为什么这些证据支持你的判断。摘要要压缩故事主线；Character Sketch 要解释人物；Personal Response 要表达有理由的评价。虚构教学示例不能被当作真实书籍或真实引文。",
           "toy": {
             "title": "人物证据配对",
             "instruction": "为“勇敢”这一人物特征选择最有力的文本证据。",
