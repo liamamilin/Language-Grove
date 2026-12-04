@@ -551,7 +551,7 @@ try {
   };
   vm.runInNewContext(read("app.js"), ninthTestRuntime, { filename: "app.js ninth-test-runtime" });
   const clickNinth = (dataset) => ninthTestNode.handlers.click({ target: { closest() { return { dataset }; } } });
-  const inputNinth = (dataset, value) => ninthTestNode.handlers.input({ target: { closest() { return { dataset, value }; } } });
+  const inputNinth = (dataset, value) => ninthTestNode.handlers.input({ target: { dataset, value } });
   clickNinth({ action: "assessment-center" });
   check(ninthTestNode.innerHTML.includes('data-action="formal-test:test-09"'), "Ninth cumulative test launch card did not render");
   clickNinth({ action: "formal-test:test-09" });
