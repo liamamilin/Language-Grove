@@ -4421,7 +4421,7 @@ window.LG_COURSE = {
             },
             {
               "label": "Paraphrase",
-              "text": "Female sea turtles come ashore to lay their eggs. (Source B1, p. 12)",
+              "text": "When it is time to nest, a female sea turtle comes onto land to lay her eggs. (Source B1, p. 12)",
               "note": "用自己的句子表达同一信息；即使改写了，也仍要标注来源。"
             },
             {
