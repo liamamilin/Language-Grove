@@ -4629,8 +4629,8 @@ window.LG_COURSE = {
             },
             {
               "label": "Paragraph 4 — Main Point 3",
-              "text": "When pollen reaches another flower, it can help the plant reproduce and form seeds.",
-              "note": "解释花粉转移带来的结果；不要只重复前两段。"
+              "text": "When pollen reaches the right part of a compatible flower, it can help that plant form seeds.",
+              "note": "解释花粉转移带来的结果；并非每次花朵接触都会形成种子，花粉还要到达合适的花朵部位。"
             },
             {
               "label": "Paragraph 5 — Conclusion",
