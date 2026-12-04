@@ -883,7 +883,7 @@ window.LG_COURSE = {
         {
           "title": "把句子里的角色放回同一张结构图",
           "question": "Maya sent her cousin a postcard after lunch. 怎样同时区分主语、动词、两个宾语和介词宾语？",
-          "explanation": "综合分析时不要从名词开始猜它是什么成分，而要按结构一步步定位。第一步，找到主要动词，确认句子表达的动作或连接关系；第二步，问“谁做了这件事”，找 Subject；第三步，如果是及物动作，问“做了什么/谁”，找 Direct Object；第四步，如果还有接收者，问“给谁/为谁”，找 Indirect Object；第五步，圈出介词短语，分别找 Preposition 和 Object of Preposition。完成角色识别后，还可以把常见结构概括成 Sentence Patterns（句型模式）：S–V（The baby slept.）、S–V–DO（Mia opened the window.）、S–V–IO–DO（Mia sent her cousin a postcard.）、S–LV–PN（My aunt is a pilot.）、S–LV–PA（The soup smells delicious.）。这些缩写是结构速记，不代替实际分析；介词短语中的 Object of Preposition 仍属于介词短语内部，不能误判为 Direct Object。最后再检查：一个名词的身份由它所在的结构决定，不是由它表示人还是物决定的。",
+          "explanation": "综合分析时不要从名词开始猜它是什么成分，而要按结构一步步定位。第一步，找到主要动词，确认句子表达的动作或连接关系；第二步，问“谁做了这件事”，找 Subject；第三步，如果是及物动作，问“做了什么/谁”，找 Direct Object；第四步，如果还有接收者，问“给谁/为谁”，找 Indirect Object；第五步，圈出介词短语，分别找 Preposition 和 Object of Preposition。完成角色识别后，还可以把常见结构概括成 Sentence Patterns（句型模式）：S–V（The baby slept.）、S–V–DO（Mia opened the window.）、S–V–IO–DO（Mia sent her cousin a postcard.）、S–LV–PN（My aunt is a pilot.）、S–LV–PA（The soup smells delicious.）。这些缩写是结构速记，不代替实际分析；介词短语中的 Object of Preposition 仍属于介词短语内部，不能误判为 Direct Object。画结构图时，先标出 Subject—Verb 主线；动作动词后有 Direct Object 时，把它放在动词之后；Indirect Object 表示动作接收者，不能与 Direct Object 混淆；Linking Verb 后面的 Predicate Nominative / Predicate Adjective 是主语补足信息，不是动作宾语；Preposition 与 Object of Preposition 组成短语分支，整个短语再连接到它修饰的词。可以先用箭头快速标记关系，再按教材图例画正式线条图。最后再检查：一个名词的身份由它所在的结构决定，不是由它表示人还是物决定的。",
           "roleMap": [
             {
               "role": "Subject",
@@ -961,6 +961,26 @@ window.LG_COURSE = {
               "label": "Pattern · Subject + Verb + Indirect Object + Direct Object",
               "text": "Maya sent her cousin a postcard.",
               "note": "S–V–IO–DO：her cousin 是接收者；a postcard 是被发送的东西。"
+            },
+            {
+              "label": "Quick Structure Map · Direct + Indirect Object",
+              "text": "Mia — sent — a postcard; sent ↘ her cousin",
+              "note": "主线先显示 Subject、Verb 和 Direct Object；接收者 her cousin 与动词 sent 建立 Indirect Object 关系。箭头是关系示意，正式线条图按教材图例绘制。"
+            },
+            {
+              "label": "Quick Structure Map · Predicate Nominative",
+              "text": "My aunt — is / a pilot",
+              "note": "is 是 Linking Verb；a pilot 重新命名 Subject My aunt，是 Predicate Nominative，不是 Direct Object。"
+            },
+            {
+              "label": "Quick Structure Map · Predicate Adjective",
+              "text": "The soup — smells / delicious",
+              "note": "smells 是 Linking Verb；delicious 描述 Subject The soup，是 Predicate Adjective，不是 Direct Object。"
+            },
+            {
+              "label": "Quick Structure Map · Object of Preposition",
+              "text": "The cat — slept; slept ↘ under — the table",
+              "note": "under 与 the table 组成介词短语；the table 是 Object of Preposition，整个短语说明 slept 的地点。"
             }
           ],
           "misconception": "同一个名词不能只凭词义决定语法身份。her cousin 在 Maya sent her cousin a postcard 中是 Indirect Object；在 Maya sent a postcard to her cousin 中则是 Object of Preposition。先找它与动词、介词之间的结构关系，再命名成分。",
