@@ -259,7 +259,7 @@ function assessmentCenter() {
     '<details class="plan-details"><summary>查看 37 周测验安排与题库缺口</summary><div class="plan-list">'+weeklyPlanRows+'</div></details>'+
     '<details class="plan-details"><summary>查看 14 次阶段测试安排与题库缺口</summary><div class="plan-list">'+testPlanRows+'</div></details>'+
     '<p class="skill-footnote">题库缺口不是学习者的缺课或未掌握，而是项目尚未编写足够的独立测评题。当前路径检查仍可正常使用。</p></section>'+
-    '<section class="formal-quiz-launch"><div class="section-heading"><div><div class="eyebrow">FORMAL WEEKLY QUIZZES · WEEKS 1–37</div><h2>已开放正式周测 · Week 1–37</h2><p>前三十六周测验覆盖句子结构、词类、名词、代词、动词、修饰语、介词、连词、大小写与标点、词语选择与用法，以及推断、证据和摘要。每道题都关联到具体课程知识点；客观题提交后会更新诊断并安排错题复习；写作任务保留草稿并提供分项自评量规。</p></div></div><div class="formal-quiz-grid">'+formalQuizCards+'</div></section>'+
+    '<section class="formal-quiz-launch"><div class="section-heading"><div><div class="eyebrow">FORMAL WEEKLY QUIZZES · WEEKS 1–37</div><h2>已开放正式周测 · Week 1–37</h2><p>前三十七周测验覆盖句子结构、词类、名词、代词、动词、修饰语、介词、连词、大小写与标点、词语选择与用法，以及推断、证据和摘要。每道题都关联到具体课程知识点；客观题提交后会更新诊断并安排错题复习；写作任务保留草稿并提供分项自评量规。</p></div></div><div class="formal-quiz-grid">'+formalQuizCards+'</div></section>'+
     '<section class="formal-quiz-launch"><div class="section-heading"><div><div class="eyebrow">CUMULATIVE TESTS</div><h2>阶段测试</h2><p>阶段测试使用独立题库，考查跨周整合与迁移。不会把周测原题重复计入新题数量。</p></div></div><div class="formal-quiz-grid">'+formalTestCards+'</div></section>'+
     '<div class="section-heading"><div><div class="eyebrow">12 PATH CHECKPOINTS</div><h2>路径知识检查</h2><p>每条路径 3–5 道独立检查题。提交后显示解析，答错题自动加入复习队列。</p></div></div>'+
     '<div class="checkpoint-grid">'+course.units.filter(u=>u.status==="active").map(u=>{
