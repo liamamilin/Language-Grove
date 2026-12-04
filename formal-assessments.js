@@ -6521,14 +6521,14 @@ window.LG_FORMAL_ASSESSMENTS = {
         "unitId": "mechanics",
         "lessonIndex": 6,
         "format": "multiple_choice",
-        "prompt": "In a handwritten assignment, how should the title of a complete book be marked under this course's convention?",
+        "prompt": "You are writing a report by hand and include the title of a novel. Which treatment follows the taught format?",
         "options": [
-          "Put quotation marks around the title.",
           "Underline the title.",
+          "Put quotation marks around the title.",
           "Capitalize every letter in the title."
         ],
-        "answer": 1,
-        "explanation": "For a complete book, underline the title in handwriting. In typed text, the usual equivalent is italics."
+        "answer": 0,
+        "explanation": "A novel is a complete, long work. In handwriting, underline its title; in typed text, use italics."
       },
       {
         "id": "t12-q06",
@@ -6696,14 +6696,14 @@ window.LG_FORMAL_ASSESSMENTS = {
         "unitId": "inference",
         "lessonIndex": 0,
         "format": "multiple_choice",
-        "prompt": "Nora brought a suitcase to the train station and checked the departure board. Which inference is best supported?",
+        "prompt": "Nora's shoes were covered in mud, and she left them by the back door. Which inference is best supported?",
         "options": [
-          "She may be preparing to travel.",
-          "She definitely missed her train.",
-          "She works at the station."
+          "She may have walked outside on muddy ground.",
+          "She bought the shoes that morning.",
+          "She is afraid of dogs."
         ],
         "answer": 0,
-        "explanation": "A suitcase and checking the departure board support the possibility that Nora is preparing to travel. The text does not establish more specific details."
+        "explanation": "Mud on the shoes supports the possibility that Nora walked outside on muddy ground. It does not establish when she bought them or how she feels about dogs."
       },
       {
         "id": "t13-q05",
