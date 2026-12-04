@@ -4759,8 +4759,8 @@ window.LG_COURSE = {
             },
             {
               "label": "Evidence → Explanation",
-              "text": "Evidence: “About 35 percent of the world’s food crops depend on animal pollinators to reproduce” (USDA NRCS, n.d.).\n\nExplanation: This means pollination affects more than wild flowers. It also supports the production of many crops people eat.",
-              "note": "证据是从来源中得到、可以核对的信息；解释则由作者说明这条信息为什么与自己的论点有关。不能把证据原句和自己的解释混为一谈。"
+              "text": "Evidence: USDA NRCS reports that about 35 percent of the world’s food crops rely on animal pollinators for reproduction (USDA NRCS, n.d.).\n\nExplanation: This means pollination affects more than wild flowers. It also supports the production of many crops people eat.",
+              "note": "证据用自己的句子准确转述来源，并标明出处；解释则由作者说明这条信息为什么与自己的论点有关。若要逐字使用来源原话，必须准确保留原文并加引号。"
             }
           ],
           "misconception": "不要把五段式写成“开头一句、主体三句、结尾一句”。主体段落必须展开：提出本段中心 → 提供来源证据或具体例子 → 解释证据怎样支持中心。引用和转述都要标明来源；直接引用才需要保留原话并加引号。不要把关于动物传粉者的数据改写成只关于蜜蜂的数据。",
