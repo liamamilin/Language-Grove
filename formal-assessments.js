@@ -2351,14 +2351,14 @@ window.LG_FORMAL_ASSESSMENTS = {
         "unitId": "verbs-agreement",
         "lessonIndex": 6,
         "format": "multiple_choice",
-        "prompt": "Choose the correct verb: “The captain of the teams ___ ready.”",
+        "prompt": "Choose the correct verb: “The captain of the team ___ ready.”",
         "options": [
           "are",
           "is",
           "were"
         ],
         "answer": 1,
-        "explanation": "The simple subject is captain, not teams. Captain is singular, so use is."
+        "explanation": "The simple subject is captain, not team. Captain is singular, so use is."
       },
       {
         "id": "w21-q03",
@@ -3919,14 +3919,14 @@ window.LG_FORMAL_ASSESSMENTS = {
         "unitId": "verbs-agreement",
         "lessonIndex": 6,
         "format": "multiple_choice",
-        "prompt": "Choose the correct verb: “The row of lockers ___ near the gym.”",
+        "prompt": "Choose the correct verb: “The collection of maps ___ near the entrance.”",
         "options": [
           "are",
           "is",
           "were"
         ],
         "answer": 1,
-        "explanation": "The simple subject is row, which is singular. The phrase of lockers does not change the subject's number."
+        "explanation": "The simple subject is collection, which is singular. The plural noun maps is inside a prepositional phrase and does not control the verb."
       },
       {
         "id": "t07-q04",
