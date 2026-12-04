@@ -17,7 +17,7 @@ A checkpoint is a diagnostic, not a grade and not proof of full mastery.
 
 The file **assessments.js** contains **47 independently authored checkpoint questions** across all 12 active learning paths (3–5 questions per path). These remain short diagnostic checks attached to the learning paths.
 
-The separate **formal-assessments.js** bank currently contains **169 independently authored questions** for the first twenty-one weekly quizzes (8, 8, 9, followed by eighteen banks of 8 items) and **105 new questions** across the first seven cumulative tests (15 each). The cumulative test bank is separate from the weekly bank; no weekly question is reused as a supposedly independent test item. The formal sessions support:
+The separate **formal-assessments.js** bank currently contains **193 independently authored questions** for the first twenty-four weekly quizzes (8, 8, 9, followed by twenty-one banks of 8 items) and **120 new questions** across the first eight cumulative tests (15 each). The cumulative test bank is separate from the weekly bank; no weekly question is reused as a supposedly independent test item. The formal sessions support:
 
 - **Multiple choice:** one keyed option.
 - **Short answer:** constrained term or phrase with normalized case / whitespace matching.
@@ -86,7 +86,7 @@ The automated validator checks:
 7. The application JavaScript parses successfully.
 8. `index.html` loads the checkpoint bank, scope map, assessment plan, formal bank, and engine before `app.js`.
 9. Every formal question has a unique ID, valid source lesson, supported response format, answer key, and scope mapping.
-10. The first twenty-one weekly quizzes and first seven cumulative tests assemble to their exact target counts and support all required formats.
+10. The first twenty-four weekly quizzes and first eight cumulative tests assemble to their exact target counts and support all required formats.
 11. Runtime tests cover formal quiz scoring, persistence, scope evidence, and written-response review.
 
 ## 7. Current limitations
