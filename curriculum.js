@@ -64,7 +64,7 @@ window.LG_COURSE = {
         {
           "title": "一句话在谈论谁？又说了什么？",
           "question": "完整意思有内部结构吗？我们能否把句子分成“谈论对象”和“关于对象的说明”？",
-          "explanation": "英语句子通常可以先从两个大部分观察。Subject（主语）告诉我们句子谈论谁或什么；Predicate（谓语）告诉我们关于这个主语说了什么。分析时先找完整的主语部分，再找完整谓语部分。不要把 Predicate 缩小成一个动词。",
+          "explanation": "英语句子通常可以先从两个大部分观察。Subject（主语）告诉我们句子谈论谁或什么；Predicate（谓语）告诉我们关于这个主语说了什么。分析普通语序的句子时，可以先找到主要动词，再问“谁或什么做了这个动作/处于这个状态？”来定位主语；主语中所有一起说明这个对象的词都属于 Complete Subject。动词以及句子对主语说的其余完整内容，构成 Complete Predicate。不要把 Predicate 缩小成一个动词：它还可能包含宾语、地点、时间和其他补充信息。倒装句会改变词序，后面会单独学习。",
           "examples": [
             {
               "label": "主语",
@@ -80,9 +80,14 @@ window.LG_COURSE = {
               "label": "完整句子",
               "text": "The small boat crossed the lake.",
               "note": "Subject + Predicate 共同构成完整表达。"
+            },
+            {
+              "label": "主语和谓语都可能包含多个词",
+              "text": "The pilot from Alaska landed the plane near the harbor.",
+              "note": "Complete Subject 是 The pilot from Alaska；Complete Predicate 是 landed the plane near the harbor。from Alaska 说明是哪位 pilot；near the harbor 补充降落地点。"
             }
           ],
-          "misconception": "Predicate 不是“动词”这个词的同义词。谓语是关于主语说的完整内容，可能包含动词、宾语和修饰语。",
+          "misconception": "Complete Subject 不只是主语中心词；修饰或限定这个中心词的相关词也属于主语部分。Complete Predicate 也不只是动词，它包含关于主语说的完整内容，例如宾语和地点信息。",
           "practice": {
             "prompt": "在句子 The careful pilot landed the plane safely. 中，完整 Subject 是哪一部分？",
             "options": [
@@ -868,7 +873,7 @@ window.LG_COURSE = {
         {
           "title": "把句子里的角色放回同一张结构图",
           "question": "Maya sent her cousin a postcard from camp. 怎样同时区分主语、动词、两个宾语和介词宾语？",
-          "explanation": "现在可以把不同成分放在一起分析。先找句子主干：谁做了什么？再看动作涉及的直接对象、接收者，以及介词短语补充的关系信息。一个名词的身份取决于它在当前结构中承担的工作，不取决于它本身是不是“人”或“物”。",
+          "explanation": "综合分析时不要从名词开始猜它是什么成分，而要按结构一步步定位。第一步，找到主要动词，确认句子表达的动作或连接关系；第二步，问“谁做了这件事”，找 Subject；第三步，如果是及物动作，问“做了什么/谁”，找 Direct Object；第四步，如果还有接收者，问“给谁/为谁”，找 Indirect Object；第五步，圈出介词短语，分别找 Preposition 和 Object of Preposition。最后再检查：这个名词的身份是由它所在的结构决定的，不是由它表示人还是物决定的。",
           "roleMap": [
             {
               "role": "Subject",
@@ -893,22 +898,32 @@ window.LG_COURSE = {
           ],
           "examples": [
             {
-              "label": "Subject + Verb",
+              "label": "Step 1 · Subject + Verb",
               "text": "Maya sent",
-              "note": "Maya 是 Subject；sent 是 Verb。"
+              "note": "谁发送？Maya 是 Subject；sent 是 Verb。"
             },
             {
-              "label": "Indirect + Direct Object",
-              "text": "her cousin a postcard",
-              "note": "her cousin 是接收者；a postcard 是发送的东西。"
+              "label": "Step 2 · Direct Object",
+              "text": "a postcard",
+              "note": "Maya sent what? a postcard 是 Direct Object。"
             },
             {
-              "label": "Prepositional Phrase",
-              "text": "from camp",
-              "note": "from 是介词；camp 是 Object of Preposition。"
+              "label": "Step 3 · Indirect Object",
+              "text": "her cousin",
+              "note": "Maya sent the postcard to whom? her cousin 是 Indirect Object。"
+            },
+            {
+              "label": "Step 4 · Prepositional Phrase",
+              "text": "from the post office",
+              "note": "from 是 Preposition；the post office 是 Object of Preposition。"
+            },
+            {
+              "label": "Step 5 · 换一种结构再判断",
+              "text": "Maya sent a postcard to her cousin.",
+              "note": "现在 her cousin 由介词 to 引出，因此它是 Object of Preposition，不再是 Indirect Object。"
             }
           ],
-          "misconception": "同一个名词不能只凭词义决定语法身份。cousin 在第一种结构里是 Indirect Object；如果改成 sent a postcard to her cousin，cousin 就是 Object of Preposition。",
+          "misconception": "同一个名词不能只凭词义决定语法身份。her cousin 在 Maya sent her cousin a postcard 中是 Indirect Object；在 Maya sent a postcard to her cousin 中则是 Object of Preposition。先找它与动词、介词之间的结构关系，再命名成分。",
           "toy": {
             "title": "句子角色分拣台",
             "instruction": "把 her cousin 放进正确的语法抽屉。注意它是动作接收者，不是被发送的东西。",
@@ -1317,7 +1332,7 @@ window.LG_COURSE = {
         {
           "title": "感叹词：怎样表达突然的情绪或反应？",
           "question": "Wow!、Oh no!、Well, 为什么可以单独出现在句子旁边？",
-          "explanation": "Interjection（感叹词）表达突然的情绪、反应或说话者态度。它通常不承担句子主干中的 Subject、Verb 或 Object 工作，可以独立出现，也可以放在句首。强烈情绪常用感叹号；较弱的停顿或语气可以用逗号。标点取决于表达的语气。",
+          "explanation": "Interjection（感叹词）表达突然的情绪、反应或说话者态度。它通常不承担句子主干中的 Subject、Verb 或 Object 工作，可以独立出现，也可以放在句首或句子中间。强烈情绪常用感叹号；较弱的停顿或语气可以用逗号；插入句子中间时，通常用逗号把它与主干隔开。判断时可以暂时删去 Interjection：如果主谓骨架仍然完整，它通常只是附加的情绪表达。",
           "examples": [
             {
               "label": "强烈反应",
@@ -1333,9 +1348,14 @@ window.LG_COURSE = {
               "label": "担忧",
               "text": "Oh no! We missed the bus.",
               "note": "Oh no 表达突然的担忧。"
+            },
+            {
+              "label": "插入句子中间",
+              "text": "The game, alas, was canceled.",
+              "note": "alas 插入主语和谓语之间，前后用逗号隔开；去掉 alas，The game was canceled 仍是完整句子。"
             }
           ],
-          "misconception": "Interjection 通常不属于句子的主谓骨架。不要把它误认为主语或谓语的一部分。",
+          "misconception": "Interjection 通常不属于句子的主谓骨架。不要把它误认为主语或谓语的一部分；也不要只看词语本身，像 well 这样的词要根据语境判断它是在表达语气，还是承担其他语法工作。",
           "practice": {
             "prompt": "在 Alas! The team lost the final game. 中，哪个词是 Interjection？",
             "options": [
@@ -4036,25 +4056,30 @@ window.LG_COURSE = {
         {
           "title": "Alliteration：重复声音怎样形成语言效果？",
           "question": "为什么 Peter Piper picked a peck of pickled peppers 听起来有节奏、容易记？",
-          "explanation": "Alliteration（头韵/首音重复）是相邻或相近词语重复相同或相似的开头辅音声音，常用于诗歌、广告、标题和有节奏的表达。它关注的是声音，不只是字母。它可以增强节奏、突出关键词或让句子更容易记住，但不应为了押头韵而牺牲意思清楚。",
+          "explanation": "Alliteration（头韵/首音重复）是相邻或相近词语重复相同或相似的开头辅音声音，常用于诗歌、广告、标题和有节奏的表达。它关注的是声音，不只是字母：Philip found a phone 中，ph 和 f 的拼写不同，但开头都发 /f/，因此形成头韵；city 和 cat 虽然都以字母 c 开头，但开头音分别是 /s/ 和 /k/，并不构成头韵。它可以增强节奏、突出关键词或让句子更容易记住，但不应为了押头韵而牺牲意思清楚。",
           "examples": [
             {
-              "label": "重复 /p/ 声音",
+              "label": "相同 /p/ 声音",
               "text": "Peter Piper picked peppers.",
-              "note": "多个词以相同的 /p/ 辅音开头。"
+              "note": "Peter、Piper、picked、peppers 重复 /p/ 开头声音。"
+            },
+            {
+              "label": "不同拼写，相同声音",
+              "text": "Philip found a phone.",
+              "note": "ph 和 f 的拼写不同，但都发 /f/，所以仍然形成 Alliteration。"
+            },
+            {
+              "label": "同一字母，不同声音",
+              "text": "city / cat",
+              "note": "两个词都以 c 开头，但 city 的 c 发 /s/，cat 的 c 发 /k/，不能只凭字母判断。"
             },
             {
               "label": "重复 /b/ 声音",
               "text": "Busy bees buzzed by.",
               "note": "重复 /b/ 声音，形成节奏。"
-            },
-            {
-              "label": "不是头韵",
-              "text": "big apple",
-              "note": "两个词开头字母不同，开头辅音声音也不同。"
             }
           ],
-          "misconception": "Alliteration 看的是开头声音，不是只看拼写字母是否相同；也不要求每个词都必须使用同一个开头字母。",
+          "misconception": "Alliteration 看的是相邻或相近词语的开头辅音声音，不是只看拼写字母是否相同。不同字母可能发相同的开头音；相同字母也可能发不同的音。",
           "practice": {
             "prompt": "哪一组最明显地使用了 Alliteration？",
             "options": [
