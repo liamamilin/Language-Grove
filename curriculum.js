@@ -2708,6 +2708,16 @@ window.LG_COURSE = {
               "label": "关联连词",
               "text": "Both Mia and Leo joined the team.",
               "note": "both...and 成对连接两个并列名词。"
+            },
+            {
+              "label": "Neither...nor",
+              "text": "Neither rain nor snow stopped the hikers.",
+              "note": "neither...nor 成对连接两个并列名词，表达两者都不；连接的单位保持平行。"
+            },
+            {
+              "label": "Not only...but also",
+              "text": "The team not only practiced but also reviewed the plan.",
+              "note": "not only...but also 成对连接两个并列谓语 practiced / reviewed，结构保持平行。"
             }
           ],
           "misconception": "从属连词会让一个 Clause 依附于另一个 Clause；并列连词连接同等地位的单位。不要只根据它们都能“连接内容”就混为一谈。",
@@ -3100,7 +3110,7 @@ window.LG_COURSE = {
         {
           "title": "引号：怎样准确标出别人说过的话？",
           "question": "读者怎样知道哪些词是说话者原话，而不是作者转述？",
-          "explanation": "Quotation Marks（引号）用于标出直接引语，也用于某些短篇作品标题。直接引语要保留说话者实际说出的内容。若引号内是一个完整句子，它的第一个词通常大写；若只把原话中的一个词或短语嵌入作者自己的句子，不要因为它位于引号开头就自动大写。按本课程采用的美式书写约定，逗号和句号通常放在结束引号内；问号或感叹号则要先判断它属于引语本身，还是属于外层句子。书籍、报纸、杂志、长篇作品通常使用斜体或手写下划线；诗歌、歌曲、短篇文章等短作品标题常使用引号。",
+          "explanation": "Quotation Marks（引号）用于标出直接引语，也用于某些短篇作品标题。直接引语要保留说话者实际说出的内容。若引号内是一个完整句子，它的第一个词通常大写；若只把原话中的一个词或短语嵌入作者自己的句子，不要因为它位于引号开头就自动大写。按本课程采用的美式书写约定，逗号和句号通常放在结束引号内；问号或感叹号则要先判断它属于引语本身，还是属于外层句子。书籍、报纸、杂志、长篇作品通常使用斜体或手写下划线；诗歌、歌曲、短篇故事、文章、章节以及书籍、杂志或报纸中的其他短篇部分，通常使用引号。具体作品类型与出版格式仍要按教材或指定风格指南判断。",
           "examples": [
             {
               "label": "完整直接引语",
@@ -3131,6 +3141,16 @@ window.LG_COURSE = {
               "label": "短作品标题",
               "text": "We read “The Road Not Taken.”",
               "note": "诗歌标题使用引号；句号按美式书写约定放在结束引号内。"
+            },
+            {
+              "label": "Chapter Title",
+              "text": "We read the chapter “A New Beginning.”",
+              "note": "书籍中的章节标题属于短篇部分，通常使用引号；整本书名则使用斜体或手写下划线。"
+            },
+            {
+              "label": "Article Title",
+              "text": "I found the article “How Bees Help Flowers” in the magazine.",
+              "note": "杂志或报纸中的文章标题使用引号；杂志或报纸本身的名称使用斜体或手写下划线。"
             }
           ],
           "misconception": "不要把直接引语和间接转述混在一起。She said that she was ready. 是转述，不需要引号。也不要把所有引号内的第一个词都大写：完整引语句子通常大写，嵌入作者句子的引语片段则按原句结构处理。问号和感叹号的位置取决于它属于引语还是外层句子。",
