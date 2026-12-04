@@ -15,7 +15,7 @@ Learning paths grow from this question. The curriculum map is the coverage audit
 - CURRICULUM_MAP.md: full scope coverage blueprint and acceptance criteria.
 - ASSESSMENT_PROGRAM.md: proposed 37-week quiz sequence and 14-test cumulative assessment blueprint.
 - assessment-program.js: machine-readable week-by-week scope mapping and 14 cumulative test windows.
-- formal-assessments.js: independently authored multi-format banks for the first twenty-one weekly quizzes and first seven cumulative tests.
+- formal-assessments.js: independently authored multi-format banks for the first twenty-four weekly quizzes and first eight cumulative tests.
 - ASSESSMENT_DESIGN.md: checkpoint/review behavior, data rules, limitations, and next build sequence.
 - assessment-engine.js: maps checkpoint and formal responses to official scope items, calculates evidence-based skill status, and assembles deterministic assessment forms.
 - SCOPE_COVERAGE_AUDIT.md: verified content additions, remaining gaps, and completion rules.
