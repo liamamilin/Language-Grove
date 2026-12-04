@@ -235,7 +235,7 @@ window.LG_COURSE = {
         {
           "title": "一个句子可以有并列主语或并列谓语吗？",
           "question": "Mia and Leo packed lunch. 与 Mia packed lunch and filled the bottles. 结构有什么不同？",
-          "explanation": "一个句子可以有一个以上的主语中心词，也可以有一个以上的谓语动词。Compound Subject（并列主语）由两个或更多主语共同承担同一个谓语。若同一个主语执行两个或更多动作，就形成 Compound Verb（并列动词）；把这些动词连同它们各自带的宾语或其他补充信息一起看，构成 Compound Predicate（并列谓语）。例如，Mia packed lunch and filled the bottles. 中，packed 和 filled 是 Compound Verb；packed lunch and filled the bottles 是完整的 Compound Predicate。它仍然只有一个 Independent Clause。不要把并列谓语误认为 Compound Sentence：Compound Sentence 至少包含两个独立分句。",
+          "explanation": "一个句子可以有一个以上的主语中心词，也可以有一个以上的谓语动词。Compound Subject（并列主语）由两个或更多主语共同承担同一个谓语。若同一个主语执行两个或更多动作，就形成 Compound Verb（并列动词）；把这些并列动词连同它们在句中共同或分别带出的宾语、修饰语和其他补充信息一起看，构成 Compound Predicate（并列谓语）。例如，Mia packed lunch and filled the bottles. 中，packed 和 filled 是 Compound Verb；packed lunch and filled the bottles 是完整的 Compound Predicate。它仍然只有一个 Independent Clause。不要把并列谓语误认为 Compound Sentence：Compound Sentence 至少包含两个独立分句。",
           "examples": [
             {
               "label": "Compound Subject",
@@ -511,7 +511,7 @@ window.LG_COURSE = {
             "failure": "这仍然是句子追尾：要么缺少连接标记，要么只用逗号连接了两个完整句子。"
           },
           "question": "The rain stopped, we went outside. 为什么这句话仍然有问题？",
-          "explanation": "Run-on Sentence 是两个或多个 Independent Clauses 没有用正确方式连接。它和 Sentence Fragment 的问题正好相反：Fragment 缺少能够独立成立的完整分句；Run-on 则是有两个或更多独立分句，却没有正确处理它们之间的边界。常见两种：Fused Sentence（两个独立分句直接挨在一起，中间没有合适标点或连接词）；Comma Splice（只用逗号连接两个独立分句）。修复方法包括：拆成两个句子；用分号连接；或在逗号后加合适的并列连词。若使用 however、therefore 等连接副词，通常用分号结束前一分句，并在连接副词后加逗号。",
+          "explanation": "Run-on Sentence 不是“句子太长”，而是两个或多个 Independent Clauses 没有用正确方式连接。它和 Sentence Fragment 的问题正好相反：Fragment 缺少能够独立成立的完整分句；Run-on 则是有两个或更多独立分句，却没有正确处理它们之间的边界。常见两种：Fused Sentence（两个独立分句直接挨在一起，中间没有合适标点或连接词）；Comma Splice（只用逗号连接两个独立分句）。修复方法包括：拆成两个句子；用分号连接；或在逗号后加合适的并列连词。若使用 however、therefore 等连接副词，通常用分号结束前一分句，并在连接副词后加逗号。",
           "examples": [
             {
               "label": "Fused Sentence",
@@ -893,7 +893,7 @@ window.LG_COURSE = {
             },
             {
               "role": "Object of Preposition",
-              "value": "lunch (after)"
+              "value": "lunch"
             }
           ],
           "examples": [
