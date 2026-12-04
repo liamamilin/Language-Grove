@@ -4005,7 +4005,7 @@ window.LG_FORMAL_ASSESSMENTS = {
         "unitId": "inference",
         "lessonIndex": 1,
         "format": "short_answer",
-        "prompt": "A restaurant sign says “Closed,” and the chairs are stacked on the tables. Name one textual clue that supports the inference that the restaurant is not serving customers.",
+        "prompt": "A restaurant sign says “Closed,” and the chairs are stacked on the tables. Name one clue in the description that supports the inference that the restaurant is not serving customers.",
         "acceptedAnswers": [
           "the closed sign",
           "the chairs are stacked on the tables",
@@ -6859,7 +6859,7 @@ window.LG_FORMAL_ASSESSMENTS = {
         "format": "editing",
         "prompt": "Turn these notes into one concise summary sentence: “Exercise strengthens muscles. It supports heart health. Regular activity can improve energy.”",
         "acceptedAnswers": [
-          "Regular exercise supports health by strengthening muscles and improving heart health."
+          "Regular exercise strengthens muscles, supports heart health, and can improve energy."
         ],
         "placeholder": "Rewrite the complete sentence or response",
         "explanation": "The summary combines the central benefits in one sentence and removes the note-by-note repetition."
