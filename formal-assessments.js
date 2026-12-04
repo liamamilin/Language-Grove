@@ -2803,14 +2803,14 @@ window.LG_FORMAL_ASSESSMENTS = {
         "unitId": "nouns-pronouns-modifiers",
         "lessonIndex": 3,
         "format": "multiple_choice",
-        "prompt": "Which word is the interrogative pronoun in “Whose jacket is hanging by the door?”",
+        "prompt": "Which word is the interrogative pronoun in “Whose is this?”",
         "options": [
           "Whose",
           "jacket",
           "door"
         ],
         "answer": 0,
-        "explanation": "Whose asks which person owns the jacket. It is an interrogative pronoun."
+        "explanation": "Whose asks who owns something and stands in place of the noun being asked about. It is an interrogative pronoun."
       },
       {
         "id": "w25-q05",
@@ -2910,14 +2910,14 @@ window.LG_FORMAL_ASSESSMENTS = {
         "unitId": "nouns-pronouns-modifiers",
         "lessonIndex": 4,
         "format": "multiple_choice",
-        "prompt": "Choose the correct word: “That seat is ___.”",
+        "prompt": "Choose the correct word: “___ notebook is on the desk.”",
         "options": [
-          "our",
-          "ours",
-          "we"
+          "Our",
+          "Ours",
+          "We"
         ],
-        "answer": 1,
-        "explanation": "Ours is a possessive pronoun used independently. Our normally comes before a noun, as in our seat."
+        "answer": 0,
+        "explanation": "Our is the possessive form used before a noun. Ours stands alone, as in The notebook is ours."
       },
       {
         "id": "w26-q05",
@@ -5037,12 +5037,12 @@ window.LG_FORMAL_ASSESSMENTS = {
         "unitId": "nouns-pronouns-modifiers",
         "lessonIndex": 8,
         "format": "short_answer",
-        "prompt": "Complete the sentence with the correct form of be: “Neither of the two doors ___ locked.”",
+        "prompt": "Complete the sentence with the correct form of be: “Many of the visitors ___ waiting outside.”",
         "acceptedAnswers": [
-          "is"
+          "are"
         ],
         "placeholder": "Write the correct verb",
-        "explanation": "Neither is treated as singular in this standard school-grammar construction, so it takes is."
+        "explanation": "Many refers to more than one visitor, so it takes the plural verb are."
       },
       {
         "id": "t09-q11",
