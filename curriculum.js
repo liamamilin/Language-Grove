@@ -1041,7 +1041,7 @@ window.LG_COURSE = {
         {
           "title": "词类是词语的固定身份，还是它在句子里的工作？",
           "question": "light 为什么既可以是名词，也可以是形容词，还可以是动词？",
-          "explanation": "我们已经看到，一个词在句子里会承担不同的成分工作。现在再向下看：词语本身也有类别。Parts of Speech（词类）是根据词语在具体句子中的意义和语法功能来判断的。不要只背一张词表，也不要认为一个拼写永远只属于一种词类。先看它在当前句子里做什么，再判断类别。",
+          "explanation": "我们已经看到，一个词在句子里会承担不同的成分工作。现在再向下看：词语本身也有类别。Parts of Speech（词类）是根据词语在具体句子中的意义和语法功能来判断的。它回答“这个词属于哪一类”；Sentence Parts（句子成分）回答“这个词或词组在句子里承担什么工作”。名词可以作 Subject、Direct Object 或 Object of Preposition；代词也可以作 Subject。词类与句子成分不是一回事，也不是一一对应的。不要只背一张词表，也不要认为一个拼写永远只属于一种词类。先看它在当前句子里做什么，再判断类别。",
           "examples": [
             {
               "label": "Noun",
@@ -1057,6 +1057,11 @@ window.LG_COURSE = {
               "label": "Verb",
               "text": "Please light the candle.",
               "note": "light 表示点燃这个动作，作动词。"
+            },
+            {
+              "label": "词类与句子成分同时观察",
+              "text": "The curious puppy quickly chased the ball.",
+              "note": "curious 是 Adjective，修饰 puppy；puppy 是 Noun，同时作 Subject；quickly 是 Adverb，修饰 chased；chased 是 Verb；ball 是 Noun，同时作 Direct Object。The 和 the 限定名词，后面学习形容词与冠词时再展开。"
             }
           ],
           "misconception": "词类不是单纯按单词拼写决定的。light 在三个句子里拼写相同，但承担的工作不同。",
@@ -1132,7 +1137,7 @@ window.LG_COURSE = {
         {
           "title": "代词：怎样避免反复说同一个名字？",
           "question": "Maya found Maya's notebook. Maya put the notebook in Maya's bag. 怎样让表达更自然？",
-          "explanation": "Pronoun（代词）可以代替名词，或指向语境中已经出现的人和事物。被代词指向的名词叫 Antecedent（先行词）。例如 She 指向 Maya，it 指向 notebook。代词能减少重复，但必须让读者清楚知道它指向谁或什么。后续课程还会学习代词的主格、宾格和所有格。",
+          "explanation": "Pronoun（代词）可以代替名词或名词短语，也可以直接指向说话者、听者或语境中已经明确的人和事物。当前文中有一个明确的名词或名词短语被代词指回时，它叫 Antecedent（先行词）。例如 She 指向 Maya，it 指向 notebook。代词能减少重复，但必须让读者清楚知道它指向谁或什么。后续课程还会学习代词的主格、宾格和所有格。",
           "examples": [
             {
               "label": "重复表达",
@@ -1171,25 +1176,84 @@ window.LG_COURSE = {
         {
           "title": "动词：句子怎样表达动作、状态和时间？",
           "question": "为什么 is、runs、has finished 都可能是 Verb？",
-          "explanation": "Verb（动词）是句子谓语的核心。它可以表达动作，也可以表达存在或状态；有时还需要 Helping Verb（助动词）与主要动词一起构成 Verb Phrase。Action Verb 表示动作，State-of-being / Linking Verb 表示存在、状态或连接关系。动词的时态和形式会在后续路径中系统学习。",
+          "explanation": "Verb（动词）是句子谓语的核心。Grade 5 需要认识四种常见动词工作：Action Verb 表示身体或心理动作；State-of-being Verb 用 be 的形式表示存在或状态，常见形式是 am、is、are、was、were、be、being、been；Linking Verb 把主语与身份或性质连接起来；Helping Verb 与 Main Verb 一起构成 Verb Phrase。它们不是完全互斥的标签：be 形式表达状态时，也常在句中承担 linking function；当它帮助另一个主要动词时，则承担 helping function。图解时不要给每个词类硬分一个固定位置：先找每个分句的 Subject 和 Verb；再把 Adjective、Adverb 连到它们修饰的词；把 Preposition 与 Object of Preposition 组成关系单元；用虚线或相应连接符号表示 Conjunction 所连接的并列单位；最后把 Interjection 放在主谓骨架之外。动词的时态和形式会在后续路径中系统学习。",
           "examples": [
             {
-              "label": "Action Verb",
+              "label": "Action Verb · Physical Action",
               "text": "The horse runs.",
-              "note": "runs 表示动作。"
+              "note": "runs 表示身体动作。"
             },
             {
-              "label": "State-of-being / Linking Verb",
+              "label": "Action Verb · Mental Action",
+              "text": "The student remembers the answer.",
+              "note": "remembers 表示心理活动；Action Verb 不只表示看得见的身体动作。"
+            },
+            {
+              "label": "State-of-being Verb",
               "text": "The horse is calm.",
-              "note": "is 连接主语与描述状态的形容词。"
+              "note": "is 是 be 的一种形式，表达主语的状态；在这个句子里，它也把主语与形容词 calm 连接起来。"
+            },
+            {
+              "label": "Linking Verb",
+              "text": "The horse became calm.",
+              "note": "became 不是 be 的形式，但它把主语 The horse 与描述状态的 calm 连接起来。"
             },
             {
               "label": "Helping + Main Verb",
               "text": "The horse has finished its meal.",
-              "note": "has 帮助主要动词 finished 构成动词短语。"
+              "note": "has 帮助主要动词 finished 构成 Verb Phrase。"
+            },
+            {
+              "label": "One Form, Different Work",
+              "text": "The soup smells fresh. / The cook smelled the soup.",
+              "note": "第一句 smells 连接主语与性质，是 Linking Verb；第二句 smelled 表示闻这个动作，是 Action Verb。"
+            },
+            {
+              "label": "State-of-being Verb Forms",
+              "text": "am · is · are · was · were · be · being · been",
+              "note": "这八个 be 形式要熟悉；具体句子中再判断它是在表达状态、连接主语补足信息，还是帮助另一个主要动词。"
+            },
+            {
+              "label": "Eight Parts of Speech · One Sentence",
+              "text": "Wow, Mia quickly carried the blue box, and she smiled at the teacher.",
+              "note": "Wow = Interjection；Mia / box / teacher = Nouns；she = Pronoun；carried / smiled = Verbs；blue = Adjective；quickly = Adverb；at = Preposition；and = Conjunction。the 在本课程采用的传统学校语法中作为 Article / Adjective 类的限定成分学习。at the teacher 是介词短语；the teacher 是完整介词宾语短语，teacher 是其中的中心名词。图解时先找主谓骨架，再标出修饰语、介词短语、并列关系和句子主干之外的感叹词。"
             }
           ],
-          "misconception": "动词不只表示可见动作。is、are、was 等也可以承担谓语核心；has、will、can 等还可能作为助动词。",
+          "misconception": "动词不只表示可见动作。be 的八种形式表达存在或状态；它们也可能连接主语与补足信息，或帮助另一个主要动词。其他 linking verbs（如 become、seem、look、feel、smell、taste）也可能连接主语与描述；其中一些词在其他句子里还可以表示动作。判断时要看它在当前句子里的工作。",
+          "roleMap": [
+            {
+              "role": "Noun",
+              "value": "Mia / box / teacher — Mia 是第一分句的 Subject；box 是 Direct Object；the teacher 是介词 at 的完整 Object of Preposition，teacher 是其中的中心名词"
+            },
+            {
+              "role": "Pronoun",
+              "value": "she — 第二分句的 Subject，指回 Mia"
+            },
+            {
+              "role": "Verb",
+              "value": "carried / smiled — 分别是两个分句的主要动词，写在各自的谓语位置"
+            },
+            {
+              "role": "Adjective",
+              "value": "blue — 修饰名词 box，用斜线连接到 box"
+            },
+            {
+              "role": "Adverb",
+              "value": "quickly — 修饰动词 carried，用斜线连接到 carried"
+            },
+            {
+              "role": "Preposition",
+              "value": "at — 引出介词短语 at the teacher；the teacher 是完整 Object of Preposition，teacher 是中心名词"
+            },
+            {
+              "role": "Conjunction",
+              "value": "and — 连接两个 Independent Clauses：Mia quickly carried the blue box / she smiled at the teacher"
+            },
+            {
+              "role": "Interjection",
+              "value": "Wow — 是 Interjection，表达说话者反应，放在主谓骨架之外"
+            }
+          ],
           "practice": {
             "prompt": "在 The birds have returned. 中，哪个词组共同构成 Verb Phrase？",
             "options": [
@@ -1210,7 +1274,7 @@ window.LG_COURSE = {
         {
           "title": "形容词：怎样让名词更具体？",
           "question": "在 three red balloons 中，three 和 red 分别给读者增加了什么信息？",
-          "explanation": "Adjective（形容词）修饰名词或代词，帮助读者知道是哪一个、多少个、什么样的。它可以表示性质、颜色、数量、顺序或所属关系。形容词也可能出现在 Linking Verb 后面，直接描述主语；这种 Predicate Adjective 会在句子成分路径中深入学习。",
+          "explanation": "Adjective（形容词）修饰名词或代词，帮助读者知道是哪一个、多少个、什么样的。它可以表示性质、颜色、数量、顺序或所属关系。形容词也可能出现在 Linking Verb 后面，直接描述主语；这种 Predicate Adjective 会在句子成分路径中深入学习。本课程沿用传统学校语法的八大词类框架，把冠词、指示词和所有格限定形式作为形容词类学习；现代语法有时把这些放在名词前、用于限定名词的词另称为 Determiners（限定词）。",
           "examples": [
             {
               "label": "性质与颜色",
@@ -1220,7 +1284,7 @@ window.LG_COURSE = {
             {
               "label": "限定是哪一个",
               "text": "that book",
-              "note": "that 指明是哪一本书。"
+              "note": "that 指明是哪一本书；按本课程采用的传统学校语法，它是 Demonstrative Adjective，现代语法常称 Demonstrative Determiner。"
             },
             {
               "label": "形容词描述主语",
@@ -1249,7 +1313,7 @@ window.LG_COURSE = {
         {
           "title": "副词：怎样补充动作和修饰程度？",
           "question": "quickly、very、quite 为什么都可以是 Adverb，却修饰不同对象？",
-          "explanation": "Adverb（副词）可以修饰动词、形容词或另一个副词。它常补充动作怎样、何时、何地发生，或说明程度。不要把副词简单理解为“以 -ly 结尾的词”：fast、often、very 等也可以是副词；有些 -ly 词又可能是形容词，例如 friendly。",
+          "explanation": "Adverb（副词）可以修饰动词、形容词或另一个副词。它常补充动作怎样、何时、何地发生，或说明程度。判断副词时，先找它修饰的对象，再问它补充了什么信息；不要只凭词尾判断。不要把副词简单理解为“以 -ly 结尾的词”：fast、often、very 等也可以是副词；有些 -ly 词又可能是形容词，例如 friendly。",
           "examples": [
             {
               "label": "修饰动词",
@@ -1301,7 +1365,7 @@ window.LG_COURSE = {
         {
           "title": "介词：怎样表达地点、时间和其他关系？",
           "question": "under the table、after lunch、toward the station 有什么共同结构？",
-          "explanation": "Preposition（介词）表达一个名词或代词与其他内容之间的关系，例如地点、时间、方向或来源。介词通常与它的 Object of Preposition 一起组成 Prepositional Phrase。under the table 中，under 表示位置关系，the table 是介词宾语。介词短语可以进一步修饰名词或动词，后续课程会区分 Adjective Phrase 和 Adverb Phrase。",
+          "explanation": "Preposition（介词）表达一个名词或代词与其他内容之间的关系，例如地点、时间、方向或来源。介词通常与它的 Object of Preposition 一起组成 Prepositional Phrase。注意，同一个词在不同结构中可能承担不同工作：after lunch 中 after 是介词；after the bell rang 中 after 引出从属分句，属于从属连词，后面会进一步学习。under the table 中，under 表示位置关系，the table 是介词宾语。介词短语可以进一步修饰名词或动词，后续课程会区分 Adjective Phrase 和 Adverb Phrase。",
           "examples": [
             {
               "label": "地点关系",
@@ -1458,7 +1522,7 @@ window.LG_COURSE = {
         {
           "title": "动词表达动作、连接状态，还是帮助另一个动词？",
           "question": "is 在 The child is tired. 和 The child is running. 中，为什么承担不同工作？",
-          "explanation": "Verb 不只是一种“动作词”。Action Verb 表示动作；Linking Verb 把主语与身份、性质或状态连接起来；Helping Verb 则与主要动词一起构成 Verb Phrase。判断时要看动词在当前句子里的关系，而不是死记某个词永远属于哪一类。be 动词尤其典型：后面接形容词时可能是 Linking Verb，接 -ing 主要动词时可能是 Helping Verb。",
+          "explanation": "Verb 不只是一种“动作词”。Action Verb 表示身体或心理动作；State-of-being Verb 使用 be 的形式表达存在或状态；Linking Verb 把主语与身份或性质连接起来；Helping Verb 则与 Main Verb 一起构成 Verb Phrase。要注意，这些标签描述的是不同方面：be 的形式可以表达状态，并在句中连接主语与补足信息；当它帮助另一个主要动词时，又承担 Helping Verb 的工作。其他常见 Linking Verbs 包括 become、seem、look、feel、smell、taste 等，但这些词有时也能表示动作。判断时要看它在当前句子里的关系，而不是死记某个词永远属于哪一类。",
           "examples": [
             {
               "label": "Action Verb",
@@ -1466,17 +1530,27 @@ window.LG_COURSE = {
               "note": "runs 表示孩子做出的动作。"
             },
             {
-              "label": "Linking Verb",
+              "label": "State-of-being Form Used as a Linking Verb",
               "text": "The child is tired.",
-              "note": "is 把主语 The child 与状态 tired 连接起来。"
+              "note": "is 是 be 的状态形式，并连接主语 The child 与描述状态的 tired。"
+            },
+            {
+              "label": "Non-be Linking Verb",
+              "text": "The child became tired.",
+              "note": "became 把主语 The child 与状态 tired 连接起来。"
             },
             {
               "label": "Helping Verb + Main Verb",
               "text": "The child is running.",
               "note": "is 帮助主要动词 running 构成 Verb Phrase。"
+            },
+            {
+              "label": "Same Verb · Linking or Action",
+              "text": "The soup smells fresh. / The cook smelled the soup.",
+              "note": "第一句 smells 描述 soup，是 Linking Verb；第二句 smelled 表示闻的动作，是 Action Verb。"
             }
           ],
-          "misconception": "不能把 is 一律判成 Linking Verb，也不能把它一律判成 Helping Verb。要看它后面连接的是主语补足信息，还是另一个主要动词。",
+          "misconception": "不要把四种动词工作当成互不重叠的单词清单。be 的形式可能表达状态并连接主语，也可能帮助另一个主要动词；同一个感官动词也可能在一个句子里作 Linking Verb，在另一个句子里作 Action Verb。先找出句子里的主语、动词及其后面的成分，再判断动词承担的工作。",
           "practice": {
             "prompt": "在 The leaves became yellow. 中，became 是哪一种动词？",
             "options": [
@@ -1497,7 +1571,7 @@ window.LG_COURSE = {
         {
           "title": "助动词怎样和主要动词组队？",
           "question": "has finished、will go、is reading 为什么都不只由一个动词构成？",
-          "explanation": "Helping Verb（助动词）与 Main Verb（主要动词）一起构成 Verb Phrase。常见助动词可以按组记忆：be 组 am/is/are/was/were/be/being/been；have 组 have/has/had；do 组 do/does/did；情态助动词 shall/will/should/would/may/might/must/can/could。助动词帮助表达时态、进行状态、完成关系、可能性、能力或必要性。要注意：同一个词不一定永远是助动词。She has a map. 中 has 表示“拥有”，是 Main Verb；She has finished. 中 has 帮助 finished 构成 Verb Phrase。Do your homework. 中 do 表示动作；Do you agree? 中 do 帮助构成疑问句。",
+          "explanation": "Helping Verb（助动词）与 Main Verb（主要动词）一起构成 Verb Phrase。常见助动词可以按组记忆：be 组 am/is/are/was/were/be/being/been；have 组 have/has/had；do 组 do/does/did；情态助动词 shall/will/should/would/may/might/must/can/could。还要观察它们后面接什么形式：进行结构常见 be + Present Participle（is reading）；完成结构常见 have + Past Participle（has finished）；情态助动词后接 Base Form（will go、can swim）；do/does/did 在疑问句和否定句中帮助主要动词使用原形（Do you agree? / She does not agree.）。助动词帮助表达时态、进行状态、完成关系、可能性、能力或必要性。要注意：同一个词不一定永远是助动词。She has a map. 中 has 表示“拥有”，是 Main Verb；She has finished. 中 has 帮助 finished 构成 Verb Phrase。Do your homework. 中 do 表示动作；Do you agree? 中 do 帮助构成疑问句。",
           "examples": [
             {
               "label": "be + -ing",
@@ -1829,12 +1903,12 @@ window.LG_COURSE = {
         {
           "title": "常见动词形式：哪些写法不能只凭口语判断？",
           "question": "为什么 bringed、brung、growed 这样的形式听起来似乎合理，写在标准作业里却可能不合适？",
-          "explanation": "Troublesome Verb Forms（易混动词形式）需要结合标准动词变化和实际使用语境判断。有些动词的过去式或过去分词不按 -ed 规则变化；有些口语形式在部分地区常见，但正式书面作业通常要求教材或词典列出的标准形式。本课每组仍按四个主要形式排列：Base Form → Present Participle → Past → Past Participle。尤其要区分：burst 的 Past 和 Past Participle 都是 burst；bring 的标准过去式是 brought；eat 的过去式是 ate、过去分词是 eaten；grow 的过去式是 grew、过去分词是 grown。sneaked 与 snuck 在现代英语中都广泛使用，具体写作应遵循所用词典或课程要求。",
+          "explanation": "Troublesome Verb Forms（易混动词形式）需要结合标准动词变化和实际使用语境判断。有些动词的过去式或过去分词不按 -ed 规则变化；有些口语形式在部分地区常见，但正式书面作业通常要求教材或词典列出的标准形式。本课每组仍按四个主要形式排列：Base Form → Present Participle → Past → Past Participle。尤其要区分：burst 的 Past 和 Past Participle 都是 burst；busted 是另一个动词 bust 的过去式/过去分词，不是 burst 的过去式；bring 的标准过去式是 brought；eat 的过去式是 ate、过去分词是 eaten；grow 的过去式是 grew、过去分词是 grown。sneaked 与 snuck 在现代英语中都广泛使用；本课程按 Abeka 的目标形式练习时以 sneaked 为准，除非具体任务另有要求。",
           "examples": [
             {
               "label": "burst",
               "text": "burst · bursting · burst · burst",
-              "note": "Past 和 Past Participle 都是 burst；不要写成 bursted。Busted 通常属于另一个动词 bust。"
+              "note": "Past 和 Past Participle 都是 burst；不要写成 bursted。busted 是另一个动词 bust 的过去式/过去分词，不是 burst 的过去式。"
             },
             {
               "label": "bring",
@@ -1844,37 +1918,37 @@ window.LG_COURSE = {
             {
               "label": "eat",
               "text": "eat · eating · ate · eaten",
-              "note": "区分过去式 ate 与过去分词 eaten。"
+              "note": "区分过去式 ate 与过去分词 eaten；et 和 aten 是非标准形式，标准书面英语使用 ate / eaten。"
             },
             {
               "label": "grow",
               "text": "grow · growing · grew · grown",
-              "note": "过去式是 grew，过去分词是 grown。"
+              "note": "过去式是 grew，过去分词是 grown；growed 不是标准书面形式。"
             },
             {
               "label": "Regular Forms That Are Often Misspelled",
               "text": "climb · climbing · climbed · climbed\n\ndrown · drowning · drowned · drowned\n\nattack · attacking · attacked · attacked",
-              "note": "这些是规则动词形式。标准写法是 climbed、drowned、attacked；不要写成 clumb、drownded、attackted。"
+              "note": "这些是规则动词形式：climb → climbed、drown → drowned、attack → attacked；过去式与过去分词的拼写相同。clumb、drownded 和 attackted 都不是标准书面形式。"
             },
             {
               "label": "steal",
               "text": "steal · stealing · stole · stolen",
-              "note": "过去式 stole 与过去分词 stolen 不同。"
+              "note": "过去式 stole 与过去分词 stolen 不同；stold 和 stoled 不是标准书面形式。"
             },
             {
               "label": "throw",
               "text": "throw · throwing · threw · thrown",
-              "note": "过去式 threw 与过去分词 thrown 不同。"
+              "note": "过去式 threw 与过去分词 thrown 不同；throwed 不是标准书面形式。"
             },
             {
               "label": "think",
               "text": "think · thinking · thought · thought",
-              "note": "Past 和 Past Participle 都是 thought。"
+              "note": "Past 和 Past Participle 都是 thought；thunk 不是标准书面形式。"
             },
             {
               "label": "语体差异",
               "text": "sneak · sneaking · sneaked / snuck · sneaked / snuck",
-              "note": "sneaked 和 snuck 在现代英语中都常见；如果课程练习指定 sneaked，考试时按课程要求作答。"
+              "note": "sneaked 和 snuck 在现代英语中都常见；本课程按 Abeka 的目标形式练习时使用 sneaked。snuck 是现代英语中广泛使用的变体，但不要在要求教材目标形式的练习中替换 sneaked。"
             }
           ],
           "misconception": "不能把所有听起来不正式的形式都简单归为“语法错误”。有些是地区或语体变体；学习时要区分标准变化形式、口语变体和不同词汇动词。无论哪一种，都要分清 Past 与 Past Participle；遇到四个主要形式的任务时，不要漏掉 Present Participle。",
@@ -1969,7 +2043,7 @@ window.LG_COURSE = {
         {
           "title": "一个还是多个？名词怎样表示数量？",
           "question": "为什么 one child 变成 two children，而不是 two childs？",
-          "explanation": "Noun Number（名词数）先回答一个问题：你说的是一个，还是多个？许多可数名词直接加 -s；以 s、x、z、ch、sh 结尾的名词通常加 -es；辅音字母 + y 结尾通常把 y 变 i 再加 -es，而元音字母 + y 结尾通常直接加 -s。部分以 f / fe 结尾的名词会变成 -ves；部分以 o 结尾的名词加 -es，也有一些只加 -s。不规则复数则需要单独记忆。先观察词尾，再选择常见模式；遇到例外时查词典，不要把规则当成没有例外的公式。不可数名词也不能随意加复数词尾。",
+          "explanation": "Noun Number（名词数）先回答一个问题：你说的是一个，还是多个？可数名词可以直接数出数量，例如 one book、two books；不可数名词如 water、information 通常不直接加复数 -s，常用 some water、a piece of information 等方式表达数量。许多可数名词直接加 -s；以 s、x、ch、sh 结尾的名词通常加 -es；以 z 结尾时常要先双写 z 再加 -es，例如 quiz → quizzes；辅音字母 + y 结尾通常把 y 变 i 再加 -es，而元音字母 + y 结尾通常直接加 -s。部分以 f / fe 结尾的名词会变成 -ves；部分以 o 结尾的名词加 -es，也有一些只加 -s。不规则复数则需要单独记忆。先观察词尾，再选择常见模式；遇到例外时查词典，不要把规则当成没有例外的公式。不可数名词也不能随意加复数词尾。",
           "examples": [
             {
               "label": "通常加 -s",
@@ -2113,6 +2187,11 @@ window.LG_COURSE = {
               "note": "mine 独立表示所属，不再跟名词。"
             },
             {
+              "label": "His in two positions",
+              "text": "This is his coat. / The coat is his.",
+              "note": "his 放在 coat 前时修饰名词；单独位于 is 后时表示所属。拼写相同，但句中位置和作用不同。"
+            },
+            {
               "label": "Compound Subject",
               "text": "Mia and I cleaned the room.",
               "note": "I 是主语的一部分；可以拆开检查：I cleaned the room。"
@@ -2167,7 +2246,7 @@ window.LG_COURSE = {
         {
           "title": "代词要指向谁？先行词必须清楚",
           "question": "When Anna spoke to Maria, she smiled. 这里的 she 可能指谁？",
-          "explanation": "代词可以减少重复，但前提是读者知道它指向谁或什么。Antecedent（先行词）是代词所代替或指向的名词或名词短语；代词通常要在数、人称上与先行词一致，而且指向必须清楚。还要注意，同一个词有时可以作代词，有时放在名词前作限定词：Those are mine. 中 Those 独立指向一组物品，是 Demonstrative Pronoun；Those shoes are mine. 中 Those 限定名词 shoes，是 Demonstrative Determiner。Whose is this? 中 Whose 独立询问所属者，是 Interrogative Pronoun；Whose bag is this? 中 Whose 限定名词 bag。Compound Pronouns（复合代词）由人称代词与 -self / -selves 组合而成，如 myself、yourself、himself、herself、itself、ourselves、yourselves、themselves。它们可以表示动作回到主语本人（Mia taught herself），也可以强调主语本人（Mia herself baked the cake）。",
+          "explanation": "代词可以减少重复，但前提是读者知道它指向谁或什么。Antecedent（先行词）是代词所代替或指向的名词或名词短语；代词通常要在数、人称上与先行词一致，而且指向必须清楚。还要注意，同一个词有时可以独立代替名词短语，作代词；有时放在名词前限定它：Those are mine. 中 Those 独立指向一组物品，是 Demonstrative Pronoun；Those shoes are mine. 中 Those 限定名词 shoes，按本课程的传统学校语法称 Demonstrative Adjective，现代语法常称 Demonstrative Determiner。Whose is this? 中 Whose 独立询问所属者，是 Interrogative Pronoun；Whose bag is this? 中 Whose 限定名词 bag，按传统学校语法称 Interrogative Adjective，现代语法常称 Interrogative Determiner。Compound Pronouns（复合代词）由人称代词与 -self / -selves 组合而成，如 myself、yourself、himself、herself、itself、ourselves、yourselves、themselves。它们可以表示动作回到主语本人（Mia taught herself），也可以强调主语本人（Mia herself baked the cake）。",
           "examples": [
             {
               "label": "清楚的先行词",
@@ -2192,7 +2271,7 @@ window.LG_COURSE = {
             {
               "label": "Interrogative Pronoun",
               "text": "Whom did you invite?",
-              "note": "whom 用来询问动作的对象；who 常用来询问主语或执行动作的人。"
+              "note": "whom 是传统语法中的宾格形式，用来询问动作的对象；日常会话中 who 也常用于宾语位置，但正式写作和学校语法练习通常要求区分 who 与 whom。"
             },
             {
               "label": "Demonstrative Pronoun",
@@ -2210,14 +2289,9 @@ window.LG_COURSE = {
               "note": "herself 强调 principal 本人；去掉 herself，句子的主干仍然完整。"
             },
             {
-              "label": "Demonstrative Pronoun",
-              "text": "Those are my shoes.",
-              "note": "Those 独立指向鞋子，没有紧跟一个名词。"
-            },
-            {
-              "label": "Demonstrative Determiner",
+              "label": "Demonstrative Adjective / Determiner",
               "text": "Those shoes are mine.",
-              "note": "Those 放在名词 shoes 前，限定是哪一双鞋；这里不单独代替名词短语。"
+              "note": "Those 放在名词 shoes 前，限定是哪一双鞋；按传统学校语法称 Demonstrative Adjective，现代语法常称 Demonstrative Determiner。"
             },
             {
               "label": "Interrogative Pronoun",
@@ -2225,9 +2299,9 @@ window.LG_COURSE = {
               "note": "Whose 独立询问物品属于谁。"
             },
             {
-              "label": "Interrogative Determiner",
+              "label": "Interrogative Adjective / Determiner",
               "text": "Whose bag is this?",
-              "note": "Whose 放在名词 bag 前，询问这是谁的包。"
+              "note": "Whose 放在名词 bag 前，询问这是谁的包；按传统学校语法称 Interrogative Adjective，现代语法常称 Interrogative Determiner。"
             }
           ],
           "misconception": "代词与先行词在人称、数上保持一致，不代表指向一定清楚；When Anna spoke to Maria, she smiled. 中 she 仍可能指 Anna 或 Maria。同一个词也不一定永远是代词：Those are mine 中 Those 是代词；Those shoes are mine 中 Those 限定名词 shoes。复合代词不能当作 I / me 的高级替代词；应说 Mia and I went home，而不是 Mia and myself went home。",
@@ -2251,7 +2325,7 @@ window.LG_COURSE = {
         {
           "title": "形容词还有哪些形式？冠词、所有格和专有形容词",
           "question": "a book、my book、an American book 中，a、my、American 分别提供什么信息？",
-          "explanation": "形容词除了描述性质，还可以限定数量、所属或类别。Articles（冠词）a、an、the 用来限定名词；Proper Adjectives（专有形容词）由专有名词派生，通常首字母大写，例如 America → American。表示所属的形式要分清：Maya's、my、your、his、her、its、our、their 可以放在名词前修饰它；传统学校语法常把 my、your 等称为 Possessive Adjectives，现代语法也常称它们为 Possessive Determiners。mine、yours、hers、ours、theirs 则可以独立使用，不直接放在名词前。某些 -ing 或 -ed 形式也可以像形容词一样修饰名词，例如 a barking dog、a broken window。",
+          "explanation": "形容词除了描述性质，还可以限定数量、所属或类别。在本课程采用的传统八大词类框架中，Articles（冠词）a、an、the 以及放在名词前表示所属的形式都作为形容词类的限定成分学习；现代语法常把它们归入 Determiners（限定词）。Proper Adjectives（专有形容词）由专有名词派生，通常首字母大写，例如 America → American。表示所属的形式要分清：Maya's、my、your、his、her、its、our、their 可以放在名词前修饰它；传统学校语法常把 my、your 等称为 Possessive Adjectives，现代语法也常称它们为 Possessive Determiners。mine、yours、his、hers、ours、theirs 则可以独立使用，不直接放在名词前。某些 -ing 或 -ed 形式也可以像形容词一样修饰名词，例如 a barking dog、a broken window。",
           "examples": [
             {
               "label": "Articles",
@@ -2305,7 +2379,7 @@ window.LG_COURSE = {
         {
           "title": "比较级和最高级：怎样比较两个或多个对象？",
           "question": "为什么 tall、taller、tallest 表达的比较范围不同？",
-          "explanation": "Degrees of Comparison（比较等级）通常分为 Positive（原级）、Comparative（比较级）和 Superlative（最高级）。原级描述性质本身；比较级用于比较两个对象；最高级通常用于三个或更多对象中的极端程度。短形容词常加 -er / -est；较长形容词常用 more / most。部分常用词是不规则变化，需要记忆。",
+          "explanation": "Degrees of Comparison（比较等级）通常分为 Positive（原级）、Comparative（比较级）和 Superlative（最高级）。原级描述性质本身；比较级通常用于比较两个对象；最高级通常用于在三个或更多对象中指出程度最突出的一个。短形容词常加 -er / -est；许多较长形容词用 more / most。双音节形容词不能只按长度机械判断：以辅音字母 + y 结尾的词常把 y 变 i 再加 -er / -est（happy → happier → happiest）；以 -le 结尾的一些词也常用词尾变化（simple → simpler → simplest）；另一些双音节词通常用 more / most（careful → more careful → most careful）。还要观察拼写变化：以不发音 e 结尾时通常加 -r / -st（large → larger → largest）；部分重读闭音节词要双写末尾辅音（big → bigger → biggest）。有些词存在不同用法或固定搭配，遇到不确定的形式要查词典。部分常用词是不规则变化，需要记忆。",
           "examples": [
             {
               "label": "Positive",
@@ -2323,6 +2397,31 @@ window.LG_COURSE = {
               "note": "在班级范围内比较多人，指出最高者。"
             },
             {
+              "label": "Spelling Pattern · y → i",
+              "text": "happy → happier → happiest",
+              "note": "辅音字母 + y 结尾，通常把 y 变 i 再加 -er / -est。"
+            },
+            {
+              "label": "Spelling Pattern · final e",
+              "text": "large → larger → largest",
+              "note": "以不发音 e 结尾，通常直接加 -r / -st。"
+            },
+            {
+              "label": "Spelling Pattern · double consonant",
+              "text": "big → bigger → biggest",
+              "note": "部分重读闭音节词双写末尾辅音，再加 -er / -est。"
+            },
+            {
+              "label": "Two-syllable adjective · suffix form",
+              "text": "simple → simpler → simplest",
+              "note": "部分双音节形容词，尤其以 -le 结尾的词，可以使用 -er / -est。"
+            },
+            {
+              "label": "Two-syllable adjective · more / most",
+              "text": "careful → more careful → most careful",
+              "note": "另一些双音节形容词通常使用 more / most；不能只按音节数作机械判断。"
+            },
+            {
               "label": "Irregular",
               "text": "good → better → best",
               "note": "不能写成 gooder / goodest。"
@@ -2338,7 +2437,7 @@ window.LG_COURSE = {
               "note": "表示数量少时使用 less / least；不要机械添加 -er / -est。"
             }
           ],
-          "misconception": "不要把比较级和最高级混用。比较对象数量与句子里的 than、the 等线索可以帮助判断。 good / bad 等常用形容词有不规则比较形式，需要单独记忆。",
+          "misconception": "不要把比较级和最高级混用，也不要重复叠加两种比较形式：more taller、most tallest 都不符合标准用法。比较对象数量与句子里的 than、the 等线索可以帮助判断。good / bad 等常用形容词有不规则比较形式，需要单独记忆。",
           "practice": {
             "prompt": "选择 good 的最高级。",
             "options": [
