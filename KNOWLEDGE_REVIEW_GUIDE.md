@@ -730,6 +730,8 @@ The box of pencils is heavy.
 - Articles：a book、an apple、the moon
 - Possessive forms before nouns：my notebook、Maya's notebook
 - Proper Adjective：America → American
+
+还要区分 **Adjective + Noun** 与 **Compound Noun**：a black bird 可以表示一只黑色的鸟，black 是形容词、bird 是名词；a blackbird 通常是一个复合名词，指特定鸟类。不能只看有没有空格判断词类或词义，要结合词义和词典用法。
 - Verb-like Adjectives：a barking dog、a broken window
 
 my / mine 的区别：
