@@ -1091,10 +1091,16 @@ for (const unit of course.units) {
 
 const html = read("index.html");
 check(html.indexOf("./scope-coverage.js") < html.indexOf("./assessment-program.js") && html.indexOf("./assessment-program.js") < html.indexOf("./formal-assessments.js") && html.indexOf("./formal-assessments.js") < html.indexOf("./assessment-engine.js") && html.indexOf("./assessment-engine.js") < html.indexOf("./app.js"), "index.html must load scope coverage, assessment plan, formal bank, and engine before app.js");
-for (const asset of ["curriculum.js", "assessments.js", "scope-coverage.js", "assessment-program.js", "formal-assessments.js", "assessment-engine.js", "app.js", "styles.css"]) {
+for (const asset of ["curriculum.js", "assessments.js", "scope-coverage.js", "assessment-program.js", "formal-assessments.js", "assessment-engine.js", "app.js", "styles.css", "knowledge.html"]) {
   check(html.includes("./" + asset), "index.html does not load " + asset);
   check(fs.existsSync(path.join(root, asset)), "Missing referenced asset " + asset);
 }
+const knowledgeHtml = read("knowledge.html");
+const knowledgeScript = read("knowledge.js");
+check(knowledgeHtml.includes("./knowledge.js"), "knowledge.html must load knowledge.js");
+check(knowledgeHtml.includes("markdown-it@14.1.0"), "knowledge.html must pin the Markdown renderer version");
+check(knowledgeScript.includes("./KNOWLEDGE_REVIEW_GUIDE.md"), "knowledge.js must load the consolidated review guide");
+check(html.includes("./knowledge.html"), "index.html must link to the knowledge review page");
 
 if (errors.length) {
   console.error("Course validation failed:");
