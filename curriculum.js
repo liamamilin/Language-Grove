@@ -25,7 +25,7 @@ window.LG_COURSE = {
         {
           "title": "一串词语，什么时候算说完？",
           "question": "为什么 The little brown dog. 不是一个完整句子，而 The little brown dog chased the ball. 可以？",
-          "explanation": "读者需要知道一句话在谈论什么，以及关于它说了什么。第一组词只让我们看到一个对象；第二句不仅指出对象，还说清它做了什么。完整句子表达一个完整意思。注意：有主语和动词也不一定够——Because the dog chased the ball. 有主语和动词，却让读者等待后续。",
+          "explanation": "读者需要知道一句话在谈论什么，以及关于它说了什么。第一组词只让我们看到一个对象；第二句不仅指出对象，还说清它做了什么。完整句子表达一个完整、独立的意思：读者不需要再等另一部分，才能知道这句话要表达的判断。注意：有主语和动词也不一定够——Because the dog chased the ball. 有主语和动词，却让读者等待后续。在正式书面英语中，句子通常还要以大写字母开头，并用合适的句末标点结束；这些是书写形式，不能代替完整的句子结构。",
           "examples": [
             {
               "label": "只有对象，没有完整说明",
@@ -108,7 +108,7 @@ window.LG_COURSE = {
         {
           "title": "中心词与完整部分不是一回事",
           "question": "为什么 The three excited children from our street 是完整主语，而 children 只是主语中心词？",
-          "explanation": "一个句子部分可以由多个词组成。Simple Subject 是主语中最核心的名词或代词；Complete Subject 包含这个中心词以及所有修饰、限定它的词。Simple Verb 是谓语中的动词核心；Complete Predicate 则包含动词以及关于主语的其他说明。",
+          "explanation": "一个句子部分可以由多个词组成。Simple Subject 是主语中最核心的名词或代词；Complete Subject 包含这个中心词以及所有修饰、限定它的词。Simple Verb 指谓语中的动词核心；如果句子里有 Helping Verb，要把 Main Verb、Helping Verb 和完整 Verb Phrase 区分开。例如 The pilot has landed the plane. 中，landed 是 Main Verb，has 是 Helping Verb，has landed 是完整 Verb Phrase，has landed the plane 才是 Complete Predicate。不要把主要动词、整个动词短语和完整谓语混为一谈。",
           "examples": [
             {
               "label": "Complete Subject",
@@ -129,6 +129,11 @@ window.LG_COURSE = {
               "label": "Complete Predicate",
               "text": "built a treehouse in the backyard.",
               "note": "完整谓语。"
+            },
+            {
+              "label": "Main Verb · Helping Verb · Verb Phrase",
+              "text": "The pilot has landed the plane.",
+              "note": "landed 是 Main Verb；has 是 Helping Verb；has landed 是 Verb Phrase；has landed the plane 是 Complete Predicate。"
             }
           ],
           "misconception": "不要把主语中心词误当成完整主语，也不要把动词核心误当成完整谓语。",
@@ -166,8 +171,8 @@ window.LG_COURSE = {
             },
             {
               "label": "Exclamatory",
-              "text": "What a long delay!",
-              "note": "表达强烈情绪，以感叹号结束。"
+              "text": "What a long delay this is!",
+              "note": "表达强烈情绪；句子包含主语 this 和动词 is，以感叹号结束。"
             },
             {
               "label": "Imperative",
@@ -211,7 +216,7 @@ window.LG_COURSE = {
             {
               "label": "There 开头",
               "text": "There are three books on the table.",
-              "note": "Subject = three books；Verb = are。"
+              "note": "Subject = three books；Verb = are。are 与复数主语 three books 对应；主谓一致的完整规则会在动词单元学习。"
             }
           ],
           "misconception": "句首位置不等于主语。遇到疑问句或 There 开头的句子，要通过主谓关系判断，而不是只看词序。",
@@ -235,7 +240,7 @@ window.LG_COURSE = {
         {
           "title": "一个句子可以有并列主语或并列谓语吗？",
           "question": "Mia and Leo packed lunch. 与 Mia packed lunch and filled the bottles. 结构有什么不同？",
-          "explanation": "一个句子可以有一个以上的主语中心词，也可以有一个以上的谓语动词。Compound Subject（并列主语）由两个或更多主语共同承担谓语；Compound Verb / Compound Predicate（并列动词/并列谓语）由同一个主语完成两个或更多动作。两者仍然可以只构成一个 Independent Clause。不要把并列谓语误认为 Compound Sentence：Compound Sentence 至少包含两个独立分句。",
+          "explanation": "一个句子可以有一个以上的主语中心词，也可以有一个以上的谓语动词。Compound Subject（并列主语）由两个或更多主语共同承担同一个谓语。若同一个主语执行两个或更多动作，就形成 Compound Verb（并列动词）；把这些并列动词连同它们在句中共同或分别带出的宾语、修饰语和其他补充信息一起看，构成 Compound Predicate（并列谓语）。例如，Mia packed lunch and filled the bottles. 中，packed 和 filled 是 Compound Verb；packed lunch and filled the bottles 是完整的 Compound Predicate。它仍然只有一个 Independent Clause。不要把并列谓语误认为 Compound Sentence：Compound Sentence 至少包含两个独立分句。",
           "examples": [
             {
               "label": "Compound Subject",
@@ -245,12 +250,12 @@ window.LG_COURSE = {
             {
               "label": "Compound Predicate",
               "text": "Mia packed lunch and filled the bottles.",
-              "note": "同一个主语 Mia 执行 packed 和 filled 两个动作。"
+              "note": "packed 和 filled 是 Compound Verb；连同各自的宾语，packed lunch and filled the bottles 构成 Compound Predicate。"
             },
             {
               "label": "两者同时出现",
               "text": "Mia and Leo packed lunch and filled the bottles.",
-              "note": "并列主语 Mia and Leo 共同承担两个并列动作。"
+              "note": "Mia and Leo 是 Compound Subject；packed 和 filled 是 Compound Verb；整句仍只有一个 Independent Clause。"
             },
             {
               "label": "Compound Sentence 对比",
@@ -258,7 +263,7 @@ window.LG_COURSE = {
               "note": "这里有两组独立主谓结构，因此是 Compound Sentence。"
             }
           ],
-          "misconception": "出现 and 不代表一定是 Compound Sentence。and 可能连接主语、谓语、词语或两个独立分句；要先找有几组独立的 Subject–Predicate 结构。",
+          "misconception": "出现 and 不代表一定是 Compound Sentence。and 可能连接主语、谓语、词语或两个独立分句；要先找有几组独立的 Subject–Predicate 结构。另外，Compound Verb 指并列的动词核心；Compound Predicate 的范围更大，还包括这些动词带出的宾语或其他补充信息。",
           "toy": {
             "title": "并列结构识别器",
             "instruction": "选择只有一个主语、但有两个并列动作的句子。",
@@ -286,7 +291,7 @@ window.LG_COURSE = {
               "正确。两个主语中心词共同承担 cheered。"
             ],
             "transfer": "把 The dog barked. The dog ran to the gate. 合并成一个有 Compound Predicate 的句子。",
-            "transferAnswer": "The dog barked and ran to the gate. 同一个主语 the dog 执行两个动作。"
+            "transferAnswer": "The dog barked and ran to the gate. 同一个主语 the dog 执行两个动作；barked and ran 是 Compound Verb，barked and ran to the gate 是 Compound Predicate。"
           }
         }
       ]
@@ -324,7 +329,7 @@ window.LG_COURSE = {
             "failure": "这部分虽然包含主语和谓语，但 when 让它依附于另一部分。再检查哪一段可以独立站立。"
           },
           "question": "The dog barked when the door opened. 这句话里，为什么能找到两组“谁 + 做什么”？",
-          "explanation": "我们已经知道，一个句子可以先找 Subject 和 Predicate。但更长的句子可能包含不止一组主谓关系。包含主语和谓语的一组词叫 Clause（分句）。注意：Clause 只是结构单位，不代表它一定能独立成为完整句子。先把句子拆成几组主谓关系，再判断每一组与其他部分的关系。",
+          "explanation": "我们已经知道，一个句子可以先找 Subject 和 Predicate。但更长的句子可能包含不止一组主谓关系。通常，包含主语和谓语的一组词叫 Clause（分句）。在祈使句中，主语 you 往往不说出来，但在结构上仍然可以理解，例如 Open the door! 就是一个省略了主语 you 的祈使句。注意：Clause 只是结构单位，不代表它一定能独立成为完整句子。先把句子拆成几组主谓关系，再判断每一组与其他部分的关系。",
           "examples": [
             {
               "label": "第一组主谓关系",
@@ -511,7 +516,7 @@ window.LG_COURSE = {
             "failure": "这仍然是句子追尾：要么缺少连接标记，要么只用逗号连接了两个完整句子。"
           },
           "question": "The rain stopped, we went outside. 为什么这句话仍然有问题？",
-          "explanation": "Run-on Sentence 是两个或多个 Independent Clauses 没有用正确方式连接。常见两种：Fused Sentence（两个独立分句直接挨在一起，中间没有合适标点或连接词）；Comma Splice（只用逗号连接两个独立分句）。修复方法包括：拆成两个句子；用分号连接；或在逗号后加合适的并列连词。若使用 however、therefore 等连接副词，通常用分号结束前一分句，并在连接副词后加逗号。",
+          "explanation": "Run-on Sentence 不是“句子太长”，而是两个或多个 Independent Clauses 没有用正确方式连接。它和 Sentence Fragment 的问题正好相反：Fragment 缺少能够独立成立的完整分句；Run-on 则是有两个或更多独立分句，却没有正确处理它们之间的边界。常见两种：Fused Sentence（两个独立分句直接挨在一起，中间没有合适标点或连接词）；Comma Splice（只用逗号连接两个独立分句）。修复方法包括：拆成两个句子；用分号连接；在逗号后加合适的并列连词；也可以把其中一个意思改写成从属分句，用 when、because、although 等引导词建立依赖关系，并在句首从属分句结束后加逗号。若使用 however、therefore 等连接副词，通常用分号结束前一分句，并在连接副词后加逗号。",
           "examples": [
             {
               "label": "Fused Sentence",
@@ -522,6 +527,11 @@ window.LG_COURSE = {
               "label": "Comma Splice",
               "text": "The rain stopped, we went outside.",
               "note": "逗号不能单独承担连接两个独立分句的任务。"
+            },
+            {
+              "label": "用 Introductory Dependent Clause 修复",
+              "text": "原句：The bell rang the students left. → 修改：When the bell rang, the students left.",
+              "note": "When 引出 Dependent Clause；从属分句放在句首，结束后加逗号，再接 Independent Clause。"
             },
             {
               "label": "并列连词修复",
@@ -662,7 +672,7 @@ window.LG_COURSE = {
             {
               "label": "代词也可以作直接宾语",
               "text": "The coach praised them.",
-              "note": "praised whom? them。them 是 Objective Case Pronoun，作 Direct Object。"
+              "note": "praised whom? them。them 指被表扬的人，在句中作 Direct Object。这里先关注它承担的句子角色；为什么这里用 them 而不是 they，会在后面学习 Pronoun Case 时解释。"
             },
             {
               "label": "不带直接宾语的动词",
@@ -743,7 +753,7 @@ window.LG_COURSE = {
         {
           "title": "动词把主语和另一个名字连接起来",
           "question": "My aunt is a pilot. 为什么 a pilot 不是 aunt 做的动作对象？",
-          "explanation": "Linking Verb（连系动词）不表示主语对某个对象做动作，而是把主语与一个说明主语身份或状态的成分连接起来。Predicate Nominative（表语名词）是跟在 Linking Verb 后、重新命名或识别主语的名词或代词。My aunt 和 a pilot 指向同一个人：a pilot 不是被 aunt “is” 的对象，而是说明 aunt 是谁。可以先问：后面的名词是在重新识别主语，还是在承受一个动作？",
+          "explanation": "Linking Verb（连系动词）不表示主语对某个对象做动作，而是把主语与一个说明主语身份或状态的成分连接起来。Predicate Nominative（表语名词）是跟在 Linking Verb 后、重新命名或识别主语的名词；有时也可以由代词承担，本课先通过名词例句理解这种关系。My aunt 和 a pilot 指向同一个人：a pilot 不是被 aunt “is” 的对象，而是说明 aunt 是谁。可以先问：后面的名词是在重新识别主语，还是在承受一个动作？",
           "examples": [
             {
               "label": "Predicate Nominative",
@@ -872,8 +882,8 @@ window.LG_COURSE = {
         },
         {
           "title": "把句子里的角色放回同一张结构图",
-          "question": "Maya sent her cousin a postcard from camp. 怎样同时区分主语、动词、两个宾语和介词宾语？",
-          "explanation": "综合分析时不要从名词开始猜它是什么成分，而要按结构一步步定位。第一步，找到主要动词，确认句子表达的动作或连接关系；第二步，问“谁做了这件事”，找 Subject；第三步，如果是及物动作，问“做了什么/谁”，找 Direct Object；第四步，如果还有接收者，问“给谁/为谁”，找 Indirect Object；第五步，圈出介词短语，分别找 Preposition 和 Object of Preposition。最后再检查：这个名词的身份是由它所在的结构决定的，不是由它表示人还是物决定的。",
+          "question": "Maya sent her cousin a postcard after lunch. 怎样同时区分主语、动词、两个宾语和介词宾语？",
+          "explanation": "综合分析时不要从名词开始猜它是什么成分，而要按结构一步步定位。第一步，找到主要动词，确认句子表达的动作或连接关系；第二步，问“谁做了这件事”，找 Subject；第三步，如果是及物动作，问“做了什么/谁”，找 Direct Object；第四步，如果还有接收者，问“给谁/为谁”，找 Indirect Object；第五步，圈出介词短语，分别找 Preposition 和 Object of Preposition。完成角色识别后，还可以把常见结构概括成 Sentence Patterns（句型模式）：S–V（The baby slept.）、S–V–DO（Mia opened the window.）、S–V–IO–DO（Mia sent her cousin a postcard.）、S–LV–PN（My aunt is a pilot.）、S–LV–PA（The soup smells delicious.）。这些缩写是结构速记，不代替实际分析；介词短语中的 Object of Preposition 仍属于介词短语内部，不能误判为 Direct Object。画结构图时，先标出 Subject—Verb 主线；动作动词后有 Direct Object 时，把它放在动词之后；Indirect Object 表示动作接收者，不能与 Direct Object 混淆；Linking Verb 后面的 Predicate Nominative / Predicate Adjective 是主语补足信息，不是动作宾语；Preposition 与 Object of Preposition 组成短语分支，整个短语再连接到它修饰的词。可以先用箭头快速标记关系，再按教材图例画正式线条图。最后再检查：一个名词的身份由它所在的结构决定，不是由它表示人还是物决定的。",
           "roleMap": [
             {
               "role": "Subject",
@@ -893,13 +903,13 @@ window.LG_COURSE = {
             },
             {
               "role": "Object of Preposition",
-              "value": "camp (after from)"
+              "value": "lunch"
             }
           ],
           "examples": [
             {
               "label": "完整句子",
-              "text": "Maya sent her cousin a postcard from camp.",
+              "text": "Maya sent her cousin a postcard after lunch.",
               "note": "先整体读句子，再按下面步骤定位每个成分；不要把例句中的词拆开后脱离原句猜测。"
             },
             {
@@ -919,13 +929,58 @@ window.LG_COURSE = {
             },
             {
               "label": "Step 4 · Prepositional Phrase",
-              "text": "from camp",
-              "note": "from 是 Preposition；camp 是 Object of Preposition。from camp 补充说明发送这件事发生的来源地点。"
+              "text": "after lunch",
+              "note": "after 是 Preposition；lunch 是 Object of Preposition。after lunch 补充说明 Maya 发送明信片的时间。"
             },
             {
               "label": "Step 5 · 换一种结构再判断",
               "text": "Maya sent a postcard to her cousin.",
               "note": "现在 her cousin 由介词 to 引出，因此它是 Object of Preposition，不再是 Indirect Object。"
+            },
+            {
+              "label": "Pattern · Subject + Verb",
+              "text": "The baby slept.",
+              "note": "S–V：Subject = The baby；Verb = slept。没有 Direct Object。"
+            },
+            {
+              "label": "Pattern · Subject + Verb + Direct Object",
+              "text": "Mia opened the window.",
+              "note": "S–V–DO：opened 是 Verb；the window 是 Direct Object。"
+            },
+            {
+              "label": "Pattern · Subject + Linking Verb + Predicate Nominative",
+              "text": "My aunt is a pilot.",
+              "note": "S–LV–PN：is 连接主语 My aunt 与重新命名主语的 a pilot。"
+            },
+            {
+              "label": "Pattern · Subject + Linking Verb + Predicate Adjective",
+              "text": "The soup smells delicious.",
+              "note": "S–LV–PA：smells 连接主语 The soup 与描述它的 delicious。"
+            },
+            {
+              "label": "Pattern · Subject + Verb + Indirect Object + Direct Object",
+              "text": "Maya sent her cousin a postcard.",
+              "note": "S–V–IO–DO：her cousin 是接收者；a postcard 是被发送的东西。"
+            },
+            {
+              "label": "Quick Structure Map · Direct + Indirect Object",
+              "text": "Mia — sent — a postcard; sent ↘ her cousin",
+              "note": "主线先显示 Subject、Verb 和 Direct Object；接收者 her cousin 与动词 sent 建立 Indirect Object 关系。箭头是关系示意，正式线条图按教材图例绘制。"
+            },
+            {
+              "label": "Quick Structure Map · Predicate Nominative",
+              "text": "My aunt — is / a pilot",
+              "note": "is 是 Linking Verb；a pilot 重新命名 Subject My aunt，是 Predicate Nominative，不是 Direct Object。"
+            },
+            {
+              "label": "Quick Structure Map · Predicate Adjective",
+              "text": "The soup — smells / delicious",
+              "note": "smells 是 Linking Verb；delicious 描述 Subject The soup，是 Predicate Adjective，不是 Direct Object。"
+            },
+            {
+              "label": "Quick Structure Map · Object of Preposition",
+              "text": "The cat — slept; slept ↘ under — the table",
+              "note": "under 与 the table 组成介词短语；the table 是 Object of Preposition，整个短语说明 slept 的地点。"
             }
           ],
           "misconception": "同一个名词不能只凭词义决定语法身份。her cousin 在 Maya sent her cousin a postcard 中是 Indirect Object；在 Maya sent a postcard to her cousin 中则是 Object of Preposition。先找它与动词、介词之间的结构关系，再命名成分。",
@@ -944,7 +999,7 @@ window.LG_COURSE = {
             "failure": "问自己：Maya 发送了什么？发送给谁？两个答案分别对应 Direct Object 和 Indirect Object。"
           },
           "practice": {
-            "prompt": "在 Maya sent her cousin a postcard from camp. 中，from camp 的功能是什么？",
+            "prompt": "在 Maya sent her cousin a postcard after lunch. 中，after lunch 的功能是什么？",
             "options": [
               "Direct Object",
               "Indirect Object",
@@ -954,7 +1009,7 @@ window.LG_COURSE = {
             "feedback": [
               "a postcard 才是 Direct Object。",
               "her cousin 才是 Indirect Object。",
-              "正确。from camp 是介词短语，说明来源。"
+              "正确。after lunch 是介词短语，说明发送明信片的时间。"
             ],
             "transfer": "改写为 Maya sent a postcard to her cousin. 后，her cousin 的语法身份发生了什么变化？",
             "transferAnswer": "它从 Indirect Object 变成了 Object of Preposition，因为现在由介词 to 引出。"
