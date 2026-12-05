@@ -32,8 +32,9 @@ function loadLearning() {
   }
 }
 let learning = loadLearning();
+const initialPage = new URLSearchParams(window.location.search).get("page");
 let view = {
-  page: "home", unitId: null, lessonIndex: 0, answer: null, toyAnswer: null,
+  page: initialPage === "assessment-center" ? "assessment-center" : "home", unitId: null, lessonIndex: 0, answer: null, toyAnswer: null,
   transferOpen: false, quizAnswers: {}, quizSubmitted: false,
   quizUnitId: null, formalQuizId: null, formalQuizAnswers: {}, formalQuizSubmitted: false, formalQuizQuestions: [],
   reviewQueue: [], reviewIndex: 0, reviewSelected: null, reviewAnswer: "",
@@ -184,7 +185,7 @@ function diagramControlMarkup(diagram, response, answerAttribute, partAttribute,
 }
 function home() {
   const active = course.units.find(u=>u.status==="active");
-  app.innerHTML = '<section class="portal-hero fade-in"><div><div class="eyebrow">A COMPLETE LANGUAGE LEARNING JOURNEY</div><h1>从理解一句话，<br><em>到写出一篇文章。</em></h1><p class="hero-copy">完整覆盖 Grade 5 Language 的句子结构、词类、动词、书写规范、词语选择、推断与写作。不是术语清单，而是一条条由真实问题推动的学习路径。</p><div class="hero-actions">'+button("继续学习 →","continue")+' '+button("测验与复习 →","assessment-center","button secondary")+'<span class="muted">本地保存学习进度</span></div></div><div class="portal-progress"><div class="eyebrow">YOUR LEARNING GROVE</div><div class="progress-ring"><strong>'+doneCount()+'</strong><span>/ '+course.units.length+'</span></div><p>已完成学习路径</p><div class="meter"><span style="width:'+completionPct()+'%"></span></div><small>'+completionPct()+'% 路径完成 · '+totalLessons+' 个规划课时（含待开发单元）</small></div></section>'+
+  app.innerHTML = '<section class="portal-hero fade-in"><div><div class="eyebrow">A COMPLETE LANGUAGE LEARNING JOURNEY</div><h1>从理解一句话，<br><em>到写出一篇文章。</em></h1><p class="hero-copy">完整覆盖 Grade 5 Language 的句子结构、词类、动词、书写规范、词语选择、推断与写作。不是术语清单，而是一条条由真实问题推动的学习路径。</p><div class="hero-actions">'+button("继续学习 →","continue")+' '+button("测验与复习 →","assessment-center","button secondary")+' <a class="button secondary" href="./knowledge.html">知识总汇 →</a><span class="muted">本地保存学习进度</span></div></div><div class="portal-progress"><div class="eyebrow">YOUR LEARNING GROVE</div><div class="progress-ring"><strong>'+doneCount()+'</strong><span>/ '+course.units.length+'</span></div><p>已完成学习路径</p><div class="meter"><span style="width:'+completionPct()+'%"></span></div><small>'+completionPct()+'% 路径完成 · '+totalLessons+' 个规划课时（含待开发单元）</small></div></section>'+
   '<section class="seed-banner"><div class="eyebrow">THE ONE SEED · 唯一核心问题</div><h2>'+esc(course.seed)+'</h2><p>每个知识模块都从这个问题生长，但不会为了制造因果而扭曲事实。规则、术语和约定需要记忆时，会明确告诉你。</p></section>'+
   '<section class="assessment-strip"><div><div class="eyebrow">CHECK · RETRIEVE · REVIEW</div><h2>学过之后，能不能独立判断？</h2><p>路径检查用于发现薄弱点；答错的题会进入复习队列，按间隔重复安排回顾。</p></div><div class="assessment-strip-actions"><div class="assessment-stat"><strong>'+dueReviewItems().length+'</strong><span>到期复习</span></div><div class="assessment-stat"><strong>'+Object.keys(learning.reviewItems).length+'</strong><span>待巩固题目</span></div>'+button("进入测验与复习 →","assessment-center")+'</div></section>'+
   '<section class="course-section"><div class="section-heading"><div><div class="eyebrow">THE LEARNING PATHS</div><h2>课程生长路径</h2><p>先呈现整体地图，进入单元后再展开具体知识。已开发内容与规划内容明确区分。</p></div><span class="muted">'+course.units.length+' 条路径</span></div>'+
@@ -477,7 +478,29 @@ function submitReview() {
   view.reviewSubmitted=true;
   render();
 }
-function render() { if(view.page==="home") home(); else if(view.page==="unit") unitPage(view.unitId); else if(view.page==="assessment-center") assessmentCenter(); else if(view.page==="quiz") quizPage(view.quizUnitId); else if(view.page==="formal-quiz") formalQuizPage(view.formalQuizId); else if(view.page==="review-session") reviewSession(); }
+function syncNavigation() {
+  const assessmentPages = ["assessment-center", "quiz", "formal-quiz", "review-session"];
+  const activePage = assessmentPages.includes(view.page) ? "assessment-center" : "home";
+  document.querySelectorAll(".site-nav-link[data-page]").forEach(link => {
+    const active = link.dataset.page === activePage;
+    link.classList.toggle("active", active);
+    if (active) link.setAttribute("aria-current", "page");
+    else link.removeAttribute("aria-current");
+  });
+  const url = new URL(window.location.href);
+  if (activePage === "assessment-center") url.searchParams.set("page", "assessment-center");
+  else url.searchParams.delete("page");
+  window.history.replaceState({}, "", url.pathname + url.search + url.hash);
+}
+function render() {
+  syncNavigation();
+  if(view.page==="home") home();
+  else if(view.page==="unit") unitPage(view.unitId);
+  else if(view.page==="assessment-center") assessmentCenter();
+  else if(view.page==="quiz") quizPage(view.quizUnitId);
+  else if(view.page==="formal-quiz") formalQuizPage(view.formalQuizId);
+  else if(view.page==="review-session") reviewSession();
+}
 app.addEventListener("click",e=>{
  const b=e.target.closest("button"); if(!b)return;
  const a=b.dataset.action;
