@@ -13,6 +13,7 @@ Learning paths grow from this question. The curriculum map is the coverage audit
 ## Current implementation
 
 - CURRICULUM_MAP.md: full scope coverage blueprint and acceptance criteria.
+- KNOWLEDGE_REVIEW_GUIDE.md: one-place Grade 5 Language master review guide consolidating the 85 lessons, core concepts, rules, distinctions, exceptions, writing structures, and quick-reference tables.
 - ASSESSMENT_PROGRAM.md: proposed 37-week quiz sequence and 14-test cumulative assessment blueprint.
 - assessment-program.js: machine-readable week-by-week scope mapping and 14 cumulative test windows.
 - formal-assessments.js: 507 independently authored formal questions across all thirty-seven weekly quizzes and fourteen cumulative tests.
