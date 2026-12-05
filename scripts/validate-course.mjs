@@ -1100,6 +1100,11 @@ const knowledgeScript = read("knowledge.js");
 check(knowledgeHtml.includes("./knowledge.js"), "knowledge.html must load knowledge.js");
 check(knowledgeHtml.includes("markdown-it@14.1.0"), "knowledge.html must pin the Markdown renderer version");
 check(knowledgeScript.includes("./KNOWLEDGE_REVIEW_GUIDE.md"), "knowledge.js must load the consolidated review guide");
+try {
+  new vm.Script(knowledgeScript, { filename: "knowledge.js" });
+} catch (error) {
+  errors.push("Knowledge guide runtime script is invalid: " + error.message);
+}
 check(html.includes("./knowledge.html"), "index.html must link to the knowledge review page");
 
 if (errors.length) {
