@@ -2639,7 +2639,7 @@ window.LG_COURSE = {
         {
           "title": "介词短语：一个词怎样把两个事物联系起来？",
           "question": "The keys are under the cushion. under 和 cushion 分别承担什么工作？",
-          "explanation": "Preposition 表达名词或代词与其他内容之间的关系。介词与它的 Object of Preposition 一起组成 Prepositional Phrase。under the cushion 中，under 表示位置关系；the cushion 是介词宾语。整个短语告诉读者 keys 在哪里。介词短语通常以介词开头，以介词宾语结束，宾语前可以有冠词或形容词。",
+          "explanation": "Preposition 表达名词或代词与其他内容之间的关系。介词与它的 Object of Preposition 一起组成 Prepositional Phrase。under the cushion 中，under 表示位置关系；the cushion 是作为宾语的名词短语，cushion 是其中的中心名词。整个短语告诉读者 keys 在哪里。介词短语通常以介词开头，后面接介词宾语；宾语前可以有冠词或形容词。分析时要区分整个宾语短语与它的中心名词，不要把 the 丢掉。",
           "examples": [
             {
               "label": "地点",
@@ -2691,7 +2691,7 @@ window.LG_COURSE = {
         {
           "title": "介词和副词：同一个词为什么会换工作？",
           "question": "inside the house 和 went inside 中的 inside，为什么不一定是同一种词类？",
-          "explanation": "有些词既可以作 Preposition，也可以作 Adverb。一个实用判断方法是：如果这个词后面带有 Object of Preposition，通常构成介词短语；如果它没有介词宾语，而是直接补充动作发生的位置或方向，它可能是副词。比较 She went inside the house. 与 She went inside.：前者 inside 后面有 the house；后者 inside 没有宾语。",
+          "explanation": "有些词既可以作 Preposition，也可以作 Adverb。一个实用判断方法是：在常见的简单结构里，如果这个词后面带有 Object of Preposition，通常构成介词短语；如果它没有介词宾语，而是直接补充动作发生的位置或方向，它可能是副词。比较 She went inside the house. 与 She went inside.：前者 inside 后面有 the house；后者 inside 没有宾语。这个方法是初步线索，不是无例外的机械公式：在 What are you looking at? 中，介词 at 的宾语 what 移到了句首，不能因为 at 后面没有紧跟名词就把它判成副词。",
           "examples": [
             {
               "label": "Preposition",
@@ -2787,7 +2787,7 @@ window.LG_COURSE = {
         {
           "title": "并列连词：连接同等地位的语言单位",
           "question": "and、but、or 为什么能连接词，也能连接完整句子？",
-          "explanation": "Coordinating Conjunction（并列连词）连接语法地位相同的单位：词与词、短语与短语，或 Independent Clause 与 Independent Clause。常见并列连词包括 and、but、or、nor、for、yet。连接两个独立分句时，通常在连词前使用逗号；连接两个词或短语时，一般不因为连词本身就加逗号。连词表达并列、转折、选择、原因或让步等关系。",
+          "explanation": "Coordinating Conjunction（并列连词）连接语法地位相同的单位：词与词、短语与短语，或 Independent Clause 与 Independent Clause。常见并列连词包括 and、but、or、nor、for、yet。先分别检查连词两侧：如果两侧都能独立表达一个完整句意，通常在连词前使用逗号；如果连词只连接两个词或短语，一般不因为连词本身就加逗号。不要在连词后面随意加逗号。for 作并列连词时表示原因，语气较正式；for the team 中的 for 则是介词。连词表达并列、转折、选择、原因或让步等关系。",
           "examples": [
             {
               "label": "连接名词",
@@ -2817,7 +2817,7 @@ window.LG_COURSE = {
             {
               "label": "表示否定并列",
               "text": "She did not complain, nor did she leave.",
-              "note": "nor 连接两个否定相关的独立分句。"
+              "note": "nor 连接两个否定相关的独立分句；第二分句以 nor 开头时，常把助动词 did 放到主语 she 前（nor did she leave）。这是倒装语序，不是漏写或乱序。"
             }
           ],
           "misconception": "不是每个 and 或 but 都会制造 Compound Sentence。先检查连词两侧是不是各有完整的 Subject + Predicate。",
@@ -2841,7 +2841,7 @@ window.LG_COURSE = {
         {
           "title": "从属连词与关联连词：怎样表达依赖和成对关系？",
           "question": "Because it rained, we stayed inside. 为什么 because 和 and 不能互换？",
-          "explanation": "Subordinating Conjunction（从属连词）引出 Dependent Clause，建立原因、时间、条件、让步等关系，例如 because、when、if、although、before、after、while。若从属分句放在句首，通常在它后面加逗号；放在主句后面时，通常不需要逗号。Correlative Conjunctions（关联连词）成对使用，例如 either...or、neither...nor、both...and、not only...but also。成对结构要注意连接的单位保持平行。",
+          "explanation": "Subordinating Conjunction（从属连词）引出 Dependent Clause，建立原因、时间、条件、让步等关系，例如 because、when、if、although、before、after、while。从属分句有自己的主语和谓语，但不能像 Independent Clause 一样独立表达完整意思。判断同一个词的词类时，要看它后面接的结构：after lunch 中 after 后接名词短语，是 Preposition；after the movie ended 中 after 引出含有 Subject 和 Predicate 的 Dependent Clause，是 Subordinating Conjunction。若从属分句放在句首，通常在从属分句结束后加逗号；放在主句后面时，通常不需要逗号。Because it rained. 不能在这里单独充当完整句子；要补上主句，例如 Because it rained, we stayed inside. Correlative Conjunctions（关联连词）成对使用，例如 either...or、neither...nor、both...and、not only...but also。成对结构要注意连接的单位保持平行，例如 both reading and writing、either tea or water。",
           "examples": [
             {
               "label": "原因",
@@ -2854,6 +2854,11 @@ window.LG_COURSE = {
               "note": "after 引出时间从句；放在主句后面时通常不加逗号。"
             },
             {
+              "label": "One Word · Preposition or Subordinating Conjunction",
+              "text": "We left after lunch. / We left after the movie ended.",
+              "note": "after lunch：after 后接名词短语 lunch，是 Preposition；after the movie ended：after 引出含有 Subject the movie 和 Predicate ended 的 Dependent Clause，是 Subordinating Conjunction。"
+            },
+            {
               "label": "条件",
               "text": "If you hurry, you can catch the bus.",
               "note": "If 引出条件从句。"
@@ -2862,6 +2867,16 @@ window.LG_COURSE = {
               "label": "关联连词",
               "text": "Both Mia and Leo joined the team.",
               "note": "both...and 成对连接两个并列名词。"
+            },
+            {
+              "label": "Neither...nor",
+              "text": "Neither rain nor snow stopped the hikers.",
+              "note": "neither...nor 成对连接两个并列名词，表达两者都不；连接的单位保持平行。"
+            },
+            {
+              "label": "Not only...but also",
+              "text": "The team not only practiced but also reviewed the plan.",
+              "note": "not only...but also 成对连接两个并列谓语 practiced / reviewed，结构保持平行。"
             }
           ],
           "misconception": "从属连词会让一个 Clause 依附于另一个 Clause；并列连词连接同等地位的单位。不要只根据它们都能“连接内容”就混为一谈。",
@@ -2955,7 +2970,7 @@ window.LG_COURSE = {
         {
           "title": "把介词短语画出来：介词和宾语怎样组成一个关系单元？",
           "question": "The cat slept under the old wooden table. 为什么 under、table 和 slept 不能被当成同一种句子成分？",
-          "explanation": "Prepositional Phrase Diagramming（介词短语图解）先识别介词，再找到它的宾语；介词与宾语共同组成一个关系单元。之后再判断整个短语修饰谁。The cat slept under the old wooden table. 中，under 是介词，table 是介词宾语；under the old wooden table 整体修饰 slept，说明猫在哪里睡觉。短语内部的 old、wooden 修饰 table。图解时要分清：介词短语内部关系，与它在整个句子中承担的修饰功能。",
+          "explanation": "Prepositional Phrase Diagramming（介词短语图解）先识别介词，再找到它的宾语；介词与宾语共同组成一个关系单元。之后再判断整个短语修饰谁。The cat slept under the old wooden table. 中，under 是介词；the old wooden table 是作为宾语的完整名词短语，table 是中心名词；under the old wooden table 整体修饰 slept，说明猫在哪里睡觉。短语内部的 old、wooden 修饰 table，the 限定 table。图解时要分清：介词短语内部关系，与它在整个句子中承担的修饰功能。",
           "examples": [
             {
               "label": "Preposition + Object",
@@ -3166,7 +3181,7 @@ window.LG_COURSE = {
         {
           "title": "标题为什么有自己的大写规则？",
           "question": "为什么书名 The Secret Garden 中，the、secret、garden 的大小写不能随意处理？",
-          "explanation": "英文标题通常遵循 Title Capitalization（标题式大写）。在 Abeka 教学约定中，标题的第一个词、最后一个词和重要词大写；较短的冠词、介词和连词通常小写，除非它们位于标题开头或结尾。人名前的头衔大写；直接称呼中代替姓名使用的头衔也大写。不同出版风格会有细节差异，本课程先按教材所教的规则练习。",
+          "explanation": "英文标题通常遵循 Title Capitalization（标题式大写）。在本课程采用的标题式大写规则中，标题的第一个词、最后一个词，以及主要内容词通常大写：名词、代词、动词、形容词、副词和较长的从属连词。较短的冠词（a、an、the）、介词和并列连词通常小写，除非它们位于标题开头或结尾。人名前的头衔大写；直接称呼中代替姓名使用的头衔也大写。不同出版风格会有细节差异，本课程先按教材所教的规则练习。",
           "examples": [
             {
               "label": "书名",
@@ -3205,7 +3220,7 @@ window.LG_COURSE = {
         {
           "title": "句号、问号和感叹号：句子如何告诉读者语气？",
           "question": "读者看不到说话者的声音，怎样知道一句话已经结束、是在提问还是在感叹？",
-          "explanation": "Period（句号）通常结束陈述句、祈使句，也用于姓名首字母、尊称缩写和某些缩略语。Question Mark（问号）结束直接提问。Exclamation Point（感叹号）表达强烈情绪或强调。标点不能只根据句子里有没有疑问词判断；要看整句话的交际功能。间接疑问句通常不以问号结束，例如 I wonder where he went.",
+          "explanation": "Period（句号）通常结束陈述句和普通语气的祈使句，也用于姓名首字母、尊称缩写和某些缩略语；这里采用美式英语常见写法，如 Dr.。其他英语书写规范对部分缩写可能不加句点。Question Mark（问号）结束直接提问。Exclamation Point（感叹号）表达强烈情绪或强调。标点不能只根据句子里有没有疑问词判断；要看整句话的交际功能。间接疑问句通常不以问号结束，例如 I wonder where he went.",
           "examples": [
             {
               "label": "Period",
@@ -3254,7 +3269,7 @@ window.LG_COURSE = {
         {
           "title": "引号：怎样准确标出别人说过的话？",
           "question": "读者怎样知道哪些词是说话者原话，而不是作者转述？",
-          "explanation": "Quotation Marks（引号）用于标出直接引语，也用于某些短篇作品标题。直接引语要保留说话者实际说出的内容。若引号内是一个完整句子，它的第一个词通常大写；若只把原话中的一个词或短语嵌入作者自己的句子，不要因为它位于引号开头就自动大写。引述语与说话者说明部分之间的逗号、句号和问号按美式书写约定放置：逗号和句号通常放在结束引号内；问号或感叹号要看它属于引语本身还是整个句子。书籍、报纸、杂志、长篇作品通常使用斜体或手写下划线；诗歌、歌曲、短篇文章等短作品标题常使用引号。",
+          "explanation": "Quotation Marks（引号）用于标出直接引语，也用于某些短篇作品标题。直接引语要保留说话者实际说出的内容。若引号内是一个完整句子，它的第一个词通常大写；若只把原话中的一个词或短语嵌入作者自己的句子，不要因为它位于引号开头就自动大写。按本课程采用的美式书写约定，逗号和句号通常放在结束引号内；问号或感叹号则要先判断它属于引语本身，还是属于外层句子。书籍、报纸、杂志、长篇作品通常使用斜体或手写下划线；诗歌、歌曲、短篇故事、文章、章节以及书籍、杂志或报纸中的其他短篇部分，通常使用引号。具体作品类型与出版格式仍要按教材或指定风格指南判断。",
           "examples": [
             {
               "label": "完整直接引语",
@@ -3285,6 +3300,16 @@ window.LG_COURSE = {
               "label": "短作品标题",
               "text": "We read “The Road Not Taken.”",
               "note": "诗歌标题使用引号；句号按美式书写约定放在结束引号内。"
+            },
+            {
+              "label": "Chapter Title",
+              "text": "We read the chapter “A New Beginning.”",
+              "note": "书籍中的章节标题属于短篇部分，通常使用引号；整本书名则使用斜体或手写下划线。"
+            },
+            {
+              "label": "Article Title",
+              "text": "I found the article “How Bees Help Flowers” in the magazine.",
+              "note": "杂志或报纸中的文章标题使用引号；杂志或报纸本身的名称使用斜体或手写下划线。"
             }
           ],
           "misconception": "不要把直接引语和间接转述混在一起。She said that she was ready. 是转述，不需要引号。也不要把所有引号内的第一个词都大写：完整引语句子通常大写，嵌入作者句子的引语片段则按原句结构处理。问号和感叹号的位置取决于它属于引语还是外层句子。",
@@ -3321,7 +3346,7 @@ window.LG_COURSE = {
         {
           "title": "逗号：怎样标出停顿、列表和句子连接？",
           "question": "为什么逗号有时分隔物品，有时放在句首短语后，有时出现在两个完整句子之间？",
-          "explanation": "Comma（逗号）有多种约定用途，必须结合结构判断。常见情况包括：列举三个或更多项目；两个或更多并列形容词之间；并列连词连接两个 Independent Clauses 时，连词前；句首从属分句或引导词之后；直接称呼前后；直接引语与说话者说明之间；城市与州、日期与地址的组成部分之间；友好信件称呼和结尾格式中。逗号不是“哪里想停顿就放哪里”，要先识别结构。",
+          "explanation": "Comma（逗号）有多种约定用途，必须结合结构判断。常见情况包括：列举三个或更多项目；两个或更多并列形容词之间；并列连词连接两个 Independent Clauses 时，连词前；句首从属分句或引导词之后；直接称呼前后；直接引语与说话者说明之间；城市与州、日期与地址的组成部分之间；友好信件称呼和结尾格式中。连接两个独立分句时，逗号通常要与 and、but、or 等并列连词配合；不能只用一个逗号把两个完整句子粘在一起。若连词只连接词或短语，通常不加这个逗号。判断并列形容词时，可以试着在两个形容词之间加 and：a cold and rainy morning 自然，因此 cold, rainy morning 中间用逗号；a small and wooden box 不自然，因此 small wooden box 通常不加逗号。逗号不是“哪里想停顿就放哪里”，要先识别结构。",
           "examples": [
             {
               "label": "列举",
@@ -3351,7 +3376,22 @@ window.LG_COURSE = {
             {
               "label": "并列形容词",
               "text": "a cold, rainy morning",
-              "note": "两个并列形容词共同修饰 morning，中间用逗号。"
+              "note": "两个并列形容词共同修饰 morning；可以说 a cold and rainy morning，因此中间用逗号。"
+            },
+            {
+              "label": "非并列形容词",
+              "text": "a small wooden box",
+              "note": "small 和 wooden 的修饰关系不平行；a small and wooden box 不自然，因此通常不加逗号。"
+            },
+            {
+              "label": "连词连接词语",
+              "text": "Mia bought apples and pears.",
+              "note": "and 只连接两个名词，不需要在 and 前加逗号。"
+            },
+            {
+              "label": "连词连接完整句子",
+              "text": "Mia bought apples, and Leo bought pears.",
+              "note": "and 两侧各有完整主谓结构，因此在 and 前使用逗号。"
             },
             {
               "label": "引导词",
@@ -3405,7 +3445,7 @@ window.LG_COURSE = {
         {
           "title": "撇号、冒号、分号和作品标题格式",
           "question": "为什么 it's、its、dogs' 和 dog's 不能互换？",
-          "explanation": "Apostrophe（撇号）常用于 Contractions（缩写形式）和 Possessives（所有格）。it's = it is 或 it has；its 表示所属。单数名词所有格通常加 's；以 s 结尾的规则复数名词所有格通常只加撇号；不规则复数名词所有格通常加 's。Colon（冒号）在本课程范围内用于圣经章节/节编号、书面时间和商务信件称呼之后。Semicolon（分号）可连接关系紧密、没有并列连词连接的两个独立分句；过渡词 however、therefore 等前面常用分号，后面用逗号。作品标题要区分长作品和短作品：手写时，书籍、报纸、杂志、船舶、飞机、火车、航天器、戏剧、电影、雕塑和绘画等长作品或命名对象通常用下划线；排版时通常用斜体。诗歌、歌曲、短篇故事、文章等短作品通常用引号。不同出版规范可能有细节差异，本课按教材约定练习。",
+          "explanation": "Apostrophe（撇号）常用于 Contractions（缩写形式）和 Possessives（所有格）。it's = it is 或 it has；its 表示所属。who's = who is 或 who has；whose 表示所属或询问所属者。单数名词所有格通常加 's；以 s 结尾的规则复数名词所有格通常只加撇号；不规则复数名词所有格通常加 's。普通复数通常不加撇号：three dogs，不是 three dog's。Colon（冒号）在本课程范围内用于圣经章节/节编号、书面时间、商务信件称呼之后，也可以在一个完整引导句之后引出列表或解释。不要把冒号放在动词与它的宾语之间。Semicolon（分号）可连接关系紧密、没有并列连词连接的两个独立分句；过渡词 however、therefore 等前面常用分号，后面用逗号。作品标题要区分长作品和短作品：手写时，书籍、报纸、杂志、船舶、飞机、火车、航天器、戏剧、电影、雕塑和绘画等长作品或命名对象通常用下划线；排版时通常用斜体。诗歌、歌曲、短篇故事、文章等短作品通常用引号。不同出版规范可能有细节差异，本课按教材约定练习。",
           "examples": [
             {
               "label": "Contraction",
@@ -3421,6 +3461,16 @@ window.LG_COURSE = {
               "label": "Colon",
               "text": "The meeting begins at 3:30. / John 3:16",
               "note": "时间与圣经章节/节编号使用冒号。"
+            },
+            {
+              "label": "Colon introduces a list",
+              "text": "Bring three things: a pencil, a notebook, and an eraser.",
+              "note": "冒号前是完整的引导句，冒号后列出具体项目。"
+            },
+            {
+              "label": "Who's / Whose",
+              "text": "Who's at the door? / Whose coat is this?",
+              "note": "who's 是 who is 的缩写；whose 询问外套属于谁。"
             },
             {
               "label": "Business-letter greeting",
@@ -3487,22 +3537,22 @@ window.LG_COURSE = {
         {
           "title": "校对符号：怎样把错误变成明确的修改动作？",
           "question": "当一篇文章有拼写、标点或格式问题，怎样让修改者准确知道要改哪里？",
-          "explanation": "Proofreader's Marks（校对符号）是编辑和校对时使用的一套视觉约定。不同教材或出版规范可能略有差异，但常见动作包括：删除多余内容、插入遗漏内容、交换相邻字母或词语、补大写、改小写、添加标点、分段或合并不必要的空格。学习时要把符号看成“修改指令”，而不是装饰性记号。具体符号形状需要按教材图例记忆。",
+          "explanation": "Proofreader's Marks（校对符号）是编辑和校对时使用的一套视觉约定。不同教材或出版规范可能略有差异。本课程先掌握几种常见修改动作：Delete 是在多余内容上划删除线；Insert 是在插入位置画插入号（caret，^），并把缺少的词或标点写在上方；Transpose 是标出顺序颠倒的字母或词，并在页边注明 tr；Capitalize 常用在字母下方画三条线；Lowercase 常用斜线标记需要改成小写的字母；Add Punctuation 则在插入位置标出所需标点。学习时要把符号看成“修改指令”，而不是装饰性记号。这里展示的是简化的课堂识别方式，实际符号形状要以所用教材图例为准。",
           "examples": [
             {
               "label": "Delete",
               "text": "原稿：I saw the the dog. → 修改：I saw the dog.",
-              "note": "删除多余的第二个 the；校对符号要标在需要删除的内容上。"
+              "note": "在多余的第二个 the 上划删除线，并在页边使用删除标记。"
             },
             {
               "label": "Insert",
               "text": "原稿：I saw dog. → 修改：I saw the dog.",
-              "note": "在 dog 前插入遗漏的冠词 the。"
+              "note": "在 saw 与 dog 之间画插入号 ^，并在上方写入遗漏的冠词 the。"
             },
             {
               "label": "Transpose",
               "text": "原稿：teh → 修改：the",
-              "note": "交换字母 h 与 e 的位置；校对时要标明需要调换的两个部分。"
+              "note": "标出顺序颠倒的 e 与 h，并在页边注明 tr，表示把两者调换。"
             },
             {
               "label": "Capitalize / Lowercase",
@@ -3684,7 +3734,7 @@ window.LG_COURSE = {
         {
           "title": "字典和同义词词典：怎样查到真正需要的信息？",
           "question": "查到一个单词的中文意思，为什么有时仍然不知道怎样正确使用它？",
-          "explanation": "Dictionary（字典）不仅提供释义，还可能给出 pronunciation（发音）、part of speech（词类）、不同义项、usage labels（使用标记）和例句。Thesaurus（同义词词典）帮助寻找近义词或反义词，但它不能替你判断哪个词最适合当前语境。查词时先确认词类和义项，再看例句与搭配；使用同义词词典时，必须回到上下文验证。",
+          "explanation": "Dictionary（字典）不仅提供释义，还可能给出 pronunciation（发音）、part of speech（词类）、不同义项、usage labels（使用标记）和例句。查词时先确认发音和词类，再找到符合当前句子的义项；随后查看使用标记、例句和常见搭配。Thesaurus（同义词词典）可以帮助寻找候选近义词或反义词，但它不能替你判断哪个词最适合当前语境。替换词语后，要把新词放回原句，检查词类、搭配、语气和意思是否仍然合适。",
           "examples": [
             {
               "label": "Dictionary entry",
@@ -3723,7 +3773,7 @@ window.LG_COURSE = {
         {
           "title": "Between、among、can、may：相近用法怎样区分？",
           "question": "为什么 between 和 among 不能只靠“两个或三个”机械区分？",
-          "explanation": "Between 常用于分别考虑两个或多个明确对象之间的关系；among 常用于把对象看作一个群体。Can 常表示能力，也可用于日常请求；may 常表示许可或可能性，在正式请求许可时尤其常见。实际英语使用存在重叠，学习时先掌握教材中的典型区别，再根据语境判断。",
+          "explanation": "Between 常用于分别考虑两个或多个明确对象之间的关系；among 常用于把对象看作一个群体。Can 常表示能力，也常用于日常请求许可（Can I borrow your pencil?）；may 常用于较正式或礼貌的许可请求，也可以表示可能性（It may rain later.）。这些用法存在重叠，不能把 can = 能力、may = 许可当成绝对规则；要根据说话目的和语境判断。",
           "examples": [
             {
               "label": "Between",
@@ -3767,7 +3817,7 @@ window.LG_COURSE = {
         {
           "title": "Less、fewer、amount、number：数量词怎样搭配？",
           "question": "为什么 fewer books 和 less water 更自然？",
-          "explanation": "Fewer 通常修饰可以逐个计数的复数名词；less 通常修饰不可数名词或整体数量。Number 常与可数名词搭配；amount 常与不可数名词搭配。判断前先看名词能否自然地逐个计数：books、apples 是可数；water、sand、time（作为整体时）通常不可数。实际英语中，时间、金钱、距离等度量单位有时会使用 less，不必把规则扩大成没有例外的绝对命令。",
+          "explanation": "Fewer 通常修饰可以逐个计数的复数名词；less 通常修饰不可数名词或整体数量。Number 常与可数名词搭配；amount 常与不可数名词搭配。判断前先看名词在当前语境中能否自然地逐个计数：books、apples、students 是可数；water、sand、traffic、time（作为整体时）通常不可数。实际英语中，时间、金钱、距离等度量单位有时会使用 less，例如 less than ten minutes；这不等于可以说 less chairs。",
           "examples": [
             {
               "label": "Fewer + count nouns",
@@ -3839,7 +3889,7 @@ window.LG_COURSE = {
         {
           "title": "从线索走向推断：文本没有说完的部分怎样理解？",
           "question": "Mina shook water from her umbrella and placed it by the door. 我们能推断什么？",
-          "explanation": "Inference（推断）是根据文本中明确提供的线索，结合已有知识，得出一个文本没有直接说出的合理结论。它不是随意猜测。比如湿伞可能说明 Mina 刚从雨中回来，但也可能是伞被其他水弄湿了。因此，好的推断要和线索相符，并保留适当的不确定性。",
+          "explanation": "Inference（推断）是根据文本中明确提供的线索，结合已有知识，得出一个文本没有直接说出的合理结论。可以按三个动作完成：先指出文本明确给出的线索；再说明哪条已有知识帮助你理解线索；最后提出一个与线索相符、但不超过证据范围的结论。它不是随意猜测。比如湿伞可能说明 Mina 刚从雨中回来，但也可能是伞被其他水弄湿了。因此，好的推断要和线索相符，并保留适当的不确定性。",
           "examples": [
             {
               "label": "文本线索",
@@ -3891,7 +3941,7 @@ window.LG_COURSE = {
         {
           "title": "证据和猜测：结论能走多远？",
           "question": "Ben checked the clock three times and kept looking at the door. 我们能确定他在等谁吗？",
-          "explanation": "可靠推断必须与证据强度相匹配。文本可以支持一个范围较宽的结论，却不一定支持非常具体的故事。Ben 反复看钟、看门，支持他可能在等待某人或某件事；但不能据此断定他在等妈妈、老师或快递员。把结论限制在证据能支持的范围内，是推断能力的重要部分。",
+          "explanation": "可靠推断必须与证据强度相匹配。文本可以支持一个范围较宽的结论，却不一定支持非常具体的故事。Ben 反复看钟、看门，支持他可能在等待某人或某件事；但不能据此断定他在等妈妈、老师或快递员。表达结论时也要匹配确定程度：may 表示可能，seems to / likely 表示有一定支持但仍非确定，只有证据排除了合理的其他解释时，才使用 must 这样的强判断。把结论限制在证据能支持的范围内，是推断能力的重要部分。",
           "examples": [
             {
               "label": "有依据的结论",
@@ -3956,22 +4006,22 @@ window.LG_COURSE = {
             "failure": "检查句子是在解释原因、引出结果，还是表达让步。这里需要引出结果。"
           },
           "question": "The sidewalk was wet, so the children walked slowly. 哪个是原因，哪个是结果？",
-          "explanation": "Cause and Effect（因果关系）说明一件事为什么发生，以及它带来了什么结果。because、so、therefore、as a result 等词可能提示因果关系。要注意：两件事先后发生，不自动说明前一件导致后一件。必须检查文本是否给出了合理的因果联系，而不是仅仅看到时间顺序。",
+          "explanation": "Cause and Effect（因果关系）说明一件事为什么发生，以及它带来了什么结果。because、so、therefore、as a result 等词可能提示作者正在表达因果关系，但连接词本身不能证明现实中的因果判断一定正确。要检查是否存在合理的作用机制、文本是否给出了支持，以及是否有其他可能原因。两件事先后发生，不自动说明前一件导致后一件；同时发生或一起变化，也不自动证明它们互为因果。",
           "examples": [
             {
               "label": "Cause",
               "text": "The sidewalk was wet.",
-              "note": "路面湿滑，是孩子们放慢脚步的原因。"
+              "note": "这是一个可能的原因线索；单独看这句话，还不能证明它导致了孩子们放慢脚步。"
             },
             {
               "label": "Effect",
               "text": "The children walked slowly.",
-              "note": "孩子们放慢脚步，是结果。"
+              "note": "这是观察到的结果线索；还需要判断它是否由湿滑路面造成。"
             },
             {
               "label": "因果连接词",
               "text": "The sidewalk was wet, so the children walked slowly.",
-              "note": "so 引出结果。"
+              "note": "so 表明作者把湿滑路面与放慢脚步写成因果关系；但连接词只显示作者提出了这个关系，不能单独证明现实中的因果判断一定正确。"
             },
             {
               "label": "只有先后顺序",
@@ -4000,12 +4050,12 @@ window.LG_COURSE = {
         {
           "title": "摘要：怎样保留重点而不重复全文？",
           "question": "一段文字有很多细节，怎样用更少的话保留最重要的信息？",
-          "explanation": "Summary（摘要/概要）用自己的话简洁呈现文本的中心意思和关键支持信息。写摘要时先找 Main Idea（中心意思），再挑选最重要的 Supporting Details；删掉重复、次要例子和与中心无关的细节。摘要不应加入个人评价，也不应把原文逐句复制。它与 Retelling（复述）不同：复述可能按顺序讲出许多事件，摘要只保留理解文本所必需的核心内容。",
+          "explanation": "Summary（摘要/概要）用自己的话简洁呈现文本的中心意思和关键支持信息。先分清三个层次：Topic（主题）回答“这段文字谈什么”；Main Idea（中心意思）用一个完整判断说明作者关于主题最重要的内容；Supporting Details（支持细节）提供事实、原因、例子或解释来支撑中心意思。写摘要时按四步进行：先确定文本的 Topic；再用一句话说出 Main Idea；接着挑选真正支持中心意思的关键细节；最后删去重复、次要例子和与中心无关的内容，用自己的话压缩表达。完成后回看原文，检查有没有遗漏核心信息、歪曲原意或添加原文没有提供的新结论。摘要通常明显短于原文，但不以最短为目标；它必须保留理解原文所必需的信息。摘要不应加入个人评价，也不应把原文逐句复制。它与 Retelling（复述）不同：复述可能按顺序讲出许多事件，摘要只保留理解文本所必需的核心内容。",
           "examples": [
             {
               "label": "原始信息",
               "text": "A garden needs sunlight, water, and healthy soil. Plants use sunlight to make food. Water helps carry nutrients. Healthy soil provides support and minerals.",
-              "note": "文本包含中心意思和多个支持细节。"
+              "note": "第一句提出 Main Idea：植物生长需要阳光、水和健康土壤；后面三句分别解释这三项条件，是 Supporting Details。"
             },
             {
               "label": "过度复述",
@@ -4015,7 +4065,7 @@ window.LG_COURSE = {
             {
               "label": "有效摘要",
               "text": "Plants need sunlight, water, and healthy soil to grow.",
-              "note": "保留中心意思和关键条件，删去次要解释。"
+              "note": "用一句话保留中心意思，把三个支持细节压缩成并列项目。"
             }
           ],
           "misconception": "摘要不是只截取第一句话，也不是加入“我觉得”。要先理解全文，再用自己的话保留中心和关键细节。",
