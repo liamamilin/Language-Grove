@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f3eb">
+  <meta name="description" content="Language Grove Grade 5 Language 知识总汇：集中复习句子结构、语法、标点、词汇、推断与写作。">
+  <title>知识总汇 — Language Grove</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/markdown-it@14.1.0/dist/markdown-it.min.js"></script>
+  <script src="./knowledge.js" defer></script>
+</head>
+<body>
+  <div class="site-shell">
+    <header class="site-header">
+      <a class="brand" href="./" aria-label="Language Grove 首页">
+        <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span class="brand-name">language<span>grove</span></span>
+      </a>
+      <div class="header-note"><span class="status-dot"></span> GRADE 5 · COMPLETE LANGUAGE COURSE</div>
+      <nav class="site-nav" aria-label="主导航">
+        <a class="site-nav-link" href="./">课程</a>
+        <a class="site-nav-link" href="./?page=assessment-center">测评</a>
+        <a class="site-nav-link active" href="./knowledge.html" aria-current="page">知识总汇</a>
+      </nav>
+      <a class="header-link" href="https://github.com/liamamilin/Language-Grove" target="_blank" rel="noreferrer">项目源码 ↗</a>
+    </header>
+    <main class="knowledge-page" id="top">
+      <section class="knowledge-hero">
+        <div class="eyebrow">MASTER REVIEW GUIDE</div>
+        <h1>Grade 5 Language <em>知识总汇</em></h1>
+        <p>把完整课程学过的概念、规则、例句、易错点和写作方法集中到一处。先理解概念之间的关系，再使用章节目录快速查找需要复习的知识。</p>
+        <div class="knowledge-stats">
+          <span>12 条学习路径</span>
+          <span>85 节课程</span>
+          <span>语法 · 书写 · 词汇 · 阅读推断 · 写作</span>
+        </div>
+      </section>
+      <div class="knowledge-layout">
+        <details class="knowledge-sidebar" id="knowledge-sidebar">
+          <summary><span>章节目录</span><small>选择章节跳转</small></summary>
+          <nav id="knowledge-toc" aria-label="知识总汇章节目录">
+            <p class="muted">正在生成目录……</p>
+          </nav>
+        </details>
+        <article class="knowledge-content" id="knowledge-content" aria-live="polite" aria-busy="true">
+          <div class="knowledge-loading">正在加载知识总汇……</div>
+        </article>
+      </div>
+      <a class="knowledge-top-link" href="#top">↑ 回到顶部</a>
+    </main>
+    <footer class="site-footer">
+      <div class="footer-brand">LANGUAGE GROVE <span>·</span> GROW UNDERSTANDING</div>
+      <p>独立学习项目。以 Abeka Grade 5 Language 公开课程范围为核对基准，教学讲解、例句与互动独立编写。本项目与 Abeka / Pensacola Christian College 无隶属关系。</p>
+    </footer>
+  </div>
+</body>
+</html>
