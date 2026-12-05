@@ -322,7 +322,7 @@ My aunt is a pilot.
 - is = Linking Verb
 - a pilot = Predicate Nominative
 
-My aunt 与 a pilot 指向同一个人。a pilot 不是接受 is 这个动作的宾语，而是在说明 aunt 是谁。
+My aunt 与 a pilot 指向同一个人。a pilot 不是接受 is 这个动作的宾语，而是在说明 aunt 是谁。Predicate Nominative 通常由名词或代词承担；本课程先通过名词例句理解这种关系。
 
 ## 15. Predicate Adjective：表语形容词
 
@@ -351,6 +351,8 @@ under the table：
 - under = Preposition
 - the table = 完整 Object of Preposition
 - table = 宾语短语中的中心名词
+
+介词宾语可以是名词、代词或名词短语。分析时要保留完整宾语短语，不要只抄中心名词。
 
 在 The cat slept under the table. 中：
 
@@ -654,6 +656,7 @@ write / writing / wrote / written
 | steal | stealing | stole | stolen |
 | throw | throwing | threw | thrown |
 | think | thinking | thought | thought |
+| read | reading | read | read |
 | climb | climbing | climbed | climbed |
 | drown | drowning | drowned | drowned |
 | attack | attacking | attacked | attacked |
@@ -667,6 +670,7 @@ write / writing / wrote / written
 - steal 是 stole / stolen。
 - throw 是 threw / thrown。
 - think 是 thought / thought。
+- read 的原形读作 /riːd/，过去式和过去分词拼写仍是 read，但读作 /rɛd/。
 - sneaked 与 snuck 在现代英语中都广泛使用；本课程按 Abeka 目标形式练习时以 sneaked 为准。
 - clumb、drownded、attackted、bursted、growed、stold、throwed、thunk 等不是本课程要求的标准书面形式。
 
