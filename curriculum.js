@@ -4125,7 +4125,7 @@ window.LG_COURSE = {
         {
           "title": "段落为什么需要一个中心？",
           "question": "一段文字里每句话都正确，为什么仍然可能读起来很散？",
-          "explanation": "Paragraph（段落）把围绕同一个中心意思的句子组织在一起。Topic Sentence（主题句）通常告诉读者这一段主要谈什么；其他句子应当围绕它展开。Paragraph Unity（段落统一性）要求段落中的细节都服务于同一个中心，不相关的句子应该删除或移到合适的位置。",
+          "explanation": "Paragraph（段落）把围绕同一个中心意思的句子组织在一起。我们在 Unit 10 学过 Main Idea（中心意思）与 Supporting Details（支持细节）：阅读时，要找出作者最重要的说明，以及哪些细节支撑它；写段落时，则要主动把这些部分组织起来。Topic Sentence（主题句）通常用一个完整句子表达这一段的 Main Idea；Supporting Details 用事实、解释、理由或例子展开。Paragraph Unity（段落统一性）要求每句话都服务于同一个中心，不相关的句子应该删除或移到合适的位置。",
           "examples": [
             {
               "label": "Topic Sentence",
@@ -4215,7 +4215,7 @@ window.LG_COURSE = {
               "这是位置描述，与主题句的因果关系无关。"
             ],
             "transfer": "为“每天阅读有益”补充一个具体 Supporting Detail。",
-            "transferAnswer": "例如：Reading for twenty minutes each day introduces new vocabulary and ideas. 它提供了可验证、可展开的支持细节。"
+            "transferAnswer": "例如：Reading for twenty minutes each day can introduce new vocabulary and ideas. 这是一个具体、可展开的支持细节；如果要把它当作事实性证据，还需要提供可核对的观察或来源。"
           }
         },
         {
@@ -4493,6 +4493,11 @@ window.LG_COURSE = {
               "label": "Editing",
               "text": "Correct spelling, punctuation, and grammar.",
               "note": "处理语言和格式准确性。"
+            },
+            {
+              "label": "Publishing / Sharing",
+              "text": "Read the finished report to a partner, submit it to the teacher, or display it for the intended readers.",
+              "note": "交付阶段让作品真正到达读者；读者和交付方式应与写作目的相匹配。"
             }
           ],
           "misconception": "Revising 和 Editing 不是同一件事。修改主要检查内容和结构；编辑主要检查语言规范。只改拼写，不能解决论证缺失或段落顺序混乱。",
@@ -4805,12 +4810,12 @@ window.LG_COURSE = {
           "examples": [
             {
               "label": "Bibliography Card",
-              "text": "Author · Title · Publisher · Publication Date",
-              "note": "记录来源是谁写的、叫什么、由谁出版以及何时出版。"
+              "text": "Author · Title · Publisher · Publication Date · URL (for web sources) · Access Date (when required)",
+              "note": "记录来源作者或机构、标题、出版者和日期；使用网页资料时，还要保存 URL，并按课程要求记录查阅日期。"
             },
             {
               "label": "Note Card",
-              "text": "One useful fact about bees + source card ID + page number",
+              "text": "One useful fact about bees + source card ID + page / chapter / section heading / web locator",
               "note": "一张笔记卡集中记录一个主要信息，并注明来源编号和定位线索。"
             },
             {
@@ -4820,7 +4825,7 @@ window.LG_COURSE = {
             },
             {
               "label": "Paraphrase · 教学示范",
-              "text": "As bees move between flowers, they can transfer pollen from one bloom to another. (Source B1, p. 12)",
+              "text": "A bee may pick up pollen during one flower visit and leave some on another flower during a later visit. (Source B1, p. 12)",
               "note": "用不同句式表达同一信息；即使转述，也必须标注来源。"
             },
             {
@@ -4974,7 +4979,7 @@ window.LG_COURSE = {
         {
           "title": "五段式研究论文：怎样让读者跟随一条完整论证？",
           "question": "一篇研究论文怎样从提出问题，逐步走到有证据支持的结论？",
-          "explanation": "Five-Paragraph Research Essay（五段式研究论文）是一种适合初学者练习组织论证的结构：第一段 Introduction 提出主题、必要背景和中心论点；第二至第四段分别展开三个主要理由或研究发现。每个主体段落都要有一个清楚的中心句，再用可靠资料中的事实、例子或解释作为 Evidence（证据），随后说明证据怎样支持本段中心以及全文论点。第五段 Conclusion 综合主要发现，回应研究问题，不突然引入新的核心论点。这是组织写作的一种教学框架，不意味着所有真实研究论文都必须永远写成五段。下面的完整示范使用美国政府机构公开资料；文中的括号标注对应文末来源表，内容是转述，不是直接引语。",
+          "explanation": "Five-Paragraph Research Essay（五段式研究论文）是一种适合初学者练习组织论证的结构：第一段 Introduction 提出主题、必要背景和中心论点；第二至第四段分别展开三个主要理由或研究发现。每个主体段落都要有一个清楚的中心句，再用可靠资料中的事实、例子或解释作为 Evidence（证据），随后说明证据怎样支持本段中心以及全文论点。第五段 Conclusion 综合主要发现，回应研究问题，不突然引入新的核心论点。这是组织写作的一种教学框架，不意味着所有真实研究论文都必须永远写成五段。下面的完整示范使用美国政府机构公开资料；文中的括号标注对应文末来源表，采用简化的作者-年份示范格式，内容是转述，不是直接引语。真实作业必须遵循教师指定的引用格式，不要把这个简化示范当成 MLA、APA 等完整格式规则。",
           "examples": [
             {
               "label": "Paragraph 1 — Introduction",
