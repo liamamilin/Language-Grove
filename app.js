@@ -32,7 +32,7 @@ function loadLearning() {
   }
 }
 let learning = loadLearning();
-const initialPage = new URLSearchParams(window.location.search).get("page");
+const initialPage = window.location?.search?.includes("page=assessment-center") ? "assessment-center" : "home";
 let view = {
   page: initialPage === "assessment-center" ? "assessment-center" : "home", unitId: null, lessonIndex: 0, answer: null, toyAnswer: null,
   transferOpen: false, quizAnswers: {}, quizSubmitted: false,
@@ -481,16 +481,18 @@ function submitReview() {
 function syncNavigation() {
   const assessmentPages = ["assessment-center", "quiz", "formal-quiz", "review-session"];
   const activePage = assessmentPages.includes(view.page) ? "assessment-center" : "home";
-  document.querySelectorAll(".site-nav-link[data-page]").forEach(link => {
+  (document.querySelectorAll?.(".site-nav-link[data-page]") || []).forEach(link => {
     const active = link.dataset.page === activePage;
     link.classList.toggle("active", active);
     if (active) link.setAttribute("aria-current", "page");
     else link.removeAttribute("aria-current");
   });
-  const url = new URL(window.location.href);
-  if (activePage === "assessment-center") url.searchParams.set("page", "assessment-center");
-  else url.searchParams.delete("page");
-  window.history.replaceState({}, "", url.pathname + url.search + url.hash);
+  if (window.location?.href && window.history?.replaceState && typeof URL !== "undefined") {
+    const url = new URL(window.location.href);
+    if (activePage === "assessment-center") url.searchParams.set("page", "assessment-center");
+    else url.searchParams.delete("page");
+    window.history.replaceState({}, "", url.pathname + url.search + url.hash);
+  }
 }
 function render() {
   syncNavigation();
